@@ -48,7 +48,7 @@ GAMES = [("gta-5", "v", "GTA 5", "GTA_V"), ("gta-san-andreas", "sa", "GTA San An
          ("gta-4", "4", "GTA 4", "GTA_IV"), ("gta-liberty-city-stories", "lcs", "GTA Liberty City Stories", "GTA_Liberty_City_Stories"),
          ("gta-vice-city-stories", "vcs", "GTA Vice City Stories", "GTA_Vice_City_Stories"), ("gta-chinatown-wars", "ctw", "GTA Chinatown Wars", "GTA_Chinatown_Wars")]
 SKIP = ("Contents", "Navigation", "Video", "Videos", "See also", "See Also", "References", "Gallery", "Trivia")
-more = lambda gk, name, own: f'  <p class="note">More {e(name)}: ' + " · ".join(f'<a href="{gk}-{s}">{l}</a>' for s, l in (("missions", "missions"), ("cheats", "cheats"), ("100-percent-completion", "100% checklist"), ("properties", "properties"), ("easter-eggs", "easter eggs"), ("glitches", "glitches"), ("cut-content", "cut content"), ("controls", "controls"), ("wanted-level", "wanted level"), ("businesses", "businesses"), ("characters", "characters"), ("vehicles", "vehicles")) if s != own and os.path.exists(os.path.join(SITE, f"{gk}-{s}.html")) or s in ("properties", "easter-eggs") and s != own and os.path.exists(os.path.join(SRC, ("pr_" if s == "properties" else "ee_") + dict((g[0], g[1]) for g in GAMES)[gk] + ".json"))) + "</p>\n"
+more = lambda gk, name, own: f'  <p class="note">More {e(name)}: ' + " · ".join(f'<a href="{gk}-{s}">{l}</a>' for s, l in (("missions", "missions"), ("cheats", "cheats"), ("100-percent-completion", "100% checklist"), ("properties", "properties"), ("easter-eggs", "easter eggs"), ("glitches", "glitches"), ("cut-content", "cut content"), ("controls", "controls"), ("wanted-level", "wanted level"), ("businesses", "businesses"), ("websites", "websites"), ("tv-shows", "TV shows"), ("skills", "skills"), ("characters", "characters"), ("vehicles", "vehicles")) if s != own and os.path.exists(os.path.join(SITE, f"{gk}-{s}.html")) or s in ("properties", "easter-eggs") and s != own and os.path.exists(os.path.join(SRC, ("pr_" if s == "properties" else "ee_") + dict((g[0], g[1]) for g in GAMES)[gk] + ".json"))) + "</p>\n"
 
 # ---------- properties / assets
 for gk, k, name, wk in GAMES:
@@ -155,6 +155,24 @@ for gk, k, name, wk in GAMES:
     write(f"{gk}-businesses", f"{name} Businesses & Brands: Every Shop, Store and Company", clip(f"Every business and brand in {name} – shops, restaurants, bars, car makers, clothing brands and the real companies they parody."),
           f"{e(name.upper())} · BUSINESSES", f"{name} Businesses", f"🏪 Shops, brands and companies in {e(name)} – and the real ones they spoof.", body, [("Home", ""), (f"{name} businesses", f"{gk}-businesses")])
     print(gk, "businesses", body.count("<section"))
+
+# ---------- single topic pages (websites, TV, interiors, skills)
+ONE = [("ws_v", "gta-5", "GTA 5", "websites", "Websites", "🌐", "Websites_in_GTA_V", "Every in-game website in GTA 5 – the fake internet you browse on the phone and computers, from Elitás Travel to Legendary Motorsport, and what each one parodies."),
+       ("ws_4", "gta-4", "GTA 4", "websites", "Websites", "🌐", "Websites_in_GTA_IV", "Every in-game website in GTA 4 you can visit at internet cafés and on the phone – dating sites, news, shops and hidden jokes."),
+       ("tv_v", "gta-5", "GTA 5", "tv-shows", "TV Shows", "📺", "Television_in_GTA_V", "Every TV channel and show you can watch in GTA 5 – CNT, Weazel, cartoons, ads and the shows that parody real TV."),
+       ("tv_4", "gta-4", "GTA 4", "tv-shows", "TV Shows", "📺", "Television_in_GTA_IV", "Every TV channel and show in GTA 4 – CNT, Weazel and the comedy shows you can watch in Niko’s safehouses."),
+       ("sk_v", "gta-5", "GTA 5", "skills", "Skills & Stats", "📈", "Skills_in_GTA_V", "How GTA 5 skills work for Michael, Franklin and Trevor – stamina, shooting, strength, stealth, flying, driving and lung capacity – and the fastest way to max each one."),
+       ("sk_o", "gta-online", "GTA Online", "skills", "Skills & Stats", "📈", "Skills_in_GTA_Online", "How GTA Online skills work – stamina, shooting, strength, stealth, flying, driving and lung capacity – and how to max each stat fast.")]
+for f, gk, name, sl, word, ic, wk, desc in ONE:
+    d = load(f)
+    if not d: continue
+    body = render(d, maxp=3, skip=SKIP)
+    if body.count("<section") < 3: continue
+    note = more(gk, name, sl) if gk != "gta-online" else '  <p class="note">More GTA Online: <a href="gta-online">GTA Online hub</a> · <a href="gta-online-ranks">ranks</a> · <a href="gta-online-heists">heists</a></p>\n'
+    body += note + cred(wk)
+    crumbs = [("Home", ""), ("GTA Online", "gta-online"), (word, f"{gk}-{sl}")] if gk == "gta-online" else [("Home", ""), (f"{name} {word.lower()}", f"{gk}-{sl}")]
+    write(f"{gk}-{sl}", f"{name} {word}: Full List & Guide", clip(desc), f"{e(name.upper())} · {e(word.upper())}", f"{name} {word}", f"{ic} " + e(clip(desc, 150)), body, crumbs)
+    print(gk, sl, body.count("<section"))
 
 sm_path = os.path.join(SITE, "sitemap.xml"); sm = open(sm_path, encoding="utf-8").read()
 for s in pages:

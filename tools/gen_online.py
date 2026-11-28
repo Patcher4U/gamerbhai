@@ -208,6 +208,7 @@ _ex = os.path.join(HERE, "online_extra.json")
 if os.path.exists(_ex): cards += "".join(f'<a class="glass tilt area" href="{s2}"><div class="pop"><div class="ic">{ic2}</div><h3>{e(n2)}</h3><p>Locations, prices, how it works</p></div></a>' for s2, n2, ic2 in json.load(open(_ex, encoding="utf-8")))
 _cj = os.path.join(HERE, "collectibles.json")
 if os.path.exists(_cj): cards += "".join(f'<a class="glass tilt area" href="{s2}"><div class="pop"><div class="ic">📍</div><h3>{e(w2)}</h3><p>Every location, tick-box checklist</p></div></a>' for g2, s2, w2 in json.load(open(_cj, encoding="utf-8")) if g2 == "gta-online")
+if os.path.exists(os.path.join(SITE, "gta-online-skills.html")): cards += '<a class="glass tilt area" href="gta-online-skills"><div class="pop"><div class="ic">📈</div><h3>Skills &amp; stats</h3><p>How to max every stat fast</p></div></a>'
 body = sec(1, "What is GTA Online?", "<p>GTA Online is the multiplayer world of GTA 5: build a criminal empire in Los Santos with friends, run businesses, pull heists and race. It launched in 2013 and keeps getting free updates. Story-mode cheats do not work here.</p>")
 body += sec(2, "Guides", f'<div class="grid">{cards}</div>') + MORE + credit("GTA_Online")
 write("gta-online", "GTA Online Guide: Heists, Missions, Ranks & Modes", "GTA Online guides: every heist with payouts, all contact missions, the full rank RP chart and every adversary mode.",
