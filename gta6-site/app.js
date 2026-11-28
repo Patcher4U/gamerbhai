@@ -277,8 +277,8 @@ function bootScreen(done){
   document.body.appendChild(b);
   const slides = b.querySelectorAll(".bslide"), pct = b.querySelector("#bpct"), bar = b.querySelector("#bbar"), file = b.querySelector("#bfile"), ready = b.querySelector("#bready");
   let si = 0, fi = 0, ended = false;
-  const rot = setInterval(() => { slides[si].classList.remove("on"); si = (si + 1) % slides.length; slides[si].classList.add("on"); }, 1300);
-  const t0 = performance.now(), MS = 3600;
+  let rot = 0; const rotate = () => { slides[si].classList.remove("on"); si = (si + 1) % slides.length; slides[si].classList.add("on"); };
+  let t0 = performance.now(); const MS = 3600;
   const end = () => {
     if (ended) return; ended = true; clearInterval(rot); cancelAnimationFrame(raf);
     removeEventListener("keydown", end); b.classList.add("out"); done && done();
@@ -292,7 +292,10 @@ function bootScreen(done){
     if (p < 1) raf = requestAnimationFrame(step);
     else { ready.textContent = "PRESS ANY KEY OR TAP TO START"; b.classList.add("done"); setTimeout(end, 1400); }
   };
-  raf = requestAnimationFrame(step);
+  // wait for the first painting (max 1.2 s) so the screen is never empty, then start the bar and the slideshow clock
+  let started = false; const first = b.querySelector(".bslide img");
+  const go = () => { if (started || ended) return; started = true; t0 = performance.now(); rot = setInterval(rotate, 1300); raf = requestAnimationFrame(step); };
+  if (first.complete) go(); else { first.addEventListener("load", go, { once: true }); first.addEventListener("error", go, { once: true }); setTimeout(go, 1200); }
   b.addEventListener("click", end); addEventListener("keydown", end);
 }
 function fillLoader(title, kicker){
