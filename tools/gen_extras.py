@@ -48,7 +48,7 @@ GAMES = [("gta-5", "v", "GTA 5", "GTA_V"), ("gta-san-andreas", "sa", "GTA San An
          ("gta-4", "4", "GTA 4", "GTA_IV"), ("gta-liberty-city-stories", "lcs", "GTA Liberty City Stories", "GTA_Liberty_City_Stories"),
          ("gta-vice-city-stories", "vcs", "GTA Vice City Stories", "GTA_Vice_City_Stories"), ("gta-chinatown-wars", "ctw", "GTA Chinatown Wars", "GTA_Chinatown_Wars")]
 SKIP = ("Contents", "Navigation", "Video", "Videos", "See also", "See Also", "References", "Gallery", "Trivia")
-more = lambda gk, name, own: f'  <p class="note">More {e(name)}: ' + " · ".join(f'<a href="{gk}-{s}">{l}</a>' for s, l in (("missions", "missions"), ("cheats", "cheats"), ("100-percent-completion", "100% checklist"), ("properties", "properties"), ("easter-eggs", "easter eggs"), ("characters", "characters"), ("vehicles", "vehicles")) if s != own and os.path.exists(os.path.join(SITE, f"{gk}-{s}.html")) or s in ("properties", "easter-eggs") and s != own and os.path.exists(os.path.join(SRC, ("pr_" if s == "properties" else "ee_") + dict((g[0], g[1]) for g in GAMES)[gk] + ".json"))) + "</p>\n"
+more = lambda gk, name, own: f'  <p class="note">More {e(name)}: ' + " · ".join(f'<a href="{gk}-{s}">{l}</a>' for s, l in (("missions", "missions"), ("cheats", "cheats"), ("100-percent-completion", "100% checklist"), ("properties", "properties"), ("easter-eggs", "easter eggs"), ("glitches", "glitches"), ("cut-content", "cut content"), ("characters", "characters"), ("vehicles", "vehicles")) if s != own and os.path.exists(os.path.join(SITE, f"{gk}-{s}.html")) or s in ("properties", "easter-eggs") and s != own and os.path.exists(os.path.join(SRC, ("pr_" if s == "properties" else "ee_") + dict((g[0], g[1]) for g in GAMES)[gk] + ".json"))) + "</p>\n"
 
 # ---------- properties / assets
 for gk, k, name, wk in GAMES:
@@ -84,6 +84,27 @@ for gk, k, name, wk in GAMES:
     write(f"{gk}-easter-eggs", f"All {total} {name} Easter Eggs & Secrets", clip(f"Every {name} easter egg ({total}): " + ", ".join(ex) + " and more hidden secrets, references and in-jokes."),
           f"{e(name.upper())} · EASTER EGGS", f"{name} Easter Eggs", f"🥚 {total} hidden secrets and references in {e(name)}.", body, [("Home", ""), (f"{name} easter eggs", f"{gk}-easter-eggs")])
     print(gk, "easter eggs", total)
+
+# ---------- glitches and cut (beta) content
+for kind, pre, wpre, ic, word in (("glitches", "gl", "Glitches_in_", "🐞", "Glitches"), ("cut-content", "be", "Beta_Content_in_", "✂️", "Cut Content")):
+    for gk, k, name, wk in GAMES:
+        d = load(f"{pre}_{k}")
+        if not d: continue
+        body = render(d, maxp=3, skip=SKIP + ("Description", "List of Glitches"))
+        n = body.count("<section")
+        if n < 3 or len(re.sub(r"<.*?>", "", body)) < 3000: continue
+        heads = [html.unescape(re.sub(r"<.*?>", "", h)) for h in re.findall(r'</span>(.*?)</h2>', body)]
+        if kind == "glitches":
+            lead = f"🐞 {n - 1} known {e(name)} glitches and bugs – what happens and how to trigger or avoid them."
+            title, desc = f"{name} Glitches: {n - 1} Known Bugs & How They Work", clip(f"Every known {name} glitch: " + ", ".join(heads[1:5]) + " and more – what each bug does and how to trigger or avoid it.")
+            warn = f'  <div class="warnbox">💾 Save in a different slot before trying a glitch – some can corrupt a save or block 100%. Many were fixed in later patches and remasters.</div>\n'
+        else:
+            lead = f"✂️ Characters, missions, cars and features cut from {e(name)} before release."
+            title, desc = f"{name} Cut Content: Removed Missions, Characters & Beta Features", clip(f"What was cut from {name} before release: " + ", ".join(h for h in heads[:5] if h != "Overview") + " – from trailers, game files and early screenshots.")
+            warn = ""
+        body = warn + body + more(gk, name, kind) + cred(f"{wpre}{wk}")
+        write(f"{gk}-{kind}", title, desc, f"{e(name.upper())} · {word.upper()}", f"{name} {word}", lead, body, [("Home", ""), (f"{name} {word.lower()}", f"{gk}-{kind}")])
+        print(gk, kind, n)
 
 sm_path = os.path.join(SITE, "sitemap.xml"); sm = open(sm_path, encoding="utf-8").read()
 for s in pages:
