@@ -174,6 +174,50 @@ for f, gk, name, sl, word, ic, wk, desc in ONE:
     write(f"{gk}-{sl}", f"{name} {word}: Full List & Guide", clip(desc), f"{e(name.upper())} · {e(word.upper())}", f"{name} {word}", f"{ic} " + e(clip(desc, 150)), body, crumbs)
     print(gk, sl, body.count("<section"))
 
+# ---------- GTA Online activities and DLC story missions
+OA = [("gun-van", "Gun Van", "🔫", "Gun_Van", "where the Gun Van can spawn, what it sells and the weekly discounts"),
+      ("street-dealers", "Street Dealers", "💊", "Street_Dealers", "every Street Dealer location and what they buy"),
+      ("stash-houses", "Stash Houses", "🏚️", "Stash_Houses", "every Stash House location, the safe codes and rewards"),
+      ("hidden-caches", "Hidden Caches", "🌊", "Hidden_Caches", "every underwater Hidden Cache location and reward"),
+      ("treasure-chests", "Treasure Chests", "🪙", "Treasure_Chests", "every Cayo Perico Treasure Chest location and reward"),
+      ("time-trials", "Time Trials", "⏱️", "Time_Trials", "every Time Trial route, par time and reward"),
+      ("business-battles", "Business Battles", "⚔️", "Business_Battles", "every Business Battle type and what you win"),
+      ("treasure-hunt", "Treasure Hunt", "🗺️", "Treasure_Hunt", "every clue location and the Double Action Revolver reward"),
+      ("ghosts-exposed", "Ghosts Exposed", "👻", "Ghosts_Exposed", "every ghost location, the time it appears and the reward"),
+      ("ls-tags", "LS Tags", "🎨", "LS_Tags", "every LS Tag graffiti location and reward"),
+      ("snowmen", "Snowmen", "⛄", "Snowmen", "every snowman location and the festive reward"),
+      ("jack-o-lanterns", "Jack O' Lanterns", "🎃", "Jack_O%27_Lanterns", "every Jack O' Lantern location and the Halloween rewards"),
+      ("daily-objectives", "Daily Objectives", "📅", "Daily_Objectives", "every daily objective, the rewards and the streak bonuses"),
+      ("lucky-wheel", "Lucky Wheel", "🎡", "Lucky_Wheel", "every Lucky Wheel prize and how the podium car works"),
+      ("casino-work", "Casino Work", "🎰", "Casino_Work", "every Casino Work mission for Agatha Baker and Ms. Baker"),
+      ("exotic-exports", "Exotic Exports", "🚘", "Exotic_Exports", "every Exotic Exports car and the daily list"),
+      ("short-trips", "Short Trips", "🎤", "Short_Trips", "every Short Trip mission with Franklin and Lamar"),
+      ("payphone-hits", "Payphone Hits", "☎️", "Payphone_Hits", "every Payphone Hit target, the bonus condition and payout"),
+      ("security-contracts", "Security Contracts", "🛡️", "Security_Contracts", "every Agency Security Contract type and payout"),
+      ("first-dose", "The First Dose", "🧪", "First_Dose", "every First Dose mission in order and the rewards"),
+      ("last-dose", "The Last Dose", "💉", "Last_Dose", "every Last Dose mission in order and the rewards"),
+      ("project-overthrow", "Project Overthrow", "🎯", "Project_Overthrow", "every Project Overthrow mission and reward"),
+      ("cluckin-bell-farm-raid", "Cluckin' Bell Farm Raid", "🐔", "Cluckin%27_Bell_Farm_Raid", "every Cluckin' Bell Farm Raid setup and finale payout"),
+      ("bottom-dollar-bounties", "Bottom Dollar Bounties", "🤠", "Bottom_Dollar_Bounties", "every bounty target, location and payout"),
+      ("agents-of-sabotage", "Agents of Sabotage", "🕶️", "Agents_of_Sabotage", "every Agents of Sabotage mission, the Darnell Bros. job and rewards"),
+      ("money-fronts", "Money Fronts", "💵", "Money_Fronts", "every Money Fronts business, mission and how laundering works"),
+      ("yuanbao", "Yuanbao", "🧧", "Yuanbao", "every Yuanbao location for the Lunar New Year event"),
+      ("madrazo-hits", "Madrazo Hits", "💀", "Madrazo_Hits", "every Madrazo Hit target, bonus and payout")]
+oextra = []
+for i, (sl, nm, ic, wk, what) in enumerate(OA):
+    d = load(f"oa_{i}")
+    if not d: continue
+    body = render(d, maxp=3, skip=SKIP + ("Gallery", "Images", "Video Walkthrough", "Videos", "Audio", "Stock", "Current week", "Previous week stock", "2023", "2024", "2025", "2026", "Oversights"))
+    if body.count("<section") < 3 or len(re.sub(r"<.*?>", "", body)) < 2500: print("skip", sl); continue
+    slug = f"gta-online-{sl}"
+    body += ('  <p class="note">More GTA Online: <a href="gta-online">GTA Online hub</a> · <a href="gta-online-heists">heists</a> · <a href="gta-online-contact-missions">contact missions</a> · '
+             + " · ".join(f'<a href="gta-online-{s2}">{e(n2)}</a>' for j, (s2, n2, _, _, _) in enumerate(OA) if s2 != sl and os.path.exists(os.path.join(SITE, f"gta-online-{s2}.html"))) + '</p>\n'
+             + cred(wk, " GTA Online payouts and locations change with updates and weekly events."))
+    write(slug, f"GTA Online {nm}: Locations, Rewards & Guide", clip(f"GTA Online {nm} guide: {what}."), "GTA ONLINE", f"GTA Online {nm}", f"{ic} " + e(what[0].upper() + what[1:]) + ".", body,
+          [("Home", ""), ("GTA Online", "gta-online"), (nm, slug)])
+    oextra.append((slug, nm, ic)); print(slug, body.count("<section"))
+json.dump(oextra, open(os.path.join(HERE, "online_extra2.json"), "w", encoding="utf-8"), ensure_ascii=False)
+
 sm_path = os.path.join(SITE, "sitemap.xml"); sm = open(sm_path, encoding="utf-8").read()
 for s in pages:
     loc = f"<loc>{BASE}{s}</loc>"
