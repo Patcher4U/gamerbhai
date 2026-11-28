@@ -15,12 +15,12 @@ def sec(n, h, inner): return f'  <section class="reveal"><h2><span class="n">{n:
 def slugify(s): return re.sub(r"-+", "-", re.sub(r"[^a-z0-9]+", "-", s.lower().replace("'", "").replace("&", "and"))).strip("-")
 load = lambda f: json.loads(fix(open(os.path.join(SRC, f + ".json"), encoding="utf-8").read())) if os.path.exists(os.path.join(SRC, f + ".json")) else []
 pages = []
-def write(slug, title, desc, kicker, h1, lead, body, crumbs):
+def write(slug, title, desc, kicker, h1, lead, body, crumbs, page="article"):
     ld = [{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": n, "item": BASE + u} for i, (n, u) in enumerate(crumbs)]}]
     open(os.path.join(SITE, slug + ".html"), "w", encoding="utf-8").write(
-        HEAD.format(lang="en", stitle=e(title), title=e(title), desc=e(desc), url=BASE + slug, ogtype="article", ld=json.dumps(ld, ensure_ascii=False), page="article")
+        HEAD.format(lang="en", stitle=e(title), title=e(title), desc=e(desc), url=BASE + slug, ogtype="article", ld=json.dumps(ld, ensure_ascii=False), page=page)
         + f'<header class="wrap phero reveal">\n  <div class="kicker">{kicker}</div>\n  <h1><span class="g">{e(h1)}</span></h1>\n  <p class="lead">{lead}</p>\n</header>\n<main class="wrap article">\n'
-        + body + '  <div class="ad reveal">Ad</div>\n</main>\n' + FOOT)
+        + body + ('  <div class="ad reveal">Ad</div>\n' if page != "char" else "") + '</main>\n' + FOOT)
     pages.append(slug)
 cred = lambda pg: f'  <p class="note">From the <a href="https://gta.fandom.com/wiki/{pg}" rel="nofollow noopener" target="_blank">GTA Wiki</a> (CC BY-SA 3.0). Unofficial fan guide, not affiliated with Rockstar Games.</p>\n'
 SKIP = {"Contents", "Navigation", "Gallery", "Videos", "Video", "References", "Official Screenshots", "Trailers", "Artwork", "Trailer Screenshots", "Leaked Screenshots", "Screenshots", "Trivia", "See also", "See Also"}
@@ -49,6 +49,7 @@ AREAS = [(0, "leonida", "Leonida", "🌴", "State_of_Leonida", "the state where 
          (5, "leonida-keys", "Leonida Keys", "🏝️", "Leonida_Keys", "GTA 6’s chain of tropical islands – Key Lento, the bridges and the beaches"),
          (6, "kelly-county", "Kelly County", "🗺️", "Kelly_County", "the southwestern county that holds Port Gellhorn and Ambrosia"),
          (7, "mount-kalaga", "Mount Kalaga", "⛰️", "Mount_Kalaga", "Mount Kalaga National Park – Leonida’s wild northern hills, trails and hunting grounds")]
+PLACES = [(14, "Key Lento"), (15, "Hamlet"), (16, "Watson Bay"), (17, "Lake Leonida"), (18, "Vice-Dale County"), (19, "Little Cuba"), (20, "Leonida Penitentiary"), (21, "Jack of Hearts"), (22, "Final Chapter MC"), (23, "Allied Crystal")]
 made = []
 for i, sl, nm, ic, wk, what in AREAS:
     d = load(f"g6_{i}")
@@ -59,6 +60,12 @@ for sl, nm, ic, what in made:
     d = load(f"g6_{[a[0] for a in AREAS if a[1] == sl][0]}")
     wk = [a[4] for a in AREAS if a[1] == sl][0]
     body = render(d)
+    if sl == "leonida":
+        pl = ""
+        for j, nm2 in PLACES:
+            dd = load(f"g6_{j}"); ps = [x["p"] for x in dd if "p" in x and len(x["p"]) > 50][:2]
+            if ps: pl += f"<h3>{e(nm2)}</h3>" + "".join(f"<p>{e(x)}</p>" for x in ps)
+        if pl: body += sec(body.count("<section") + 1, "More places in Leonida", pl)
     others = " · ".join(f'<a href="gta-6-{s2}">{e(n2)}</a>' for s2, n2, _, _ in made if s2 != sl)
     body += f'  <p class="note">Other GTA 6 areas: {others}</p>\n' + MORE + cred(wk)
     write(f"gta-6-{sl}", f"GTA 6 {nm}: Map, Locations & Real-Life Inspiration", clip(f"GTA 6 {nm}: {what}."), "GTA 6 · MAP", f"GTA 6 {nm}", f"{ic} " + e(what[0].upper() + what[1:]) + ".", body,
@@ -134,8 +141,20 @@ for x in cd:
 flush_li()
 body += MORE + cred("Characters_in_GTA_VI")
 write("gta-6-characters", "GTA 6 Characters: Full Cast List (Lucia, Jason & Everyone Else)", "Every GTA 6 character: Lucia Caminos and Jason Duval, the central cast like Brian Heder, Cal Hampton and Boobie Ike, plus side, voice-only and mentioned characters.",
-      "GTA 6 · CHARACTERS", "GTA 6 Characters", "👥 Lucia, Jason and the whole cast of GTA 6.", body, [("Home", ""), ("GTA 6 characters", "gta-6-characters")])
+      "GTA 6 · CHARACTERS", "GTA 6 Characters", "👥 Lucia, Jason and the whole cast of GTA 6.", body, [("Home", ""), ("GTA 6 characters", "gta-6-characters")], page="char")
 print("gta-6-characters", n)
+
+XC = [(0, "Lori Heder", "Lori_Heder"), (1, "Donnie Carter", "Donnie_Carter"), (4, "Mattia Tauro", "Mattia_Tauro")]
+for j, nm, wk in XC:
+    d = load(f"g6c_{j}"); sl = "gta-6-" + slugify(nm)
+    fp = os.path.join(SITE, sl + ".html")
+    if os.path.exists(fp) and "gta_6_xchar" not in open(fp, encoding="utf-8").read(): print("exists", sl); continue
+    body = render(d, maxp=4)
+    if len(re.sub(r"<.*?>", "", body)) < 1500: print("skip", sl); continue
+    first = next((x["p"] for x in d if "p" in x and len(x["p"]) > 40), "")
+    body = '  <div class="warnbox">⚠️ Story spoilers below.<!--gta_6_xchar--></div>\n' + body + '  <p class="note">More: <a href="gta-6-characters">all GTA 6 characters</a> · <a href="gta-6-jason-duval">Jason Duval</a> · <a href="gta-6-lucia-caminos">Lucia Caminos</a> · <a href="gta-6-brian-heder">Brian Heder</a></p>\n' + cred(wk)
+    write(sl, f"{nm} in GTA 6: Who Is {nm.split()[0]}? (Character Guide)", clip(first), "GTA 6 · CHARACTER", nm, "👤 " + e(clip(first, 150)), body, [("Home", ""), ("GTA 6 characters", "gta-6-characters"), (nm, sl)], page="char")
+    print(sl)
 
 sm_path = os.path.join(SITE, "sitemap.xml"); sm = open(sm_path, encoding="utf-8").read()
 for s in pages:
