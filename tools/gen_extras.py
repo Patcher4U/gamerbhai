@@ -202,12 +202,41 @@ OA = [("gun-van", "Gun Van", "🔫", "Gun_Van", "where the Gun Van can spawn, wh
       ("agents-of-sabotage", "Agents of Sabotage", "🕶️", "Agents_of_Sabotage", "every Agents of Sabotage mission, the Darnell Bros. job and rewards"),
       ("money-fronts", "Money Fronts", "💵", "Money_Fronts", "every Money Fronts business, mission and how laundering works"),
       ("yuanbao", "Yuanbao", "🧧", "Yuanbao", "every Yuanbao location for the Lunar New Year event"),
-      ("madrazo-hits", "Madrazo Hits", "💀", "Madrazo_Hits", "every Madrazo Hit target, bonus and payout")]
+      ("madrazo-hits", "Madrazo Hits", "💀", "Madrazo_Hits", "every Madrazo Hit target, bonus and payout"),
+      ("diamond-casino-heist", "Diamond Casino Heist", "💎", "The_Diamond_Casino_Heist", "every approach, setup mission, target, crew cut and the best payout for the Diamond Casino Heist"),
+      ("cayo-perico-heist", "Cayo Perico Heist", "🏝️", "The_Cayo_Perico_Heist", "every scope-out, prep mission, primary target value and the fastest solo route for the Cayo Perico Heist"),
+      ("doomsday-heist", "Doomsday Heist", "☢️", "The_Doomsday_Heist", "all three acts, every prep and setup mission and the payouts for the Doomsday Heist"),
+      ("arena-war", "Arena War", "🏟️", "Arena_War", "every Arena War mode, vehicle, Arena Workshop upgrade and career reward"),
+      ("stunt-races", "Stunt Races", "🏎️", "Stunt_Races", "every Stunt Race by update, with vehicle class and track"),
+      ("transform-races", "Transform Races", "🔄", "Transform_Races", "every Transform Race, the vehicles you switch between and the tracks"),
+      ("ls-car-meet", "LS Car Meet", "🚗", "LS_Car_Meet", "membership, reputation levels, rewards and the Test Track"),
+      ("prize-ride-challenge", "Prize Ride Challenge", "🏆", "Prize_Ride_Challenge", "how the weekly Prize Ride works and every past prize car"),
+      ("taxi-work", "Taxi Work", "🚕", "Taxi_Work", "how Downtown Cab Co. Taxi Work pays and every special fare"),
+      ("auto-shop-service", "Auto Shop Service", "🔧", "Auto_Shop_Service", "how customer car deliveries work and what they pay"),
+      ("salvage-yard-robberies", "Salvage Yard Robberies", "🚙", "Salvage_Yard_Robberies", "every Salvage Yard robbery, the prep work and the car value"),
+      ("import-export", "Import/Export", "📦", "Import/Export", "how vehicle Import/Export works, every collection and the sale prices"),
+      ("smugglers-run", "Smuggler's Run", "✈️", "Smuggler%27s_Run", "Hangar air freight cargo, the new aircraft and how smuggling pays"),
+      ("gunrunning", "Gunrunning", "🪖", "Gunrunning", "Bunker research, Mobile Operations missions and how weapon sales pay"),
+      ("after-hours", "After Hours", "🪩", "After_Hours", "Nightclub missions, the DJs, warehouse goods and the Terrorbyte"),
+      ("mansions", "Mansions", "🏰", "Mansions", "every Mansion location, price and the extras you get"),
+      ("gta-plus", "GTA+", "➕", "GTA%2B", "what GTA+ membership gives you each month and what it costs"),
+      ("shark-cards", "Shark Cards", "🦈", "Shark_Cards", "every Shark Card value and price"),
+      ("bad-sport", "Bad Sport", "😡", "Bad_Sport", "how Bad Sport works and how to get out of it"),
+      ("passive-mode", "Passive Mode", "🕊️", "Passive_Mode", "how Passive Mode works, the cooldown and what it blocks"),
+      ("updates", "Updates", "🗓️", "Updates_in_GTA_Online", "every GTA Online update in order with its release date"),
+      ("special-vehicle-work", "Special Vehicle Work", "🚀", "Special_Vehicle_Work", "every Special Vehicle Work mission and the vehicle it unlocks"),
+      ("mobile-operations-center", "Mobile Operations Center", "🚛", "Mobile_Operations_Center", "the MOC trailer, every module and upgrade price"),
+      ("avenger", "Avenger", "🛩️", "Avenger", "the Avenger aircraft, its turrets, Vehicle Workshop and price"),
+      ("terrorbyte", "Terrorbyte", "💻", "Terrorbyte", "the Terrorbyte, client jobs, the drone and upgrade prices"),
+      ("dispatch-work", "Dispatch Work", "🚓", "Dispatch_Work", "every Dispatch Work call, how to start it and the payout"),
+      ("hotring-circuit", "Hotring Circuit", "🏁", "Hotring_Circuit", "every Hotring Circuit race, the cars and tracks"),
+      ("haos-special-works", "Hao's Special Works", "⚡", "Hao%27s_Special_Works", "every HSW vehicle upgrade, the time trials and the costs"),
+      ("vinewood-club", "Vinewood Club", "⭐", "Vinewood_Club", "Vinewood Club membership benefits, the garage and the price")]
 oextra = []
 for i, (sl, nm, ic, wk, what) in enumerate(OA):
     d = load(f"oa_{i}")
     if not d: continue
-    body = render(d, maxp=3, skip=SKIP + ("Gallery", "Images", "Video Walkthrough", "Videos", "Audio", "Stock", "Current week", "Previous week stock", "2023", "2024", "2025", "2026", "Oversights"))
+    body = render(d, maxp=3, skip=SKIP + ("Gallery", "Images", "Video Walkthrough", "Videos", "Audio", "Stock", "Current week", "Previous week stock", "2023", "2024", "2025", "2026", "Oversights", "Soundtrack"))
     if body.count("<section") < 3 or len(re.sub(r"<.*?>", "", body)) < 2500: print("skip", sl); continue
     slug = f"gta-online-{sl}"
     body += ('  <p class="note">More GTA Online: <a href="gta-online">GTA Online hub</a> · <a href="gta-online-heists">heists</a> · <a href="gta-online-contact-missions">contact missions</a> · '
