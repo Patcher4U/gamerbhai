@@ -316,10 +316,11 @@ GA = [(V, "endings", "Endings", "🎬", "Endings_in_GTA_V", "all three GTA 5 end
       (SA, "respect", "Respect", "🤝", "Respect", "how Respect works, what raises it and what it unlocks"),
       (SA, "fat", "Fat & Muscle", "🍔", "Fat", "how CJ gets fat, how eating and the gym work and how body shape affects the game"),
       (SA, "hot-coffee", "Hot Coffee", "☕", "Hot_Coffee", "the Hot Coffee controversy: what was found in the game files and what happened next")]
-for i, g in enumerate(GA):
+def acts(GA, pre):
+  for i, g in enumerate(GA):
     if not g: continue
     (gk, name), sl, word, ic, wk, what = g
-    d = load(f"ga_{i}")
+    d = load(f"{pre}_{i}")
     if not d: continue
     body = render(d, maxp=3, skip=SKIP + ("Gallery", "Videos", "Video Walkthrough", "Soundtrack", "Navigation"))
     if body.count("<section") < 3 or len(re.sub(r"<.*?>", "", body)) < 2000: print("skip", sl); continue
@@ -327,6 +328,40 @@ for i, g in enumerate(GA):
     write(f"{gk}-{sl}", f"{name} {word}: Full Guide", clip(f"{name} {word.lower()} guide: {what}."), f"{e(name.upper())} · {e(word.upper())}", f"{name} {word}", f"{ic} " + e(what[0].upper() + what[1:]) + ".", body,
           [("Home", ""), (f"{name} {word.lower()}", f"{gk}-{sl}")])
     print(gk, sl, body.count("<section"))
+
+acts(GA, "ga")
+I4, VC, G3, TB, V5 = ("gta-4", "GTA 4"), ("gta-vice-city", "GTA Vice City"), ("gta-3", "GTA 3"), ("gta-the-ballad-of-gay-tony", "GTA The Ballad of Gay Tony"), ("gta-5", "GTA 5")
+GC = [(I4, "endings", "Endings", "🎬", "Endings_in_GTA_IV", "both GTA 4 endings – Deal and Revenge – what happens in each and which one is canon"),
+      (I4, "bowling", "Bowling", "🎳", "Bowling", "where to bowl in Liberty City, the controls and how bowling dates work"),
+      (I4, "pool", "Pool", "🎱", "Pool", "where to play pool, the rules and tips to win"),
+      (I4, "qub3d", "QUB3D", "🟦", "QUB3D", "the QUB3D arcade game – how to play and where to find the machines"),
+      (I4, "most-wanted", "Most Wanted", "🚨", "Most_Wanted", "every Most Wanted target from the police computer and how to take them down"),
+      None,
+      (I4, "stevies-car-thefts", "Stevie's Car Thefts", "🚗", "Stevie%27s_Car_Thefts", "all 30 of Stevie’s car theft jobs and where to find each car"),
+      (TB, "drug-wars", "Drug Wars", "💊", "Drug_Wars", "every Drug Wars mission for Luis and the rewards"),
+      (TB, "club-management", "Club Management", "🪩", "Club_Management", "every Club Management mission at Maisonette 9 and Hercules"),
+      (TB, "base-jumps", "BASE Jumps", "🪂", "Base_Jumping", "every BASE jump location and how to land on target"),
+      (I4, "alderney", "Alderney", "🗺️", "Alderney", "Alderney, Liberty City’s western state – every neighborhood and landmark"),
+      (I4, "algonquin", "Algonquin", "🗽", "Algonquin", "Algonquin, Liberty City’s Manhattan – every neighborhood and landmark"),
+      (I4, "broker", "Broker", "🏘️", "Broker", "Broker, Liberty City’s Brooklyn – every neighborhood and landmark"),
+      (I4, "dukes", "Dukes", "✈️", "Dukes", "Dukes, Liberty City’s Queens – every neighborhood and landmark"),
+      (I4, "bohan", "Bohan", "🏙️", "Bohan", "Bohan, Liberty City’s Bronx – every neighborhood and landmark"),
+      (V5, "blaine-county", "Blaine County", "🏜️", "Blaine_County", "Blaine County – Sandy Shores, Paleto Bay, Grapeseed and every town outside Los Santos"),
+      (VC, "pcj-playground", "PCJ Playground", "🏍️", "PCJ_Playground", "the PCJ Playground challenge – where it is and how to beat it"),
+      (VC, "trial-by-dirt", "Trial by Dirt", "🏁", "Trial_by_Dirt", "the Trial by Dirt challenge – where it is and how to beat it"),
+      (VC, "test-track", "Test Track", "⏱️", "Test_Track", "the Test Track challenge – where it is and how to beat it"),
+      (VC, "cone-crazy", "Cone Crazy", "🚧", "Cone_Crazy", "the Cone Crazy challenge – where it is and how to beat it"),
+      (VC, "bloodring", "Bloodring", "💥", "Bloodring", "how to win Bloodring at the Hyman Memorial Stadium"),
+      (VC, "hotring", "Hotring", "🏎️", "Hotring", "how to win Hotring at the Hyman Memorial Stadium"),
+      (VC, "dirtring", "Dirtring", "🏍️", "Dirtring", "how to win Dirtring at the Hyman Memorial Stadium"),
+      (G3, "diablo-destruction", "Diablo Destruction", "💀", "Diablo_Destruction", "the Diablo Destruction challenge – how to start and beat it"),
+      (G3, "mafia-massacre", "Mafia Massacre", "🔫", "Mafia_Massacre", "the Mafia Massacre challenge – how to start and beat it"),
+      (G3, "casino-calamity", "Casino Calamity", "🎰", "Casino_Calamity", "the Casino Calamity challenge – how to start and beat it"),
+      (G3, "rumpo-rampage", "Rumpo Rampage", "🚐", "Rumpo_Rampage", "the Rumpo Rampage challenge – how to start and beat it"),
+      (G3, "patriot-playground", "Patriot Playground", "🚙", "Patriot_Playground", "the Patriot Playground challenge – how to start and beat it"),
+      (G3, "multistorey-mayhem", "Multistorey Mayhem", "🅿️", "Multistorey_Mayhem", "the Multistorey Mayhem challenge – how to start and beat it"),
+      (G3, "gripped", "Gripped!", "🏁", "Gripped!", "the Gripped! challenge – how to start and beat it")]
+acts(GC, "gc")
 
 sm_path = os.path.join(SITE, "sitemap.xml"); sm = open(sm_path, encoding="utf-8").read()
 for s in pages:
