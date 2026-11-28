@@ -231,7 +231,33 @@ OA = [("gun-van", "Gun Van", "🔫", "Gun_Van", "where the Gun Van can spawn, wh
       ("dispatch-work", "Dispatch Work", "🚓", "Dispatch_Work", "every Dispatch Work call, how to start it and the payout"),
       ("hotring-circuit", "Hotring Circuit", "🏁", "Hotring_Circuit", "every Hotring Circuit race, the cars and tracks"),
       ("haos-special-works", "Hao's Special Works", "⚡", "Hao%27s_Special_Works", "every HSW vehicle upgrade, the time trials and the costs"),
-      ("vinewood-club", "Vinewood Club", "⭐", "Vinewood_Club", "Vinewood Club membership benefits, the garage and the price")]
+      ("vinewood-club", "Vinewood Club", "⭐", "Vinewood_Club", "Vinewood Club membership benefits, the garage and the price"),
+      ("fleeca-job", "The Fleeca Job", "🏦", "The_Fleeca_Job", "the Fleeca Job setups, finale, crew roles and payout – the first heist you unlock"),
+      ("prison-break-heist", "The Prison Break", "⛓️", "The_Prison_Break", "every Prison Break setup, the finale roles and payout"),
+      ("humane-labs-raid", "The Humane Labs Raid", "🧬", "The_Humane_Labs_Raid", "every Humane Labs Raid setup, the finale roles and payout"),
+      ("series-a-funding", "Series A Funding", "🌿", "Series_A_Funding", "every Series A Funding setup, the finale and payout"),
+      ("pacific-standard-job", "The Pacific Standard Job", "💰", "The_Pacific_Standard_Job", "every Pacific Standard setup, the finale roles and the biggest original-heist payout"),
+      ("data-breaches", "The Data Breaches", "💾", "The_Data_Breaches", "Doomsday Act I: every prep and setup mission and the payout"),
+      ("bogdan-problem", "The Bogdan Problem", "🚢", "The_Bogdan_Problem", "Doomsday Act II: every prep and setup mission and the payout"),
+      ("doomsday-scenario", "The Doomsday Scenario", "☢️", "The_Doomsday_Scenario", "Doomsday Act III: every prep and setup mission and the payout"),
+      ("client-jobs", "Client Jobs", "💻", "Client_Jobs", "every Terrorbyte Client Job and what it pays"),
+      ("vip-work", "VIP Work", "🕴️", "VIP_Work", "every VIP and CEO Work job, the cooldowns and payouts"),
+      ("nightclub-management", "Nightclub Management", "🎧", "Nightclub_Management", "nightclub popularity, management missions and how the safe fills up"),
+      ("robbery-contracts", "Robbery Contracts", "🔓", "Robbery_Contracts", "every Auto Shop Robbery Contract, the preps and payouts"),
+      ("union-depository-contract", "Union Depository Contract", "🏛️", "The_Union_Depository_Contract", "the Union Depository Contract preps, finale and payout"),
+      ("geralds-last-play", "Gerald's Last Play", "📞", "Gerald%27s_Last_Play", "every Gerald's Last Play mission and the rewards"),
+      ("los-santos-customs", "Los Santos Customs", "🛠️", "Los_Santos_Customs", "every Los Santos Customs location, upgrade and what you can sell"),
+      ("bennys", "Benny's Original Motor Works", "🚙", "Benny%27s_Original_Motor_Works", "every Benny's upgrade, the vehicles you can convert and the prices"),
+      ("arena-workshop", "Arena Workshop", "🔩", "Arena_Workshop", "the Arena Workshop floors, vehicle upgrades and prices"),
+      ("weed-farm", "Weed Farm", "🌱", "Weed_Farm", "every Weed Farm location, price, upgrades and profit"),
+      ("cocaine-lockup", "Cocaine Lockup", "❄️", "Cocaine_Lockup", "every Cocaine Lockup location, price, upgrades and profit"),
+      ("counterfeit-cash-factory", "Counterfeit Cash Factory", "💸", "Counterfeit_Cash_Factory", "every Counterfeit Cash Factory location, price, upgrades and profit"),
+      ("meth-lab", "Meth Lab", "⚗️", "Methamphetamine_Lab", "every Meth Lab location, price, upgrades and profit"),
+      ("document-forgery-office", "Document Forgery Office", "📄", "Document_Forgery_Office", "every Document Forgery Office location, price, upgrades and profit"),
+      ("eclipse-blvd-garage", "Eclipse Blvd Garage", "🅿️", "Eclipse_Blvd_Garage", "the Eclipse Blvd Garage floors, price and personal quarters"),
+      ("warstock-cache-and-carry", "Warstock Cache & Carry", "🛒", "Warstock_Cache_%26_Carry", "every military vehicle on Warstock and its price"),
+      ("legendary-motorsport", "Legendary Motorsport", "🏎️", "Legendary_Motorsport", "every car on Legendary Motorsport and its price"),
+      ("southern-san-andreas-super-autos", "Southern San Andreas Super Autos", "🚗", "Southern_San_Andreas_Super_Autos", "every car on Southern San Andreas Super Autos and its price")]
 oextra = []
 for i, (sl, nm, ic, wk, what) in enumerate(OA):
     d = load(f"oa_{i}")
@@ -242,7 +268,7 @@ for i, (sl, nm, ic, wk, what) in enumerate(OA):
     body += ('  <p class="note">More GTA Online: <a href="gta-online">GTA Online hub</a> · <a href="gta-online-heists">heists</a> · <a href="gta-online-contact-missions">contact missions</a> · '
              + " · ".join(f'<a href="gta-online-{s2}">{e(n2)}</a>' for j, (s2, n2, _, _, _) in enumerate(OA) if s2 != sl and os.path.exists(os.path.join(SITE, f"gta-online-{s2}.html"))) + '</p>\n'
              + cred(wk, " GTA Online payouts and locations change with updates and weekly events."))
-    write(slug, f"GTA Online {nm}: Locations, Rewards & Guide", clip(f"GTA Online {nm} guide: {what}."), "GTA ONLINE", f"GTA Online {nm}", f"{ic} " + e(what[0].upper() + what[1:]) + ".", body,
+    write(slug, f"GTA Online {nm}: " + ("Heist Guide, Preps & Payout" if any(w in sl for w in ("heist", "raid", "funding", "breaches", "problem", "scenario", "robbery-contracts")) else "Locations, Rewards & Guide"), clip(f"GTA Online {nm} guide: {what}."), "GTA ONLINE", f"GTA Online {nm}", f"{ic} " + e(what[0].upper() + what[1:]) + ".", body,
           [("Home", ""), ("GTA Online", "gta-online"), (nm, slug)])
     oextra.append((slug, nm, ic)); print(slug, body.count("<section"))
 json.dump(oextra, open(os.path.join(HERE, "online_extra2.json"), "w", encoding="utf-8"), ensure_ascii=False)
