@@ -880,3 +880,5 @@ td.chk{width:28px}
 html{overflow-x:clip}
 .bar .tools{min-width:0;flex-shrink:1}
 @media (max-width:430px){.bar .brand{font-size:14px;letter-spacing:.5px}.bar .tools{gap:3px}.bar #langSel{max-width:62px;padding-inline:4px}.bar .playbtn{padding-inline:7px}.bar .profbtn{padding-inline:5px}}
+.boot .bslide img{width:100%;height:100%;object-fit:cover;display:block;transform:scale(1.12);transition:transform 3.6s ease-out}
+.boot .bslide.on img{transform:scale(1)}
