@@ -70,3 +70,4 @@ Short plain-English report: news added (with sources), what was deployed, Shorts
 - gen_extras.py ONE list: websites/tv-shows (V, IV), skills (V, Online). Interiors pages skipped (modding data only). Wiki has no per-game side-missions/neighbourhood pages.
 - gen_extras.py OA list: 25 GTA Online activity/DLC pages from oa_<i>.json (index = OA order) -> online_extra2.json, which gen_online.py shows as hub cards. Treasure Chests, Treasure Hunt, Madrazo Hits skipped (too thin). Run gen_extras twice, then gen_online.
 - gen_extras.py GA list: GTA 5 / SA activity pages from ga_<i>.json (None = unused index). Mission hubs link the main ones.
+- tools/gen_gta6.py: GTA 6 area pages (g6_0..7; Grassrivers, Leonida Keys, Kelly County too thin), gta-6-vehicles/weapons (g6v/g6w via grabL: cell items split on <br>/li), gta-6-characters (g6_10). map.html has a static "GTA 6 map guides" link box.
