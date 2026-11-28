@@ -69,3 +69,4 @@ Short plain-English report: news added (with sources), what was deployed, Shorts
 - gen_extras.py also makes <gk>-controls (ct_*.json via grabC: button images -> [alt] text), <gk>-wanted-level (wl_*), <gk>-businesses (bz_*, not CTW).
 - gen_extras.py ONE list: websites/tv-shows (V, IV), skills (V, Online). Interiors pages skipped (modding data only). Wiki has no per-game side-missions/neighbourhood pages.
 - gen_extras.py OA list: 25 GTA Online activity/DLC pages from oa_<i>.json (index = OA order) -> online_extra2.json, which gen_online.py shows as hub cards. Treasure Chests, Treasure Hunt, Madrazo Hits skipped (too thin). Run gen_extras twice, then gen_online.
+- gen_extras.py GA list: GTA 5 / SA activity pages from ga_<i>.json (None = unused index). Mission hubs link the main ones.
