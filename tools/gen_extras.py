@@ -48,7 +48,7 @@ GAMES = [("gta-5", "v", "GTA 5", "GTA_V"), ("gta-san-andreas", "sa", "GTA San An
          ("gta-4", "4", "GTA 4", "GTA_IV"), ("gta-liberty-city-stories", "lcs", "GTA Liberty City Stories", "GTA_Liberty_City_Stories"),
          ("gta-vice-city-stories", "vcs", "GTA Vice City Stories", "GTA_Vice_City_Stories"), ("gta-chinatown-wars", "ctw", "GTA Chinatown Wars", "GTA_Chinatown_Wars")]
 SKIP = ("Contents", "Navigation", "Video", "Videos", "See also", "See Also", "References", "Gallery", "Trivia")
-more = lambda gk, name, own: f'  <p class="note">More {e(name)}: ' + " · ".join(f'<a href="{gk}-{s}">{l}</a>' for s, l in (("missions", "missions"), ("cheats", "cheats"), ("100-percent-completion", "100% checklist"), ("properties", "properties"), ("easter-eggs", "easter eggs"), ("glitches", "glitches"), ("cut-content", "cut content"), ("characters", "characters"), ("vehicles", "vehicles")) if s != own and os.path.exists(os.path.join(SITE, f"{gk}-{s}.html")) or s in ("properties", "easter-eggs") and s != own and os.path.exists(os.path.join(SRC, ("pr_" if s == "properties" else "ee_") + dict((g[0], g[1]) for g in GAMES)[gk] + ".json"))) + "</p>\n"
+more = lambda gk, name, own: f'  <p class="note">More {e(name)}: ' + " · ".join(f'<a href="{gk}-{s}">{l}</a>' for s, l in (("missions", "missions"), ("cheats", "cheats"), ("100-percent-completion", "100% checklist"), ("properties", "properties"), ("easter-eggs", "easter eggs"), ("glitches", "glitches"), ("cut-content", "cut content"), ("controls", "controls"), ("wanted-level", "wanted level"), ("businesses", "businesses"), ("characters", "characters"), ("vehicles", "vehicles")) if s != own and os.path.exists(os.path.join(SITE, f"{gk}-{s}.html")) or s in ("properties", "easter-eggs") and s != own and os.path.exists(os.path.join(SRC, ("pr_" if s == "properties" else "ee_") + dict((g[0], g[1]) for g in GAMES)[gk] + ".json"))) + "</p>\n"
 
 # ---------- properties / assets
 for gk, k, name, wk in GAMES:
@@ -105,6 +105,56 @@ for kind, pre, wpre, ic, word in (("glitches", "gl", "Glitches_in_", "🐞", "Gl
         body = warn + body + more(gk, name, kind) + cred(f"{wpre}{wk}")
         write(f"{gk}-{kind}", title, desc, f"{e(name.upper())} · {word.upper()}", f"{name} {word}", lead, body, [("Home", ""), (f"{name} {word.lower()}", f"{gk}-{kind}")])
         print(gk, kind, n)
+
+# ---------- controls, wanted level, businesses
+kb = lambda t: re.sub(r"\[([^\]]{1,30})\]", lambda m: f'<span class="code">{m.group(1)}</span>', e(t).replace("[", "[").strip())
+for gk, k, name, wk in GAMES:
+    d = load(f"ct_{k}")
+    tabs = [x["table"] for x in d if "table" in x and len(x["table"]) > 8] if d else []
+    if not tabs: continue
+    t = tabs[0]; hd = t[0]
+    fi = next((j for j, h in enumerate(hd) if h.lower().startswith(("function", "control"))), 0)
+    order = [fi] + [j for j in range(len(hd)) if j != fi]
+    rows_all = [r + [""] * (len(hd) - len(r)) for r in t[1:]]
+    order = [j for j in order if j == fi or any(r[j] for r in rows_all if len(set(r)) > 1)]
+    rows, n = [], 0
+    for r in rows_all:
+        if len(set(c for c in r if c)) == 1 and r[0]: rows.append(f'<tr><td colspan="{len(order)}"><b>{e(r[0])}</b></td></tr>'); continue
+        if sum(1 for j in order if j != fi and r[j]) == 0 or not r[fi]: continue
+        rows.append("<tr>" + "".join(f"<td>{'<b>' + e(r[j]) + '</b>' if j == fi else kb(r[j])}</td>" for j in order) + "</tr>"); n += 1
+    if n < 8: continue
+    intro = next((x["p"] for x in d if "p" in x), "")
+    body = sec(1, f"All {name} controls", f"<p>{e(intro)}</p>" + '<div class="gtable"><table class="cheats cw"><thead><tr>' + "".join(f"<th>{e(hd[j] or 'Action')}</th>" for j in order) + "</tr></thead><tbody>" + "".join(rows) + "</tbody></table></div>")
+    extra = [x["p"] for x in d if "p" in x][1:4]
+    if extra: body += sec(2, "Tips", "".join(f"<p>{e(x)}</p>" for x in extra))
+    plats = ", ".join(dict.fromkeys(re.sub(r" \(.*\)", "", hd[j]) for j in order if j != fi and hd[j].lower() not in ("notes", "")))
+    body += more(gk, name, "controls") + cred(f"Controls_for_{wk}", " Keys can be changed in the game's settings menu on PC.")
+    write(f"{gk}-controls", f"{name} Controls ({plats}): Full Button Layout", clip(f"Every {name} control for {plats}: on foot, driving, flying, weapons and menus – the default keys and buttons in one table."),
+          f"{e(name.upper())} · CONTROLS", f"{name} Controls", f"🎮 {n} default controls for {e(plats)}.", body, [("Home", ""), (f"{name} controls", f"{gk}-controls")])
+    print(gk, "controls", n)
+
+for gk, k, name, wk in GAMES:
+    d = load(f"wl_{k}")
+    if not d: continue
+    body = render(d, maxp=3, skip=SKIP)
+    if body.count("<section") < 3: continue
+    body = f'  <div class="warnbox">🚨 Quick tip: most stars fade if you stay out of the cops’ sight. <a href="{gk}-cheats">{e(name)} cheats</a> include a lower-wanted-level code.</div>\n' + body + more(gk, name, "wanted-level") + cred(f"Wanted_Level_in_{wk}")
+    write(f"{gk}-wanted-level", f"{name} Wanted Level: Every Star Explained & How to Lose Cops", clip(f"How the {name} wanted level works: what each star means, which crimes raise it, which police, SWAT and army units chase you and how to lose them."),
+          f"{e(name.upper())} · WANTED LEVEL", f"{name} Wanted Level", f"⭐ What each wanted star means in {e(name)} and how to escape.", body, [("Home", ""), (f"{name} wanted level", f"{gk}-wanted-level")])
+    print(gk, "wanted", body.count("<section"))
+
+for gk, k, name, wk in GAMES:
+    d = load(f"bz_{k}")
+    if not d: continue
+    for x in d:
+        if "table" in x and x["table"] and "" in x["table"][0]: x["table"][0] = [h or "Stock ticker" for h in x["table"][0]]
+    body = render(d, maxp=2, skip=SKIP)
+    n = body.count("<li>") + body.count("<tr>") - body.count("<thead>")
+    if body.count("<section") < 4: continue
+    body += more(gk, name, "businesses") + cred(f"Businesses_in_{wk}", " Most names are parodies of real companies.")
+    write(f"{gk}-businesses", f"{name} Businesses & Brands: Every Shop, Store and Company", clip(f"Every business and brand in {name} – shops, restaurants, bars, car makers, clothing brands and the real companies they parody."),
+          f"{e(name.upper())} · BUSINESSES", f"{name} Businesses", f"🏪 Shops, brands and companies in {e(name)} – and the real ones they spoof.", body, [("Home", ""), (f"{name} businesses", f"{gk}-businesses")])
+    print(gk, "businesses", body.count("<section"))
 
 sm_path = os.path.join(SITE, "sitemap.xml"); sm = open(sm_path, encoding="utf-8").read()
 for s in pages:
