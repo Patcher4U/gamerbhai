@@ -38,7 +38,7 @@ def render(d, maxp=4):
     flush()
     return out.replace("</ul><ul>", "")
 MORE = ('  <p class="note">More GTA 6: <a href="gta-6-leonida">Leonida map &amp; regions</a> · <a href="gta-6-vehicles">vehicles</a> · <a href="gta-6-weapons">weapons</a> · '
-        '<a href="gta-6-characters">characters</a> · <a href="gta-6-radio-stations-soundtrack">radio</a> · <a href="gta-6-saare-missions-urdu">missions</a> · <a href="gta-6-map-size">map size</a></p>\n')
+        '<a href="gta-6-characters">characters</a> · <a href="gta-6-trophies">trophies</a> · <a href="gta-6-radio-stations-soundtrack">radio</a> · <a href="gta-6-saare-missions-urdu">missions</a> · <a href="gta-6-map-size">map size</a></p>\n')
 
 # ---------- areas
 AREAS = [(0, "leonida", "Leonida", "🌴", "State_of_Leonida", "the state where GTA 6 takes place – its regions, cities, climate and the real Florida places that inspired it"),
