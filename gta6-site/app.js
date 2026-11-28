@@ -264,6 +264,56 @@ function pageName(href){
   const m = href.match(/gta-6-price-in-([a-z-]+)/);
   return m ? m[1].replace(/-/g, " ") : "GAMERBHAI";
 }
+/* ---------- first-visit boot screen: GTA-style loading screen with original illustrated scenes (no Rockstar art) ---------- */
+const BOOT_SCENES = (() => {
+  const palm = (x, y, s, c) => `<g transform="translate(${x} ${y}) scale(${s})" fill="${c}"><path d="M0 0 C6 -120 -4 -240 14 -360 L22 -360 C8 -240 18 -120 12 0 Z"/>${[[-150,-300],[-120,-390],[-30,-420],[70,-410],[150,-330],[130,-280],[-90,-280]].map(([a,b]) => `<path d="M18 -360 Q${(a+18)/2} ${b-40} ${a} ${b} Q${(a+18)/2+10} ${b-10} 18 -352 Z"/>`).join("")}</g>`;
+  const stars = n => Array.from({length:n}, (_, i) => `<circle cx="${(i*373)%1600}" cy="${(i*211)%420}" r="${i%3?1.2:2}" fill="#fff" opacity="${.3+(i%5)/8}"/>`).join("");
+  const city = (base, c, lit) => { let s = "", x = 0, i = 0; while (x < 1600) { const w = 40 + (i*37)%70, h = 120 + (i*97)%260; s += `<rect x="${x}" y="${base-h}" width="${w}" height="${h}" fill="${c}"/>`; if (lit) for (let wy = base-h+14; wy < base-12; wy += 18) for (let wx = x+8; wx < x+w-8; wx += 14) if ((wx*wy+i) % 7 < 3) s += `<rect x="${wx}" y="${wy}" width="5" height="8" fill="${lit}" opacity=".85"/>`; x += w + 6; i++; } return s; };
+  const svg = (defs, body) => `<svg viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg"><defs>${defs}</defs>${body}</svg>`;
+  return [
+    // 1. Vice Beach sunset
+    svg(`<linearGradient id="s1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a0b52"/><stop offset=".45" stop-color="#ff3fa4"/><stop offset=".75" stop-color="#ffb347"/></linearGradient><linearGradient id="w1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff7ac8"/><stop offset="1" stop-color="#3a1066"/></linearGradient><clipPath id="sun"><rect x="0" y="0" width="1600" height="560"/></clipPath>`,
+      `<rect width="1600" height="900" fill="url(#s1)"/><g clip-path="url(#sun)"><circle cx="980" cy="560" r="230" fill="#ffd23f"/>${[0,1,2,3,4,5].map(i => `<rect x="700" y="${430+i*24}" width="600" height="${4+i*2}" fill="#ff7a29" opacity=".9"/>`).join("")}</g><rect y="560" width="1600" height="340" fill="url(#w1)"/>${[0,1,2,3,4,5,6].map(i => `<rect x="${760+((i*53)%120)}" y="${580+i*26}" width="${440-i*40}" height="4" fill="#ffd23f" opacity="${.6-i*.07}"/>`).join("")}<path d="M0 640 Q400 600 800 650 T1600 630 V900 H0Z" fill="#1b0636" opacity=".55"/>${palm(180,900,1.5,"#14042a")}${palm(380,900,1.1,"#1b0636")}${palm(1400,900,1.35,"#14042a")}${palm(1250,900,.8,"#1b0636")}`),
+    // 2. Vice City at night
+    svg(`<linearGradient id="s2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#05010f"/><stop offset=".7" stop-color="#3b0d6b"/><stop offset="1" stop-color="#ff3fa4"/></linearGradient><linearGradient id="r2" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#29f0ff" stop-opacity="0"/><stop offset=".5" stop-color="#29f0ff"/><stop offset="1" stop-color="#ff3fa4" stop-opacity="0"/></linearGradient>`,
+      `<rect width="1600" height="900" fill="url(#s2)"/>${stars(70)}<circle cx="1300" cy="150" r="60" fill="#ffe9f6" opacity=".9"/>${city(640, "#1a0838")}${city(700, "#0c0320", "#ffd23f")}<rect y="700" width="1600" height="200" fill="#07010f"/>${[0,1,2,3].map(i => `<rect x="-200" y="${740+i*28}" width="2000" height="${3+i}" fill="url(#r2)" opacity="${.9-i*.15}"/>`).join("")}<rect y="636" width="1600" height="6" fill="#ff3fa4" opacity=".7"/>`),
+    // 3. Grassrivers swamp at dusk
+    svg(`<linearGradient id="s3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0d3b4f"/><stop offset=".6" stop-color="#3fb6a8"/><stop offset="1" stop-color="#ffcf7a"/></linearGradient><linearGradient id="w3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffcf7a" stop-opacity=".7"/><stop offset="1" stop-color="#062a36"/></linearGradient>`,
+      `<rect width="1600" height="900" fill="url(#s3)"/><circle cx="420" cy="300" r="62" fill="#fff4d6" opacity=".9"/><circle cx="420" cy="300" r="110" fill="#fff4d6" opacity=".15"/><rect y="560" width="1600" height="340" fill="url(#w3)"/>${Array.from({length:40}, (_, i) => `<path d="M${i*42} 600 q6 -${40+(i*13)%60} 12 0" stroke="#0b2a2a" stroke-width="5" fill="none"/>`).join("")}${palm(1250,620,.7,"#082424")}${palm(1380,620,.55,"#0b2a2a")}<g fill="#061c1f"><path d="M640 640 h220 l30 -18 h-280 z"/><rect x="760" y="560" width="10" height="64"/><circle cx="765" cy="555" r="34" opacity=".9"/></g><rect x="620" y="650" width="300" height="3" fill="#fff4d6" opacity=".5"/>`),
+    // 4. Overseas highway in the Keys
+    svg(`<linearGradient id="s4" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#29c6ff"/><stop offset=".6" stop-color="#b8f1ff"/></linearGradient><linearGradient id="w4" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#20d6c7"/><stop offset="1" stop-color="#0a6fa8"/></linearGradient>`,
+      `<rect width="1600" height="900" fill="url(#s4)"/><circle cx="1350" cy="160" r="80" fill="#fff8c4"/><ellipse cx="300" cy="200" rx="160" ry="34" fill="#fff" opacity=".8"/><ellipse cx="420" cy="180" rx="110" ry="30" fill="#fff" opacity=".8"/><rect y="520" width="1600" height="380" fill="url(#w4)"/><rect y="500" width="1600" height="22" fill="#f5e6c8"/>${Array.from({length:17}, (_, i) => `<path d="M${i*100} 522 v60 q50 -40 100 0 v-60z" fill="#e8d7b4"/>`).join("")}<rect y="494" width="1600" height="6" fill="#ff3fa4"/><g transform="translate(560 452)"><path d="M0 40 q10 -30 60 -32 l50 -2 q30 0 50 20 l40 6 q12 4 12 14 v8 h-212z" fill="#ff3fa4"/><circle cx="40" cy="48" r="13" fill="#14042a"/><circle cx="170" cy="48" r="13" fill="#14042a"/><path d="M70 12 l40 -2 q22 0 34 16 h-84z" fill="#29f0ff" opacity=".8"/></g>${palm(120,560,.6,"#0d5a5a")}${palm(1480,560,.7,"#0d5a5a")}`)
+  ];
+})();
+const BOOT_FILES = ["Streaming Vice City textures (.ytd)", "Loading Leonida map tiles (.ymap)", "Tuning radio stations (.awc)", "Spawning traffic (.ymt)", "Planting palm trees (.ydr)", "Decrypting cheat codes (.gxt2)", "Fueling the getaway car (.yft)", "Waking up Lucia & Jason (.ped)"];
+function bootScreen(done){
+  const b = document.createElement("div"); b.className = "boot"; b.id = "boot";
+  b.innerHTML = `<div class="bslides">${BOOT_SCENES.map((s, i) => `<div class="bslide${i ? "" : " on"}">${s}</div>`).join("")}</div><div class="btint"></div>
+    <div class="blogo"><span>GAMER</span><span>BHAI</span><em>GTA 6 GUIDE</em></div>
+    <button class="bskip" type="button">Skip ›</button>
+    <div class="bload"><i class="bspin"></i><b>LOADING (<span id="bpct">0</span>%)</b><small id="bfile">${BOOT_FILES[0]}</small></div>
+    <div class="bready" id="bready">READY TO START</div><div class="bbar"><i id="bbar"></i></div>`;
+  document.body.appendChild(b);
+  const slides = b.querySelectorAll(".bslide"), pct = b.querySelector("#bpct"), bar = b.querySelector("#bbar"), file = b.querySelector("#bfile"), ready = b.querySelector("#bready");
+  let si = 0, fi = 0, ended = false;
+  const rot = setInterval(() => { slides[si].classList.remove("on"); si = (si + 1) % slides.length; slides[si].classList.add("on"); }, 1100);
+  const t0 = performance.now(), MS = 3300;
+  const end = () => {
+    if (ended) return; ended = true; clearInterval(rot); cancelAnimationFrame(raf);
+    removeEventListener("keydown", end); b.classList.add("out"); done && done();
+    setTimeout(() => b.remove(), 700);
+  };
+  let raf = 0;
+  const step = now => {
+    const p = Math.min(1, (now - t0) / MS), v = Math.round(100 * (1 - Math.pow(1 - p, 2)));
+    pct.textContent = v; bar.style.width = v + "%";
+    const nf = Math.min(BOOT_FILES.length - 1, (p * BOOT_FILES.length) | 0); if (nf !== fi) { fi = nf; file.textContent = BOOT_FILES[fi]; }
+    if (p < 1) raf = requestAnimationFrame(step);
+    else { ready.textContent = "PRESS ANY KEY OR TAP TO START"; b.classList.add("done"); setTimeout(end, 1400); }
+  };
+  raf = requestAnimationFrame(step);
+  b.addEventListener("click", end); addEventListener("keydown", end);
+}
 function fillLoader(title, kicker){
   const tips = tr("tips");
   $("#loadK").textContent = kicker || tr("loading");
@@ -304,16 +354,9 @@ function arriveIn(){
     setTimeout(() => a.classList.remove("show"), 2200);
   };
   const reveal = () => { L.classList.add("out"); setTimeout(() => { L.classList.remove("on", "out"); }, 650); banner(); };
-  if (first && PAGE === "home") {
-    // first visit this session, homepage only: short boot screen (other pages show content immediately for speed/LCP)
-    fillLoader("GAMERBHAI", "▶ BOOTING");
-    L.classList.add("on", "boot");
-    const start = performance.now();
-    runPct(0, 72, 900);
-    const finish = () => runPct(72, 100, 450, () => setTimeout(() => { L.classList.remove("boot"); reveal(); }, 150));
-    const ready = () => setTimeout(finish, Math.max(0, 1100 - (performance.now() - start)));
-    if (document.readyState === "complete") ready(); else addEventListener("load", ready, { once: true });
-    setTimeout(() => { if (L.classList.contains("boot")) finish(); }, 2000);
+  if (first && PAGE === "home" && !navigator.webdriver) {
+    // first visit this session, homepage only: GTA-style loading screen (~3 s, skippable); other pages show content immediately
+    bootScreen(banner);
   } else if (fromNav) {
     fillLoader(""); $("#lfill").style.width = "100%"; $("#lpct").textContent = "100%"; $("#lcar").style.left = "100%";
     L.classList.add("on", "instant");
