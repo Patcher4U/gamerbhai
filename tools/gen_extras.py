@@ -273,6 +273,61 @@ for i, (sl, nm, ic, wk, what) in enumerate(OA):
     oextra.append((slug, nm, ic)); print(slug, body.count("<section"))
 json.dump(oextra, open(os.path.join(HERE, "online_extra2.json"), "w", encoding="utf-8"), ensure_ascii=False)
 
+# ---------- GTA 5 and San Andreas activities (ga_<i>.json, index = GA order)
+V, SA = ("gta-5", "GTA 5"), ("gta-san-andreas", "GTA San Andreas")
+GA = [(V, "endings", "Endings", "🎬", "Endings_in_GTA_V", "all three GTA 5 endings – Kill Trevor, Kill Michael and Deathwish – what happens in each and which one is canon"),
+      (V, "stock-market", "Stock Market", "📈", "BAWSAQ", "how the BAWSAQ and LCN stock markets work and how to make billions with Lester’s assassinations"),
+      None,
+      (V, "hunting", "Hunting", "🦌", "Hunting", "how hunting works with Cletus, every animal, the challenges and the rewards"),
+      (V, "under-the-bridge", "Under the Bridge", "🌉", "Under_the_Bridge", "every bridge you must fly under for 100% completion"),
+      (V, "knife-flights", "Knife Flights", "🛩️", "Knife_Flights", "every Knife Flight – flying sideways between buildings – for 100% completion"),
+      (V, "chop", "Chop", "🐕", "Chop", "Franklin’s dog Chop: how to unlock him, play fetch, find hidden items and keep him happy"),
+      (V, "arms-trafficking", "Arms Trafficking", "📦", "Arms_Trafficking", "Trevor’s air and ground Arms Trafficking missions and the rewards"),
+      (V, "special-ability", "Special Abilities", "⚡", "Special_Ability", "Michael’s bullet time, Franklin’s driving focus and Trevor’s red mist – how each special ability works"),
+      (V, "director-mode", "Director Mode", "🎥", "Director_Mode", "how Director Mode works, the actors you can unlock and the settings"),
+      (V, "rockstar-editor", "Rockstar Editor", "🎞️", "Rockstar_Editor", "how to record clips and edit videos with the Rockstar Editor"),
+      (V, "golf", "Golf", "⛳", "Golf", "how golf works at the Los Santos Golf Club, the controls and the 9 holes"),
+      (V, "tennis", "Tennis", "🎾", "Tennis", "where to play tennis, the controls and the opponents"),
+      (V, "triathlon", "Triathlon", "🏊", "Triathlon", "every Triathlon race, the routes and tips to win"),
+      (V, "yoga", "Yoga", "🧘", "Yoga", "how Michael’s yoga works, the poses and the button prompts"),
+      (V, "darts", "Darts", "🎯", "Darts", "where to play darts, the rules and how to win"),
+      (V, "shooting-range", "Shooting Range", "🔫", "Shooting_Range", "every Ammu-Nation shooting range challenge and the medals"),
+      (V, "off-road-races", "Off-Road Races", "🏁", "Off-Road_Races", "every off-road race location and how to win"),
+      (V, "sea-races", "Sea Races", "🚤", "Sea_Races", "every sea race location and how to win"),
+      (V, "heists", "Heists", "💰", "Heists_in_GTA_V", "all six GTA 5 story heists, the approaches, crew choices and best payouts"),
+      (SA, "pilot-school", "Pilot School", "✈️", "Pilot_School", "all 10 Pilot School tests, the medals and the rewards"),
+      (SA, "driving-school", "Driving School", "🚗", "Driving_School", "every Driving School test, how to get gold and the reward cars"),
+      (SA, "bike-school", "Bike School", "🏍️", "Bike_School", "every Bike School test, how to get gold and the reward bikes"),
+      (SA, "boat-school", "Boat School", "🚤", "Boat_School", "every Boat School test, how to get gold and the reward boats"),
+      (SA, "gym", "Gyms", "💪", "Gym", "every gym, how muscle and stamina work and the fighting styles you can learn"),
+      (SA, "burglary", "Burglary", "🏠", "Burglary", "how burglary missions work, the houses and the rewards"),
+      (SA, "courier", "Courier", "📦", "Courier", "every Courier mission in Los Santos, San Fierro and Las Venturas and the rewards"),
+      (SA, "trucking", "Trucking", "🚚", "Trucking", "all 8 Trucking missions and the reward"),
+      (SA, "valet-parking", "Valet Parking", "🅿️", "Valet_Parking", "the Valet Parking side mission levels and the reward"),
+      (SA, "pimping", "Pimping", "💼", "Pimping", "how the Pimping side mission works and the reward"),
+      None,
+      (SA, "bmx-challenge", "BMX Challenge", "🚲", "BMX_Challenge", "the BMX Challenge in Glen Park, the checkpoints and the reward"),
+      (SA, "nrg-500-challenge", "NRG-500 Challenge", "🏍️", "NRG-500_Challenge", "the NRG-500 Challenge in San Fierro, the checkpoints and the reward"),
+      (SA, "chiliad-challenge", "Chiliad Challenge", "⛰️", "Chiliad_Challenge", "all three Chiliad Challenge downhill races and the reward"),
+      (SA, "kickstart", "Kickstart", "🏟️", "Kickstart", "how to win Kickstart at the Blackfield Stadium"),
+      (SA, "blood-bowl", "Blood Bowl", "💥", "Blood_Bowl", "how to win the Blood Bowl stadium event"),
+      (SA, "8-track", "8-Track", "🏁", "8-Track", "how to win the 8-Track stadium race"),
+      (SA, "dirt-track", "Dirt Track", "🏍️", "Dirt_Track", "how to win the Dirt Track stadium race"),
+      (SA, "respect", "Respect", "🤝", "Respect", "how Respect works, what raises it and what it unlocks"),
+      (SA, "fat", "Fat & Muscle", "🍔", "Fat", "how CJ gets fat, how eating and the gym work and how body shape affects the game"),
+      (SA, "hot-coffee", "Hot Coffee", "☕", "Hot_Coffee", "the Hot Coffee controversy: what was found in the game files and what happened next")]
+for i, g in enumerate(GA):
+    if not g: continue
+    (gk, name), sl, word, ic, wk, what = g
+    d = load(f"ga_{i}")
+    if not d: continue
+    body = render(d, maxp=3, skip=SKIP + ("Gallery", "Videos", "Video Walkthrough", "Soundtrack", "Navigation"))
+    if body.count("<section") < 3 or len(re.sub(r"<.*?>", "", body)) < 2000: print("skip", sl); continue
+    body += ('  <p class="note">More ' + e(name) + ': ' + " · ".join(f'<a href="{gk}-{x[1]}">{e(x[2])}</a>' for x in GA if x and x[0][0] == gk and x[1] != sl and os.path.exists(os.path.join(SITE, f"{gk}-{x[1]}.html"))) + f' · <a href="{gk}-missions">missions</a></p>\n' + cred(wk))
+    write(f"{gk}-{sl}", f"{name} {word}: Full Guide", clip(f"{name} {word.lower()} guide: {what}."), f"{e(name.upper())} · {e(word.upper())}", f"{name} {word}", f"{ic} " + e(what[0].upper() + what[1:]) + ".", body,
+          [("Home", ""), (f"{name} {word.lower()}", f"{gk}-{sl}")])
+    print(gk, sl, body.count("<section"))
+
 sm_path = os.path.join(SITE, "sitemap.xml"); sm = open(sm_path, encoding="utf-8").read()
 for s in pages:
     loc = f"<loc>{BASE}{s}</loc>"
