@@ -65,3 +65,4 @@ You are the daily autopilot for GamerBhai, an unofficial GTA 6 fan site owned by
 Short plain-English report: news added (with sources), what was deployed, Shorts scheduled (dates), anything waiting for the user.
 
 - 1k. tools/gen_extras.py: <gk>-easter-eggs (8 games, from ee_*.json via grabEE: cell <u>/<b> = title) and <gk>-properties (GTA 5, SA, VC, LCS from pr_*.json). Mission hubs link both.
+- gen_extras.py also makes <gk>-glitches (8 games, gl_*.json) and <gk>-cut-content (GTA 5, GTA 4; be_*.json, thin pages skipped). Run it twice so cross-links fill in.
