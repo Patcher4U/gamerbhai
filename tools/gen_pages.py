@@ -51,6 +51,9 @@ for idx, (ci, k, m) in enumerate(seq):
     TIPS = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "mission_tips.json"), encoding="utf-8")) if os.path.exists(os.path.join(os.path.dirname(os.path.abspath(__file__)), "mission_tips.json")) else {}
     title = next(t for t in (f"GTA 6 {m} Mission Walkthrough", f"GTA 6 {m} Walkthrough", f"{m} - GTA 6 Walkthrough") if len(t) <= 48 or t.startswith(m))  # + " | GamerBhai" stays under ~60 chars
     desc = clip(f"GTA 6 {m} walkthrough" + (" with full video" if vid else "") + f": {c['n']} mission {k} of {len(c['ms'])} in {unesc(c['area'])}. Previous and next missions, tips and chapter guide.")
+    FACTS = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "mission_facts.json"), encoding="utf-8"))
+    F = FACTS.get(m) or {}
+    if F.get("do"): desc = clip(f"GTA 6 {m} walkthrough ({c['n']}): " + F["do"])
     if TIPS.get(m): title, desc = TIPS[m].get("title", title), TIPS[m].get("desc", desc)
     lead = f"<b>{e(m)}</b> is mission {k} of {len(c['ms'])} in <b>{e(c['n'])}: {c['t']}</b>." + (" Watch the full mission below, then jump to the next one." if vid else "")
     body = ""
@@ -61,6 +64,7 @@ for idx, (ci, k, m) in enumerate(seq):
              + (f'<p><b>Objective:</b> {e(FIRST[m])}</p>' if FIRST.get(m) else "") + f'<p>{c["intro"]}</p>')
     body += sec("01", "Mission overview", facts)
     if TIPS.get(m): body += sec("💡", "How to start &amp; finish it", TIPS[m]["html"])
+    elif F.get("do"): body += sec("🎯", f"What you do in {e(m)}", "".join(f"<p><b>{k}:</b> {e(F[f])}</p>" for k, f in (("Who", "who"), ("Where", "where"), ("Objectives", "do"), ("Reward &amp; tips", "unlocks")) if F.get(f)) + '<p class="note">Mission facts cross-checked with <a href="https://gtafieldguide.com/missions/" target="_blank" rel="noopener nofollow">GTA Field Guide</a>; rewards can change with patches.</p>')
     if vid:
         btn = (f'<a class="btn primary" href="https://www.youtube.com/watch?v={vid}" target="_blank" rel="noopener">▶ Watch on YouTube ↗</a> <span class="note">(age-restricted, opens on YouTube)</span>' if m in AGE
                else f'<button class="btn primary mvid wide" data-yt="{vid}">▶ Play the full {e(m)} walkthrough</button>')
