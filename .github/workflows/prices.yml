@@ -1,0 +1,24 @@
+name: Refresh GTA 6 local prices
+# Every Monday: re-convert the GTA 6 price into every currency with today's rate (free open.er-api.com) and commit; Cloudflare deploys the push. No AI, no cost.
+on:
+  schedule: [{ cron: "41 3 * * 1" }]
+  workflow_dispatch:
+permissions: { contents: write }
+concurrency: { group: deploy, cancel-in-progress: false }
+jobs:
+  prices:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - name: Update prices
+        id: up
+        run: |
+          out=$(python -I tools/update_prices.py gta6-site); echo "$out"
+          if echo "$out" | grep -q '^changed'; then echo "changed=1" >> $GITHUB_OUTPUT; fi
+      - name: Commit
+        if: steps.up.outputs.changed == '1'
+        run: |
+          git config user.name "gamerbhai-bot"; git config user.email "actions@users.noreply.github.com"
+          git add gta6-site && git commit -m "Auto: refresh GTA 6 local prices" && git push
