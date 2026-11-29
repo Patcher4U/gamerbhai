@@ -88,7 +88,7 @@ function buildChrome(){
   const navLinks = PAGES.filter(p => p.id !== "home").map(p => `<a href="${p.href}" class="${p.id===PAGE?"cur":""}" data-nav="${p.nav}"></a>`).join("");
   document.body.insertAdjacentHTML("afterbegin", `
   <div class="bar"><div class="wrap">
-    <a class="brand" href="index.html" aria-label="GamerBhai home"><img src="img/icons/icon-192.png" alt="" width="30" height="30"><span>GAMER<b>BHAI</b></span></a>
+    <a class="brand" href="/" aria-label="GamerBhai home"><img src="img/icons/icon-192.png" alt="" width="30" height="30"><span>GAMER<b>BHAI</b></span></a>
     <nav class="links">${navLinks}</nav>
     <div class="tools">
       <button class="iconbtn playbtn" id="playTop" data-t="gPlay"></button>
@@ -259,7 +259,7 @@ function reward(key, title, msg, cash, xp){
 const ss = { get(k){ try { return sessionStorage.getItem(k); } catch(e){ return null; } }, set(k,v){ try { sessionStorage.setItem(k,v); } catch(e){} } };
 function pageName(href){
   const k = href.replace(/^\//, "").replace(/\.html$/, "") || "index";
-  const p = PAGES.find(x => x.href.replace(/\.html$/, "") === k);
+  const p = PAGES.find(x => (x.href.replace(/^\//, "").replace(/\.html$/, "") || "index") === k);
   if (p) return p.id === "home" ? "GAMERBHAI" : tr(p.nav);
   const m = href.match(/gta-6-price-in-([a-z-]+)/);
   return m ? m[1].replace(/-/g, " ") : "GAMERBHAI";

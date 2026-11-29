@@ -125,7 +125,7 @@
       return `<h3>${g}</h3><ul class="lmitems">` + its.map(i => i.n
         ? `<li class="${val(i) >= i.n ? "done" : ""}"><span>${esc(i.t)}</span><span class="lmstep"><button data-dec="${i.id}" aria-label="minus">−</button><input data-num="${i.id}" type="number" min="0" max="${i.n}" value="${val(i)}"><em>/ ${i.n}</em><button data-inc="${i.id}" aria-label="plus">+</button></span></li>`
         : `<li class="${val(i) ? "done" : ""}"><label><input type="checkbox" data-chk="${i.id}" ${val(i) ? "checked" : ""}> ${esc(i.t)}${i.r ? ` <small>📍 ${R[i.r].name}</small>` : ""}</label></li>`).join("") + `</ul>`;
-    }).join("") + (reg ? "" : `<p class="note">Story chapters: follow our <a href="walkthrough.html">full walkthrough</a>. Cheat goals unlock cheats from our <a href="guides.html#cheats">cheat list</a>.</p>`);
+    }).join("") + (reg ? "" : `<p class="note">Story chapters: follow our <a href="walkthrough">full walkthrough</a>. Cheat goals unlock cheats from our <a href="guides#cheats">cheat list</a>.</p>`);
   }
   function all(){ drawMap(); drawList(); hud(); }
   function set(id, v){ const it = I.find(i => i.id === id); if (!it) return; v = Math.max(0, Math.min(it.n || 1, Math.round(Number(v) || 0))); if (v) st[id] = v; else delete st[id]; save(); all(); if (pct() === 100 && typeof window.levelUp === "function") window.levelUp(); }

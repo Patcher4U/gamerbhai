@@ -26,20 +26,20 @@ window.SITE = {
 /* ========================================== */
 
 window.PAGES = [
-  { id:"home",     href:"index.html",    icon:"🏙️", nav:"navHome",     desc:null,       pos:[50,50] },
-  { id:"price",    href:"price.html",    icon:"💵", nav:"navPrice",    desc:"dPrice",   pos:[78,28] },
-  { id:"countries",href:"countries.html",icon:"🌍", nav:"navCountries",desc:"dCountries",pos:[86,46] },
-  { id:"story",    href:"story.html",    icon:"🗺️", nav:"navStory",    desc:"dStory",   pos:[30,48] },
-  { id:"walk",     href:"walkthrough.html",icon:"📖", nav:"navWalk",    desc:"dWalk",    pos:[66,74] },
-  { id:"guides",   href:"guides.html",   icon:"💰", nav:"navGuides",   desc:"dGuides",  pos:[38,30] },
-  { id:"articles", href:"articles.html", icon:"📝", nav:"navArticles", desc:"dArticles",pos:[56,26] },
-  { id:"map",      href:"map.html",      icon:"📍", nav:"navMap",      desc:"dMap",     pos:[64,40] },
-  { id:"community",href:"community.html",icon:"💬", nav:"navCommunity",desc:"dCommunity",pos:[42,62] },
-  { id:"pc",       href:"pc.html",       icon:"🖥️", nav:"navPc",       desc:"dPc",      pos:[24,24] },
-  { id:"trailers", href:"trailers.html", icon:"🎬", nav:"navTrailers", desc:"dTrailers",pos:[82,66] },
-  { id:"faq",      href:"faq.html",      icon:"🛡️", nav:"navFaq",      desc:"dFaq",     pos:[20,72] },
-  { id:"news",     href:"news.html",     icon:"📰", nav:"navNews",     desc:"dNews",    pos:[50,16] },
-  { id:"about",    href:"about.html",    icon:"ℹ️", nav:"navAbout",    desc:"dAbout",   pos:[52,86] }
+  { id:"home",     href:"/",    icon:"🏙️", nav:"navHome",     desc:null,       pos:[50,50] },
+  { id:"price",    href:"price",    icon:"💵", nav:"navPrice",    desc:"dPrice",   pos:[78,28] },
+  { id:"countries",href:"countries",icon:"🌍", nav:"navCountries",desc:"dCountries",pos:[86,46] },
+  { id:"story",    href:"story",    icon:"🗺️", nav:"navStory",    desc:"dStory",   pos:[30,48] },
+  { id:"walk",     href:"walkthrough",icon:"📖", nav:"navWalk",    desc:"dWalk",    pos:[66,74] },
+  { id:"guides",   href:"guides",   icon:"💰", nav:"navGuides",   desc:"dGuides",  pos:[38,30] },
+  { id:"articles", href:"articles", icon:"📝", nav:"navArticles", desc:"dArticles",pos:[56,26] },
+  { id:"map",      href:"map",      icon:"📍", nav:"navMap",      desc:"dMap",     pos:[64,40] },
+  { id:"community",href:"community",icon:"💬", nav:"navCommunity",desc:"dCommunity",pos:[42,62] },
+  { id:"pc",       href:"pc",       icon:"🖥️", nav:"navPc",       desc:"dPc",      pos:[24,24] },
+  { id:"trailers", href:"trailers", icon:"🎬", nav:"navTrailers", desc:"dTrailers",pos:[82,66] },
+  { id:"faq",      href:"faq",      icon:"🛡️", nav:"navFaq",      desc:"dFaq",     pos:[20,72] },
+  { id:"news",     href:"news",     icon:"📰", nav:"navNews",     desc:"dNews",    pos:[50,16] },
+  { id:"about",    href:"about",    icon:"ℹ️", nav:"navAbout",    desc:"dAbout",   pos:[52,86] }
 ];
 
 window.LANGS = [
