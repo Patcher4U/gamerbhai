@@ -68,13 +68,14 @@ for i, a in enumerate(arts):
     src = " · ".join(f'<a href="{e(u)}" target="_blank" rel="noopener nofollow">{e(t)}</a>' for t, u in a["sources"])
     UR = a.get("lang") == "ur"
     note = (f'Zariye (sources): {src}. Maloomat {e(fmt(a["date"]))} ko check ki gayin; game updates ke baad tabdeel ho sakti hain. GamerBhai ek unofficial fan site hai, Rockstar Games se iska koi talluq nahi.' if UR else
+            f'Quellen: {src}. Stand: {e(a.get("updated", a["date"]))}; Details können sich mit Updates ändern. GamerBhai ist eine inoffizielle Fanseite und gehört nicht zu Rockstar Games.' if a.get("lang") == "de" else
             f'Sources: {src}. Facts checked {e(fmt(a.get("updated", a["date"])))}; details can change with updates. GamerBhai is an unofficial fan site, not affiliated with Rockstar Games.')
     body.append(f'  <section class="reveal"><div class="glass"><p class="note">{note}</p></div></section>\n')
     same = [b for b in arts if b["slug"] != a["slug"] and b.get("lang", "en") == a.get("lang", "en")]
     more = (same + [b for b in arts if b["slug"] != a["slug"] and b not in same])[:4]
-    body.append(f'  <section class="reveal"><h2><span class="n">📝</span>{"Aur GTA 6 guides" if UR else "More GTA 6 articles"}</h2><div class="grid">' +
+    body.append(f'  <section class="reveal"><h2><span class="n">📝</span>{"Aur GTA 6 guides" if UR else ("Mehr GTA 6 Guides" if a.get("lang") == "de" else "More GTA 6 articles")}</h2><div class="grid">' +
                 "".join(f'<a class="glass tilt area" href="{b["slug"]}"><div class="pop"><div class="ic">{b["emoji"]}</div><h3>{e(b["title"])}</h3><p>{e(b["desc"][:110])}…</p></div></a>' for b in more) +
-                f'</div><p class="note"><a href="articles">{"Saare articles →" if UR else "All articles →"}</a></p></section>\n  <div class="ad reveal">Ad</div>\n</main>\n')
+                f'</div><p class="note"><a href="articles">{"Saare articles →" if UR else ("Alle Artikel →" if a.get("lang") == "de" else "All articles →")}</a></p></section>\n  <div class="ad reveal">Ad</div>\n</main>\n')
     body.append(FOOT)
     open(os.path.join(SITE, a["slug"] + ".html"), "w", encoding="utf-8").write("".join(body))
 
