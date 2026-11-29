@@ -48,8 +48,10 @@ for idx, (ci, k, m) in enumerate(seq):
     where = [(CH[a]["n"], b) for a, b, n in seq if n == m]
     prev = seq[idx - 1][2] if idx else None; nxt = seq[idx + 1][2] if idx + 1 < len(seq) else None
     vid = VIDEOS.get(m)
+    TIPS = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "mission_tips.json"), encoding="utf-8")) if os.path.exists(os.path.join(os.path.dirname(os.path.abspath(__file__)), "mission_tips.json")) else {}
     title = next(t for t in (f"GTA 6 {m} Mission Walkthrough", f"GTA 6 {m} Walkthrough", f"{m} - GTA 6 Walkthrough") if len(t) <= 48 or t.startswith(m))  # + " | GamerBhai" stays under ~60 chars
     desc = clip(f"GTA 6 {m} walkthrough" + (" with full video" if vid else "") + f": {c['n']} mission {k} of {len(c['ms'])} in {unesc(c['area'])}. Previous and next missions, tips and chapter guide.")
+    if TIPS.get(m): title, desc = TIPS[m].get("title", title), TIPS[m].get("desc", desc)
     lead = f"<b>{e(m)}</b> is mission {k} of {len(c['ms'])} in <b>{e(c['n'])}: {c['t']}</b>." + (" Watch the full mission below, then jump to the next one." if vid else "")
     body = ""
     if c["spoil"]: body += '  <div class="warnbox reveal">⚠️ Spoiler warning: this mission is from a later chapter. The video may show story events.</div>\n'
@@ -58,6 +60,7 @@ for idx, (ci, k, m) in enumerate(seq):
              + (" (appears more than once: " + ", ".join(f"{a} #{b}" for a, b in where) + ")" if len(where) > 1 else "") + '</li></ul>'
              + (f'<p><b>Objective:</b> {e(FIRST[m])}</p>' if FIRST.get(m) else "") + f'<p>{c["intro"]}</p>')
     body += sec("01", "Mission overview", facts)
+    if TIPS.get(m): body += sec("💡", "How to start &amp; finish it", TIPS[m]["html"])
     if vid:
         btn = (f'<a class="btn primary" href="https://www.youtube.com/watch?v={vid}" target="_blank" rel="noopener">▶ Watch on YouTube ↗</a> <span class="note">(age-restricted, opens on YouTube)</span>' if m in AGE
                else f'<button class="btn primary mvid wide" data-yt="{vid}">▶ Play the full {e(m)} walkthrough</button>')
