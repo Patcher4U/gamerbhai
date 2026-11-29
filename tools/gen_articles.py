@@ -55,18 +55,20 @@ def fmt(d): return date.fromisoformat(d).strftime("%d %B %Y").lstrip("0")
 for i, a in enumerate(arts):
     url = BASE + a["slug"]
     ld = {"@context": "https://schema.org", "@type": "Article", "headline": a["title"], "description": a["desc"],
-          "datePublished": a["date"], "dateModified": a["date"], "image": "https://gamerbhai.com/img/og.jpg",
+          "datePublished": a["date"], "dateModified": a.get("updated", a["date"]), "image": "https://gamerbhai.com/img/og.jpg",
           "author": {"@type": "Organization", "name": "GamerBhai"},
           "publisher": {"@type": "Organization", "name": "GamerBhai", "logo": {"@type": "ImageObject", "url": "https://gamerbhai.com/img/icons/icon-512.png"}},
           "mainEntityOfPage": url}
-    body = [HEAD.format(lang={"ur": "ur-Latn"}.get(a.get("lang", "en"), a.get("lang", "en")), stitle=e(st(a.get("seo") or a["title"])), title=e(a["title"]), desc=e(a["desc"]), url=url, ogtype="article", ld=json.dumps(ld, ensure_ascii=False), page="article")]
-    body.append(f'<header class="wrap phero reveal">\n  <div class="kicker">GTA 6 · {e(fmt(a["date"]).upper())}</div>\n  <h1><span class="g">{e(a["title"])}</span></h1>\n  <p class="lead">{e(a["lead"])}</p>\n</header>\n<main class="wrap article">\n')
+    body = [HEAD.format(lang={"ur": "ur-Latn"}.get(a.get("lang", "en"), a.get("lang", "en")), stitle=e(st(a.get("seo") or a["title"])), title=e(a["title"]), desc=e(a["desc"]), url=url, ogtype="article", ld=json.dumps([ld] + ([{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": strip(x)}} for q, x in a["faq"]]}] if a.get("faq") else []), ensure_ascii=False), page="article")]
+    body.append(f'<header class="wrap phero reveal">\n  <div class="kicker">GTA 6 · {e(("UPDATED " if a.get("updated") else "") + fmt(a.get("updated", a["date"])).upper())}</div>\n  <h1><span class="g">{e(a["title"])}</span></h1>\n  <p class="lead">{e(a["lead"])}</p>\n</header>\n<main class="wrap article">\n')
     for n, (h, p) in enumerate(a["sections"], 1):
         body.append(f'  <section class="reveal"><h2><span class="n">{n:02d}</span>{e(h)}</h2><div class="glass"><p>{p}</p></div></section>\n')
+    if a.get("faq"):
+        body.append(f'  <section class="reveal"><h2><span class="n">❓</span>FAQ</h2><div class="glass">' + "".join(f"<h3>{e(q)}</h3><p>{x}</p>" for q, x in a["faq"]) + '</div></section>\n')
     src = " · ".join(f'<a href="{e(u)}" target="_blank" rel="noopener nofollow">{e(t)}</a>' for t, u in a["sources"])
     UR = a.get("lang") == "ur"
     note = (f'Zariye (sources): {src}. Maloomat {e(fmt(a["date"]))} ko check ki gayin; game updates ke baad tabdeel ho sakti hain. GamerBhai ek unofficial fan site hai, Rockstar Games se iska koi talluq nahi.' if UR else
-            f'Sources: {src}. Facts checked {e(fmt(a["date"]))}; details can change with updates. GamerBhai is an unofficial fan site, not affiliated with Rockstar Games.')
+            f'Sources: {src}. Facts checked {e(fmt(a.get("updated", a["date"])))}; details can change with updates. GamerBhai is an unofficial fan site, not affiliated with Rockstar Games.')
     body.append(f'  <section class="reveal"><div class="glass"><p class="note">{note}</p></div></section>\n')
     same = [b for b in arts if b["slug"] != a["slug"] and b.get("lang", "en") == a.get("lang", "en")]
     more = (same + [b for b in arts if b["slug"] != a["slug"] and b not in same])[:4]
