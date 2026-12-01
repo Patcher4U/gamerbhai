@@ -84,6 +84,54 @@ write("gta-6-legendary-animals", "GTA 6 Legendary Animals: All Locations & Payou
       [("When do legendary animals unlock in GTA 6?", "In Chapter 2, after Bret Vogel's hunting tutorial. Each animal appears only after Bret texts its clue."),
        ("Which legendary animal pays the most?", "The Crocodile, at about $16,250–$28,250 depending on kill quality.")])
 
+
+# ---------- batch 2: collectibles, unique weapons, WAiNK curiosities, relationship
+G2 = json.load(open(os.path.join(HERE, "gta6_guides2.json"), encoding="utf-8"))
+MORE2 = MORE.replace('<a href="walkthrough">all missions</a>', '<a href="gta-6-collectibles">collectibles</a> · <a href="gta-6-unique-weapons">unique weapons</a> · <a href="gta-6-waink-curiosities">WAiNK curiosities</a> · <a href="gta-6-relationship">relationship</a> · <a href="walkthrough">all missions</a>')
+co = G2["collectibles"]
+body = '  <div class="warnbox">✅ You don’t need every collectible for 100% – most sets only need a share (for example 100 of 125 flamingos). The last column shows what counts.</div>\n'
+body += sec("01", f"All {len(co)} collectible sets", tbl(["Set", "How many", "Where", "Reward", "Needed for 100%"], [[f"<b>{e(a)}</b>", e(b), e(c), e(d), e(f)] for a, b, c, d, f in co]))
+body += sec("02", "Don’t miss these", '<p>Some magazines vanish once you leave Jason’s house, the Starlet Motel or the Bayside apartment, and the meditation spot at Jason’s house only exists in Chapter 1 – check the <a href="gta-6-missables">missables guide</a>. Collectible cards hidden in safes need the code (see <a href="gta-6-safe-codes">all safe codes</a>) or a sticky bomb.</p><p>Outside Collections, 100% also needs 200 of 277 vehicles, 50 of 66 weapons and 100 animals studied. Scanning sets with WAiNK: <a href="gta-6-waink-curiosities">all 35 curiosities</a>.</p>')
+body += MORE2 + CRED("https://gtafieldguide.com/guides/collectibles/").replace("(last checked 23 November 2026)", "(last checked 23 November 2026; counts as reported by player guides)")
+write("gta-6-collectibles", "GTA 6 Collectibles: Every Set, How Many & What Counts for 100%", "All GTA 6 collectibles: 480 cards, 125 cocaine flamingos, WAiNK scans, magazines, meditation spots, Kenton’s treasures and more – how many, where, rewards and what’s needed for 100%.",
+      "GTA 6 · COLLECTIBLES", "GTA 6 Collectibles", f"📦 {len(co)} collectible sets, their rewards and how many you need for 100%.", body,
+      [("How many collectibles are in GTA 6?", "Player guides list 17 sets, from 480 collectible cards and 125 cocaine flamingos to small sets like 4 Peewees billboards."),
+       ("Do you need all collectibles for 100% in GTA 6?", "No. Most sets only need part – for example 15 of 18 card sets, 100 of 125 flamingos and 100 WAiNK scans.")])
+
+W = G2["weapons"]; n = sum(len(v) for v in W.values())
+body = '  <div class="warnbox">🔫 Unique weapons are named variants with their own look or stats. Free ones are hidden around Leonida; others are sold in specific gun shops or looted from gang hideouts.</div>\n'
+for i, (grp, rows) in enumerate(W.items(), 1):
+    body += sec(f"{i:02d}", f"{e(grp)} ({len(rows)})", tbl(["Weapon", "Where / how"], [[f"<b>{e(a)}</b>", e(b)] for a, b in rows]))
+body += sec(f"{len(W) + 1:02d}", "Gang hideout weapons (about 30 more)", '<p>Almost every gang hideout has its own unique gun – for example the Kingfishers Laird 350, Gutterball Moreland 850 or Guardia Brothers FRA. See them all, with safe codes, on <a href="gta-6-gang-hideouts">GTA 6 gang hideouts</a>.</p>')
+body += MORE2 + CRED("https://gtafieldguide.com/guides/unique-weapons/")
+write("gta-6-unique-weapons", "GTA 6 Unique Weapons: All Locations (Free, Shops & Secrets)", "Every GTA 6 unique weapon variant: free hidden pickups like the Couch Potato Mustang, gun shop variants with prices, mission rewards and secret guns like the IAA SMS-01 – with where to find each.",
+      "GTA 6 · UNIQUE WEAPONS", "GTA 6 Unique Weapons", f"🔫 {n}+ named weapon variants and exactly where to get them.", body,
+      [("How many unique weapons are in GTA 6?", "Player guides count about 100 unique variants: free pickups, gun shop variants, gang hideout guns, mission rewards and secrets."),
+       ("Where is the Couch Potato Mustang in GTA 6?", "On a couch hanging from a tree in Port Gellhorn – shoot the ropes to bring it down.")])
+
+cu = G2["curiosities"]; regs = list(dict.fromkeys(c[0] for c in cu))
+body = sec("★", "How WAiNK scanning works", '<p>WAiNK is the phone app you use to scan places. Curiosities are the odd ones – creature carcasses, wrecks, buried rocket parts, strange houses. Get close until a notice appears in the bottom-right corner, take out your phone (D-pad Up), aim at the object and <b>hold R1 / RB</b> until the scan finishes. A few only scan from one spot, noted below.</p><p>Each scan counts toward the <b>100 WAiNK scans</b> needed for 100% (out of 108 – landmarks, sculptures, billboards and No Flusher tags count too). Three curiosities hide a free unique weapon nearby: the Derelict Spy Vessel, Dino Golf and Selkie Hole – see <a href="gta-6-unique-weapons">unique weapons</a>.</p>')
+for i, r in enumerate(regs, 1):
+    rows = [[f"<b>{e(b)}</b>", e(c)] for a, b, c in cu if a == r]
+    body += sec(f"{i:02d}", f"{e(r)} ({len(rows)})", tbl(["Curiosity", "Where"], rows))
+body += MORE2 + CRED("https://gtafieldguide.com/guides/waink-curiosities/")
+write("gta-6-waink-curiosities", f"All {len(cu)} GTA 6 WAiNK Curiosities: Locations by Region", f"Every GTA 6 WAiNK curiosity ({len(cu)}) by region – carcasses, the Desert Island Piano, C0-B8 rocket parts, Selkie Hole and more – with where to scan each one.",
+      "GTA 6 · WAiNK", "GTA 6 WAiNK Curiosities", f"📱 {len(cu)} curiosities to scan, region by region.", body,
+      [("What are WAiNK curiosities in GTA 6?", "Odd sights you scan with the WAiNK phone app, like carcasses, wrecks and rocket debris. They count toward the 100 scans needed for 100%."),
+       ("How do you scan with WAiNK?", "Get close, take out the phone, aim at the object and hold R1 / RB until the scan completes.")])
+
+rl = G2["relationship"]
+body = sec("01", "The 4 relationship levels", tbl(["Level", "What it means"], [[f"<b>{e(a)}</b>", e(b)] for a, b in rl["levels"]]))
+body += sec("02", "How to raise your relationship", "<ul>" + "".join(f"<li>{e(x)}</li>" for x in rl["raises"]) + "</ul>")
+body += sec("03", "What lowers it", "<ul>" + "".join(f"<li>{e(x)}</li>" for x in rl["lowers"]) + "</ul><p>Guides disagree on whether flirting with others in clubs or a very bad Criminal Profile also hurts it.</p>")
+body += sec("04", "Romance and the ending", '<p>Jason and Lucia can only be with each other – there’s no cheating or dating anyone else, and the relationship can’t end in a break-up. Intimate cutscenes start at level 3 and have a cooldown of a couple of real hours.</p><p>It matters for the story: reaching <b>Hot Together</b>, together with money in <a href="gta-6-how-to-get-2-million">Family Savings</a> and a clean <a href="gta-6-criminal-profile-explained">Criminal Profile</a>, is needed for the best outcome. Spoiler-free details: <a href="gta-6-how-many-endings">how many endings GTA 6 has</a>.</p>')
+body += MORE2 + CRED("https://gtafieldguide.com/guides/relationship/")
+write("gta-6-relationship", "GTA 6 Relationship Guide: All 4 Levels & How to Raise Them", "How the Jason and Lucia relationship works in GTA 6: the 4 levels from Running on Empty to Hot Together, what raises and lowers it, romance rules and why it matters for the ending.",
+      "GTA 6 · RELATIONSHIP", "GTA 6 Relationship", "❤️ Keep Jason and Lucia close – the 4 levels and how to climb them.", body,
+      [("How do you raise the relationship in GTA 6?", "Answer calls and texts, spend time together, share food, go on dates, do jobs as a pair and pay into Family Savings."),
+       ("Does the relationship affect the ending in GTA 6?", "Yes. Reaching the top level, Hot Together, is one of the requirements for the best outcome."),
+       ("Can Jason or Lucia date someone else?", "No. They can only be with each other, and the relationship can’t end in a break-up.")])
+
 sm_path = os.path.join(SITE, "sitemap.xml"); sm = open(sm_path, encoding="utf-8").read()
 for s in pages:
     loc = f"<loc>{BASE}{s}</loc>"
