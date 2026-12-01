@@ -1,0 +1,36 @@
+"""Mark thin generated pages (< MIN words of real content) as noindex,follow and drop them from the sitemap.
+Run after any generator:  python -I tools/thin_noindex.py gta6-site
+Keeps them on the site for visitors; Google stops judging the site by them (AdSense / quality clean-up, Dec 2026).
+GTA 6 pages, core pages and JS-rendered pages are never touched.
+"""
+import json, os, re, sys
+HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE)
+SITE = os.path.abspath(sys.argv[1] if len(sys.argv) > 1 else os.path.join(ROOT, "gta6-site"))
+MIN = 150
+CORE = {"index", "faq", "news", "trailers", "price", "community", "404", "about", "map", "countries", "story", "walkthrough", "guides",
+        "articles", "pc", "contest", "privacy", "terms", "contact"}
+TAG = '<meta name="robots" content="noindex, follow">'
+thin, fixed = [], 0
+for f in sorted(os.listdir(SITE)):
+    if not f.endswith(".html"): continue
+    slug = f[:-5]
+    if slug in CORE or slug.startswith("gta-6-") or slug.startswith("gta-6"): continue
+    p = os.path.join(SITE, f); s = open(p, encoding="utf-8").read()
+    if "<main" not in s: continue
+    m = s[s.find("<main"):s.find("</main>")]
+    m = re.sub(r'<p class="note">.*?</p>', "", m, flags=re.S)
+    words = len(re.sub(r"<[^>]+>", " ", m).split())
+    if words >= MIN:
+        if TAG in s: open(p, "w", encoding="utf-8").write(s.replace(TAG + "\n", "").replace(TAG, "")); fixed += 1
+        continue
+    thin.append(slug)
+    if TAG not in s:
+        s = s.replace('<meta name="viewport"', TAG + '\n<meta name="viewport"', 1); open(p, "w", encoding="utf-8").write(s); fixed += 1
+sm_path = os.path.join(SITE, "sitemap.xml"); sm = open(sm_path, encoding="utf-8").read(); n0 = sm.count("<url>")
+T = set(thin)
+sm = "".join(l for l in sm.splitlines(True) if not (m2 := re.search(r"<loc>https://gamerbhai\.com/([^<]+?)(?:\.html)?</loc>", l)) or m2.group(1) not in T)
+open(sm_path, "w", encoding="utf-8").write(sm)
+inx = os.path.join(ROOT, "indexnow.json")
+if os.path.exists(inx):
+    j = json.load(open(inx, encoding="utf-8")); j["urlList"] = re.findall(r"<loc>(.*?)</loc>", sm); json.dump(j, open(inx, "w", encoding="utf-8"))
+print(f"thin pages: {len(thin)}; files changed: {fixed}; sitemap {n0} -> {sm.count('<url>')}")

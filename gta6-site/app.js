@@ -153,7 +153,7 @@ function buildChrome(){
   </div></div>`);
   $("main").insertAdjacentHTML("afterend", `<footer><div class="wrap">
     <nav>${PAGES.map(p => `<a href="${p.href}" data-nav="${p.nav}"></a>`).join("")}</nav>
-    <p data-t="footer1"></p><p data-t="footer2"></p><button class="btn support" id="supFoot" hidden>☕ Support the site</button> <a class="btn ytbtn" href="https://www.youtube.com/@gamerbhaicom" target="_blank" rel="noopener">▶ YouTube</a> <button class="motionbtn" id="motionBtn">🎬 Animations: ${reduce?"OFF":"ON"}</button></div></footer>`);
+    <p data-t="footer1"></p><p data-t="footer2"></p><p class="legal"><a href="about">About</a> · <a href="contact">Contact</a> · <a href="privacy">Privacy Policy</a> · <a href="terms">Terms of Use</a></p><button class="btn support" id="supFoot" hidden>☕ Support the site</button> <a class="btn ytbtn" href="https://www.youtube.com/@gamerbhaicom" target="_blank" rel="noopener">▶ YouTube</a> <button class="motionbtn" id="motionBtn">🎬 Animations: ${reduce?"OFF":"ON"}</button></div></footer>`);
 
   $("#langSel").value = lang;
   $("#langSel").addEventListener("change", e => {
@@ -731,8 +731,8 @@ function bindVideos(){
 function bindProfile(){
   const btn = $("#profBtn"); if (!btn) return;
   const ur = lang === "hi";
-  const T = ur ? { title:"Tera Profile", on:"Logged in hai ✓", how:"Koi password nahi chahiye. Site tujhe khud login kar deti hai aur tera progress isi browser mein save rehta hai.", name:"Racer naam", save:"Save", saved:"Save ho gaya ✓", ticket:"Lucky draw ticket", best:"Best score", cash:"Cash", level:"Level", play:"🎮 Neon Run khel", warn:"Browser data clear kiya ya doosra phone/browser use kiya to naya profile banega.", gIn:"Google se login karo", gWhy:"Apna progress har phone aur browser pe saath rakho.", gOn:"Google se connected", gOut:"Logout" }
-               : { title:"Your Profile", on:"Logged in ✓", how:"No password needed. The site signs you in automatically and keeps your progress in this browser.", name:"Racer name", save:"Save", saved:"Saved ✓", ticket:"Lucky draw ticket", best:"Best score", cash:"Cash", level:"Level", play:"🎮 Play Neon Run", warn:"Clearing browser data or switching device/browser starts a new profile.", gIn:"Sign in with Google", gWhy:"Keep your progress on every phone and browser.", gOn:"Connected with Google", gOut:"Log out" };
+  const T = ur ? { title:"Tera Profile", on:"Logged in hai ✓", how:"Koi password nahi chahiye. Site tujhe khud login kar deti hai aur tera progress isi browser mein save rehta hai.", name:"Racer naam", save:"Save", saved:"Save ho gaya ✓", ticket:"Player ID", best:"Best score", cash:"Cash", level:"Level", play:"🎮 Neon Run khel", warn:"Browser data clear kiya ya doosra phone/browser use kiya to naya profile banega.", gIn:"Google se login karo", gWhy:"Apna progress har phone aur browser pe saath rakho.", gOn:"Google se connected", gOut:"Logout" }
+               : { title:"Your Profile", on:"Logged in ✓", how:"No password needed. The site signs you in automatically and keeps your progress in this browser.", name:"Racer name", save:"Save", saved:"Saved ✓", ticket:"Player ID", best:"Best score", cash:"Cash", level:"Level", play:"🎮 Play Neon Run", warn:"Clearing browser data or switching device/browser starts a new profile.", gIn:"Sign in with Google", gWhy:"Keep your progress on every phone and browser.", gOn:"Connected with Google", gOut:"Log out" };
   document.body.insertAdjacentHTML("beforeend", `<div class="supmodal profmodal" id="profModal" role="dialog" aria-modal="true" aria-labelledby="profH"><div class="supbox">
     <div class="gtag">PLAYER</div>
     <div class="pfhead"><div class="cav sm" aria-hidden="true"><span id="pfInit">?</span><i>🎮</i></div><div><h2 id="profH">${esc(T.title)}</h2><div class="pfon">${esc(T.on)}</div></div></div>
@@ -806,7 +806,7 @@ function bindShare(){
   const main = $("main"); if (!main || PAGE === "game") return;
   const url = "https://gamerbhai.com" + location.pathname.replace(/\.html$/, "").replace(/\/index$/, "/");
   const title = document.title.replace(/\s*[|–-]\s*(GamerBhai|GTA 6 Guide).*$/, "");
-  const msg = `${title} 🔥 GTA 6 guides, cheats, map + free mini-game with a $100 lucky draw:`;
+  const msg = `${title} 🔥 GTA 6 guides, cheats, map + a free mini-game:`;
   const e = encodeURIComponent, u = e(url), m = e(msg);
   const L = [
     ["WhatsApp", "🟢", `https://wa.me/?text=${m}%20${u}`],
@@ -815,7 +815,7 @@ function bindShare(){
     ["Facebook", "📘", `https://www.facebook.com/sharer/sharer.php?u=${u}`],
     ["Reddit", "👽", `https://www.reddit.com/submit?url=${u}&title=${e(title)}`]
   ];
-  main.insertAdjacentHTML("beforeend", `<section class="sharebar glass reveal in"><div><b>📣 Share GamerBhai</b><p>Every new player brings the <a href="contest.html#draw">$100 lucky draw</a> closer.</p></div><div class="sharebtns">${navigator.share ? `<button class="shb" id="shNative">📤 Share</button>` : ""}${L.map(([n, i, h]) => `<a class="shb" href="${h}" target="_blank" rel="noopener nofollow">${i} ${n}</a>`).join("")}<button class="shb" id="shCopy">🔗 Copy link</button><a class="shb" href="https://www.youtube.com/@gamerbhaicom?sub_confirmation=1" target="_blank" rel="noopener">▶ Subscribe</a></div></section>`);
+  main.insertAdjacentHTML("beforeend", `<section class="sharebar glass reveal in"><div><b>📣 Share GamerBhai</b><p>Know someone playing GTA? Send them the guides – and challenge them on the <a href="contest">Neon Run leaderboard</a>.</p></div><div class="sharebtns">${navigator.share ? `<button class="shb" id="shNative">📤 Share</button>` : ""}${L.map(([n, i, h]) => `<a class="shb" href="${h}" target="_blank" rel="noopener nofollow">${i} ${n}</a>`).join("")}<button class="shb" id="shCopy">🔗 Copy link</button><a class="shb" href="https://www.youtube.com/@gamerbhaicom?sub_confirmation=1" target="_blank" rel="noopener">▶ Subscribe</a></div></section>`);
   const nat = $("#shNative"); if (nat) nat.addEventListener("click", () => navigator.share({ title, text: msg, url }).catch(() => {}));
   $("#shCopy").addEventListener("click", async () => { try { await navigator.clipboard.writeText(url); $("#shCopy").textContent = "✓ Copied"; } catch(_) { prompt("Copy this link:", url); } setTimeout(() => $("#shCopy").textContent = "🔗 Copy link", 1600); });
 }
@@ -970,6 +970,7 @@ function bindCommunity(){
 /* ---------- $100 lucky draw at 50,000 members ---------- */
 const DRAW = { goal: 50000, prize: "$100" };
 function bindDraw(){
+  return; // lucky draw removed (Dec 2026, AdSense policy clean-up)
   // home page: compact progress banner under the hero; contest page has the full section
   const ctas = $(".hero .ctas");
   if (ctas) ctas.insertAdjacentHTML("afterend", `<a class="drawmini" href="contest#draw"><b>💵 ${DRAW.prize} LUCKY DRAW</b><span class="dbar"><i class="dfill"></i></span><em class="dcount">… / ${DRAW.goal.toLocaleString("en")} members</em></a>`);
@@ -994,7 +995,7 @@ function bindDraw(){
 /* ---------- Neon Run Season 1 contest ---------- */
 // Fill these in, set live:true, then also remove the noindex line in contest.html and add /contest to sitemap.xml.
 const CONTEST = {
-  live: true,
+  live: false,          // prizes removed Dec 2026 – leaderboard is just for fun
   prize: "",            // secret until PC release day: page shows "Mystery gift"
   value: "revealed on GTA 6 PC release day",
   minAge: 13,
@@ -1009,8 +1010,8 @@ function bindContest(){
   }
   if (PAGE !== "contest") return;
   $$("[data-c]").forEach(el => { const v = CONTEST[el.dataset.c]; if (v !== "" && v != null) el.textContent = el.dataset.c === "start" ? fmtDate(v) : v; });
-  if (!CONTEST.live) $("#cPreview").hidden = false;
-  if (CONTEST.start) $("#cDays").textContent = Math.max(0, Math.floor((Date.now() - new Date(CONTEST.start + "T00:00:00Z")) / 864e5));
+  const cp = $("#cPreview"); if (cp && !CONTEST.live) cp.hidden = false;
+  if (CONTEST.start && $("#cDays")) $("#cDays").textContent = Math.max(0, Math.floor((Date.now() - new Date(CONTEST.start + "T00:00:00Z")) / 864e5));
   $("#cPlay").addEventListener("click", () => { const p = $("#playTop"); if (p) p.click(); });
   const list = $("#cList");
   const load = async () => {
@@ -1027,16 +1028,7 @@ function bindContest(){
 const SUPPORT_URL = "";   // optional: Patreon (or other) page link
 // crypto wallets: one entry per coin/network, e.g. { coin:"USDT", net:"TRON (TRC20)", addr:"T..." }
 // all addresses read from the owner's Binance deposit pages; none of these networks needs a memo/tag
-const CRYPTO = [
-  { coin:"USDT", icon:"₮", net:"BNB Smart Chain (BEP20)", addr:"0x3a39552f276f29ba3e9b0b627544f607c88dbf51" },
-  { coin:"USDT", icon:"₮", net:"TRON (TRC20)",            addr:"TEndW6gsMJGqHLWcXTuJV9S1wcPeVx2Zu5" },
-  { coin:"BTC",  icon:"₿", net:"Bitcoin",                 addr:"16KyPrLGwVrGYDV3rDZ81ZQKdrVMw2BCPj" },
-  { coin:"ETH",  icon:"Ξ", net:"Ethereum (ERC20)",        addr:"0x3a39552f276f29ba3e9b0b627544f607c88dbf51" },
-  { coin:"SOL",  icon:"◎", net:"Solana",                  addr:"FzM2QzUXKAw9DsjniwGLwJ3mdrEZDFTwEsrArFEDCaf8" },
-  { coin:"LTC",  icon:"Ł", net:"Litecoin",                addr:"LPrqW8w3pgK4pqRe1X9Pib1hyMfcBEZaFD" },
-  { coin:"DOGE", icon:"Ð", net:"Dogecoin",                addr:"DRYJgttWDgc4rekvHvtfudtX7a47fea62k" },
-  { coin:"TRX",  icon:"◈", net:"TRON (TRC20)",            addr:"TEndW6gsMJGqHLWcXTuJV9S1wcPeVx2Zu5" }
-];
+const CRYPTO = [];   // crypto donations removed Dec 2026 (AdSense policy clean-up)
 function bindSupport(){
   const hasUrl = /^https:\/\//.test(SUPPORT_URL);
   const wallets = CRYPTO.filter(w => w && /^[A-Za-z0-9]{20,100}$/.test(w.addr || ""));
