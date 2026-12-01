@@ -132,6 +132,42 @@ write("gta-6-relationship", "GTA 6 Relationship Guide: All 4 Levels & How to Rai
        ("Does the relationship affect the ending in GTA 6?", "Yes. Reaching the top level, Hot Together, is one of the requirements for the best outcome."),
        ("Can Jason or Lucia date someone else?", "No. They can only be with each other, and the relationship can’t end in a break-up.")])
 
+
+# ---------- batch 3: player FAQ and hidden secrets
+G3 = json.load(open(os.path.join(HERE, "gta6_guides3.json"), encoding="utf-8"))
+MORE3 = MORE2.replace('<a href="walkthrough">all missions</a>', '<a href="gta-6-questions-answered">45 player questions</a> · <a href="gta-6-secrets">secrets &amp; hidden encounters</a> · <a href="walkthrough">all missions</a>')
+FAQ = G3["faq"]; allq = [qa for v in FAQ.values() for qa in v]
+LINKS = {"money guide": '<a href="guides#money">money guide</a>', "Family Savings": '<a href="gta-6-how-to-get-2-million">Family Savings</a>', "Criminal Profile": '<a href="gta-6-criminal-profile-explained">Criminal Profile</a>', "cheat": '<a href="gta-6-cheats-kaise-lagaye">cheat</a>'}
+def linkify(t):
+    t = e(t)
+    for k, v in LINKS.items(): t = t.replace(k, v, 1)
+    return t
+body = '  <div class="warnbox">❓ Quick answers to the questions GTA 6 players ask most. Tap a section, or use your browser\'s find (Ctrl+F).</div>\n'
+for i, (grp, qs) in enumerate(FAQ.items(), 1):
+    body += sec(f"{i:02d}", f"{e(grp)} ({len(qs)})", "".join(f"<h3>{e(q)}</h3><p>{linkify(a)}</p>" for q, a in qs))
+body += MORE3 + CRED("https://gtafieldguide.com/handbook/questions/")
+ld_faq = [{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in allq]}]
+title = f"GTA 6 Questions Answered: {len(allq)} Things Players Ask (Saves, Cars, Money)"
+desc = "Quick GTA 6 answers: how to save, switch characters, register cars, fast travel, lose the cops, find the tank, rob banks, unlock cheats, play online or on PC – and more."
+ld = [{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": BASE}, {"@type": "ListItem", "position": 2, "name": "GTA 6 questions", "item": BASE + "gta-6-questions-answered"}]}] + ld_faq
+open(os.path.join(SITE, "gta-6-questions-answered.html"), "w", encoding="utf-8").write(
+    HEAD.format(lang="en", stitle=e(title), title=e(title), desc=e(desc), url=BASE + "gta-6-questions-answered", ogtype="article", ld=json.dumps(ld, ensure_ascii=False), page="article")
+    + f'<header class="wrap phero reveal">\n  <div class="kicker">GTA 6 · QUESTIONS</div>\n  <h1><span class="g">GTA 6 Questions Answered</span></h1>\n  <p class="lead">❓ {len(allq)} quick answers to what players ask most.</p>\n</header>\n<main class="wrap article">\n'
+    + body + '  <div class="ad reveal">Ad</div>\n</main>\n' + FOOT)
+pages.append("gta-6-questions-answered"); print("gta-6-questions-answered", len(allq))
+
+SE = G3["secrets"]; cats = list(dict.fromkeys(s[0] for s in SE))
+body = '  <div class="warnbox">🕵️ Light spoilers: these are optional secrets, not story twists. "Single report" means only one player has documented it so far.</div>\n'
+for i, c in enumerate(cats, 1):
+    rows = [[f"<b>{e(n)}</b>", e(w), e(d), "✅" if cf == "Confirmed" else ("❔" if cf == "Unsolved" else "🟡 single report")] for cc, n, w, d, cf in SE if cc == c]
+    body += sec(f"{i:02d}", f"{e(c)} ({len(rows)})", tbl(["Secret", "Where", "What happens", "Status"], rows))
+body += '  <p class="note">Older Easter-egg round-up: <a href="gta-6-easter-eggs">GTA 6 Easter eggs</a> · movie nods: <a href="gta-6-movie-tv-references">movie and TV references</a>.</p>\n'
+body += MORE3 + CRED("https://gtafieldguide.com/discoveries/")
+write("gta-6-secrets", f"GTA 6 Secrets: {len(SE)} Hidden Encounters, Easter Eggs & Mysteries", "GTA 6 secrets and hidden encounters: UFO abduction, the giant crab, the Scarface motel, a tank in the President's bunker, ghost ships, Arthur Morgan's hat and unsolved mysteries – with locations.",
+      "GTA 6 · SECRETS", "GTA 6 Secrets", f"🕵️ {len(SE)} hidden encounters, Easter eggs, secret loot and mysteries – and where to find them.", body,
+      [("What are the best secrets in GTA 6?", "Players love the UFO abduction near Port Gellhorn, the giant crab in Gullet Marsh, the Scarface-style motel scene and the President's bunker with a tank."),
+       ("Is there a UFO in GTA 6?", "Yes – check an abandoned car with flashing lights on a back road near Port Gellhorn at night to trigger an abduction.")])
+
 sm_path = os.path.join(SITE, "sitemap.xml"); sm = open(sm_path, encoding="utf-8").read()
 for s in pages:
     loc = f"<loc>{BASE}{s}</loc>"
