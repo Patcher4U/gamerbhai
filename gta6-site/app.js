@@ -265,7 +265,7 @@ function pageName(href){
   return m ? m[1].replace(/-/g, " ") : "GAMERBHAI";
 }
 /* ---------- first-visit boot screen: GTA-style loading screen with original illustrated scenes (no Rockstar art) ---------- */
-const BOOT_SCENES = ["img/boot/scene1.webp", "img/boot/scene2.webp", "img/boot/scene3.webp"]; // original AI-painted GamerBhai art (no Rockstar art)
+const BOOT_SCENES = ["img/boot/scene1.webp", "img/boot/scene2.webp", "img/boot/scene3.webp", "img/boot/scene4.webp"]; // original AI-painted GamerBhai art (no Rockstar art)
 const BOOT_FILES = ["Streaming Vice City textures (.ytd)", "Loading Leonida map tiles (.ymap)", "Tuning radio stations (.awc)", "Spawning traffic (.ymt)", "Planting palm trees (.ydr)", "Decrypting cheat codes (.gxt2)", "Fueling the getaway car (.yft)", "Waking up Lucia & Jason (.ped)"];
 function bootScreen(done){
   const b = document.createElement("div"); b.className = "boot"; b.id = "boot";
