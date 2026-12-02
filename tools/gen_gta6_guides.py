@@ -168,6 +168,57 @@ write("gta-6-secrets", f"GTA 6 Secrets: {len(SE)} Hidden Encounters, Easter Eggs
       [("What are the best secrets in GTA 6?", "Players love the UFO abduction near Port Gellhorn, the giant crab in Gullet Marsh, the Scarface-style motel scene and the President's bunker with a tank."),
        ("Is there a UFO in GTA 6?", "Yes – check an abandoned car with flashing lights on a back road near Port Gellhorn at night to trigger an abduction.")])
 
+# ---------- batch 4: wanted level & heat
+STARS = [["1", "Hitting someone, shooting in public, aiming at a cop, trespassing, taking an untracked car", "1–3 police cars; officers use tasers unless you pull a gun"],
+         ["2", "Resisting at one star, hitting an officer, killing a civilian, blowing up a gas station, a stolen car's advanced tracker", "More and angrier officers; tasers if you're unarmed, guns if you keep fighting"],
+         ["3", "Killing a cop, an explosion that kills several people, long car chases, a run of robberies", "Rifles, body armor, ramming cars, roadblocks, a spotter helicopter, police dogs if you run on foot"],
+         ["4", "Killing several cops, robbing a big bank vault, stealing a plane from the airport", "SWAT in armored trucks, helicopters that shoot; fighter jets if you took a plane"],
+         ["5", "A long killing spree or blowing up lots of vehicles", "Several helicopters and armored cars, many roadblocks, shots at your tyres – the last level you can still escape"],
+         ["6", "Keeping a violent rampage going after five stars", "Police and army across the whole map – it only ends when you're Busted, Wasted or reload"]]
+COLORS = [["Hollow white", "Crime reported, but they don't know it was you – holster and walk away"],
+          ["Grey (or flashing)", "They have your description but can't see you – run, hide, change your look"],
+          ["Solid white", "They can see you; the search circle follows you. Pay 'n' Spray won't let you in"],
+          ["Flashing", "You're outside the search circle unseen – almost clear"],
+          ["Solid red", "You escaped, but this area is still hot and you still match the description"],
+          ["Hollow red", "Area still on alert, but you no longer match – a new crime brings the stars straight back"]]
+ICONS = [["Face", "Put on or take off a hat, glasses or mask, or get a new haircut"],
+         ["Outfit (hanger)", "Change clothes – spare outfit from your car trunk, a clothing store, or steal one while wanted"],
+         ["Vehicle", "Respray at Pay 'n' Spray or switch cars without being seen"],
+         ["Visible weapon", "Holster the pistol (L1); drop long guns or put them in the trunk"],
+         ["Partner", "Split up: hold D-pad Right and press Triangle / Y"],
+         ["CCTV", "Find the recorder and destroy the footage before leaving"],
+         ["Cloud CCTV", "Can't be destroyed – clear the other icons and get out fast (common on bank jobs)"]]
+ESC = ["<b>Leave before they arrive.</b> At one star with grey or hollow stars you can often just walk out of the circle before a car shows up.",
+       "<b>Break line of sight.</b> Sharp turns, back roads, off-road or on foot – straight roads let them set roadblocks.",
+       "<b>Exit the search circle.</b> Head for the side of the compass bar that isn't red; once out unseen, the stars flash and clear.",
+       "<b>Hide.</b> In a parked car hold Circle / B to duck. Bushes, woods, ladders and open doors all break contact.",
+       "<b>Clear the heat icons</b> (look, outfit, car, gun, partner) so you can walk past cops in a hot area.",
+       "<b>Shoot tyres, not officers.</b> Killing cops raises the stars; shooting at the helicopter a few times makes it back off.",
+       "<b>Use the police scanner</b> (from an early Chapter 1 mission) – when dispatch says the helicopter is refuelling, hide right then.",
+       "<b>Don't hide from dogs.</b> K9 units track you at three stars on foot – keep moving.",
+       "<b>Fast bike + train tracks</b> at four stars and up: few police cars follow along the wilderness tracks (one guide's tip).",
+       "<b>Focus (L3 + R3)</b> shows where officers are – they aren't on the minimap.",
+       "<b>Wait it out.</b> Heat in a red-tinted district fades if you stay away from it."]
+BUST = [["Cash in your pocket", "Lost (most guides say all of it)"], ["BuckMe bank account", "A small fee"], ["Weapons you don't own", "Lost"],
+        ["Weapons you own", "Kept – collect from your car trunk or an Ammu-Nation locker"], ["Stash bags you carried", "Usually lost"], ["Your car", "Impounded at the nearest lockup – break in to get it back"]]
+body = '  <div class="warnbox">🚨 Quick version: break line of sight, leave the red search circle, then change your look, outfit and car. Six stars can\'t be escaped at all.</div>\n'
+body += sec("01", "What each star brings", '<p>Stars come from what gets <b>reported</b> – a cop sees it, a witness calls, or an alarm trips. Walk up to a witness and press Square / X to knock the phone away before they finish the call.</p>' + tbl(["Stars", "How you get there", "What comes after you"], [[f"<b>{'⭐' * int(a)}</b>", e(b), e(c)] for a, b, c in STARS]))
+body += sec("02", "What the star colours mean", tbl(["Stars look", "Meaning"], [[f"<b>{e(a)}</b>", e(b)] for a, b in COLORS]))
+body += sec("03", "The red heat icons (and how to clear each)", '<p>The round red icons under your stars are the clues the police have. Clear one and it counts at once. On the map, a blue circle means they haven\'t linked you yet; red means they have.</p>' + tbl(["Icon", "How to clear it"], [[f"<b>{e(a)}</b>", e(b)] for a, b in ICONS]))
+body += sec("04", "Car heat, trackers and Pay 'n' Spray", '<p>A respray at <b>Pay \'n\' Spray</b> clears vehicle heat (paid from BuckMe), but only once the cops have lost sight of you. Find shops in the Index → Vehicles tab. Getting out of the car also drops the red car icon – just don\'t get back in while the area is hot.</p><p>Expensive cars carry <b>trackers</b> (icon above the minimap): a <b>yellow</b> one reports you if you stop for a few seconds; a <b>red</b> one if you drive slowly for about five seconds. Pay \'n\' Spray refuses red-tracker cars until you finish Randy\'s vehicle contracts. More on cars: <a href="gta-6-vehicles">GTA 6 vehicles</a>.</p>')
+body += sec("05", "Masks and quick disguises", '<p>Wear a <b>mask</b> before the crime and take it off once out of sight. Gun stores (every Ammu-Nation, and Chuck\'s Tackle &amp; Shot in Key Lento from the start) sell them. Each character can keep up to <b>five outfits in the car trunk</b> – add them at any wardrobe and swap through the loadout (hold L1, then R1). Blood or an exploded dye pack makes you easier to spot – shower at a safehouse.</p>')
+body += sec("06", "Every way to lose the cops", "<ol>" + "".join(f"<li>{x}</li>" for x in ESC) + "</ol>")
+body += sec("07", "Busted: what you lose", tbl(["Item", "What happens"], [[f"<b>{e(a)}</b>", e(b)] for a, b in BUST]) + '<p>You restart at the last safehouse you visited. To surrender, walk to the police with your gun holstered and press R1 (not possible with a Psycho or Irredeemable <a href="gta-6-criminal-profile-explained">Criminal Profile</a>). Bank your cash at an ATM before risky jobs – see the <a href="gta-6-how-to-get-2-million">money guide</a>.</p>')
+body += sec("08", "Six stars, cheats and the patch", '<p>Six stars take a long rampage – roughly ten minutes to reach five, then another 10–15 minutes of survival. Breaking into Vice City Airport or Mike Zero Air Station gives four or five stars instantly. Once you have six, the whole map is wanted and the military joins in; there is no escape.</p><p>Wanted <a href="gta-6-cheats-kaise-lagaye">cheats</a>: <b>Raise Wanted Level</b> (lose a 3-star wanted level 50 times; caps at five stars), <b>Raise Heat Level</b> (25 times) and the <b>Migraine filter</b> (survive 6 minutes at six stars). There is no cheat to lower stars, and cheats disable saving and <a href="gta-6-trophies">trophies</a>. Losing four stars with your partner earns the <b>Hot Together</b> trophy – easiest on the Chapter 4 bank vault jobs.</p><p>Stars stuck and won\'t clear? Patch <b>01.002.002</b> (23 November 2026) fixed that bug – update the game.</p>')
+body += MORE3 + CRED("https://gtafieldguide.com/guides/wanted-level/")
+write("gta-6-wanted-level", "GTA 6 Wanted Level: All 6 Stars, Heat Icons & How to Lose the Cops", "GTA 6 wanted level explained: what each of the 6 stars brings, star colours, the red heat icons and how to clear them, Pay 'n' Spray, trackers, what Busted costs and six-star tips.",
+      "GTA 6 · WANTED LEVEL", "GTA 6 Wanted Level & Heat", "🚨 Six stars, red heat icons and every way to shake the cops.", body,
+      [("How many wanted stars are in GTA 6?", "Six. One star means a few police cars with tasers; six brings police and the military across the whole map and can't be escaped."),
+       ("How do you lose the cops in GTA 6?", "Break line of sight, get out of the red search circle and hide until the stars flash and clear. Changing your look, outfit and car, holstering your gun and splitting up from your partner clears the heat icons."),
+       ("What are the red icons under the stars in GTA 6?", "Heat icons – what the police know: your face, outfit, vehicle, a visible weapon, your partner or camera footage. Clear each one to stop being recognised."),
+       ("What do you lose when Busted in GTA 6?", "Your pocket cash, a small BuckMe fee, weapons you don't own and usually any stash bags you carried. Owned weapons can be recovered."),
+       ("Does Pay 'n' Spray remove your wanted level in GTA 6?", "It clears the car's heat so the cops stop recognising it, but you can't drive in while they can still see you.")])
+
 sm_path = os.path.join(SITE, "sitemap.xml"); sm = open(sm_path, encoding="utf-8").read()
 for s in pages:
     loc = f"<loc>{BASE}{s}</loc>"
