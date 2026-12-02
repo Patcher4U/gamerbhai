@@ -219,6 +219,51 @@ write("gta-6-wanted-level", "GTA 6 Wanted Level: All 6 Stars, Heat Icons & How t
        ("What do you lose when Busted in GTA 6?", "Your pocket cash, a small BuckMe fee, weapons you don't own and usually any stash bags you carried. Owned weapons can be recovered."),
        ("Does Pay 'n' Spray remove your wanted level in GTA 6?", "It clears the car's heat so the cops stop recognising it, but you can't drive in while they can still see you.")])
 
+# ---------- batch 5: phone apps and map icons
+APPS = [["Reminders", "Missed calls and notifications in one list", "Check it after a break to catch prompts you skipped"],
+        ["Contacts", "People and services you can call", "Call Paradise Taxi for a cab once you have the number – keep cash for the fare"],
+        ["WhatUp", "Text threads with your contacts", "Re-read old messages or check in with your partner"],
+        ["WAiNK", "Scanner for cars (details, condition, tracker) and curiosities", "Hold D-pad Up for the shortcut, aim and hold R1 / RB"],
+        ["BuckMe", "Bank balance, transfers and history (unlocks during the story)", "Use ATM Finder to route to a cash machine. Family Savings transfers can't be undone"],
+        ["RydeMe", "Rideshare paid from your bank account", "Pick a destination on a road and request a pickup; L2 / LT on the driver gives trip options"],
+        ["Fitness", "Workout log and recovery", "Shows when your current workout has maxed out and you need to rest"],
+        ["News", "Local Leonida news stories", "Browse what's happening around the map"],
+        ["Snapmatic", "Social feed of posts from Leonida", "Scroll between trips"],
+        ["Camera", "Phone camera for photo objectives", "Frame the subject and follow the capture prompt"],
+        ["Gallery", "Photos you take or receive", "Story texts can drop pictures here too"],
+        ["Scooter Bros", "Delivers your registered cars and bikes (later unlock)", "Pick a vehicle and pay the fee; your previous one goes back to storage"],
+        ["Vice City Real Estate", "Garage listings for more vehicle storage", "Check prices before buying a garage"],
+        ["Key Cloner", "Story-unlocked tool for the car-entry minigame", "Use it at a compatible car and follow the pink timing marker"],
+        ["Police scanner", "Plays police dispatch chatter automatically", "Listen during chases – it tells you when the helicopter leaves"],
+        ["Weather", "Forecast for Leonida", "Check before long boat trips or fishing"],
+        ["Settings", "Ringtone and wallpaper", "Game-wide options are in the pause menu"]]
+body = '  <div class="warnbox">📱 Press <b>D-pad Up</b> to take out the phone. More apps appear as the story goes on.</div>\n'
+body += sec("01", f"All {len(APPS)} phone apps", tbl(["App", "What it does", "Tip"], [[f"<b>{e(a)}</b>", e(b), e(c)] for a, b, c in APPS]))
+body += sec("02", "Most useful apps", '<p><b>WAiNK</b> is needed for 100% (100 scans – see <a href="gta-6-waink-curiosities">WAiNK curiosities</a>). <b>BuckMe</b> keeps your money safe from being Busted – details in the <a href="gta-6-wanted-level">wanted level guide</a> and the <a href="gta-6-how-to-get-2-million">$2 million guide</a>. The <b>police scanner</b> warns you when the helicopter goes to refuel, the best moment to hide.</p>')
+body += MORE3 + CRED("https://gtafieldguide.com/handbook/phone-apps/")
+write("gta-6-phone-apps", f"GTA 6 Phone Apps: All {len(APPS)} Apps and What They Do", "Every GTA 6 phone app explained: WAiNK scanner, BuckMe bank, RydeMe, Scooter Bros, Key Cloner, police scanner, Snapmatic and more – with tips for each.",
+      "GTA 6 · PHONE", "GTA 6 Phone Apps", f"📱 {len(APPS)} apps on Jason and Lucia's phone and how to use them.", body,
+      [("How do you use the phone in GTA 6?", "Press D-pad Up to take it out. Apps like BuckMe, RydeMe and Scooter Bros unlock as the story goes on."),
+       ("What is the WAiNK app in GTA 6?", "A phone scanner. Aim at a car to see its details and tracker, or at a curiosity to log it. Hold R1 / RB to scan."),
+       ("How do you get a taxi in GTA 6?", "Call Paradise Taxi from Contacts, or order a RydeMe rideshare that bills your bank account.")])
+
+ICN = {"Map controls": [["Open map", "Touchpad / View; D-pad Right opens the Index list"], ["Set destination", "Select a place and press Cross / A (a new one replaces the old)"], ["Personal marker", "Square / X anywhere on the map – you can place several"], ["Quick Navigation", "Hold D-pad Down in free roam, then click R3 on a nearby place to route there"], ["Recenter / 3D view", "L3 to recenter, R3 for the 3D map"]],
+       "Map Index categories": [["Personal (arrowhead)", "Your home, registered cars, garages and cash points"], ["Story (open book)", "Next mission objective and optional tasks"], ["Robberies (money bag)", "Banks, deliveries, hold-ups and gang sites you've found"], ["Activities (dumbbell)", "Races, gyms, golf, fishing, shooting range"], ["Exploration (magnifying glass)", "Points of interest, investigations, collectors, jumps"], ["Vehicles (car front)", "Garages, mod shops, fuel, chargers, transport"], ["Weapons (handgun)", "Ammu-Nation shops by specialty"], ["Style (T-shirt)", "Clothes, electronics, shoes, hair and tattoo shops"], ["Food & Drink (fork and knife)", "Stores, fast food, bars, cafés"]],
+       "Mission and vehicle markers": [["Gold/orange diamond", "Something new in that Index category"], ["Hourglass", "Time-limited task – check before sleeping or skipping time"], ["Pink icon", "Main story mission"], ["Dark icon, pink letters", "Optional mission or errand"], ["Pink line", "Route to the current objective"], ["Turquoise car", "Your registered personal vehicle"], ["Grey car", "Last unregistered car you drove (can vanish)"], ["Gold car", "Standout car with special parts – don't swap them at a mod shop"]],
+       "Places": [["House, turquoise square", "Safehouse – sleep and heal"], ["Target", "Shooting range (trains Focus)"], ["Flag on green", "Golf (trains Focus)"], ["Eight ball", "Pool (trains Focus)"], ["Fish", "Fishing (trains Focus)"], ["Shopping basket", "Grocery store – Zombix restores health"], ["Dumbbell, blue tile", "Gym – more health or stamina"], ["Handgun, pink tile", "Ammu-Nation – armor and weapon locker"], ["Scissors", "Barber"], ["Spray gun, pink tile", "Pay 'n' Spray"], ["Garage door, turquoise pin", "Garage – each spot lets you register one more car"], ["Car in a gear, pink pin", "Mod shop"], ["Bank, green pin", "Robbable bank (marked bills need the Dye Pack Jammer and a fence)"], ["Hand with $, green pin", "Payday loan office you can rob"], ["Lock-up with $, pale green", "Fence – hover to see prices"], ["Balaclava, yellow pin", "Gang hideout"], ["Safe door, white pin", "Safe – code nearby or crack it"], ["Magnifying glass, dark pin", "WAiNK curiosity (35 total)"], ["Hand at cash machine", "ATM"], ["Locker with gun", "Weapon locker"], ["Headphones, pink tile", "Electronics shop (headphones for music on foot)"], ["T-shirt", "Clothing store"]],
+       "HUD": [["Pink heart", "Health – natural healing stops at the white line; items or sleep go past it"], ["Pink heart with ring", "Buffed health (ends when Wasted)"], ["Gold heart with ring", "Adrenaline – short stat boost"], ["Purple eye and bar", "Focus – click both sticks"], ["Purple eye with ring", "Buffed Focus"], ["Gas pump", "Fuel level"]]}
+n = sum(len(v) for v in ICN.values())
+body = '  <div class="warnbox">🗺️ Open the map and press <b>D-pad Right</b> for the Index – pick a category, then a place, and the route appears.</div>\n'
+LINK5 = {"Gang hideout": "gta-6-gang-hideouts", "Safe – code nearby or crack it": "gta-6-safe-codes", "WAiNK curiosity (35 total)": "gta-6-waink-curiosities", "Robbable bank (marked bills need the Dye Pack Jammer and a fence)": "gta-6-robberies", "Pay 'n' Spray": "gta-6-wanted-level"}
+for i, (g, rows) in enumerate(ICN.items(), 1):
+    body += sec(f"{i:02d}", f"{e(g)} ({len(rows)})", tbl(["Icon / button", "Meaning"], [[f"<b>{e(a)}</b>", (f'<a href="{LINK5[b]}">{e(b)}</a>' if b in LINK5 else e(b))] for a, b in rows]))
+body += '  <p class="note">Full map of Leonida: <a href="map">GTA 6 map</a> · areas: <a href="gta-6-leonida">Leonida</a>.</p>\n' + MORE3 + CRED("https://gtafieldguide.com/handbook/map-icons/")
+write("gta-6-map-icons", "GTA 6 Map Icons & Symbols: What Every Icon Means", "GTA 6 map icons and HUD symbols explained: Index categories, mission markers, car colours, safehouse, Pay 'n' Spray, fence, gang hideout, safe and WAiNK pins, plus map controls.",
+      "GTA 6 · MAP ICONS", "GTA 6 Map Icons", f"🗺️ {n} map icons, markers and HUD symbols decoded.", body,
+      [("What does the turquoise car mean on the GTA 6 map?", "It's your registered personal vehicle. A grey car is the last unregistered car you drove, and a gold car has special parts."),
+       ("How do you set a waypoint in GTA 6?", "Open the map, select a place and press Cross / A. Press Square / X to drop extra personal markers."),
+       ("What does the hourglass mean in GTA 6?", "The task is time-limited – do it before sleeping or skipping time, or it can expire.")])
+
 sm_path = os.path.join(SITE, "sitemap.xml"); sm = open(sm_path, encoding="utf-8").read()
 for s in pages:
     loc = f"<loc>{BASE}{s}</loc>"
