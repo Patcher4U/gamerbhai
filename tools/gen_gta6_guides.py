@@ -265,6 +265,43 @@ write("gta-6-map-icons", "GTA 6 Map Icons & Symbols: What Every Icon Means", "GT
        ("How do you set a waypoint in GTA 6?", "Open the map, select a place and press Cross / A. Press Square / X to drop extra personal markers."),
        ("What does the hourglass mean in GTA 6?", "The task is time-limited – do it before sleeping or skipping time, or it can expire.")])
 
+# ---------- batch 6: English beginner tips
+UL = lambda xs: "<ul>" + "".join(f"<li>{x}</li>" for x in xs) + "</ul>"
+body = '  <div class="warnbox">🌴 New to GTA 6? Do these in your first hours and you\'ll save time, money and a lot of frustration. Urdu version: <a href="gta-6-naye-players-tips">naye players ke liye tips</a>.</div>\n'
+body += sec("01", "Your first hour", UL([
+  "<b>Pick a control layout first.</b> Settings → Control Scheme has Default, Classic and Left-Handed. Test running, crouching and climbing before you choose.",
+  "<b>Set one destination.</b> Open the map, press D-pad Right for the Index, pick your next Story objective and press Cross / A. Activities and Exploration list places you've found. Icons explained: <a href=\"gta-6-map-icons\">map icons</a>.",
+  "<b>Check fuel before long drives.</b> Tap D-pad Down – a yellow pump means low. Index → Vehicles → Gas Stations lists the nearest.",
+  "<b>Make your own save.</b> Pause outside a mission → Game → Save Game in a spare slot before big activities or choices. If saving is blocked right after a call, step outside and try again.",
+  "<b>Grab missables early.</b> Some books and magazines (like the Liberty City memoir at Jason's house) vanish after Chapter 1 – see <a href=\"gta-6-missables\">missables</a>."]))
+body += sec("02", "Money: keep your first paycheck", UL([
+  "<b>Pocket cash is lost</b> when you're Busted or Wasted – carry only enough for small buys and taxis.",
+  "<b>Bank the rest.</b> Once banking opens, open BuckMe → ATM Finder, then at the ATM press Triangle / Y to deposit. Purchases over $1,000 come from checking.",
+  "<b>Each character has their own balance.</b> Family Savings is shared, and money moved there can't come back for normal spending.",
+  "Big-money routes: <a href=\"gta-6-how-to-get-2-million\">how to get $2 million</a> and <a href=\"gta-6-robberies\">robberies &amp; bank vaults</a>."]))
+body += sec("03", "Driving and getting around", UL([
+  "<b>Indicators and lights:</b> tap D-pad Left/Right to signal. Hold D-pad Left for the radio wheel, then push the right stick up for vehicle options (headlights, hazards).",
+  "<b>Handbrake turn:</b> hold Cross / A while steering at speed.",
+  "<b>Engine warning:</b> tap D-pad Down; an orange engine icon means get to a gas station (small repairs) or Pay 'n' Spray / mod shop.",
+  "<b>Electric cars</b> show a charge gauge and use the Electric Chargers in the same Index list.",
+  "<b>Lost your car?</b> Index → Personal shows it or the impound. Scooter Bros (later) delivers registered vehicles for a fee. A destroyed unregistered car is gone.",
+  "<b>Let someone else drive:</b> buses and trains (hold Triangle / Y to skip the ride), Paradise Taxi from Contacts (cash), or RydeMe (bank). Skipping a taxi ride costs about $100 extra. All apps: <a href=\"gta-6-phone-apps\">phone apps</a>."]))
+body += sec("04", "Staying out of trouble", UL([
+  "<b>Wear a mask</b> for crimes and take it off once out of sight; keep spare outfits in your car trunk.",
+  "<b>To lose the cops:</b> break line of sight, leave the red circle, then change your look, outfit and car – full guide: <a href=\"gta-6-wanted-level\">wanted level &amp; heat</a>.",
+  "<b>Your Criminal Profile</b> and the Jason–Lucia <a href=\"gta-6-relationship\">relationship</a> both affect the ending – see <a href=\"gta-6-criminal-profile-explained\">Criminal Profile explained</a>."]))
+body += sec("05", "Worth doing early", UL([
+  "Train at gyms (more health and stamina) and play golf, pool, fishing or the shooting range – they all build Focus.",
+  "Scan oddities with WAiNK – 100 scans count toward 100%: <a href=\"gta-6-waink-curiosities\">curiosities</a> · <a href=\"gta-6-collectibles\">collectibles</a>.",
+  "Free unique guns are hidden around the map: <a href=\"gta-6-unique-weapons\">unique weapons</a> · <a href=\"gta-6-safe-codes\">safe codes</a>."]))
+body += MORE3 + CRED("https://gtafieldguide.com/handbook/first-hour/")
+write("gta-6-beginner-tips", "GTA 6 Beginner Tips: 21 Things to Know Before You Play", "GTA 6 beginner tips: best first-hour setup, saving, keeping your money safe with BuckMe, fuel and car repairs, taxis and trains, losing the cops and what to do early.",
+      "GTA 6 · BEGINNER TIPS", "GTA 6 Beginner Tips", "🌴 Start smart: setup, money, driving and staying out of jail.", body,
+      [("How do you save in GTA 6?", "Pause outside a mission, open Game and choose Save Game in a spare slot. The game also autosaves."),
+       ("How do you keep money safe in GTA 6?", "Deposit it at an ATM with the BuckMe app. Pocket cash is lost when you're Busted or Wasted; purchases over $1,000 come from checking."),
+       ("How do you get fuel in GTA 6?", "Tap D-pad Down to see the gauge, then use Index → Vehicles → Gas Stations to route to the nearest pump and press Cross / A there."),
+       ("How do you fast travel in GTA 6?", "Take a bus or train and hold Triangle / Y to skip the ride, or call a taxi or RydeMe and skip the trip for a fee.")])
+
 sm_path = os.path.join(SITE, "sitemap.xml"); sm = open(sm_path, encoding="utf-8").read()
 for s in pages:
     loc = f"<loc>{BASE}{s}</loc>"
