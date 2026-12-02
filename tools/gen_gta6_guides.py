@@ -135,9 +135,9 @@ write("gta-6-relationship", "GTA 6 Relationship Guide: All 4 Levels & How to Rai
 
 # ---------- batch 3: player FAQ and hidden secrets
 G3 = json.load(open(os.path.join(HERE, "gta6_guides3.json"), encoding="utf-8"))
-MORE3 = MORE2.replace('<a href="walkthrough">all missions</a>', '<a href="gta-6-questions-answered">45 player questions</a> · <a href="gta-6-secrets">secrets &amp; hidden encounters</a> · <a href="walkthrough">all missions</a>')
+MORE3 = MORE2.replace('<a href="walkthrough">all missions</a>', '<a href="gta-6-questions-answered">44 player questions</a> · <a href="gta-6-secrets">secrets &amp; hidden encounters</a> · <a href="gta-6-wanted-level">wanted level</a> · <a href="walkthrough">all missions</a>')
 FAQ = G3["faq"]; allq = [qa for v in FAQ.values() for qa in v]
-LINKS = {"money guide": '<a href="guides#money">money guide</a>', "Family Savings": '<a href="gta-6-how-to-get-2-million">Family Savings</a>', "Criminal Profile": '<a href="gta-6-criminal-profile-explained">Criminal Profile</a>', "cheat": '<a href="gta-6-cheats-kaise-lagaye">cheat</a>'}
+LINKS = {"search area": '<a href="gta-6-wanted-level">search area</a>', "money guide": '<a href="guides#money">money guide</a>', "Family Savings": '<a href="gta-6-how-to-get-2-million">Family Savings</a>', "Criminal Profile": '<a href="gta-6-criminal-profile-explained">Criminal Profile</a>', "cheat": '<a href="gta-6-cheats-kaise-lagaye">cheat</a>'}
 def linkify(t):
     t = e(t)
     for k, v in LINKS.items(): t = t.replace(k, v, 1)
