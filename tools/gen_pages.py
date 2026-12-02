@@ -63,6 +63,9 @@ for idx, (ci, k, m) in enumerate(seq):
              + (" (appears more than once: " + ", ".join(f"{a} #{b}" for a, b in where) + ")" if len(where) > 1 else "") + '</li></ul>'
              + (f'<p><b>Objective:</b> {e(FIRST[m])}</p>' if FIRST.get(m) else "") + f'<p>{c["intro"]}</p>')
     body += sec("01", "Mission overview", facts)
+    WALK = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "mission_walk.json"), encoding="utf-8"))
+    if WALK.get(m):
+        Wm = WALK[m]; body += sec("🧭", f"{e(m)} step-by-step walkthrough", f'<p><b>How it starts:</b> {e(Wm["start"])}</p><ol>' + "".join(f"<li>{x}</li>" for x in Wm["steps"]) + f'</ol><p>💡 <b>Tip:</b> {Wm["tip"]}</p>')
     if TIPS.get(m): body += sec("💡", "How to start &amp; finish it", TIPS[m]["html"])
     elif F.get("do"): body += sec("🎯", f"What you do in {e(m)}", "".join(f"<p><b>{k}:</b> {e(F[f])}</p>" for k, f in (("Who", "who"), ("Where", "where"), ("Objectives", "do"), ("Reward &amp; tips", "unlocks")) if F.get(f)) + '<p class="note">Mission facts cross-checked with <a href="https://gtafieldguide.com/missions/" target="_blank" rel="noopener nofollow">GTA Field Guide</a>; rewards can change with patches.</p>')
     if vid:
