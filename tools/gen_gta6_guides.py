@@ -163,10 +163,11 @@ for i, c in enumerate(cats, 1):
     body += sec(f"{i:02d}", f"{e(c)} ({len(rows)})", tbl(["Secret", "Where", "What happens", "Status"], rows))
 body += '  <p class="note">Older Easter-egg round-up: <a href="gta-6-easter-eggs">GTA 6 Easter eggs</a> · movie nods: <a href="gta-6-movie-tv-references">movie and TV references</a>.</p>\n'
 body += MORE3 + CRED("https://gtafieldguide.com/discoveries/")
-write("gta-6-secrets", f"GTA 6 Secrets: {len(SE)} Hidden Encounters, Easter Eggs & Mysteries", "GTA 6 secrets and hidden encounters: UFO abduction, the giant crab, the Scarface motel, a tank in the President's bunker, ghost ships, Arthur Morgan's hat and unsolved mysteries – with locations.",
+write("gta-6-secrets", f"GTA 6 Secrets: {len(SE)} Hidden Encounters, Easter Eggs & Mysteries", "GTA 6 secrets and hidden encounters: UFO abduction, the giant crab, the Scarface motel, a tank in the President's bunker, a Niko Bellic cameo, Freddie Gibbs' bunker, Arthur Morgan's hat and unsolved mysteries – with locations.",
       "GTA 6 · SECRETS", "GTA 6 Secrets", f"🕵️ {len(SE)} hidden encounters, Easter eggs, secret loot and mysteries – and where to find them.", body,
       [("What are the best secrets in GTA 6?", "Players love the UFO abduction near Port Gellhorn, the giant crab in Gullet Marsh, the Scarface-style motel scene and the President's bunker with a tank."),
-       ("Is there a UFO in GTA 6?", "Yes – check an abandoned car with flashing lights on a back road near Port Gellhorn at night to trigger an abduction.")])
+       ("Is there a UFO in GTA 6?", "Yes – check an abandoned car with flashing lights on a back road near Port Gellhorn at night to trigger an abduction."),
+       ("Is Niko Bellic in GTA 6?", "Yes, briefly – a very familiar GTA IV voice appears in the Chapter 5 mission Taking Liberties, credited under a generic name.")])
 
 # ---------- batch 4: wanted level & heat
 STARS = [["1", "Hitting someone, shooting in public, aiming at a cop, trespassing, taking an untracked car", "1–3 police cars; officers use tasers unless you pull a gun"],

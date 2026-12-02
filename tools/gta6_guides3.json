@@ -1,125 +1,882 @@
 {
  "faq": {
   "Basics": [
-   ["How do I save my game? Does GTA 6 autosave?", "Pause, open Game and pick a manual slot while in free roam. It also autosaves (the first patch fixed an autosave bug), but keep a spare manual slot before big detours."],
-   ["Can I replay missions?", "No – there's no mission replay or medals. Use manual saves instead: 15 manual slots plus one autosave, so keep a save at each chapter start."],
-   ["How long does the GTA 6 story take?", "Early estimates put the main story at about 60–80 hours across five chapters; side activities and collectibles add a lot more."],
-   ["Are there difficulty settings?", "No difficulty levels. Settings > Gameplay has two accessibility toggles: Accessible Combat and Reduced Vehicle Damage, which you can switch off again."],
-   ["Does GTA 6 have a first-person mode?", "Normal play is third person. On foot you can hold L2/LT and click the right stick for a short close-up look, and scoped aiming switches to first person."],
-   ["Is there a photo mode?", "Yes, in the pause menu from the prologue on, with camera, depth-of-field, lighting and filter controls. The phone camera handles normal shots and selfies."],
-   ["Can I keep playing after the credits?", "Yes – you return to free roam with both characters, and the Cheats menu and 100% checklist unlock. Make a manual save soon after."],
-   ["What do I lose at the end of Chapter 1?", "Starting Tourist Trap removes Jason's house, pocket cash, stash, checking balance and vehicles for good. Spend cash, put $5,000 in Family Savings and make a manual save first."]
+   [
+    "How do I save my game? Does GTA 6 autosave?",
+    "Pause, open Game and pick a manual slot while in free roam. It also autosaves (the first patch fixed an autosave bug), but keep a spare manual slot before big detours."
+   ],
+   [
+    "Can I replay missions?",
+    "No – there's no mission replay or medals. Use manual saves instead: 15 manual slots plus one autosave, so keep a save at each chapter start."
+   ],
+   [
+    "How long does the GTA 6 story take?",
+    "Early estimates put the main story at about 60–80 hours across five chapters; side activities and collectibles add a lot more."
+   ],
+   [
+    "Are there difficulty settings?",
+    "No difficulty levels. Settings > Gameplay has two accessibility toggles: Accessible Combat and Reduced Vehicle Damage, which you can switch off again."
+   ],
+   [
+    "Does GTA 6 have a first-person mode?",
+    "Normal play is third person. On foot you can hold L2/LT and click the right stick for a short close-up look, and scoped aiming switches to first person."
+   ],
+   [
+    "Is there a photo mode?",
+    "Yes, in the pause menu from the prologue on, with camera, depth-of-field, lighting and filter controls. The phone camera handles normal shots and selfies."
+   ],
+   [
+    "Can I keep playing after the credits?",
+    "Yes – you return to free roam with both characters, and the Cheats menu and 100% checklist unlock. Make a manual save soon after."
+   ],
+   [
+    "What do I lose at the end of Chapter 1?",
+    "Starting Tourist Trap removes Jason's house, pocket cash, stash, checking balance and vehicles for good. Spend cash, put $5,000 in Family Savings and make a manual save first."
+   ]
   ],
   "Platforms & performance": [
-   ["Does GTA 6 have online multiplayer?", "No. GTA 6 launched single-player only and no online mode has been announced yet."],
-   ["Can I play GTA 6 on PC, PS4 or Xbox One?", "Not at launch. It's on PS5 and Xbox Series X|S (Series S included). PC, PS4 and Xbox One aren't listed."],
-   ["Does GTA 6 run at 60fps?", "Rockstar says every console version runs at 30fps with no performance mode. PS5 Pro adds PSSR upscaling and ray-traced shadows."],
-   ["Can I play GTA 6 offline?", "Unclear. One early test of a digital PS5 copy asked to re-verify the licence after about an hour offline; it's not known if retail copies do the same."]
+   [
+    "Does GTA 6 have online multiplayer?",
+    "No. GTA 6 launched single-player only and no online mode has been announced yet."
+   ],
+   [
+    "Can I play GTA 6 on PC, PS4 or Xbox One?",
+    "Not at launch. It's on PS5 and Xbox Series X|S (Series S included). PC, PS4 and Xbox One aren't listed."
+   ],
+   [
+    "Does GTA 6 run at 60fps?",
+    "Rockstar says every console version runs at 30fps with no performance mode. PS5 Pro adds PSSR upscaling and ray-traced shadows."
+   ],
+   [
+    "Can I play GTA 6 offline?",
+    "Unclear. One early test of a digital PS5 copy asked to re-verify the licence after about an hour offline; it's not known if retail copies do the same."
+   ]
   ],
   "Jason & Lucia": [
-   ["How do I switch between Jason and Lucia?", "Once free switching unlocks in Chapter 2, hold D-pad Right and press R1/RB. A dimmed portrait means the other character isn't available right now."],
-   ["Can my partner drive me to a waypoint?", "Stand by your personal car with your partner, hold D-pad Right and pick the drive option, sit as passenger and set a destination."],
-   ["How does the relationship work?", "There are four levels, with Hot Together the highest. Greeting, sharing food, texting and doing things together raise it; ignoring your partner lowers it."],
-   ["What is the Criminal Profile?", "Each character has a permanent rating from Professional to Irredeemable. Clean, low-casualty play keeps it high; killing civilians, police or animals lowers it."],
-   ["How do I raise health, stamina and Focus?", "Lift weights for strength, run, cycle or swim for stamina, and play shooting range, golf, pool or fishing for Focus. Rest about a day between workouts."]
+   [
+    "How do I switch between Jason and Lucia?",
+    "Once free switching unlocks in Chapter 2, hold D-pad Right and press R1/RB. A dimmed portrait means the other character isn't available right now."
+   ],
+   [
+    "Can my partner drive me to a waypoint?",
+    "Stand by your personal car with your partner, hold D-pad Right and pick the drive option, sit as passenger and set a destination."
+   ],
+   [
+    "How does the relationship work?",
+    "There are four levels, with Hot Together the highest. Greeting, sharing food, texting and doing things together raise it; ignoring your partner lowers it."
+   ],
+   [
+    "What is the Criminal Profile?",
+    "Each character has a permanent rating from Professional to Irredeemable. Clean, low-casualty play keeps it high; killing civilians, police or animals lowers it."
+   ],
+   [
+    "How do I raise health, stamina and Focus?",
+    "Lift weights for strength, run, cycle or swim for stamina, and play shooting range, golf, pool or fishing for Focus. Rest about a day between workouts."
+   ]
   ],
   "Money & robberies": [
-   ["How can I earn money early?", "Paid story jobs, pool contests and races early on, then gang hideouts, car sales and robberies. Full list: our GTA 6 money guide."],
-   ["How do I open a bank account?", "BuckMe opens during Chapter 1. Use the BuckMe app on your phone and its ATM Finder to deposit cash."],
-   ["Where do I sell stolen goods and cars?", "Fences are listed under Robberies > Drop-offs: Tyrone for narcotics, Yasmani for jewelry and marked bills. Cars go to Moses, Pay 'n' Spray or Randy."],
-   ["How do I rob a store without being identified?", "Control the people, kill the alarm, loot, then wipe the camera footage before you leave. Change clothes and car afterwards."],
-   ["How do bank vault robberies work?", "Vaults only open during an armored truck delivery – tail a cash truck or buy a route tip from Yasmani. It triggers four stars; takes reach about $205,000."],
-   ["Does GTA 6 have cheat codes?", "Yes – they unlock after the main story under Pause > Progress, each with its own goal. Using one turns off saving and trophies for that session."]
+   [
+    "How can I earn money early?",
+    "Paid story jobs, pool contests and races early on, then gang hideouts, car sales and robberies. Full list: our GTA 6 money guide."
+   ],
+   [
+    "How do I open a bank account?",
+    "BuckMe opens during Chapter 1. Use the BuckMe app on your phone and its ATM Finder to deposit cash."
+   ],
+   [
+    "Where do I sell stolen goods and cars?",
+    "Fences are listed under Robberies > Drop-offs: Tyrone for narcotics, Yasmani for jewelry and marked bills. Cars go to Moses, Pay 'n' Spray or Randy."
+   ],
+   [
+    "How do I rob a store without being identified?",
+    "Control the people, kill the alarm, loot, then wipe the camera footage before you leave. Change clothes and car afterwards."
+   ],
+   [
+    "How do bank vault robberies work?",
+    "Vaults only open during an armored truck delivery – tail a cash truck or buy a route tip from Yasmani. It triggers four stars; takes reach about $205,000."
+   ],
+   [
+    "Does GTA 6 have cheat codes?",
+    "Yes – they unlock after the main story under Pause > Progress, each with its own goal. Using one turns off saving and trophies for that session."
+   ]
   ],
   "Vehicles & travel": [
-   ["How do I register a car?", "Moses registers eligible untracked cars from Chapter 2, and Pay 'n' Spray shops show the fee later. Registered cars are listed under Personal on the map."],
-   ["How do I get my car out of impound?", "Find the impound under Personal on the map. Once Scooter Bros unlocks, use its Retrieve option and pay the fee."],
-   ["How do I fast travel?", "Not from the map – use Paradise Taxi (from early Chapter 1) or RydeMe (from Chapter 2), which is quicker."],
-   ["How do I flip an overturned car?", "Get out, walk up to it and hold Square / X to push it back on its wheels."],
-   ["How do I get the Key Cloner?", "A Chapter 3 car mission for Randy installs it on your phone. Before that, WAiNK shows if a car needs a cloned key."],
-   ["How do I get a plane or helicopter?", "Steal one from a quiet airstrip, not the international airport (instant wanted level). Planes use fuel and can't be registered."],
-   ["Can I own a boat?", "Boats can't be registered. Steal them from marinas – small boats can be hot-wired, luxury boats need the Key Cloner."],
-   ["Where is the tank?", "At the south end of Mile Zero Air Station on Mariana County's southwest island. Taking one gives three stars instantly."],
-   ["How do garages work?", "Buy one in the Vice City Real Estate app or in person – ten exist, from about $4,000 to $40,000. The Port Gellhorn garage is a free story reward."],
-   ["How do I customise a car?", "Visit a Mod Shop (orange car icon). Each specialises in one type – muscle, tuner, lowrider, off-road or bikes."]
+   [
+    "How do I register a car?",
+    "Moses registers eligible untracked cars from Chapter 2, and Pay 'n' Spray shops show the fee later. Registered cars are listed under Personal on the map."
+   ],
+   [
+    "How do I get my car out of impound?",
+    "Find the impound under Personal on the map. Once Scooter Bros unlocks, use its Retrieve option and pay the fee."
+   ],
+   [
+    "How do I fast travel?",
+    "Not from the map – use Paradise Taxi (from early Chapter 1) or RydeMe (from Chapter 2), which is quicker."
+   ],
+   [
+    "How do I flip an overturned car?",
+    "Get out, walk up to it and hold Square / X to push it back on its wheels."
+   ],
+   [
+    "How do I get the Key Cloner?",
+    "A Chapter 3 car mission for Randy installs it on your phone. Before that, WAiNK shows if a car needs a cloned key."
+   ],
+   [
+    "How do I get a plane or helicopter?",
+    "Steal one from a quiet airstrip, not the international airport (instant wanted level). Planes use fuel and can't be registered."
+   ],
+   [
+    "Can I own a boat?",
+    "Boats can't be registered. Steal them from marinas – small boats can be hot-wired, luxury boats need the Key Cloner."
+   ],
+   [
+    "Where is the tank?",
+    "At the south end of Mile Zero Air Station on Mariana County's southwest island. Taking one gives three stars instantly."
+   ],
+   [
+    "How do garages work?",
+    "Buy one in the Vice City Real Estate app or in person – ten exist, from about $4,000 to $40,000. The Port Gellhorn garage is a free story reward."
+   ],
+   [
+    "How do I customise a car?",
+    "Visit a Mod Shop (orange car icon). Each specialises in one type – muscle, tuner, lowrider, off-road or bikes."
+   ]
   ],
   "Weapons & gear": [
-   ["Where do I get body armor?", "Buy it at Ammu-Nation or the first Key Lento gun store, then equip it from the item wheel – a blue bar appears above health."],
-   ["Where can I buy a sniper rifle?", "Only Ammu-Nation branches marked Expanded Inventory sell sniper rifles, for about $950–$3,975."],
-   ["Why did my gun disappear?", "Bought and mission guns are kept in your car trunk or an Ammu-Nation locker. Guns picked up from enemies are lost when you're Wasted or Busted."],
-   ["How do I get and wear a mask?", "Buy one at a gun store (more in thrift and high-end shops later), then equip it from the item wheel's neckwear slot."]
+   [
+    "Where do I get body armor?",
+    "Buy it at Ammu-Nation or the first Key Lento gun store, then equip it from the item wheel – a blue bar appears above health."
+   ],
+   [
+    "Where can I buy a sniper rifle?",
+    "Only Ammu-Nation branches marked Expanded Inventory sell sniper rifles, for about $950–$3,975."
+   ],
+   [
+    "Why did my gun disappear?",
+    "Bought and mission guns are kept in your car trunk or an Ammu-Nation locker. Guns picked up from enemies are lost when you're Wasted or Busted."
+   ],
+   [
+    "How do I get and wear a mask?",
+    "Buy one at a gun store (more in thrift and high-end shops later), then equip it from the item wheel's neckwear slot."
+   ]
   ],
   "Activities": [
-   ["How do I lose the cops?", "Leave the search area fast – a sports bike through traffic works well. At four stars or more, follow train tracks or take out helicopters. A respray and a new hat help."],
-   ["How do I fish?", "Cast at a fishing spot, slowly rotate the right stick to get a bite, hook it, steer with the left stick and reel in when the fish tires."],
-   ["How do I change the radio station?", "In a vehicle, hold D-pad Left and pick a station with the right stick or shoulder buttons."],
-   ["How do I pass time?", "Sleep in a bed at home and choose morning, noon, evening or night. Check for timed objectives first."],
-   ["How does hunting unlock?", "Jason gets Bret Vogel's optional hunting text after a Chapter 2 mission and must go alone to Lummox County. Heart or head shots keep the animal Pristine."],
-   ["How do I get the permanent stamina upgrade?", "Scan a No Flusher QR poster (one is at Corsair Key) with WAiNK, reply TRUTH and follow the sewage-plant quest it starts."],
-   ["How do I change hairstyle or makeup?", "Visit a Hair & Beauty salon (orange scissors icon). Beauty salons also let Lucia change nail colour and makeup."]
+   [
+    "How do I lose the cops?",
+    "Leave the search area fast – a sports bike through traffic works well. At four stars or more, follow train tracks or take out helicopters. A respray and a new hat help."
+   ],
+   [
+    "How do I fish?",
+    "Cast at a fishing spot, slowly rotate the right stick to get a bite, hook it, steer with the left stick and reel in when the fish tires."
+   ],
+   [
+    "How do I change the radio station?",
+    "In a vehicle, hold D-pad Left and pick a station with the right stick or shoulder buttons."
+   ],
+   [
+    "How do I pass time?",
+    "Sleep in a bed at home and choose morning, noon, evening or night. Check for timed objectives first."
+   ],
+   [
+    "How does hunting unlock?",
+    "Jason gets Bret Vogel's optional hunting text after a Chapter 2 mission and must go alone to Lummox County. Heart or head shots keep the animal Pristine."
+   ],
+   [
+    "How do I get the permanent stamina upgrade?",
+    "Scan a No Flusher QR poster (one is at Corsair Key) with WAiNK, reply TRUTH and follow the sewage-plant quest it starts."
+   ],
+   [
+    "How do I change hairstyle or makeup?",
+    "Visit a Hair & Beauty salon (orange scissors icon). Beauty salons also let Lucia change nail colour and makeup."
+   ]
   ]
  },
  "secrets": [
-  ["Easter eggs","Arthur Morgan's hat","Yard sale in Port Gellhorn","A Red Dead Redemption 2 keepsake for sale.","Confirmed"],
-  ["Easter eggs","The movie-car garage","Vespucci Island, Vice City","A famous green street racer from a car-movie series sits in a garage.","Confirmed"],
-  ["Easter eggs","The painted egg on the radio tower","Tallest radio tower, Bluegrass","Climb the huge ladder to a nest with an egg at the top.","Confirmed"],
-  ["Easter eggs","The house teased in 2021","A house in Belville","A hidden photo in the San Andreas remaster matches this house.","Confirmed"],
-  ["Easter eggs","Portal back to 2002 Vice City","Keys radio tower","A switch starts a statewide puzzle using an old Vice City cheat.","Confirmed"],
-  ["Easter eggs","The kraken shipwreck","Sunken ship near Gloriana Key","A giant sea creature wrapped around a deep wreck.","Confirmed"],
-  ["Easter eggs","Fountain of Youth","Under a gazebo in Capri","Drinking from it tops up health and stamina.","Single report"],
-  ["Easter eggs","Desert island piano","Tiny island far west of Shoeless Keys","A lone piano on an empty island.","Confirmed"],
-  ["Easter eggs","The Kingpin Bowling clue","Note by the safe, Kingpin Bowling","The note points to a completely different building.","Confirmed"],
-  ["References","Scarface motel scene","Sunlite Motel, Ocean Beach, midday","Try the locked door at midday for a Scarface-style scene and the Little Friend SMG.","Confirmed"],
-  ["References","The turtles' sewer","Storm drain by green ooze, Lake Tallaloko","Turtles, a rat and pizza boxes – scan the ooze with WAiNK.","Confirmed"],
-  ["References","Christine","Farmhouse garage, Leonard County","A red-eyed 1950s car straight out of a Stephen King story.","Confirmed"],
-  ["References","Ghost hunters' wagon","Outside a Halloween house in Capri","A ghost-painted 1971 station wagon.","Confirmed"],
-  ["References","Pet cemetery","Woods off a state road near Grayson","Follow animal noises to a small graveyard.","Single report"],
-  ["References","Pineapple bus stop","Roadside shelter, Bluegrass","A bus shelter shaped like a cartoon pineapple house.","Single report"],
-  ["References","The red balloon elevator","Haymarket, Ocean Beach","An out-of-order lift with one red balloon tied to it.","Single report"],
-  ["References","The GPS on Jason's boat","Boat by Jason's house, Key Lento","Its nav screen shows a city across the country.","Confirmed"],
-  ["References","The Phoenix's vanity plate","Hamlet impound","The car Jason recovers has a sitcom-style plate.","Confirmed"],
-  ["References","GTA V's yoga instructor","Magazine at Jason's place","A fitness feature about a familiar GTA V face.","Confirmed"],
-  ["References","Rick Ross-style mansion","Waterfront estate, Starfish Island","Modelled on the rapper's real Miami home; grounds are open.","Single report"],
-  ["References","Developers' memorial wall","Cemetery north of Hamlet","A wall of names honouring people lost during development.","Confirmed"],
-  ["References","The Cuban Hermes","Yellow container, Draper Island docks","A flame-painted gang car locked in a shipping container.","Confirmed"],
-  ["Hidden encounters","UFO abduction","Back road near Port Gellhorn, at night","Check an abandoned car with flashing lights.","Confirmed"],
-  ["Hidden encounters","Rescue the alien","Research base, southern Leonida","After the abduction, keep sleeping – a dream points the way.","Confirmed"],
-  ["Hidden encounters","The giant crab","Abandoned outpost, Gullet Marsh","Something huge waits in the rafters (Karkinos).","Confirmed"],
-  ["Hidden encounters","The Skunk Ape trail","Pelican River swamp","A sighting that opens a cryptid investigation.","Confirmed"],
-  ["Hidden encounters","The bathroom poster","Corsair Key","Scan the QR code to start The Final Flush (stamina upgrade).","Confirmed"],
-  ["Hidden encounters","Cool Dog jet ski rescue","Leonida Bay","An unlikely jet ski rescue service gives you a ride.","Confirmed"],
-  ["Hidden encounters","Silent Hill at the Marbelle","Boarded-up Marbelle hotel, Vice City","Mannequins face the corners and the roof changes the weather.","Confirmed"],
-  ["Hidden encounters","Hunted on Hyde Island","Hyde Island","Stay alone too long and you wake in a container wearing a collar.","Confirmed"],
-  ["Hidden encounters","The bonfire showdown","Open garage in Port Gellhorn after midnight","Heavy metal leads two metalheads to a bonfire and a demonic boss fight.","Confirmed"],
-  ["Hidden encounters","Port Gellhorn's serial killer","Posters at the Starlet Motel","Three posters lead to a hidden trophy room.","Confirmed"],
-  ["Hidden encounters","The lighthouse haunting","Leonard County lighthouse after midnight","Two ghost keepers lead you to a sunken boat and a phantom ship.","Confirmed"],
-  ["Hidden encounters","The endless container","Shipping container, Lake Tallaloko","Eat from the box and you're stuck in a looping maze.","Confirmed"],
-  ["Hidden encounters","The hitman's taxi","Harborside Park, Vice Beach","A man in a grey suit makes you drive him to a hit.","Confirmed"],
-  ["Hidden encounters","The ghost on your hood","Lummox County back road at night","Your engine dies in green fog and a woman climbs onto the car.","Confirmed"],
-  ["Hidden encounters","Capri's corrupt cops","Surrender to police in Capri","Wake in a cage, break out and take a unique shotgun.","Confirmed"],
-  ["Hidden encounters","The floating van","Empty campsite, Mount Kalaga park","A psychedelic van hovers over an abandoned camp.","Confirmed"],
-  ["Hidden encounters","The strawberry farmer","Crop-duster's barn, Kelly County","A strawberry job that ends with something big and red in the barn.","Confirmed"],
-  ["Secrets & loot","The parrot's cash tip","Yard behind a Key Lento liquor store","Clear the yard and a parrot reveals the owners' stash.","Confirmed"],
-  ["Secrets & loot","Hidden radio station","Poster inside a Vice City nightclub","Scanning it unlocks a station the game never mentions.","Confirmed"],
-  ["Secrets & loot","Bunker inside an RV","RV opposite a Vice City gun shop","A motorhome hides a bunker with a Type 9 SMG.","Confirmed"],
-  ["Secrets & loot","The Sniper of La Perle","Four flyers in La Perle and Crosstown","Scan all four for a secret playlist.","Confirmed"],
-  ["Secrets & loot","Secret garage from a laptop","Chapter 3 apartment laptop, La Perle","Crack it for a garage code and a pink Growler.","Confirmed"],
-  ["Secrets & loot","The meteorite","Crater by standing stones, Mount Kalaga","Carry off a meteorite you can sell.","Confirmed"],
-  ["Secrets & loot","The President's bunkers and tank","Tape trail starting in Downtown Vice City","Tapes and codes lead to a hangar with a tank.","Confirmed"],
-  ["Secrets & loot","Two guns in a swamp cabin","Pelican Valley swamp, south of Hamlet","A collapsed shack holds a unique revolver and sniper rifle.","Confirmed"],
-  ["Secrets & loot","Free Cheetah from the murals","Five 1010 murals + a Salton lock-up","Photograph all five murals to open a lock-up with a custom Cheetah.","Confirmed"],
-  ["Secrets & loot","Two gold Pegassi supercars","Washington Beach condo and garage","Gold-wrapped Pegassis parked in fixed spots.","Single report"],
-  ["Secrets & loot","Lucia's prologue pistol","Rooftop in Little Cuba","The pistol from the prologue robbery – take it and it's yours for good.","Confirmed"],
-  ["Things you can do","Tenebrae Lux","JoySystem at Jason's place","A black-and-white art game that later turns into real-world puzzles.","Confirmed"],
-  ["Things you can do","Street Trash III","JoySystem at Jason's house","A top-down zombie shooter – collect six gears to escape.","Confirmed"],
-  ["Funny & weird","The exploding whale","Beach in Capri","Get too close and it bursts, scattering loot.","Single report"],
-  ["Funny & weird","Merman photoshoot","Tiny island in the Keys","A merman asks you to get out of his shot.","Single report"],
-  ["Funny & weird","Christmas House and its poodle","Key Lento","A house decorated for Christmas all year, with a one-of-a-kind poodle.","Confirmed"],
-  ["Funny & weird","Mutated animals","Vibrant Pond, Gullet Marsh","A mutant crocodile and duck for your wildlife log.","Confirmed"],
-  ["Funny & weird","Lucia hates one song","On the radio with Lucia in the car","Play Motivation and she asks you to change it.","Confirmed"],
-  ["Unsolved mysteries","The beeping horse monument","Four-horse monument, Kelly County","It rumbles and beeps through your controller – nobody has cracked the code.","Unsolved"],
-  ["Unsolved mysteries","The teleporting stranger","From a tower in Key Lento","Scope him and he looks back, then appears behind you.","Unsolved"],
-  ["Unsolved mysteries","The SOS island","Tiny island, Mariana County","SOS spelled in junk, with a phone video that ends badly.","Unsolved"],
-  ["Unsolved mysteries","The Gliding Man","Fire tower logbooks, Mount Kalaga park","Logbooks describe a floating figure; a burnt tower's radio crackles at night.","Unsolved"]
+  [
+   "Easter eggs",
+   "Arthur Morgan's hat",
+   "Yard sale in Port Gellhorn",
+   "A Red Dead Redemption 2 keepsake for sale.",
+   "Confirmed"
+  ],
+  [
+   "Easter eggs",
+   "The movie-car garage",
+   "Vespucci Island, Vice City",
+   "A famous green street racer from a car-movie series sits in a garage.",
+   "Confirmed"
+  ],
+  [
+   "Easter eggs",
+   "The painted egg on the radio tower",
+   "Tallest radio tower, Bluegrass",
+   "Climb the huge ladder to a nest with an egg at the top.",
+   "Confirmed"
+  ],
+  [
+   "Easter eggs",
+   "The house teased in 2021",
+   "A house in Belville",
+   "A hidden photo in the San Andreas remaster matches this house.",
+   "Confirmed"
+  ],
+  [
+   "Easter eggs",
+   "Portal back to 2002 Vice City",
+   "Keys radio tower",
+   "A switch starts a statewide puzzle using an old Vice City cheat.",
+   "Confirmed"
+  ],
+  [
+   "Easter eggs",
+   "The kraken shipwreck",
+   "Sunken ship near Gloriana Key",
+   "A giant sea creature wrapped around a deep wreck.",
+   "Confirmed"
+  ],
+  [
+   "Easter eggs",
+   "Fountain of Youth",
+   "Under a gazebo in Capri",
+   "Drinking from it tops up health and stamina.",
+   "Single report"
+  ],
+  [
+   "Easter eggs",
+   "Desert island piano",
+   "Tiny island far west of Shoeless Keys",
+   "A lone piano on an empty island.",
+   "Confirmed"
+  ],
+  [
+   "Easter eggs",
+   "The Kingpin Bowling clue",
+   "Note by the safe, Kingpin Bowling",
+   "The note points to a completely different building.",
+   "Confirmed"
+  ],
+  [
+   "References",
+   "Scarface motel scene",
+   "Sunlite Motel, Ocean Beach, midday",
+   "Try the locked door at midday for a Scarface-style scene and the Little Friend SMG.",
+   "Confirmed"
+  ],
+  [
+   "References",
+   "The turtles' sewer",
+   "Storm drain by green ooze, Lake Tallaloko",
+   "Turtles, a rat and pizza boxes – scan the ooze with WAiNK.",
+   "Confirmed"
+  ],
+  [
+   "References",
+   "Christine",
+   "Farmhouse garage, Leonard County",
+   "A red-eyed 1950s car straight out of a Stephen King story.",
+   "Confirmed"
+  ],
+  [
+   "References",
+   "Ghost hunters' wagon",
+   "Outside a Halloween house in Capri",
+   "A ghost-painted 1971 station wagon.",
+   "Confirmed"
+  ],
+  [
+   "References",
+   "Pet cemetery",
+   "Woods off a state road near Grayson",
+   "Follow animal noises to a small graveyard.",
+   "Single report"
+  ],
+  [
+   "References",
+   "Pineapple bus stop",
+   "Roadside shelter, Bluegrass",
+   "A bus shelter shaped like a cartoon pineapple house.",
+   "Single report"
+  ],
+  [
+   "References",
+   "The red balloon elevator",
+   "Haymarket, Ocean Beach",
+   "An out-of-order lift with one red balloon tied to it.",
+   "Single report"
+  ],
+  [
+   "References",
+   "The GPS on Jason's boat",
+   "Boat by Jason's house, Key Lento",
+   "Its nav screen shows a city across the country.",
+   "Confirmed"
+  ],
+  [
+   "References",
+   "The Phoenix's vanity plate",
+   "Hamlet impound",
+   "The car Jason recovers has a sitcom-style plate.",
+   "Confirmed"
+  ],
+  [
+   "References",
+   "GTA V's yoga instructor",
+   "Magazine at Jason's place",
+   "A fitness feature about a familiar GTA V face.",
+   "Confirmed"
+  ],
+  [
+   "References",
+   "Rick Ross-style mansion",
+   "Waterfront estate, Starfish Island",
+   "Modelled on the rapper's real Miami home; grounds are open.",
+   "Single report"
+  ],
+  [
+   "References",
+   "Developers' memorial wall",
+   "Cemetery north of Hamlet",
+   "A wall of names honouring people lost during development.",
+   "Confirmed"
+  ],
+  [
+   "References",
+   "The Cuban Hermes",
+   "Yellow container, Draper Island docks",
+   "A flame-painted gang car locked in a shipping container.",
+   "Confirmed"
+  ],
+  [
+   "Hidden encounters",
+   "UFO abduction",
+   "Back road near Port Gellhorn, at night",
+   "Check an abandoned car with flashing lights.",
+   "Confirmed"
+  ],
+  [
+   "Hidden encounters",
+   "Rescue the alien",
+   "Research base, southern Leonida",
+   "After the abduction, keep sleeping – a dream points the way.",
+   "Confirmed"
+  ],
+  [
+   "Hidden encounters",
+   "The giant crab",
+   "Abandoned outpost, Gullet Marsh",
+   "Something huge waits in the rafters (Karkinos).",
+   "Confirmed"
+  ],
+  [
+   "Hidden encounters",
+   "The Skunk Ape trail",
+   "Pelican River swamp",
+   "A sighting that opens a cryptid investigation.",
+   "Confirmed"
+  ],
+  [
+   "Hidden encounters",
+   "The bathroom poster",
+   "Corsair Key",
+   "Scan the QR code to start The Final Flush (stamina upgrade).",
+   "Confirmed"
+  ],
+  [
+   "Hidden encounters",
+   "Cool Dog jet ski rescue",
+   "Leonida Bay",
+   "An unlikely jet ski rescue service gives you a ride.",
+   "Confirmed"
+  ],
+  [
+   "Hidden encounters",
+   "Silent Hill at the Marbelle",
+   "Boarded-up Marbelle hotel, Vice City",
+   "Mannequins face the corners and the roof changes the weather.",
+   "Confirmed"
+  ],
+  [
+   "Hidden encounters",
+   "Hunted on Hyde Island",
+   "Hyde Island",
+   "Stay alone too long and you wake in a container wearing a collar.",
+   "Confirmed"
+  ],
+  [
+   "Hidden encounters",
+   "The bonfire showdown",
+   "Open garage in Port Gellhorn after midnight",
+   "Heavy metal leads two metalheads to a bonfire and a demonic boss fight.",
+   "Confirmed"
+  ],
+  [
+   "Hidden encounters",
+   "Port Gellhorn's serial killer",
+   "Posters at the Starlet Motel",
+   "Three posters lead to a hidden trophy room.",
+   "Confirmed"
+  ],
+  [
+   "Hidden encounters",
+   "The lighthouse haunting",
+   "Leonard County lighthouse after midnight",
+   "Two ghost keepers lead you to a sunken boat and a phantom ship.",
+   "Confirmed"
+  ],
+  [
+   "Hidden encounters",
+   "The endless container",
+   "Shipping container, Lake Tallaloko",
+   "Eat from the box and you're stuck in a looping maze.",
+   "Confirmed"
+  ],
+  [
+   "Hidden encounters",
+   "The hitman's taxi",
+   "Harborside Park, Vice Beach",
+   "A man in a grey suit makes you drive him to a hit.",
+   "Confirmed"
+  ],
+  [
+   "Hidden encounters",
+   "The ghost on your hood",
+   "Lummox County back road at night",
+   "Your engine dies in green fog and a woman climbs onto the car.",
+   "Confirmed"
+  ],
+  [
+   "Hidden encounters",
+   "Capri's corrupt cops",
+   "Surrender to police in Capri",
+   "Wake in a cage, break out and take a unique shotgun.",
+   "Confirmed"
+  ],
+  [
+   "Hidden encounters",
+   "The floating van",
+   "Empty campsite, Mount Kalaga park",
+   "A psychedelic van hovers over an abandoned camp.",
+   "Confirmed"
+  ],
+  [
+   "Hidden encounters",
+   "The strawberry farmer",
+   "Crop-duster's barn, Kelly County",
+   "A strawberry job that ends with something big and red in the barn.",
+   "Confirmed"
+  ],
+  [
+   "Secrets & loot",
+   "The parrot's cash tip",
+   "Yard behind a Key Lento liquor store",
+   "Clear the yard and a parrot reveals the owners' stash.",
+   "Confirmed"
+  ],
+  [
+   "Secrets & loot",
+   "Hidden radio station",
+   "Poster inside a Vice City nightclub",
+   "Scanning it unlocks a station the game never mentions.",
+   "Confirmed"
+  ],
+  [
+   "Secrets & loot",
+   "Bunker inside an RV",
+   "RV opposite a Vice City gun shop",
+   "A motorhome hides a bunker with a Type 9 SMG.",
+   "Confirmed"
+  ],
+  [
+   "Secrets & loot",
+   "The Sniper of La Perle",
+   "Four flyers in La Perle and Crosstown",
+   "Scan all four for a secret playlist.",
+   "Confirmed"
+  ],
+  [
+   "Secrets & loot",
+   "Secret garage from a laptop",
+   "Chapter 3 apartment laptop, La Perle",
+   "Crack it for a garage code and a pink Growler.",
+   "Confirmed"
+  ],
+  [
+   "Secrets & loot",
+   "The meteorite",
+   "Crater by standing stones, Mount Kalaga",
+   "Carry off a meteorite you can sell.",
+   "Confirmed"
+  ],
+  [
+   "Secrets & loot",
+   "The President's bunkers and tank",
+   "Tape trail starting in Downtown Vice City",
+   "Tapes and codes lead to a hangar with a tank.",
+   "Confirmed"
+  ],
+  [
+   "Secrets & loot",
+   "Two guns in a swamp cabin",
+   "Pelican Valley swamp, south of Hamlet",
+   "A collapsed shack holds a unique revolver and sniper rifle.",
+   "Confirmed"
+  ],
+  [
+   "Secrets & loot",
+   "Free Cheetah from the murals",
+   "Five 1010 murals + a Salton lock-up",
+   "Photograph all five murals to open a lock-up with a custom Cheetah.",
+   "Confirmed"
+  ],
+  [
+   "Secrets & loot",
+   "Two gold Pegassi supercars",
+   "Washington Beach condo and garage",
+   "Gold-wrapped Pegassis parked in fixed spots.",
+   "Single report"
+  ],
+  [
+   "Secrets & loot",
+   "Lucia's prologue pistol",
+   "Rooftop in Little Cuba",
+   "The pistol from the prologue robbery – take it and it's yours for good.",
+   "Confirmed"
+  ],
+  [
+   "Things you can do",
+   "Tenebrae Lux",
+   "JoySystem at Jason's place",
+   "A black-and-white art game that later turns into real-world puzzles.",
+   "Confirmed"
+  ],
+  [
+   "Things you can do",
+   "Street Trash III",
+   "JoySystem at Jason's house",
+   "A top-down zombie shooter – collect six gears to escape.",
+   "Confirmed"
+  ],
+  [
+   "Funny & weird",
+   "The exploding whale",
+   "Beach in Capri",
+   "Get too close and it bursts, scattering loot.",
+   "Single report"
+  ],
+  [
+   "Funny & weird",
+   "Merman photoshoot",
+   "Tiny island in the Keys",
+   "A merman asks you to get out of his shot.",
+   "Single report"
+  ],
+  [
+   "Funny & weird",
+   "Christmas House and its poodle",
+   "Key Lento",
+   "A house decorated for Christmas all year, with a one-of-a-kind poodle.",
+   "Confirmed"
+  ],
+  [
+   "Funny & weird",
+   "Mutated animals",
+   "Vibrant Pond, Gullet Marsh",
+   "A mutant crocodile and duck for your wildlife log.",
+   "Confirmed"
+  ],
+  [
+   "Funny & weird",
+   "Lucia hates one song",
+   "On the radio with Lucia in the car",
+   "Play Motivation and she asks you to change it.",
+   "Confirmed"
+  ],
+  [
+   "Unsolved mysteries",
+   "The beeping horse monument",
+   "Four-horse monument, Kelly County",
+   "It rumbles and beeps through your controller – nobody has cracked the code.",
+   "Unsolved"
+  ],
+  [
+   "Unsolved mysteries",
+   "The teleporting stranger",
+   "From a tower in Key Lento",
+   "Scope him and he looks back, then appears behind you.",
+   "Unsolved"
+  ],
+  [
+   "Unsolved mysteries",
+   "The SOS island",
+   "Tiny island, Mariana County",
+   "SOS spelled in junk, with a phone video that ends badly.",
+   "Unsolved"
+  ],
+  [
+   "Unsolved mysteries",
+   "The Gliding Man",
+   "Fire tower logbooks, Mount Kalaga park",
+   "Logbooks describe a floating figure; a burnt tower's radio crackles at night.",
+   "Unsolved"
+  ],
+  [
+   "References",
+   "Undead Nightmare painting",
+   "Garage, north end of the Rialto Islands (Vice City)",
+   "A painting of the cursed jade mask from Red Dead Redemption's zombie add-on.",
+   "Confirmed"
+  ],
+  [
+   "Easter eggs",
+   "GTA V crew true-crime podcast",
+   "Radio → On Demand, anywhere",
+   "The podcast Final Act reopens a case tied to characters from GTA V.",
+   "Confirmed"
+  ],
+  [
+   "References",
+   "Dexter's kill kit",
+   "Trinity Apartments, Washington Island, Vice Beach (near Pay 'n' Spray)",
+   "A blue spiral-stair apartment block styled after the Miami TV series' killer's home.",
+   "Confirmed"
+  ],
+  [
+   "References",
+   "Mount Chiliad gossip",
+   "Outside the bar in Donnie and Brian's early mission",
+   "Two locals argue about GTA V's famous Mount Chiliad mystery if you wait before going in.",
+   "Confirmed"
+  ],
+  [
+   "References",
+   "Liberty City memoir",
+   "Side table by Jason's back door, Key Lento",
+   "The book Lethal by Design recalls 2008 Liberty City – only readable in Chapter 1.",
+   "Confirmed"
+  ],
+  [
+   "References",
+   "Niko Bellic cameo",
+   "Chapter 5 mission Taking Liberties",
+   "A very familiar GTA IV voice leans on a shipping boss; he's credited under a generic name.",
+   "Confirmed"
+  ],
+  [
+   "References",
+   "RX-Men comic",
+   "Collectible comics in shops",
+   "A parody of a famous mutant team with a villain called Dr. Placebo.",
+   "Confirmed"
+  ],
+  [
+   "References",
+   "New Austin western novel",
+   "Jacob's Tavern, Millport",
+   "A paperback set in Red Dead Redemption's New Austin.",
+   "Confirmed"
+  ],
+  [
+   "References",
+   "Game of Thrones nods",
+   "Jason's house, Key Lento + TV news",
+   "A fantasy novel by Jason's bed and a darkly funny news story aimed at fans of the saga.",
+   "Player report"
+  ],
+  [
+   "References",
+   "Race and Chase 7 complaint",
+   "Snapmatic, early in the game",
+   "A post moaning about the wait for 'Race and Chase 7' – a joke about Rockstar's own sequels.",
+   "Confirmed"
+  ],
+  [
+   "References",
+   "Righteous Slaughter radio ad",
+   "Radio commercial breaks",
+   "A parody shooter ad that ends with a joke about unions.",
+   "Single report"
+  ],
+  [
+   "References",
+   "Michael De Santa's ringtone",
+   "Phone → Settings → Ringtones → Wind Chimes",
+   "The same ringtone Michael used in GTA V.",
+   "Confirmed"
+  ],
+  [
+   "References",
+   "Fast & Furious Charger",
+   "Behind Sid Thompson's house, Grayson (north Lummox County)",
+   "A rusty blue muscle car with a blower – a nod to Dom's car.",
+   "Single report"
+  ],
+  [
+   "References",
+   "Weird Al and Jeremy Irons on the radio",
+   "Vice City FM and Kaleidoscope",
+   "Weird Al hosts the 80s station and voices Burger Shot ads; Jeremy Irons DJs Kaleidoscope.",
+   "Confirmed"
+  ],
+  [
+   "References",
+   "Final Fantasy VII sneaker ad",
+   "Snapmatic",
+   "An ad for the 'Strife' sneaker with one comment from 'zackattack'.",
+   "Single report"
+  ],
+  [
+   "References",
+   "The Last of Us remake joke",
+   "Game Horde, Port Gellhorn",
+   "A game box called We Came Together pokes fun at endless remasters.",
+   "Single report"
+  ],
+  [
+   "Hidden encounters",
+   "Mini Mart cat",
+   "Key Lento Mini Mart",
+   "Study the shop cat with Focus for your wildlife log, then pet it after a few praises.",
+   "Single report"
+  ],
+  [
+   "Hidden encounters",
+   "Truck crash insurance scam",
+   "Random roadside event, Vice City",
+   "Rescue a crash victim and he climbs back in to look more hurt, then asks you to back his story.",
+   "Single report"
+  ],
+  [
+   "Hidden encounters",
+   "Freddie Gibbs' doomsday compound",
+   "West side of north Leonard County",
+   "A prepper compound with electric fences, mines and drones; get in twice to ride out a hurricane with him.",
+   "Confirmed"
+  ],
+  [
+   "Hidden encounters",
+   "Polar bear truck protest",
+   "Roads under the main highway, Vice City",
+   "Protesters block a truck with a polar bear inside – opening it goes badly for them.",
+   "Single report"
+  ],
+  [
+   "Hidden encounters",
+   "Voice in the tall grass",
+   "Cane fields north of Belville, late at night",
+   "A child's voice calls you into the field – a Stephen King nod you may regret following.",
+   "Single report"
+  ],
+  [
+   "Secrets & loot",
+   "Donnie's HL-38 revolver",
+   "Trunk of Donnie's car, mission Don Gone",
+   "Check the trunk before you burn the car or the one-off revolver is gone for good.",
+   "Confirmed"
+  ],
+  [
+   "Secrets & loot",
+   "Martha & Lyle's M&L guns",
+   "Outlaw cabin cellar in Moreau + old barn in Bonanza",
+   "Two worn guns carved with the same initials.",
+   "Single report"
+  ],
+  [
+   "Secrets & loot",
+   "Shark Knife",
+   "Underwater ravine north of the Saint Attaway Islands",
+   "A diver and a shark share a cage; a unique knife is stuck in the seabed nearby.",
+   "Single report"
+  ],
+  [
+   "Secrets & loot",
+   "Donnie's hidden stash",
+   "SBM hangar ledge, Southwind",
+   "A hangar photo on a notebook in Donnie's trailer points to a stash bag.",
+   "Single report"
+  ],
+  [
+   "Secrets & loot",
+   "Explorer's Knife",
+   "Selkie Hole cave, western Emerald Springs",
+   "Grab the scuba gear inside and follow the yellow rope past the warning sign.",
+   "Single report"
+  ],
+  [
+   "Secrets & loot",
+   "Unique grenade launcher",
+   "One-car garage, Sunrise Motel, Tequesta",
+   "Hidden behind toilet paper with a unique assault rifle.",
+   "Single report"
+  ],
+  [
+   "Secrets & loot",
+   "Annis Pixel Elegy",
+   "Yellow container, Capri construction yard by the long pier",
+   "Cut it open for a pre-tuned Elegy covered in pixel art.",
+   "Single report"
+  ],
+  [
+   "Secrets & loot",
+   "Cherry Popper T-shirt",
+   "Ice cream van outside Cherry Popper, Grassrivers (daytime)",
+   "Take the van and open the back for a shirt.",
+   "Confirmed"
+  ],
+  [
+   "Secrets & loot",
+   "Sunken freighter safe",
+   "Bridge of the ship from Maritime Disputes, Leonida Bay",
+   "The safe's code is printed on the wreck itself.",
+   "Single report"
+  ],
+  [
+   "Secrets & loot",
+   "Wyman's '67 Transgressor",
+   "North Port Gellhorn (Ultimate Edition)",
+   "Scan three wrecks after Thrillbillies to restore Wyman's first classic.",
+   "Confirmed"
+  ],
+  [
+   "Secrets & loot",
+   "Wyman's '70s Riata",
+   "Grassrivers, Key Lento and Southwind (Ultimate Edition)",
+   "The second classic – scan its wrecks after the Transgressor.",
+   "Confirmed"
+  ],
+  [
+   "Secrets & loot",
+   "Wyman's Mamba GT",
+   "Four wrecks statewide (Ultimate Edition)",
+   "The third classic, found with the WAiNK app.",
+   "Confirmed"
+  ],
+  [
+   "Things you can do",
+   "Throw roadkill",
+   "Any road",
+   "Pick up flattened animals and throw them at people.",
+   "Single report"
+  ],
+  [
+   "Things you can do",
+   "Loot police car trunks",
+   "Police pickups and cruisers",
+   "Shotguns, rifles and body armor; pickups can be emptied with no alarm.",
+   "Single report"
+  ],
+  [
+   "Funny & weird",
+   "Tootsie the show cow",
+   "Farmland around Ambrosia",
+   "Calm a runaway prize cow – she talks – then return her or let her run.",
+   "Single report"
+  ],
+  [
+   "Unsolved mysteries",
+   "Leviathan skeleton",
+   "Seabed west of Bobcat Key, Mariana County",
+   "Giant sea-monster bones you can swim through (needs scuba gear).",
+   "Unsolved"
+  ]
  ]
 }
