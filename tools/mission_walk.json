@@ -1,50 +1,166 @@
 {
- "Prologue": {"start": "Starts with a new game, playing as Lucia.", "steps": [
-  "Turn around from the cell window, hold L2 / LT to focus on a cellmate and press Cross / A to chat until the guard comes.",
-  "Follow CO Wilson through the common area (he stops for a phone call), through the barred door in the right corner and down the corridor to the counselor's office.",
-  "In the flashback, aim at the Payday Loan teller and press Square / X to threaten him, then take the cash. When a customer grabs Lucia, hit the on-screen prompt.",
-  "Run from the police – you can't actually escape here, so don't waste time looking for a route. The scene cuts back to the counselor.",
-  "Head to the coffee shop marker. The arrest there is scripted."], "tip": "Nothing can be failed – this is a tutorial for focus, threats and the wanted system (see the <a href=\"gta-6-wanted-level\">wanted level guide</a>)."},
- "Taking Liberties": {"start": "Starts by itself after Bird in the Hand, back in Giorgio's penthouse.", "steps": [
-  "Go to the spa room next to the gym and hear Giorgio's offer.",
-  "Walk with Giorgio to his office – a surprise visitor is waiting at the desk (a big GTA IV cameo, see our <a href=\"gta-6-secrets\">secrets page</a>).",
-  "After the scene you're free in the penthouse; two new missions open: Doggie Bag (Vinny) and VC Baby (Mattia)."], "tip": "Just a walk and two cutscenes – nothing to fail or miss."},
- "Honest Abe": {"start": "Starts the first time you leave Giorgio's penthouse after Operation Savage Glory (either character).", "steps": [
-  "Take an elevator out of the penthouse to trigger the mission.",
-  "Travel to Abe's office in Downtown Vice City and go inside – the mission is one long cutscene with his legal offer.",
-  "Walk back out. The full open world is back and the story continues with Unfinished Business."], "tip": "Nothing can be failed. The real decisions about Abe's offer come in Unfinished Business."},
- "VC Baby": {"start": "After Taking Liberties, walk over to Kat and Mattia in Giorgio's penthouse.", "steps": [
-  "Follow Kat and Mattia to the elevator. Refusing Mattia's request ends the mission right there.",
-  "If you agree, hang back while Lucia distracts Dardan – wait until she throws his phone into the pool.",
-  "Run to the couch where Dardan was sitting and grab the key fob.",
-  "Meet Mattia at the car elevator behind him, ride down to Giorgio's garage and pick any car.",
-  "Drive to the hospital in northeast Vice City in under about four minutes – drive cleanly and it's easy.",
-  "Follow Mattia inside for the scene; you're returned to the penthouse."], "tip": "Arriving in time for the birth gives the top bonus, one level above Professional. A fast, sturdy car from the garage helps."},
- "Doggie Bag": {"start": "After Taking Liberties, talk to Vinny on the pool balcony. Played as Lucia.", "steps": [
-  "Go into the open garage and take the left hallway to avoid the worker. Open the blue Storage door with the Snap Gun and knock out the worker in the next room.",
-  "Wait until the guards move away from the gangway, then walk onto the cruise ship.",
-  "Work your way up, dealing with guards, and ride the elevator to the top deck.",
-  "Head southeast along the deck; the lower walkways keep you further from patrols. Rocco is by the pool at the back of the ship.",
-  "Don't walk into his group – wait for Rocco to wander close, focus on him and press Cross / A to give him the drugged biscuit.",
-  "When he falls asleep, pick him up, carry him along the deck edge to the southeast landing zone and board the helicopter."], "tip": "Stealth is easier than fighting here – knock guards out one at a time."},
- "Bird in the Hand": {"start": "Starts by itself after Starting From Zero, in Giorgio's penthouse.", "steps": [
-  "Change clothes at the wardrobe, go downstairs and through the door near the elevators into the gym to meet Giorgio. The penthouse is your base from now on.",
-  "Fly the helicopter to the coast guard base. As Lucia, inspect the guards at the garage door, the guards by the pallets, the guards with the dog, then the drawbridge and the docked boat.",
-  "As Jason, fly west to the bridge at the edge of Vice City and then south toward Key Lento.",
-  "Parachute onto the boat, drive to the marker and follow Vinny through the drain. Use the truck when Vinny calls for it.",
-  "Climb the hangar ladders and go in through the roof hatch – staying unseen until the hatch earns a Professional bonus.",
-  "As Lucia, open the doors from the walkway console, defend the helicopter until everyone is aboard, then follow the switch and lock-on prompts during the escape."], "tip": "Take your time on the stealth part for the bonus."},
- "Protective Custody": {"start": "Pay Abe's $150,000 fee through BuckMe and confirm at his office (Unfinished Business). Point of no return – this and The End of the Road play straight through to the credits.", "steps": [
-  "As Lucia at the penthouse pool table, bank the cue ball off three cushions to sink the 8-ball.",
-  "As Jason, sit on the marked bench in the far southeast corner of Panos Plaza until the drop is collected, then walk back to Dardan.",
-  "Free Lucia from the transport using the on-screen prompts, grab a dropped weapon, fight off the gang and run until you lose them.",
-  "Ride the bike south toward Jason. As Jason, follow Fitzroy out of the cell, shut the door in the left room and push a locker against it, then go upstairs to the armory.",
-  "Defend the station and then the warehouse, switching characters when asked, and bring Lucia to the warehouse marker to finish."], "tip": "Do all side content and spend what you want before paying Abe – you can't come back until after the credits. Endings: <a href=\"gta-6-how-many-endings\">how many endings</a>."},
- "The End of the Road": {"start": "Follows straight on from Protective Custody.", "steps": [
-  "At Brian's hangar take everything you want – especially body armor and explosives, it's a long mission – then leave the pink area.",
-  "As Lucia on the helicopter gun, shoot enemies on the penthouse balconies while circling the tower.",
-  "As Jason, fight through to Giorgio's office and walk behind the desk to plug in the equipment.",
-  "Switch to Lucia: shoot at the enemy helicopter, then cover Jason by shooting enemies inside moving toward him.",
-  "Continue through the collapsed floor, loop around the elevators, and make Lucia's jump from the far end of the falling crane.",
-  "Drop down the elevator shaft to the garage, free Lucia, climb up by the blue car, finish the car escape and take the construction elevator."], "tip": "Finishing it (any ending) unlocks the final trophy and the full 100% checklist – see <a href=\"gta-6-trophies\">trophies</a>."}
+ "Prologue": {
+  "start": "Starts with a new game, playing as Lucia.",
+  "steps": [
+   "Turn around from the cell window, hold L2 / LT to focus on a cellmate and press Cross / A to chat until the guard comes.",
+   "Follow CO Wilson through the common area (he stops for a phone call), through the barred door in the right corner and down the corridor to the counselor's office.",
+   "In the flashback, aim at the Payday Loan teller and press Square / X to threaten him, then take the cash. When a customer grabs Lucia, hit the on-screen prompt.",
+   "Run from the police – you can't actually escape here, so don't waste time looking for a route. The scene cuts back to the counselor.",
+   "Head to the coffee shop marker. The arrest there is scripted."
+  ],
+  "tip": "Nothing can be failed – this is a tutorial for focus, threats and the wanted system (see the <a href=\"gta-6-wanted-level\">wanted level guide</a>)."
+ },
+ "Taking Liberties": {
+  "start": "Starts by itself after Bird in the Hand, back in Giorgio's penthouse.",
+  "steps": [
+   "Go to the spa room next to the gym and hear Giorgio's offer.",
+   "Walk with Giorgio to his office – a surprise visitor is waiting at the desk (a big GTA IV cameo, see our <a href=\"gta-6-secrets\">secrets page</a>).",
+   "After the scene you're free in the penthouse; two new missions open: Doggie Bag (Vinny) and VC Baby (Mattia)."
+  ],
+  "tip": "Just a walk and two cutscenes – nothing to fail or miss."
+ },
+ "Honest Abe": {
+  "start": "Starts the first time you leave Giorgio's penthouse after Operation Savage Glory (either character).",
+  "steps": [
+   "Take an elevator out of the penthouse to trigger the mission.",
+   "Travel to Abe's office in Downtown Vice City and go inside – the mission is one long cutscene with his legal offer.",
+   "Walk back out. The full open world is back and the story continues with Unfinished Business."
+  ],
+  "tip": "Nothing can be failed. The real decisions about Abe's offer come in Unfinished Business."
+ },
+ "VC Baby": {
+  "start": "After Taking Liberties, walk over to Kat and Mattia in Giorgio's penthouse.",
+  "steps": [
+   "Follow Kat and Mattia to the elevator. Refusing Mattia's request ends the mission right there.",
+   "If you agree, hang back while Lucia distracts Dardan – wait until she throws his phone into the pool.",
+   "Run to the couch where Dardan was sitting and grab the key fob.",
+   "Meet Mattia at the car elevator behind him, ride down to Giorgio's garage and pick any car.",
+   "Drive to the hospital in northeast Vice City in under about four minutes – drive cleanly and it's easy.",
+   "Follow Mattia inside for the scene; you're returned to the penthouse."
+  ],
+  "tip": "Arriving in time for the birth gives the top bonus, one level above Professional. A fast, sturdy car from the garage helps."
+ },
+ "Doggie Bag": {
+  "start": "After Taking Liberties, talk to Vinny on the pool balcony. Played as Lucia.",
+  "steps": [
+   "Go into the open garage and take the left hallway to avoid the worker. Open the blue Storage door with the Snap Gun and knock out the worker in the next room.",
+   "Wait until the guards move away from the gangway, then walk onto the cruise ship.",
+   "Work your way up, dealing with guards, and ride the elevator to the top deck.",
+   "Head southeast along the deck; the lower walkways keep you further from patrols. Rocco is by the pool at the back of the ship.",
+   "Don't walk into his group – wait for Rocco to wander close, focus on him and press Cross / A to give him the drugged biscuit.",
+   "When he falls asleep, pick him up, carry him along the deck edge to the southeast landing zone and board the helicopter."
+  ],
+  "tip": "Stealth is easier than fighting here – knock guards out one at a time."
+ },
+ "Bird in the Hand": {
+  "start": "Starts by itself after Starting From Zero, in Giorgio's penthouse.",
+  "steps": [
+   "Change clothes at the wardrobe, go downstairs and through the door near the elevators into the gym to meet Giorgio. The penthouse is your base from now on.",
+   "Fly the helicopter to the coast guard base. As Lucia, inspect the guards at the garage door, the guards by the pallets, the guards with the dog, then the drawbridge and the docked boat.",
+   "As Jason, fly west to the bridge at the edge of Vice City and then south toward Key Lento.",
+   "Parachute onto the boat, drive to the marker and follow Vinny through the drain. Use the truck when Vinny calls for it.",
+   "Climb the hangar ladders and go in through the roof hatch – staying unseen until the hatch earns a Professional bonus.",
+   "As Lucia, open the doors from the walkway console, defend the helicopter until everyone is aboard, then follow the switch and lock-on prompts during the escape."
+  ],
+  "tip": "Take your time on the stealth part for the bonus."
+ },
+ "Protective Custody": {
+  "start": "Pay Abe's $150,000 fee through BuckMe and confirm at his office (Unfinished Business). Point of no return – this and The End of the Road play straight through to the credits.",
+  "steps": [
+   "As Lucia at the penthouse pool table, bank the cue ball off three cushions to sink the 8-ball.",
+   "As Jason, sit on the marked bench in the far southeast corner of Panos Plaza until the drop is collected, then walk back to Dardan.",
+   "Free Lucia from the transport using the on-screen prompts, grab a dropped weapon, fight off the gang and run until you lose them.",
+   "Ride the bike south toward Jason. As Jason, follow Fitzroy out of the cell, shut the door in the left room and push a locker against it, then go upstairs to the armory.",
+   "Defend the station and then the warehouse, switching characters when asked, and bring Lucia to the warehouse marker to finish."
+  ],
+  "tip": "Do all side content and spend what you want before paying Abe – you can't come back until after the credits. Endings: <a href=\"gta-6-how-many-endings\">how many endings</a>."
+ },
+ "The End of the Road": {
+  "start": "Follows straight on from Protective Custody.",
+  "steps": [
+   "At Brian's hangar take everything you want – especially body armor and explosives, it's a long mission – then leave the pink area.",
+   "As Lucia on the helicopter gun, shoot enemies on the penthouse balconies while circling the tower.",
+   "As Jason, fight through to Giorgio's office and walk behind the desk to plug in the equipment.",
+   "Switch to Lucia: shoot at the enemy helicopter, then cover Jason by shooting enemies inside moving toward him.",
+   "Continue through the collapsed floor, loop around the elevators, and make Lucia's jump from the far end of the falling crane.",
+   "Drop down the elevator shaft to the garage, free Lucia, climb up by the blue car, finish the car escape and take the construction elevator."
+  ],
+  "tip": "Finishing it (any ending) unlocks the final trophy and the full 100% checklist – see <a href=\"gta-6-trophies\">trophies</a>."
+ },
+ "Operation Savage Glory": {
+  "start": "Starts by itself at the penthouse once both Doggie Bag and VC Baby are done. Reward: $50,000, the Pegassi Residences penthouse, all your weapons, gear and outfits back, plus the Snow Storm trophy.",
+  "steps": [
+   "Go upstairs to Vinny for the briefing.",
+   "As Lucia, take the boat to the bridge and climb onto the pier. Slide the gadget along the pillar until its light turns bright green, then press R2 / RT and Cross / A. Do the same on the other side.",
+   "As Jason in the helicopter, snipe every enemy on the cargo ship deck (unlimited ammo) – look for the lights on their guns; Kevin's searchlight helps when you're close.",
+   "On deck, stay with Rocco and kill anyone in his way. Inspect each container he points out, then board the returning helicopter.",
+   "At the bridge console raise the span, then dive in after Vinny, follow him to the grate and remove its bolts.",
+   "Open the coast guard garage from inside, cover the truck and attach the helicopter winch when the game switches characters.",
+   "Protect the load on the flight back, then leave the penthouse to move the story on."
+  ],
+  "tip": "Spot the gun lights early on the ship – that's the hardest part. Afterwards, <a href=\"gta-6-honest-abe-mission\">Honest Abe</a> starts when you leave the penthouse."
+ },
+ "Prepare for Vice City": {
+  "start": "A background goal that starts after Coffee Break – you complete it by playing other jobs as Jason or Lucia. Opens Checking Out.",
+  "steps": [
+   "Earn at least $15,000. The marked jobs are the intended way: Thrillbillies, Twist Wrist, Smash, Grab for Billy, Hit Avery Pawn, Hit Kingpin Bowling, Impounded Vehicle, Veteran Hunted (Jason) and Afternoon Delight.",
+   "Bank your earnings in BuckMe as you go – cash on you can be lost if you die.",
+   "Finish Afternoon Delight: Vicki's $10,000 arrives by BuckMe the next in-game day, not when the mission ends.",
+   "Clear every other main mission in the Story list, then wait for the motel marker that opens Checking Out."
+  ],
+  "tip": "Biggest fixed payouts: Afternoon Delight $10,000, Billy's truck job $2,000 and the Mud Club race up to $2,500. More money ideas: <a href=\"gta-6-how-to-get-2-million\">money guide</a>."
+ },
+ "New Look": {
+  "start": "Appears after Girls' Trip. Played as Lucia – bring about $150.",
+  "steps": [
+   "Follow the marker to Pearl House Hair Salon in Port Gellhorn.",
+   "Talk to the stylist and buy any hairstyle – the mission ends as soon as you pay."
+  ],
+  "tip": "Short on cash? Pawn shops now buy collectibles (cards can fetch a couple of hundred dollars). Lucia can also do the Wavy Topknot herself at any home mirror if her hair is long enough."
+ },
+ "How Do I Look?": {
+  "start": "Appears after Girls' Trip. Played as Lucia.",
+  "steps": [
+   "Drive to Bargain World, the cheap clothing store in south Port Gellhorn.",
+   "Buy a top AND pants or shorts – a top alone won't clear it. The quickest option is the $46 Bargain World Ensemble on the mannequin, which covers both."
+  ],
+  "tip": "What you wear has no story effect, so pick on price or looks."
+ },
+ "Breakfast Run": {
+  "start": "After Slam Dunk, wait for Jason's call (about half an in-game day – doing other main jobs speeds it up). The motel icon turns pink. Played as Lucia. Reward: Trust trophy, Jason playable again and a personal vehicle for each.",
+  "steps": [
+   "Return to the Starlet Motel room for the cutscene.",
+   "Drive to Hank's Waffles, aim at the staff, press Square / X to threaten them and grab the cash from the counter (the one-minute timer is generous).",
+   "Repeat at the liquor store and the thrift store, getting back to the car each time.",
+   "You now have two stars – lose the cops (see the <a href=\"gta-6-wanted-level\">wanted level guide</a>) and head back to the Starlet Motel."
+  ],
+  "tip": "Coffee Break follows the next morning."
+ },
+ "Overnight Charges": {
+  "start": "Appears after What's in the Bag? Played as Lucia.",
+  "steps": [
+   "Leave your motel room and go into reception on the left. Linda wants the rent plus 10% – $900 – but Lucia only has $146.",
+   "If Jason bought the necklace in Chapter 1, Lucia hands it over as collateral (you can't keep it). You get it back when you pay in Behind on Payments.",
+   "Before leaving, inspect the wall map to reveal all of Port Gellhorn, and look at the McKittrick Farm flyer and the missing-person posters for extra map leads."
+  ],
+  "tip": "Do this BEFORE the shopping in Just Moved In – otherwise Linda comes to your room and the rent rises to $1,080. Don't leave the payment too late either."
+ },
+ "Painkiller Supplier": {
+  "start": "Listed in Story after Girls' Trip as a waiting objective with no map marker. Played as Lucia.",
+  "steps": [
+   "There's nowhere to go – it completes as time passes.",
+   "Keep doing Lucia's other jobs (Pick Up a Gun, Moses, New Look, How Do I Look?, Ambulance Chaser) until Dunk calls. You can also try calling him first.",
+   "After the first call the objective becomes 'Dunk Will Be in Touch' – keep playing until his second call puts Slam Dunk on the map."
+  ],
+  "tip": "Finish Ambulance Chaser while you wait – it disappears once Slam Dunk starts (more in <a href=\"gta-6-missables\">missables</a>). Pet and feed the three Starlet Motel cats for a Focus boost."
+ },
+ "Just Moved In": {
+  "start": "Right after What's in the Bag? Played as Lucia – you need about $55. Raises your relationship with Jason.",
+  "steps": [
+   "Cross the street from the Starlet Motel to the Alpha store at the gas station.",
+   "Pick up all eight marked items: soda, protein bars, fruit, soup, gauze, bandanas, hair clippers and a makeup bag. You pay at the shelf – no need to visit the clerk.",
+   "Walk back into your motel room to finish."
+  ],
+  "tip": "Can't see the shelf markers? Turn on minimap markers in the UI settings. Do <a href=\"gta-6-overnight-charges-mission\">Overnight Charges</a> first to keep the rent at $900."
+ }
 }
