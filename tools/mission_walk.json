@@ -244,5 +244,72 @@
    "Back in the garage, choose a new paint colour and Register for your free registration. If your car had a tracker, fetch an untracked one first."
   ],
   "tip": "Trackers explained in the <a href=\"gta-6-wanted-level\">wanted level guide</a>; WAiNK in <a href=\"gta-6-phone-apps\">phone apps</a>."
+ },
+ "Lawyer Up": {
+  "start": "After Pool Day, Valentina calls about a lawyer. Either character.",
+  "steps": [
+   "Drive to Abe Gonzalez's office in Downtown Vice City and go in.",
+   "Talk to the receptionist at the front, then to Sandy, Abe's assistant, at the back of the office.",
+   "Take the stairs up to Abe for a long scene – he'll handle their legal trouble in return for a favour."
+  ],
+  "tip": "Nothing to fail. Start saving now: Abe's $75,000 fee is due after <a href=\"gta-6-party-hard-mission\">Party Hard</a>."
+ },
+ "Encrypted Hard Drive": {
+  "start": "Jason only. Added after Cal fails to crack the drive at the Bayside apartment, early in Chapter 3 after Dealer's Choice.",
+  "steps": [
+   "If Cal's scene hasn't played, go home to the Bayside apartment – he usually turns up about a day later.",
+   "There's no map marker: the only task is to wait for Brian's call (find it under Story in the map Index).",
+   "Keep playing other Chapter 3 missions. Cal calls first; about a day later Brian calls and this completes, opening Meet the Heders."
+  ],
+  "tip": "Don't drive around looking for it – just play other missions while time passes."
+ },
+ "Blood Sweat and Gear": {
+  "start": "After Making Gainz. Lucia only – go back to Ajax Gym.",
+  "steps": [
+   "Walk into the Trauma Floor and change at the locker on the right.",
+   "Go down the steps and talk to Nate.",
+   "Work out three times in order: any marked machine by Raina, then any by Nate and Francisco, then the deadlift on Kordell's stage.",
+   "Chat with Kordell (answers don't matter) and the rest of the crew, then leave the gym."
+  ],
+  "tip": "If a set doesn't count, check you're at a marked station next to the right people. Unlocks <a href=\"gta-6-amateur-hour-mission\">Amateur Hour</a>."
+ },
+ "Send More Money to Lorena": {
+  "start": "A main mission that appears a few in-game days after Send Money to Lorena, when she texts a photo of Tommy.",
+  "steps": [
+   "Wait for Lorena's message – it has no map marker (check Story in the map Index).",
+   "Open BuckMe and send her another $5,000. It completes instantly."
+  ],
+  "tip": "This is the last request – later she calls to say the bank got suspicious. Keep $5,000 in checking so you're not stuck. Money tips: <a href=\"gta-6-how-to-get-2-million\">money guide</a>."
+ },
+ "Amateur Hour": {
+  "start": "Lucia only, after Blood Sweat and Gear, at Ajax Gym in Washington Beach. Reward: $1,000.",
+  "steps": [
+   "Talk to Francisco on the Trauma Floor stage, then change at Lucia's locker.",
+   "Follow him out the back door and drive his car north to the pickup spot on Washington Island; park in the marked space.",
+   "Sit on the bench and wait for the camper (if nothing happens, re-check the parking spot and bench).",
+   "Jump back in and chase the camper – shoot the tyres to stop it fast.",
+   "Wait while Francisco gets his money back from Judd, then drive him to his marked space behind Ajax Gym."
+  ],
+  "tip": "Tyres first – the chase ends almost instantly."
+ },
+ "Cooties": {
+  "start": "A couple of in-game days after Ride or Die, Dre'Quan calls about a music video – go to Crosstown. Played as Lucia. Reward: Bae-Luxe's Bat.",
+  "steps": [
+   "Meet Dre'Quan and the crew in Crosstown.",
+   "Drive DWNPLY's car for the camera: hold R2 / RT and steer with the left stick to keep the circle going.",
+   "When the car stops, get out, press R2 / RT to pull the man off Roxy and fight the second one.",
+   "Take swings with the bat, then press Cross / A to shake the spray can and R2 / RT to paint the car.",
+   "When DWNPLY's crew arrives, drive off and lose every chaser until you're outside the red area, then head for the studio."
+  ],
+  "tip": "The bat is a unique weapon – see <a href=\"gta-6-unique-weapons\">unique weapons</a>."
+ },
+ "Heist Planning": {
+  "start": "A progress tracker that appears after Sinfrontera National Bank and Security Expert. It can't be started and has no marker.",
+  "steps": [
+   "Play Company Property (with Brian at Skeeter's, south Hamlet).",
+   "Then Safe Word (Nicole, Raul's compound in Stockyard) and The Missing Link (Lucia alone, Sloppy Molly's in Watson Bay).",
+   "Last, Hidden Charges. Once all four are done, Raul calls to start The Cartel Heist and this ticks itself off."
+  ],
+  "tip": "Prep carries over: cargo you save in <a href=\"gta-6-company-property-mission\">Company Property</a> sets how many charges you get in <a href=\"gta-6-hidden-charges-mission\">Hidden Charges</a>, and each charge adds heist time. Practise the safe at the end of <a href=\"gta-6-safe-word-mission\">Safe Word</a> – the heist uses a harder version."
  }
 }
