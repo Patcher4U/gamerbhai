@@ -311,5 +311,74 @@
    "Last, Hidden Charges. Once all four are done, Raul calls to start The Cartel Heist and this ticks itself off."
   ],
   "tip": "Prep carries over: cargo you save in <a href=\"gta-6-company-property-mission\">Company Property</a> sets how many charges you get in <a href=\"gta-6-hidden-charges-mission\">Hidden Charges</a>, and each charge adds heist time. Practise the safe at the end of <a href=\"gta-6-safe-word-mission\">Safe Word</a> – the heist uses a harder version."
+ },
+ "Girl's Trip": {
+  "start": "Unlocks after Overnight Charges and Just Moved In. Play as Lucia at the Starlet Motel search area, carrying at least $50.",
+  "steps": [
+   "Find Zach between your room and reception and ask about pills – he points you to Room 10.",
+   "Knock on Room 10, pay Vicki the $50 and take the pills.",
+   "Bring them back to Jason. He sees they're only Zombix, so head straight back to Vicki's room (not a shop).",
+   "Confront Vicki – she agrees to help find real painkillers.",
+   "Drive her to Delights in Port Gellhorn and follow her inside for her pay, then on to Dunk's trailer, the boatyard and the car wash.",
+   "At the car wash pick Defuse twice to keep it peaceful, open the shutter and tail Dunk's car to the farm.",
+   "Drive Dunk home while Vicki talks to the rangers – his mention of Doctor Bill sets up the next lead."
+  ],
+  "tip": "Vicki pays the $50 back through <b>BuckMe</b> afterwards, so it costs you nothing in the end."
+ },
+ "Dirty Work": {
+  "start": "After Too Much Baggage and Cash Injections, visit the planning room as Jason or Lucia to meet Andrea.",
+  "steps": [
+   "Drive to the Velvet Palm Motel in Tequesta.",
+   "As Lucia, pick the containers Jason points out – they look straight into the motel windows.",
+   "As Jason, press Square / X repeatedly at the prompt until he reaches the window and opens it.",
+   "Back as Lucia, photograph the open window while Jason is in view; take a few more shots and she leaves on her own.",
+   "As Jason, drive round the building to the alley and pick Lucia up.",
+   "Next day, as Lucia at the gym, go upstairs to the pool and talk to Nate on the lounger."
+  ],
+  "tip": "Nothing happens at the window until Jason's button-mash finishes, so don't waste time aiming early."
+ },
+ "Team Building": {
+  "start": "Lucia only. After Power Play, Kordell asks her to meet him at Ajax Gym.",
+  "steps": [
+   "Talk to Kordell, follow him to the alley and take the driver's seat of his car.",
+   "Drive to the warehouse and walk round the <b>left</b> side to find the way in.",
+   "Win the cage fight: Cross / A blocks and dodges, then counter with melee. A second fighter follows straight away.",
+   "When Kordell climbs in, team up to finish the group fight.",
+   "After Arlo leaves, get back in Kordell's car and drive to the Riverbank Waterside Bar, then follow him inside."
+  ],
+  "tip": "Dodge between strikes instead of trading punches – timed dodges make the group fight much easier. Gym training first helps too: <a href=\"gta-6-beginner-tips\">beginner tips</a>."
+ },
+ "Another Life": {
+  "start": "Starts by itself right after Ocean Beach, when the game switches you to Lucia.",
+  "steps": [
+   "In the flashback, pick up the phone on the table.",
+   "Walk to the far room and lift Tomás out of the crib.",
+   "Carry him to the living room and try the item prompts until the radio prompt appears.",
+   "Turn up the radio on the counter, then press Triangle / Y to dance with him. The rest plays out on its own."
+  ],
+  "tip": "It can't be failed. Your reward is the BuckMe Black account with a $2,000,000 limit, plus the \"Vice City, baby!\" trophy – see <a href=\"gta-6-phone-apps\">phone apps</a>."
+ },
+ "Pool Day": {
+  "start": "Follows Another Life straight away, back as Jason in the hotel suite – no map marker.",
+  "steps": [
+   "Go out to the balcony and agree to go swimming with Lucia (she waits until you say yes).",
+   "From the cabana, walk past the pool to the bar on the right and order a <b>Tequila Sunrise</b>.",
+   "Eddie Acosta stops you with a party invite – accept or decline, you're invited either way.",
+   "Take the drink back to Lucia and sit down.",
+   "People-watch in order: the man on the flamingo float, the group of men on the left, then the woman in the big hat on the right.",
+   "Follow Lucia down to the beach to finish."
+  ],
+  "tip": "Eddie's party becomes an optional mission later whatever you answer: Attend Eddie Acosta's Party."
+ },
+ "Company Cars": {
+  "start": "After Pool Day, talk to Santino in the Y Hotel lobby – even if his marker still shows a lock.",
+  "steps": [
+   "Choose to go now; the hotel car takes you to Status Auto Imports.",
+   "Find the salesman arguing beside the red car and talk to him.",
+   "Follow Rob to the group of cars on the far side of the showroom.",
+   "Sit in Jason's pick and press Cross / A, then do the same for Lucia's.",
+   "Chase Lucia outside, then race her back to the Y Hotel."
+  ],
+  "tip": "The <b>Pfister Comet S2</b> has the best base stats. If Jason takes a sports car, give Lucia the truck or SUV for a balanced garage. Both cars are yours to keep – see <a href=\"gta-6-fastest-cars\">fastest GTA 6 cars</a>."
  }
 }
