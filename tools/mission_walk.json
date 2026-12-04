@@ -162,5 +162,87 @@
    "Walk back into your motel room to finish."
   ],
   "tip": "Can't see the shelf markers? Turn on minimap markers in the UI settings. Do <a href=\"gta-6-overnight-charges-mission\">Overnight Charges</a> first to keep the rent at $900."
+ },
+ "What's in the Bag?": {
+  "start": "Starts right after Discharge Time, the last Chapter 1 mission. Played as Lucia. Unlocks the Paradise Lost trophy and free roam as Lucia.",
+  "steps": [
+   "Watch the opening scene: Lucia has hidden the injured Jason in a motel near Port Gellhorn.",
+   "Pick up the small statue of a woman and turn it until you can read the note stuck underneath – that clears the objective.",
+   "Look at the hard drive. With no computer yet, the mission ends and you can roam as Lucia."
+  ],
+  "tip": "Both items stay in a stash under the motel bathtub if you want another look. Most of Chapter 2 is played as Lucia while Jason recovers."
+ },
+ "Coffee Break": {
+  "start": "Starts the morning after Breakfast Run, outside the Starlet Motel. Bring $2. Rewards: free Jason/Lucia switching, the partner menu and the BuckMe Silver account ($100,000 limit).",
+  "steps": [
+   "Walk with Lucia to the kitchen in the motel's south corner. Wyman stops you on the way and mentions the Mud Club races (this later unlocks Thrillbillies).",
+   "Buy a coffee from the machine for $2 to start the cutscene.",
+   "Pick any plan in the conversation – nothing is locked; all four follow-up jobs appear on the map anyway.",
+   "Back at the car, hold D-pad Right for the partner menu. From now on R1 / RB switches characters."
+  ],
+  "tip": "Hit the first $5,000 Family Savings goal for $2,000 interest. Next big goal: <a href=\"gta-6-prepare-for-vice-city-mission\">Prepare for Vice City</a>."
+ },
+ "Daily Driver": {
+  "start": "After Moses, he texts Lucia a photo of the car. Reward: $1,250 (+$500 if the car is undamaged), the Port Gellhorn Garage and the Vice City Real Estate app.",
+  "steps": [
+   "Open Moses's text and check the photo: a white '82 Canis Crawler jeep.",
+   "Go to the search area – the Crawler is by the old Traders' Union building, guarded by a few enemies.",
+   "You don't have to fight: run to the jeep and drive off.",
+   "Drive carefully to Moses's garage in Port Gellhorn and pull inside."
+  ],
+  "tip": "Skip the gunfight and avoid crashes for the $500 bonus. Afterwards you can buy more garages in the Vice City Real Estate app (see <a href=\"gta-6-phone-apps\">phone apps</a>)."
+ },
+ "Ambulance Chaser": {
+  "start": "Appears the first time Lucia leaves the motel after What's in the Bag? MISSABLE – do it before starting Slam Dunk.",
+  "steps": [
+   "Go to the barn just east of the Starlet Motel and enter by the stairs at the back. A group drives off in the ambulance.",
+   "Chase it on the quad bike in the barn. Just stay close without crashing – it stops when it hits a tree further south. Combat Focus on the tires ends it faster.",
+   "Grab the red gas can behind the wreck, hold R1 / RB to pour fuel, then press Triangle / Y to ignite.",
+   "Leave right away – the fire brings the police."
+  ],
+  "tip": "With a gun, throw the gas can into the ambulance and shoot it instead. More missable content: <a href=\"gta-6-missables\">missables guide</a>."
+ },
+ "Checking Out": {
+  "start": "Needs $15,000 and every other main mission done; then your partner calls. Point of no return – it ends Chapter 2 and you lose the Starlet Motel for good.",
+  "steps": [
+   "Before starting: make a separate manual save, take what you want from the motel and pick up collectible cards #1 (Vicki) and #2 (Victor Maravilla).",
+   "Interact with the bathroom door in your room to start.",
+   "As Jason, grab the shotgun on the bed at once, fight off the corrupt cops and reach Lucia in the cafeteria (use grenades if you're low on Zombix).",
+   "As Lucia, keep shooting until the objective changes, then follow Jason's car on the bike, get close and hold the jump prompt to leap into his car.",
+   "Finish the passenger shootout – the drive into Vice City starts Chapter 3."
+  ],
+  "tip": "Those two motel cards are missable – details on <a href=\"gta-6-collectibles\">collectibles</a>."
+ },
+ "Afternoon Delight": {
+  "start": "After Coffee Break, wait for Vicki's group call. Starts at Delights club in Port Gellhorn. Reward: $10,000 via BuckMe the next day plus at least $1,800 cash.",
+  "steps": [
+   "It's ladies' night – Lucia walks in the front; Jason has to go round the back.",
+   "As Jason, wait for the two bouncers to walk away, climb the fence and go in the open door to the dancers' dressing room.",
+   "Choose Help (Jason goes on stage – extra scenes and a clothes stop later) or Don't Help (quicker).",
+   "Open the office safe with code 2008, survive the club fight and lose the bikers chasing you.",
+   "If Jason danced, buy clothes before meeting Vicki; otherwise go straight to the docks."
+  ],
+  "tip": "The $10,000 only arrives the next in-game day – it's the biggest step toward the $15,000 Vice City goal. All codes: <a href=\"gta-6-safe-codes\">safe codes</a>."
+ },
+ "Slam Dunk": {
+  "start": "After Dunk's two calls (Painkiller Supplier), at his Port Gellhorn trailer. Played as Lucia. Reward: $1,700 the next day, Dunk as a fence and two robbery spots on the map.",
+  "steps": [
+   "Walk with Dunk to wait behind a dumpster for Doctor Bill, then follow Bill from the store to his car.",
+   "Drive to the docks and creep behind the gang member leading you through the gate.",
+   "When the gang draws guns, reverse out fast and lose the chase.",
+   "Bill runs off – go back to his marker and pick him up again, then drive to the airstrip southwest of town.",
+   "Clear the airstrip, including enemies inside the buildings, enter the central building for the pills and drive Dunk home."
+  ],
+  "tip": "Stock up on Zombix first and finish <a href=\"gta-6-ambulance-chaser-mission\">Ambulance Chaser</a> before you start – it expires."
+ },
+ "Moses": {
+  "start": "Appears after Girls' Trip. Played as Lucia – start it by driving a car into Moses's garage in Port Gellhorn. Reward: the Slim Jim, the Scooter Bros app and Lucia's first registered car.",
+  "steps": [
+   "Bring a plain, cheap car with no tracker – then you can register it at the end.",
+   "Follow Moses to the yard. Hold D-pad Up for WAiNK and hold R1 / RB on each of the three cars; the tracker result shows bottom-right.",
+   "Pick up the Slim Jim (opens locked cars quietly) and use it on the Montagne XL with the right-stick minigame.",
+   "Back in the garage, choose a new paint colour and Register for your free registration. If your car had a tracker, fetch an untracked one first."
+  ],
+  "tip": "Trackers explained in the <a href=\"gta-6-wanted-level\">wanted level guide</a>; WAiNK in <a href=\"gta-6-phone-apps\">phone apps</a>."
  }
 }
