@@ -433,5 +433,81 @@
    "Reach the edge of the search area – a cutscene leads straight into <a href=\"gta-6-discharge-time-mission\">Discharge Time</a>."
   ],
   "tip": "Jason's cash in the house can't be saved, so bank your money before Tourist Trap. Grab Tomás's photo from the shelf left of the front door, and call Andy and reach her car unseen to unlock <b>Andy's Jacket</b> (missable)."
+ },
+ "Pipework": {
+  "start": "After Gear Up, Lab Fees, Just a Scratch and Unwanted Attention, talk to Mandy outside her house in Key Lento.",
+  "steps": [
+   "Talk to Mandy – no rent until her sink is fixed.",
+   "Follow her inside to the bedroom (interrupting her changes nothing).",
+   "Cross the hall into the bathroom opposite and pick up the plunger from the floor.",
+   "At the kitchen sink, work the plunger with the right-stick prompt, then press R2 / RT for the wrench.",
+   "After the chat she throws a cigar box into the street – pick it up on your way out."
+  ],
+  "tip": "The <b>Macizo cigars</b> are only yours if you grab that box from the road. Drive past later and you may catch Mandy arguing with a neighbour – an optional extra scene."
+ },
+ "Tourist Trap": {
+  "start": "Marked in the far south of Key Lento after Recalibration. Talk to Lucia, who is picking up trash on the beach. You start as Jason and switch to Lucia.",
+  "steps": [
+   "<b>Before starting:</b> make a manual save in a spare slot and move at least $5,000 into Family Savings.",
+   "At the Visitor Center, go up the ramp and follow the long walkway to the lockers at the very end. Take the bag.",
+   "Head back toward the car – what happens next is scripted.",
+   "Follow the officer inside and play through the scenes.",
+   "As Lucia, fight your way out alongside Jason to the boat at the docks – use cover, she only has base health and Focus here.",
+   "Help Jason aboard, sail to the offshore waypoint, then on to Cal's house. The next mission starts straight away."
+  ],
+  "tip": "This ends Chapter 1 free roam: you lose all pocket cash and the Key Lento house for good. Grab the <b>Moreland 850</b> shotgun from the floor on the way out of the interrogation room. See <a href=\"gta-6-missables\">missables</a>."
+ },
+ "Just a Scratch": {
+  "start": "Available after Gone Fishing. Bring Jason's own '70 Ganado from his house.",
+  "steps": [
+   "Drive the Ganado to Coastal Auto Care.",
+   "Look at Joey outside the garage and talk to him, then drive into the garage.",
+   "Pick <b>Full Engine</b> first (free), then Cosmetics → Respray and choose any colour. You need both."
+  ],
+  "tip": "Wrecked the Ganado? Make a manual save and load it – the car reappears at the house. Ultimate Edition owners can take the Retro Build kit free here. You can't register stolen cars until Chapter 2."
+ },
+ "Save for the Future": {
+  "start": "After Buck Me. No map marker – it's all done in the BuckMe app, and it isn't needed for the story.",
+  "steps": [
+   "Open the phone, BuckMe → Checking Account → Buck Yourself and send money to Family Savings.",
+   "Cash put in an ATM only fills checking – do the second transfer in the app too.",
+   "Reach the first goal of $5,000 (checking limit rises to $15,000).",
+   "Keep saving as later goals unlock with story progress: $10,000, $100,000, $500,000, $1 million and $2 million."
+  ],
+  "tip": "The $10,000 tier gives 20% off RydeMe fares and $100,000 gives 20% off garages. Never send money you'll need – Family Savings can't be withdrawn. Fast money: <a href=\"gta-6-how-to-get-2-million\">how to get $2 million</a>."
+ },
+ "Lab Fees": {
+  "start": "Available after Gone Fishing. Go to the pink marker in Key Lento – the shop is locked.",
+  "steps": [
+   "Press D-pad Up and call Brian; after the call you can go in.",
+   "Hold L2 / LT on the clerk and press Cross / A. If he pulls a bat, press Triangle / Y to grab it; otherwise one punch with Square / X does it.",
+   "Open the back-room keypad with code <b>0420</b> (also on a notepad) and take the package.",
+   "Call Brian again outside.",
+   "Go to his lockup (green icon), enter <b>7700</b> and put the package in the stash."
+  ],
+  "tip": "You can empty the till before leaving. The <b>$600</b> arrives later in the mailbox outside Jason's house – check it. More codes: <a href=\"gta-6-safe-codes\">safe codes</a>."
+ },
+ "Island Dreams": {
+  "start": "After <a href=\"gta-6-hey-arnold-mission\">Hey Arnold!</a>, talk to Kenton at his Island Dreams shop by the beach in Key Lento.",
+  "steps": [
+   "Drive the boat with the bachelor party out to the marker.",
+   "Use the yellow scuba gear at the back of the boat and jump in. R1 / RB dives, Cross / A surfaces – there's plenty of oxygen.",
+   "Swim through the underwater trench to the shipwreck; the divers follow you.",
+   "Equip the metal detector (bottom-right of the weapon wheel), aim with L2 / LT and sweep the pink area outside the wreck until the light turns green. Grab the chest – three in total.",
+   "Lift the grate trapping Dobbs, hit the shark twice with the harpoon, then swim everyone back to the boat."
+  ],
+  "tip": "The treasure is <b>outside</b> the wreck, not inside. Finishing pays $400 and unlocks underwater treasure hunting across the map."
+ },
+ "Unwanted Attention": {
+  "start": "Available after Gone Fishing. Talk to Cal on the beach in the north of Key Lento.",
+  "steps": [
+   "Drive Cal to the impound in Hamlet (northwest). He adds the police scanner app on the way.",
+   "Climb the fence, then the containers in the back corner. Stay unseen – knocked-out guards bring a patrol.",
+   "Get into the tow truck and press R3 to unhook the red Phoenix, then switch into the Phoenix.",
+   "Wait at the gate while it opens, then escape the search area without wrecking the car.",
+   "Respray it at the marked Hamlet shop and park it in Brian's garage. Take the $150 from the back room.",
+   "Change headwear or glasses from the item wheel, then buy a new outfit next door."
+  ],
+  "tip": "The police scanner tells you when the helicopter leaves – handy for losing the cops: <a href=\"gta-6-wanted-level\">wanted level guide</a>."
  }
 }
