@@ -1025,5 +1025,15 @@
    "Bring everything back to Yasmani."
   ],
   "tip": "The three items pay <b>$20,000</b> total, and other loot sells extra. More codes: <a href=\"gta-6-safe-codes\">safe codes</a>."
+ },
+ "Tie Up Loose Ends": {
+  "start": "Starts by itself after VCIA Takedown. No map marker – it's in the Story list.",
+  "steps": [
+   "Wait for news on the hard drive sale – use the time for side activities and anything left in Chapter 4.",
+   "Valentina calls with an update instead of Raul.",
+   "Call her back from either phone (or select the objective) to speed things up, or keep waiting.",
+   "A note appears at the Y Hotel front desk – picking it up starts Sunset."
+  ],
+  "tip": "Yasmani's optional bank job opens during this wait. Finish your free-roam plans before taking the note – see <a href=\"gta-6-sunset-mission\">Sunset</a>."
  }
 }
