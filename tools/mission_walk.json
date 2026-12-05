@@ -509,5 +509,109 @@
    "Change headwear or glasses from the item wheel, then buy a new outfit next door."
   ],
   "tip": "The police scanner tells you when the helicopter leaves – handy for losing the cops: <a href=\"gta-6-wanted-level\">wanted level guide</a>."
+ },
+ "Clean Up After Donnie": {
+  "start": "Donnie calls Jason the morning after Coming Home; the job is in the swamps southwest of Hamlet.",
+  "steps": [
+   "In the pink search area, ask the fisherman on the docks about the package.",
+   "Inspect the package under the roof just to his right – it's already been emptied.",
+   "Take the boat moored beside it a short way south to the marked shack.",
+   "Deal with the three Kingfishers guarding it, then grab the bag from inside the shack.",
+   "Bring the bag to Donnie's trailer in Key Lento (green fence icon) and put it in the container."
+  ],
+  "tip": "You aren't paid on the spot – the <b>$600</b> turns up later in the mailbox at Jason's house."
+ },
+ "Gone Fishing": {
+  "start": "Starts by itself after the Prologue, as Jason.",
+  "steps": [
+   "Follow Donnie's plane by boat and slow right down beside each floating package so Cal can fish it out.",
+   "Follow the pink route into the swamp. Pick the binoculars from the weapon wheel (L1 / LB), aim with L2 / LT, zoom with D-pad Up and watch the dock.",
+   "Land at the docks and sneak through the camp: Circle / B crouches, click L3 to move faster, R2 / RT then tap Square / X for a silent takedown.",
+   "Head for the big turbine – Donnie is in the shack in the far corner. Free him and finish the fight inside.",
+   "On the way back, check the trailer for optional cash, then fly the seaplane to Brian's marina and taxi up to the dock.",
+   "After meeting Brian, drive Cal home, then go inside Jason's house in the Keys."
+  ],
+  "tip": "Finishing gives you Jason's house and the <b>Just Like Paradise</b> trophy. Don't skip the cash in the trailer."
+ },
+ "Cash Injections": {
+  "start": "After Amateur Hour, Nate texts Lucia. Call him (or wait about a day) and meet him at the Muscle Beach gym on Ocean Beach. Lucia only.",
+  "steps": [
+   "Follow Nate to his car and drive a few blocks north to the marked back alley.",
+   "Open the trunk and take the bag. When the buyers turn on you, press Square / X at the prompt to knock the gun away.",
+   "Clear the alley around Nate first – ignore the car thief for now.",
+   "Take the car the buyers left and stay close behind Nate's stolen car (shooting the driver won't stop it).",
+   "At the motel lot, clear the enemies and take Nate's car back.",
+   "Lose any wanted level, then drive Nate north to the ice-cream shop in Vice Beach."
+  ],
+  "tip": "Focus on driving in the chase – the car only stops at the motel. Losing the cops fast: <a href=\"gta-6-wanted-level\">wanted level guide</a>."
+ },
+ "Headliners": {
+  "start": "After the other Chapter 4 setup missions before VCIA Takedown, go to Club VYB in Washington Beach, talk to Dre'Quan by the entrance and follow his tour.",
+  "steps": [
+   "As Lucia, play with the DJ booth lights as long as you like, then press Circle / B to leave.",
+   "As Jason, fill three VIP tables. Each shows an up-front OFFER and a FOLLOWERS count; hold Circle / B to confirm.",
+   "As Lucia, visit Maleek Rivers and change the lights for his entrance, then check on KD if he got in.",
+   "Collect the late-arriving party from the car to Dre'Quan's right and free up a table for them.",
+   "As Lucia, reach DWNPLY from below the stage and win the fight, then react fast to the prompt in the green room.",
+   "Join the Dimez set – either answer to Dre'Quan ends the night."
+  ],
+  "tip": "A strong table line-up: Donatello Lambrini's group (most followers), the Game Developer (biggest up-front offer) and KD. Moving the Game Developer later still keeps their <b>$50,000</b>. You also get Brass Knuckles."
+ },
+ "Watch It": {
+  "start": "After Making Gainz, as Jason. Go to the marked store in Vice Beach to meet Dre'Quan.",
+  "steps": [
+   "Go upstairs and wait while Dre'Quan finishes with the clerk, then drive with him.",
+   "Head south to the Cruda parking lot and take the ramps to the top floor; park beside the marked car.",
+   "Help Dre'Quan win the fistfight, then take cover from the car of gunmen and watch the stairs for more.",
+   "Drive out before the police arrive.",
+   "At Nola (south Ocean Beach) pick one of the two mannequin outfits – Dre'Quan pays and wears the other.",
+   "Drive north to the Doight d'Or hotel and follow him out the back to meet Royce."
+  ],
+  "tip": "After the shootout, turn toward the <b>stairs</b> – that's where the next wave comes from."
+ },
+ "Fully Catered": {
+  "start": "Raul calls after Power Play (usually around Close Surveillance and Delivery Method). Either character; go to the marked spot at the airport.",
+  "steps": [
+   "Don't walk through the catering yard – workers report you. Circle round the right side and climb the low part of the building onto the roof.",
+   "Cross the roof and drop down on the left side of the middle Plane & Simple truck.",
+   "Break in straight away (the Slim Jim is quickest) and drive out of the airport.",
+   "Deliver the truck to the Rockridge drop-off.",
+   "In the planning room, grab bundles of prop cash and pack the bags until the mission ends."
+  ],
+  "tip": "The whole trick is staying unseen – the roof route skips the yard and its workers entirely."
+ },
+ "Pay Abe's Fee": {
+  "start": "Right after Party Hard, a text from Abe's law group asks for $75,000. No map marker.",
+  "steps": [
+   "Make sure you have $75,000 in checking.",
+   "Open BuckMe and send $75,000 to Lucretia Law Group.",
+   "The objective completes as soon as the payment goes through – no need to visit Abe."
+  ],
+  "tip": "Paying is required; the story won't move on until you do. Short on cash? See <a href=\"gta-6-how-to-get-2-million\">how to get $2 million</a>. It all starts at <a href=\"gta-6-lawyer-up-mission\">Lawyer Up</a>."
+ },
+ "Sunset": {
+  "start": "After VCIA Takedown, wait until a note is at the Y Hotel front desk (calling Valentina back speeds it up). Either character.",
+  "steps": [
+   "<b>Finish your Chapter 4 free-roam tasks first</b> – free roam doesn't return until late Chapter 5.",
+   "Take the note from the front desk and drive to Ocean Beach Marina on the south side of Vice Beach.",
+   "Board Raul's houseboat and check the bathroom behind the second door on the left.",
+   "Fight to the end of the dock, switching between Jason and Lucia to cover each other. Shoot the helicopter down early.",
+   "Jump in the boat at the end of the dock and use the onboard locker when prompted during the chase.",
+   "At Lucia's signal set the autopilot, pass between the barges, jump clear and hide until <a href=\"gta-6-starting-from-zero-mission\">Starting From Zero</a> begins."
+  ],
+  "tip": "Bringing down the police helicopter early makes the dock fight far easier. See <a href=\"gta-6-missables\">missables</a> before you start."
+ },
+ "Power Play": {
+  "start": "Started by Lucia after Child's Play – go to Kordell's base in Salton.",
+  "steps": [
+   "Do the optional Bad Driver! first if you want it.",
+   "As Lucia, ask the receptionist and go down the hall on the left.",
+   "As Jason, climb the ladder on the right side of the building, cross the roof and drop to the lower level.",
+   "Go down to the ground floor and open the locked door on the right quietly with the Snap Gun.",
+   "Look at the whiteboard (L2 / LT), flip it and photograph the back – that's the real plan.",
+   "As Lucia, line the traffic cones across the road, then stay with the crew.",
+   "Follow Kordell up the construction site and jump to the highway. At the end, take the small car facing away from the wrecks and turn first right to skip the blockade."
+  ],
+  "tip": "Only the <b>back of the whiteboard</b> counts – the shirts and bags are optional photos. The job pays <b>$40,000</b>."
  }
 }
