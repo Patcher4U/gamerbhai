@@ -380,5 +380,58 @@
    "Chase Lucia outside, then race her back to the Y Hotel."
   ],
   "tip": "The <b>Pfister Comet S2</b> has the best base stats. If Jason takes a sports car, give Lucia the truck or SUV for a balanced garage. Both cars are yours to keep – see <a href=\"gta-6-fastest-cars\">fastest GTA 6 cars</a>."
+ },
+ "Building a Life": {
+  "start": "Starts by itself at Jason's house as soon as Clear Skies ends. Played as Jason.",
+  "steps": [
+   "Let Jason and Lucia finish talking, then use the prompt on the left side of the coffee table.",
+   "Follow the prompts to put the screws in.",
+   "Jason spots that the pieces are in the wrong order – follow the prompts to take the screws back out (this is scripted, not a mistake).",
+   "Grab the glass top from the cardboard box behind Lucia and place it on the table to finish."
+  ],
+  "tip": "Can't find the last piece? It's in the box <b>behind Lucia</b>, not with the other parts."
+ },
+ "Swamped": {
+  "start": "After Day Release, Clear Skies and Building a Life, go to Brian's Marina in Key Lento and walk into the back room as Jason.",
+  "steps": [
+   "Ride in Brian's truck to the Kingfishers Camp in northwest Mariana County, then follow him on foot to the pig pen.",
+   "Inspect the pen after the talk.",
+   "Fight off the Kingfishers and stay with Brian – he's the green dot on the minimap.",
+   "Take the helicopter on the left side of the camp and chase the boat carrying Lori.",
+   "Shoot the gang on the ground to cover her. She is moved to another boat whatever you do – that part is scripted.",
+   "Finish the chase by water: pull level with Lori's boat, stay close for the boarding prompt and complete the button sequence on deck."
+  ],
+  "tip": "Want the optional <b>Ring the Bell!</b>? Visit the Rusty Anchor <b>before</b> starting Swamped – Cal's invite is lost once you go ahead. More: <a href=\"gta-6-missables\">missables</a>."
+ },
+ "Buck Me": {
+  "start": "About half a day after Coming Home, Lucia calls Jason to meet her at the Fleeca branch in Key Lento.",
+  "steps": [
+   "Go inside and talk to the teller – she sends you to the manager.",
+   "Talk to the manager at the table in the right corner and follow him to his office. Jason's credit is too poor, so he offers the BuckMe app instead (this is meant to happen).",
+   "Back home, press D-pad Up and open the purple \"B\" BuckMe app – $100 welcome credit is in checking.",
+   "Open Checking Account → Buck Yourself and move the $100 into Family Savings."
+  ],
+  "tip": "Family Savings is one-way: money there can never come out, but it can't be lost either. Each savings goal (the first is $5,000) raises your checking limit. Full guide: <a href=\"gta-6-phone-apps\">phone apps</a>."
+ },
+ "Don Gone": {
+  "start": "Starts by itself after Swamped, at Donnie's trailer in Key Lento. Played as Jason.",
+  "steps": [
+   "Pick up the marked bag from Donnie's bed.",
+   "Click both sticks for Focus to highlight the six items: the photo above the bed by the TV, the flight schedule on the nightstand, the clothes on the shelf in front of the bed.",
+   "Then the three easy-to-miss ones: his ID on the shelf right of the door, the message on the phone and the map on the fridge.",
+   "Outside, fight the three Aviators or just jump in Donnie's car and drive north out of Key Lento.",
+   "Open the trunk, then get rid of the car – sinking it in water works."
+  ],
+  "tip": "Check the trunk <b>before</b> destroying the car: Donnie's <b>H&amp;L .38</b> is a unique gun you can't get later – see <a href=\"gta-6-unique-weapons\">unique weapons</a>."
+ },
+ "Home Sweet Home": {
+  "start": "Starts by itself after Tourist Trap, when you take control of Lucia at Jason's house in Key Lento.",
+  "steps": [
+   "Go into the burning house, deal with the intruders and head back out of the front door.",
+   "A manhunt starts: stay crouched, keep to the dark and out of police sight.",
+   "Head for the main road through the middle of Key Lento, then steal a car or keep going on foot.",
+   "Reach the edge of the search area – a cutscene leads straight into <a href=\"gta-6-discharge-time-mission\">Discharge Time</a>."
+  ],
+  "tip": "Jason's cash in the house can't be saved, so bank your money before Tourist Trap. Grab Tomás's photo from the shelf left of the front door, and call Andy and reach her car unseen to unlock <b>Andy's Jacket</b> (missable)."
  }
 }
