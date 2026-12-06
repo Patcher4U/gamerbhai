@@ -1716,32 +1716,67 @@
   "slug": "gta-6-pc-system-requirements",
   "date": "2026-11-29",
   "emoji": "⚙️",
-  "title": "GTA 6 PC System Requirements: Not Announced Yet (What We Know)",
+  "title": "GTA 6 PC System Requirements: Expected Minimum & Recommended Specs",
   "seo": "GTA 6 PC System Requirements",
-  "desc": "Rockstar hasn't released GTA 6 PC system requirements because there's no PC version yet. Any 'minimum' or 'recommended' spec list online is a guess. Here's what's known.",
-  "lead": "Will your PC run GTA 6? Nobody can say for sure yet – here's why, and what to watch for.",
+  "desc": "GTA 6 PC requirements aren't official yet. Expected minimum and recommended specs based on PS5/Xbox hardware, the 210 GB console size and Rockstar's past PC ports.",
+  "lead": "Will your PC run GTA 6? Rockstar hasn't said – but the console hardware and Rockstar's history give a solid idea. Every number below is an estimate.",
   "sections": [
    [
     "Official requirements",
-    "<b>None.</b> GTA 6 has no announced PC version, so Rockstar hasn't published minimum or recommended specs. Spec lists on other sites are guesses."
+    "<b>Not announced.</b> GTA 6 is out only on PS5 and Xbox Series X|S, and Rockstar hasn't confirmed a PC version or specs. Any list – including ours – is an educated estimate."
    ],
    [
-    "What the consoles tell us",
-    "GTA 6 runs natively only on PS5 and Xbox Series X|S; Xbox One can only stream it through Xbox Cloud Gaming. A PC version will likely need modern hardware, but real numbers only come with Rockstar's announcement."
+    "What the consoles use",
+    "<div class=\"gtable\"><table class=\"cheats cw\"><thead><tr><th>Part</th><th>PS5 / Xbox Series X (approx.)</th></tr></thead><tbody><tr><td>CPU</td><td>8-core AMD Zen 2, ~3.5–3.8 GHz</td></tr><tr><td>GPU</td><td>AMD RDNA 2, ~10–12 teraflops</td></tr><tr><td>Memory</td><td>16 GB shared GDDR6</td></tr><tr><td>Storage</td><td>Fast NVMe SSD; GTA 6 needs about 210 GB on PS5 (PlayStation says clear 212 GB)</td></tr></tbody></table></div><p>The game targets 30 fps on consoles, so a PC needs at least console-class hardware for a similar experience.</p>"
    ],
    [
-    "Play on PC without upgrading",
-    "With Remote Play your console does the work, so even a basic laptop can show the game – see <a href=\"gta-6-play-on-pc\">how to play GTA 6 on PC</a>."
+    "Our expected PC specs (estimate)",
+    "<div class=\"gtable\"><table class=\"cheats cw\"><thead><tr><th></th><th>Expected minimum (1080p, low–medium, 30 fps)</th><th>Expected recommended (1440p, high, 60 fps)</th></tr></thead><tbody><tr><td>CPU</td><td>6-core, e.g. Ryzen 5 3600 / Core i5-10400</td><td>8-core, e.g. Ryzen 7 7700 / Core i7-12700</td></tr><tr><td>GPU</td><td>RTX 2070 Super / RTX 3060 / RX 6700 XT class</td><td>RTX 4070 / RTX 5070 / RX 7800 XT class</td></tr><tr><td>RAM</td><td>16 GB</td><td>32 GB</td></tr><tr><td>Storage</td><td>~210 GB SSD</td><td>~210 GB NVMe SSD</td></tr></tbody></table></div><p>Why these numbers: the minimum roughly matches PS5-level graphics power. For the high end, tech channel Geekerwan estimated from console testing that a <b>Ryzen 7 9700X + RTX 5070</b> could reach 1440p at 60 fps – an estimate, not a test on PC.</p>"
    ],
    [
-    "When will specs be announced?",
-    "Usually together with the PC release date. Follow <a href=\"gta-6-pc-release-date-news\">GTA 6 PC news</a>; we'll update this page when Rockstar posts them."
+    "Rockstar's past PC ports",
+    "<div class=\"gtable\"><table class=\"cheats cw\"><thead><tr><th>Game</th><th>Official minimum GPU</th><th>Official recommended GPU</th><th>Time after console</th></tr></thead><tbody><tr><td>GTA 5 (2015)</td><td>9800 GT 1 GB</td><td>GTX 660 2 GB</td><td>19 months</td></tr><tr><td>Red Dead Redemption 2 (2019)</td><td>GTX 770 2 GB</td><td>GTX 1060 6 GB</td><td>~1 year</td></tr></tbody></table></div><p>Rockstar usually lists modest minimums, because PC versions get extra scaling options. Expect the same pattern for GTA 6.</p>"
+   ],
+   [
+    "Should you upgrade now?",
+    "<b>Not yet.</b> Wait for the official list – prices drop and specs may be lower than feared. If you upgrade anyway, prioritise an NVMe SSD with 250 GB free and a GPU with at least 8 GB of video memory. Play today without a PC upgrade: <a href=\"gta-6-play-on-pc\">how to play GTA 6 on PC</a> · <a href=\"gta-6-cloud-gaming\">cloud gaming</a>."
+   ],
+   [
+    "Release date & fakes",
+    "PC timing is unconfirmed (one report says early 2027): <a href=\"gta-6-pc-release-date-news\">GTA 6 PC news</a>. Any \"GTA 6 PC download\" now is fake or malware: <a href=\"gta-6-pc-crack-torrent\">the truth about the PC crack</a>. Roman Urdu: <a href=\"gta-6-pc-requirements-urdu\">PC requirements Urdu mein</a>."
    ]
   ],
   "sources": [
    [
-    "Vice",
-    "https://www.vice.com/en/article/gta-6-pc-online-release-date/"
+    "TweakTown (file size)",
+    "https://www.tweaktown.com/news/114341/grand-theft-auto-6-download-size-revealed-and-yes-its-over-200-gb/index.html"
+   ],
+   [
+    "TweakTown (Geekerwan estimate)",
+    "https://www.tweaktown.com/news/114837/a-2-000-pc-with-a-ryzen-7-9700x-and-rtx-5070-could-run-gta-6-at-1440p-and-60-fps/index.html"
+   ],
+   [
+    "HotHardware",
+    "https://hothardware.com/news/can-my-pc-run-gta-6-min-rec-specs"
+   ],
+   [
+    "Rockstar Support (GTA V / RDR2 PC specs)",
+    "https://support.rockstargames.com/"
+   ]
+  ],
+  "updated": "2026-12-06",
+  "faq": [
+   [
+    "What are the GTA 6 PC system requirements?",
+    "Rockstar hasn't announced them. Based on console hardware, expect roughly a 6-core CPU, 16 GB RAM, an RTX 2070 Super / RTX 3060 / RX 6700 XT class GPU and about 210 GB of SSD space as a minimum."
+   ],
+   [
+    "Can a GTX 1650 run GTA 6?",
+    "Probably not well. GTA 6 is built for PS5/Xbox Series hardware, which is far stronger than a GTX 1650; wait for the official specs."
+   ],
+   [
+    "How much storage does GTA 6 need?",
+    "About 210 GB on PS5 (PlayStation recommends clearing 212 GB). A PC version will likely need a similar amount on an SSD."
    ]
   ]
  },
@@ -2220,6 +2255,149 @@
    [
     "TweakTown",
     "https://www.tweaktown.com/news/114940/209gb-gta-6-pc-version-appears-on-russian-torrent-site/index.html"
+   ]
+  ]
+ },
+ {
+  "slug": "gta-6-update-1-003-000-patch-notes",
+  "date": "2026-12-06",
+  "emoji": "🛠️",
+  "title": "GTA 6 Update 1.003.000 Patch Notes: 117 Fixes Explained",
+  "seo": "GTA 6 Update 1.003.000 Patch Notes",
+  "desc": "GTA 6 update 1.003.000 (title update 930.087.001) is out on PS5 and Xbox with 117 fixes: blocked story missions, stuck weather and time, crashes, Xbox frame rate and the sweaty-player bug.",
+  "lead": "Rockstar's second GTA 6 patch fixes stuck missions, frozen clocks and a famous sweaty bug. Here's everything that changed – including two things the notes don't mention.",
+  "sections": [
+   [
+    "Update at a glance",
+    "<div class=\"gtable\"><table class=\"cheats cw\"><thead><tr><th></th><th></th></tr></thead><tbody><tr><td>Version</td><td>1.003.000 (PS5) · 1.0.3.0 (Xbox) · title update 930.087.001</td></tr><tr><td>Release</td><td>30 November 2026</td></tr><tr><td>Download</td><td>about 1.18 GB on PS5, 2.34 GB on Xbox Series X|S (reported)</td></tr><tr><td>Fixes listed</td><td>117, in ten sections</td></tr></tbody></table></div><p>On PS5 it rolled out in waves, so some players got it a few hours later than others.</p>"
+   ],
+   [
+    "Story and progress fixes",
+    "Rockstar says it fixed <b>many issues across all chapters that blocked progress</b> and several that made story missions not appear. Specific fixes include: being unable to switch characters in Chapter 3 after Gellhorn's Missing Tourists, the time of day not moving in Chapter 2, and weather that got stuck or changed far too fast. Stuck? Our <a href=\"walkthrough\">mission walkthroughs</a> and <a href=\"gta-6-side-missions\">side missions</a> show how each one starts."
+   ],
+   [
+    "Crashes, saving and performance",
+    "More crash fixes, a fix for the wrong <b>\"unable to autosave\"</b> warning, and a fix for the wrong frame rate on <b>Xbox Series X|S after resuming</b> the game. Performance details: <a href=\"gta-6-ps5-vs-ps5-pro-vs-xbox-performance\">PS5 vs PS5 Pro vs Xbox</a>."
+   ],
+   [
+    "Graphics, NPCs and the sweaty bug",
+    "17 visual fixes, including blurry road textures and cars appearing in low detail or popping in. Other sections fix NPC and partner behaviour, vehicle physics, stores and clothing, the UI and the wanted system. And yes – one line fixes players getting <b>stuck permanently sweaty</b>."
+   ],
+   [
+    "Two changes not in the notes",
+    "Players found that the <b>Threaten</b> prompt in store robberies no longer has a cooldown, so hold-ups are quicker (see <a href=\"gta-6-robberies\">robberies</a>), and <b>Photo Mode</b> can now zoom in much closer."
+   ],
+   [
+    "Should you update?",
+    "Yes – especially if a mission never appeared or your character switch was stuck. Updates download automatically when your console is online. The first patch is covered here: <a href=\"gta-6-first-patch-1-002-002\">patch 1.002.002</a>. Roman Urdu: <a href=\"gta-6-update-1-003-urdu\">update 1.003 Urdu mein</a>."
+   ]
+  ],
+  "faq": [
+   [
+    "What is the latest GTA 6 update?",
+    "Update 1.003.000 (title update 930.087.001), released 30 November 2026 for PS5 and Xbox Series X|S with 117 listed fixes."
+   ],
+   [
+    "How big is GTA 6 update 1.003.000?",
+    "About 1.18 GB on PS5 and 2.34 GB on Xbox Series X|S, according to Push Square."
+   ],
+   [
+    "Does the update fix stuck missions?",
+    "Yes. Rockstar lists fixes for issues across all chapters that blocked progress and for story missions not appearing."
+   ]
+  ],
+  "sources": [
+   [
+    "Make Tech Easier",
+    "https://maketecheasier.com/gta-6-update-117-fixes/"
+   ],
+   [
+    "RockstarINTEL",
+    "https://rockstarintel.com/gta-vis-latest-update-includes-2-secret-gameplay-improvements/"
+   ]
+  ]
+ },
+ {
+  "slug": "gta-6-update-1-003-urdu",
+  "date": "2026-12-06",
+  "emoji": "🛠️",
+  "title": "GTA 6 Naya Update 1.003: Kya Kya Theek Hua? (Urdu)",
+  "seo": "GTA 6 Update 1.003 Urdu",
+  "desc": "GTA 6 ka naya update 1.003.000 Roman Urdu mein: 117 fixes, atke hue missions, ruka hua time aur mausam, crash aur Xbox frame rate ka masla theek.",
+  "lead": "Mission nahi aa raha tha ya character switch nahi ho raha tha? Naya update aa gaya hai – yahan aasaan zubaan mein sab kuch.",
+  "sections": [
+   [
+    "Update kab aaya",
+    "<b>30 November 2026</b> ko PS5 aur Xbox par update 1.003.000 aaya. PS5 par takreeban 1.18 GB aur Xbox par 2.34 GB ka hai. Is mein <b>117 fixes</b> hain."
+   ],
+   [
+    "Kya theek hua",
+    "Har chapter ke woh masle jin ki wajah se story aage nahi barhti thi, aur woh missions jo nazar nahi aate the. Chapter 2 mein ruka hua time, atka hua mausam, Chapter 3 mein Missing Tourists ke baad character switch na hona – sab theek. Crash kam hue aur galat \"unable to autosave\" message bhi theek hua."
+   ],
+   [
+    "Chhupi tabdeeliyan",
+    "Dukaan loot'te waqt <b>Threaten</b> button ka intezar khatam, aur Photo Mode mein zyada qareeb zoom ho sakta hai."
+   ],
+   [
+    "Phir bhi atke hain?",
+    "Hamare <a href=\"walkthrough\">mission guides</a> aur <a href=\"gta-6-naye-players-tips\">naye players ke tips</a> dekhein. English: <a href=\"gta-6-update-1-003-000-patch-notes\">full patch notes</a>."
+   ]
+  ],
+  "sources": [
+   [
+    "Make Tech Easier",
+    "https://maketecheasier.com/gta-6-update-117-fixes/"
+   ],
+   [
+    "RockstarINTEL",
+    "https://rockstarintel.com/gta-vis-latest-update-includes-2-secret-gameplay-improvements/"
+   ]
+  ]
+ },
+ {
+  "slug": "gta-6-pc-requirements-urdu",
+  "date": "2026-12-06",
+  "emoji": "💻",
+  "title": "GTA 6 PC Requirements Urdu Mein: Kaun Sa PC Chahiye?",
+  "seo": "GTA 6 PC Requirements Urdu",
+  "desc": "GTA 6 PC ke liye kaun sa processor, graphics card aur kitni RAM chahiye? Roman Urdu mein andaza (official nahi), 210 GB storage aur upgrade ka mashwara.",
+  "lead": "PC upgrade karne ka soch rahe hain? Pehle yeh parhein – official specs abhi nahi aaye, lekin andaza lagaya ja sakta hai.",
+  "sections": [
+   [
+    "Official specs?",
+    "<b>Abhi nahi.</b> GTA 6 sirf PS5 aur Xbox par hai. Rockstar ne PC version ya uski requirements ka elaan nahi kiya. Neeche diye number sirf andaza hain."
+   ],
+   [
+    "Andazan minimum PC",
+    "<div class=\"gtable\"><table class=\"cheats cw\"><thead><tr><th>Cheez</th><th>Minimum (1080p, 30 fps)</th><th>Achha (1440p, 60 fps)</th></tr></thead><tbody><tr><td>Processor</td><td>6-core (Ryzen 5 3600 / i5-10400)</td><td>8-core (Ryzen 7 7700 / i7-12700)</td></tr><tr><td>Graphics card</td><td>RTX 2070 Super / RTX 3060 / RX 6700 XT</td><td>RTX 4070 / RTX 5070</td></tr><tr><td>RAM</td><td>16 GB</td><td>32 GB</td></tr><tr><td>Storage</td><td>~210 GB SSD</td><td>~210 GB NVMe SSD</td></tr></tbody></table></div>"
+   ],
+   [
+    "Laptop ya purana PC?",
+    "GTX 1650 ya purane laptop par GTA 6 theek se chalna mushkil lagta hai. Abhi paise kharch na karein – official list aane tak intezar behtar hai, tab tak qeematein bhi gir sakti hain."
+   ],
+   [
+    "Fake downloads se bachein",
+    "Koi bhi \"GTA 6 PC download\" ya crack is waqt fake hai aur password chura sakta hai: <a href=\"gta-6-pc-crack-urdu\">PC crack ka sach</a>. PC par kab aayega: <a href=\"gta-6-pc-par-kab-aayega\">yahan parhein</a>. English: <a href=\"gta-6-pc-system-requirements\">expected PC specs</a>."
+   ]
+  ],
+  "faq": [
+   [
+    "GTA 6 PC ke liye kitni RAM chahiye?",
+    "Andaza hai ke kam se kam 16 GB RAM chahiye hogi. Official requirements abhi nahi aayin."
+   ],
+   [
+    "GTA 6 kitne GB ka hai?",
+    "PS5 par takreeban 210 GB. PC version bhi itni hi jagah le sakta hai."
+   ]
+  ],
+  "sources": [
+   [
+    "TweakTown",
+    "https://www.tweaktown.com/news/114341/grand-theft-auto-6-download-size-revealed-and-yes-its-over-200-gb/index.html"
+   ],
+   [
+    "HotHardware",
+    "https://hothardware.com/news/can-my-pc-run-gta-6-min-rec-specs"
    ]
   ]
  }
