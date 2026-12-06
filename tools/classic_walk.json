@@ -215,5 +215,271 @@
    ],
    "tip": "Bring full armour and lots of ammo – it's long. Pays $250,000."
   }
+ },
+ "gta-vice-city": {
+  "In The Beginning...": {
+   "steps": [
+    "After the opening scene, get in Lance's car.",
+    "Drive Lance to his hotel, then to the Ocean View Hotel.",
+    "Walk into the hotel to unlock your first safehouse."
+   ],
+   "tip": "Save at the Ocean View Hotel straight away – it's your only safehouse at the start."
+  },
+  "The Party": {
+   "steps": [
+    "Visit Ken Rosenberg's office, then go home and change into the Soiree outfit at a clothes shop.",
+    "Drive to the marina and board Colonel Cortez's yacht.",
+    "Meet Cortez and talk to the guests – no combat."
+   ],
+   "tip": "An easy, combat-free mission that opens the lawyer and Cortez story lines."
+  },
+  "Back Alley Brawl": {
+   "steps": [
+    "Drive to Ammu-Nation with Lance and pick up a pistol.",
+    "Go to the back alley in Washington Beach.",
+    "Kill Leo Teal and his guards, then escape."
+   ],
+   "tip": "Buy body armour first if you can. You get a free cellphone and pistol from this."
+  },
+  "Jury Fury": {
+   "steps": [
+    "Find the first juror and smash his car until he agrees to cooperate.",
+    "Track down the second juror and intimidate him too.",
+    "Lose any wanted level."
+   ],
+   "tip": "Damage the cars with melee hits or by ramming – don't destroy them, just scare the jurors."
+  },
+  "Riot": {
+   "steps": [
+    "Put on the coveralls disguise and go to the factory.",
+    "Join the striking workers outside.",
+    "Start the riot by attacking the guards and damaging property until the goal is met."
+   ],
+   "tip": "Pick up a baseball bat for melee – it also becomes available at Ammu-Nation afterwards."
+  },
+  "Four Iron": {
+   "steps": [
+    "Get the golf club from the marker.",
+    "Go to the Leaf Links golf course and find Avery's rival.",
+    "Kill him with the golf club and escape before security catches you."
+   ],
+   "tip": "Grab a golf cart to chase him if he runs. Unlocks the golf club outfit."
+  },
+  "Demolition Man": {
+   "steps": [
+    "Go to the construction site in Downtown.",
+    "Fly the RC helicopter to pick up bombs.",
+    "Place each bomb on the marked spots in the building before time runs out."
+   ],
+   "tip": "Fly slowly – dropping a bomb loses time. The building collapses once all are placed."
+  },
+  "Treacherous Swine": {
+   "steps": [
+    "Go to Gonzales' penthouse in Vice Point.",
+    "He flees – chase him on foot and by car.",
+    "Catch up and kill him before he gets away."
+   ],
+   "tip": "Gonzales is slow; stay close so he doesn't escape. Unlocks the chainsaw and machete."
+  },
+  "Mall Shootout": {
+   "steps": [
+    "Meet Pierre La Ponce at the Washington Mall.",
+    "When French agents attack, protect him and grab the case.",
+    "Escape the mall and lose the wanted level."
+   ],
+   "tip": "Use cover behind shop stalls – the agents come from several directions. Unlocks the shotgun."
+  },
+  "Guardian Angels": {
+   "steps": [
+    "Collect the sniper gear from the multi-storey car park.",
+    "Climb to the vantage point over the drug deal.",
+    "Snipe the gang members who attack Diaz's men, then help finish the fight."
+   ],
+   "tip": "Pick off enemies near Lance first so he survives. Unlocks the Kruger rifle."
+  },
+  "The Chase": {
+   "steps": [
+    "Chase Diaz's dealer on a bike or car.",
+    "Follow him through the streets without losing him.",
+    "Kill him at his hideout."
+   ],
+   "tip": "A motorbike is best for keeping up in tight streets."
+  },
+  "Phnom Penh '86": {
+   "steps": [
+    "Board the helicopter with Lance.",
+    "Shoot the dealer's men from the air with the gun.",
+    "Land and grab the drugs on foot, then escape."
+   ],
+   "tip": "Aim at the shooters on rooftops first. Unlocks the sniper rifle."
+  },
+  "The Fastest Boat": {
+   "steps": [
+    "Go to the boatyard in Viceport.",
+    "Steal the speedboat Diaz wants.",
+    "Escape the guards and race to the marked dock."
+   ],
+   "tip": "Keep the throttle open and avoid other boats – the chasers are fast."
+  },
+  "Sir, Yes Sir!": {
+   "steps": [
+    "Go to the army convoy and steal the Rhino tank.",
+    "Drive it to Cortez's lockup.",
+    "Watch the damage – the tank explodes if it takes too much."
+   ],
+   "tip": "The tank is tough but slow – stay on main roads and don't fight every car."
+  },
+  "Two Bit Hit": {
+   "steps": [
+    "Put on the Havana outfit to blend in with the Cubans.",
+    "Go to the Haitian funeral.",
+    "Ambush and kill the gang members, then escape."
+   ],
+   "tip": "The disguise stops Cubans from attacking you here. Grab a fast car before starting."
+  },
+  "Death Row": {
+   "steps": [
+    "Drive to the junkyard where Lance is held.",
+    "Fight through Diaz's men to reach him.",
+    "Take Lance to the hospital."
+   ],
+   "tip": "There's a time limit – bring armour and a shotgun to clear the junkyard quickly."
+  },
+  "All Hands On Deck!": {
+   "steps": [
+    "Board Cortez's yacht.",
+    "Defend it from the French agents' attacks with the gun.",
+    "Shoot down the helicopters and boats until Cortez escapes."
+   ],
+   "tip": "Prioritise the helicopters. Reward: $5,000 and the Speeder boat."
+  },
+  "Rub Out": {
+   "steps": [
+    "Go with Lance to Diaz's mansion on Starfish Island.",
+    "Fight through the guards across the grounds.",
+    "Reach Diaz in the main hall and kill him."
+   ],
+   "tip": "Get full armour and an M4 or shotgun – it's a long gunfight. Reward: $50,000 and the Vercetti Estate."
+  },
+  "Shakedown": {
+   "steps": [
+    "Go to the North Point Mall.",
+    "Smash shop windows and threaten owners until each pays protection.",
+    "Escape the police afterwards."
+   ],
+   "tip": "Use a bat on the shop fronts – it's fast and doesn't use ammo."
+  },
+  "Bar Brawl": {
+   "steps": [
+    "Go to the bar in Ocean Beach with your gang.",
+    "Fight DBP Security in the bar.",
+    "Chase and kill the ones who flee."
+   ],
+   "tip": "Let your gang take some of the heat. Unlocks the SPAS 12."
+  },
+  "Stunt Boat Challenge": {
+   "steps": [
+    "Get in the boat.",
+    "Hit every checkpoint through the jumps.",
+    "Finish before the timer runs out."
+   ],
+   "tip": "Line up straight before each ramp – landing sideways slows you down."
+  },
+  "Bombs Away!": {
+   "steps": [
+    "Fly the RC plane.",
+    "Drop bombs on the Cuban dealers' targets.",
+    "Hit them all before the plane runs out of fuel."
+   ],
+   "tip": "Fly low and slow over each target before dropping."
+  },
+  "Dirty Lickin's": {
+   "steps": [
+    "Climb to the sniper position.",
+    "Snipe the Cubans before they overrun the Haitians.",
+    "Keep enough Haitians alive."
+   ],
+   "tip": "Shoot Cubans near the front of the fight first."
+  },
+  "Alloy Wheels of Steel": {
+   "steps": [
+    "Get on the bike.",
+    "Follow the checkpoints around Downtown.",
+    "Finish first."
+   ],
+   "tip": "Practise the course once – shortcuts through alleys help a lot."
+  },
+  "Publicity Tour": {
+   "steps": [
+    "Drive the Love Fist limo around town.",
+    "Keep the speed high enough to stop the bomb going off.",
+    "Finish when the band defuses it."
+   ],
+   "tip": "Use wide roads and avoid traffic – slowing down sets off the bomb."
+  },
+  "Checkpoint Charlie": {
+   "steps": [
+    "Take the boat from the boatyard.",
+    "Collect the drug packages scattered on the ocean.",
+    "Get them all before time runs out."
+   ],
+   "tip": "Reward: $5,000; finishing all boat races too gives $50,000."
+  },
+  "No Escape?": {
+   "steps": [
+    "Get a police uniform and car.",
+    "Go to the police station.",
+    "Break Cam Jones out and escape together."
+   ],
+   "tip": "Lose the wanted level before going back to the Malibu."
+  },
+  "The Shootist": {
+   "steps": [
+    "Go to the shooting range.",
+    "Shoot the targets as fast and accurately as you can.",
+    "Beat Phil Cassidy's score."
+   ],
+   "tip": "Aim for the center of each target – accuracy beats speed."
+  },
+  "The Driver": {
+   "steps": [
+    "Race against Hilary King.",
+    "Follow the checkpoints through the streets.",
+    "Beat him to the finish."
+   ],
+   "tip": "Bring a fast car with good handling. Avoid crashing into traffic."
+  },
+  "The Job": {
+   "steps": [
+    "Plan the heist with your crew at the Malibu.",
+    "Rob El Banco Corrupto Grande.",
+    "Fight your way out and escape the police."
+   ],
+   "tip": "Bring armour and a strong gun. Reward: $50,000 and the Malibu asset."
+  },
+  "Boomshine Saigon": {
+   "steps": [
+    "Phil is injured – drive him to a surgeon.",
+    "Get there before time runs out.",
+    "Avoid crashing on the way."
+   ],
+   "tip": "Reward: $4,000 and Phil's weapons for sale."
+  },
+  "Hit the Courier": {
+   "steps": [
+    "Find the courier.",
+    "Kill him and take the plates.",
+    "Escape the police."
+   ],
+   "tip": "Reward: $5,000; the print works then earns money daily."
+  },
+  "Keep Your Friends Close...": {
+   "steps": [
+    "Go to the mansion after Lance's betrayal.",
+    "Fight through the attackers to the money.",
+    "Chase and kill Lance, then confront Sonny Forelli."
+   ],
+   "tip": "Full armour and plenty of ammo – the final fight is tough. Reward: $30,000 and the Hunter helicopter."
+  }
  }
 }
