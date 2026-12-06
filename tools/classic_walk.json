@@ -773,6 +773,186 @@
     "Take Tanner out as soon as he is on foot to pass the mission."
    ],
    "tip": "Use a heavy, fast car for ramming and keep pushing his car into walls; once it starts smoking he usually bails out."
+  },
+  "Kanbu Bust-out": {
+   "steps": [
+    "Kenji tells you a Yakuza Kanbu has been arrested and must be broken out of the Liberty City police station.",
+    "Steal a police car and take it to 8-Ball's bomb shop so it can be rigged with a timed bomb.",
+    "Park the rigged car beside the cell wall at the police headquarters and get clear before it blows.",
+    "Grab a vehicle with the Kanbu, lose the police, then drop him at the Hyaku Dojo."
+   ],
+   "tip": "Leave the bomb car close to the wall and run well away; a Pay 'n' Spray on the way to the dojo is the quickest way to clear your wanted level."
+  },
+  "Grand Theft Auto": {
+   "steps": [
+    "Kenji needs three sports cars to settle a debt: a Stinger, a Cheetah and an Infernus, all on Staunton Island.",
+    "The Stinger is south of the Liberty Tree building in Bedford Point, the Cheetah at Carson General Hospital in Rockford, and the Infernus near the stadium in Aspatria.",
+    "Deliver each car to the garage near the multistorey car park in Newport.",
+    "Cars must arrive in near-perfect condition; if one is damaged, repair it at the Pay 'n' Spray first."
+   ],
+   "tip": "Drive slowly and avoid traffic on the way back; one scratch-heavy crash means a detour to the Pay 'n' Spray."
+  },
+  "Deal Steal": {
+   "steps": [
+    "Kenji wants a Colombian Cartel deal with the Yardies disrupted so the Yardies take the blame.",
+    "Steal a Yardie Lobo, then pick up the Yakuza associate waiting for you.",
+    "Drive to the meeting spot and take out the Cartel members and destroy their gang cars.",
+    "Pick up the briefcase they leave behind and bring it back to Kenji's casino."
+   ],
+   "tip": "Bring a strong weapon like an Uzi or AK-47; starting the fight from inside the Lobo protects you from the first volley."
+  },
+  "Shima": {
+   "steps": [
+    "Kenji sends you to collect protection money from three businesses.",
+    "The first two briefcases are easy to grab, but a Diablo gangster opens fire at the second stop, so take him out.",
+    "At the third stop, a supermarket, the owner says the Diablos robbed him and took the cash.",
+    "Drive to Hepburn Heights in Portland, defeat the Diablos there, take the briefcase, and return to the casino."
+   ],
+   "tip": "The Diablos in Hepburn Heights come in numbers; drive past and pick a few off from the car before getting out."
+  },
+  "Silence the Sneak": {
+   "steps": [
+    "Ray wants his former partner Leon McAffrey silenced for informing on him.",
+    "You get 12 grenades; drive to McAffrey's safehouse in Newport.",
+    "Throw a grenade through the open window to set the building alight and force him out.",
+    "McAffrey flees in a Sentinel from the garage; stop him before he escapes while police shoot at you."
+   ],
+   "tip": "Park your car across the garage exit before throwing the grenade, so the Sentinel cannot get far."
+  },
+  "Arms Shortage": {
+   "steps": [
+    "Ray asks you to back up his friend Phil Cassidy against a Colombian Cartel attack.",
+    "Drive to Phil's base in Rockford and pick up the weapons laid out for you.",
+    "Waves of Cartel members arrive in Cartel Cruisers; hold your position with Phil until every attacker is down.",
+    "After the fight, Phil's base becomes a place to buy military weapons."
+   ],
+   "tip": "Use the cover around the yard and keep Phil alive; aim for attackers as they get out of their cars."
+  },
+  "Evidence Dash": {
+   "steps": [
+    "Ray says compromising photos of Donald Love are being moved around Staunton Island in an armoured Bobcat.",
+    "Get a sturdy car and find the Bobcat; it cannot be destroyed by fire, bullets or explosions.",
+    "Ram it from behind to knock the six photos loose and collect them.",
+    "Once you have all six, destroy the car you used to cover the trail."
+   ],
+   "tip": "Ram it at a moderate angle and stop quickly to grab each photo before it gets run over or lost in traffic."
+  },
+  "Gone Fishing": {
+   "steps": [
+    "Ray thinks his partner is an informer and wants him dealt with.",
+    "Take the Predator boat at Callahan Point and sail to Portland Rock where the partner is fishing.",
+    "Chase his boat around the harbour while dodging the explosive barrels he drops behind him.",
+    "Once his boat is badly damaged he heads for Portland Beach and runs on foot; take him out before he escapes."
+   ],
+   "tip": "Stay slightly to one side of his wake so you avoid the barrels while still landing shots."
+  },
+  "Plaster Blaster": {
+   "steps": [
+    "McAffrey survived and is being moved by ambulance from Carson General Hospital to the police headquarters.",
+    "Get to the hospital as the ambulance leaves and chase it.",
+    "Ram it until McAffrey falls out in his full-body cast.",
+    "Keep hitting him until the cast breaks and he is taken out."
+   ],
+   "tip": "A fast, heavy car makes the ramming quicker; running him over repeatedly is the easiest way to break the cast."
+  },
+  "Marked Man": {
+   "steps": [
+    "Ray is about to be taken out and needs a ride to Francis International Airport within three minutes.",
+    "The Shoreside Lift Bridge is blocked by armed agents, so use the Porter Tunnel instead.",
+    "Drive Ray through the tunnel and up to the airport terminal.",
+    "Ray thanks you with the keys to a lockup in Newport, which holds useful rewards."
+   ],
+   "tip": "Grab a fast car before starting and head straight for the Porter Tunnel entrance in Rockford; avoid the bridge completely."
+  },
+  "Liberator": {
+   "steps": [
+    "Donald Love asks you to rescue an elderly gentleman held by the Colombian Cartel in a compound in Aspatria.",
+    "Steal a Cartel Cruiser in Fort Staunton so the guards let you through the gate.",
+    "Once inside, the Cartel recognises you; defeat every gang member in the compound.",
+    "Search the garages to find the gentleman, then drive him back to Donald Love."
+   ],
+   "tip": "Hidden Cartel members wait in every garage, so open them with your weapon ready."
+  },
+  "Waka-Gashira Wipeout!": {
+   "steps": [
+    "Donald Love wants a war between the Yakuza and the Cartel to drive down property prices.",
+    "Steal a Cartel Cruiser so the blame falls on the Colombians.",
+    "Drive to the car park in Newport where Kenji Kasen is meeting.",
+    "Run Kenji down with the Cruiser and escape the scene."
+   ],
+   "tip": "Do not get out of the Cruiser; staying in the Cartel car is what makes the frame-up work."
+  },
+  "A Drop in the Ocean": {
+   "steps": [
+    "A Dodo plane will drop packages into the sea, and Donald Love wants them first.",
+    "Drive to the waterfront and grab a boat.",
+    "Follow the plane as it flies over the water and collect all six packages it drops.",
+    "Escape the police and deliver the packages to the Love Media building."
+   ],
+   "tip": "Stay just behind the plane rather than under it, so each package lands ahead of your boat."
+  },
+  "Grand Theft Aero": {
+   "steps": [
+    "Donald says the real package is still aboard the plane impounded at Francis International Airport.",
+    "Go to his hangar, where Cartel gunmen have taken over; defeat all six.",
+    "The package is gone; follow the clue to the Panlantic construction site in Fort Staunton.",
+    "Fight up the site using the lift, confront Miguel and Catalina, and recover the package for Donald."
+   ],
+   "tip": "The construction site has many gunmen on different levels; armour up before you go and clear each floor before using the lift."
+  },
+  "Escort Service": {
+   "steps": [
+    "Donald needs the elderly gentleman driven safely in a Securicar to Pike Creek, Shoreside Vale.",
+    "Follow the Securicar in your own car.",
+    "Cartel Cruisers try to ram it; block and destroy them before the Securicar takes too much damage.",
+    "Stay with the Securicar until it reaches the destination."
+   ],
+   "tip": "An armoured or heavy car lets you shove Cruisers off the road; shooting from the car with an Uzi also helps."
+  },
+  "Decoy": {
+   "steps": [
+    "Police and SWAT surround the gentleman's warehouse in Pike Creek.",
+    "Get into the van there to act as a decoy, which gives you a six-star wanted level.",
+    "Drive the van away so the police chase you while the gentleman escapes.",
+    "Survive and keep the van in one piece until the timer runs out."
+   ],
+   "tip": "Keep moving on wide roads and avoid dead ends; the van has to survive, so dodge roadblocks instead of ramming them."
+  },
+  "Love's Disappearance": {
+   "steps": [
+    "Go to the top floor of the Love Media building looking for more work.",
+    "The penthouse is empty and Donald Love is gone.",
+    "Look around to find the empty box that held the package you collected for him.",
+    "Leave the building to finish this short story mission."
+   ],
+   "tip": "This is a short story mission with no combat; it unlocks the next missions in Shoreside Vale."
+  },
+  "Bait": {
+   "steps": [
+    "Asuka learns that Catalina has sent three Cartel death squads to find you in Shoreside Vale.",
+    "Find each squad of four Cartel members in Sentinels around Pike Creek and Cedar Grove.",
+    "Get their attention and lead them back to Asuka's trap, where armed Yakuza wait.",
+    "Once all three squads are defeated, the mission is complete."
+   ],
+   "tip": "Drive a fast car and keep just ahead of the squad so they follow you all the way to the trap."
+  },
+  "Ransom": {
+   "steps": [
+    "Ride the lift to the top floor of the construction site.",
+    "Asuka and Miguel have been taken out and Maria is missing.",
+    "Read the ransom note left by Catalina: she wants $500,000 for Maria.",
+    "Head back to the lift; the final mission, The Exchange, is now open."
+   ],
+   "tip": "Make sure you have at least $500,000 before starting The Exchange, as the payment is required."
+  },
+  "The Exchange": {
+   "steps": [
+    "Bring the $500,000 ransom to the Cartel mansion in Cedar Grove; your weapons are taken at the gate.",
+    "Catalina takes the money and orders you killed; knock out your guard and grab his pistol.",
+    "Fight out of the mansion and chase Catalina's helicopter to Cochrane Dam, defeating Cartel gunmen on the way.",
+    "Free Maria at the dam, pick up the rocket launcher and shoot down Catalina's helicopter to finish the game."
+   ],
+   "tip": "Pick up weapons from fallen gunmen as you go, and save the rocket launcher shots for the helicopter at the end."
   }
  }
 }
