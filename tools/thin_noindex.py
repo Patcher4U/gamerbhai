@@ -11,12 +11,22 @@ CORE = {"index", "faq", "news", "trailers", "price", "community", "404", "about"
         "articles", "pc", "contest", "privacy", "terms", "contact"}
 TAG = '<meta name="robots" content="noindex, follow">'
 thin, fixed = [], 0
+# AdSense safety: pages with adult wording (mostly quoted GTA Wiki text) get no ads (data-page="adult", in app.js MONEY.noAdPages) and noindex
+ADULT = re.compile(r"child porn|pornograph|internet porn|porn ?star|\bnude\b|\bxxx\b|xxx ?mags|hot coffee mod", re.I)
+DROP = re.compile(r"<(li|tr)\b[^>]*>(?:(?!</\1>).)*?child pornography.*?</\1>", re.I | re.S)
 for f in sorted(os.listdir(SITE)):
     if not f.endswith(".html"): continue
     slug = f[:-5]
     if slug in CORE or slug.startswith("gta-6-") or slug.startswith("gta-6"): continue
     p = os.path.join(SITE, f); s = open(p, encoding="utf-8").read()
     if "<main" not in s: continue
+    s2 = DROP.sub("", s)
+    if ADULT.search(s2[s2.find("<main"):s2.find("</main>")]):
+        s2 = re.sub(r'data-page="[^"]*"', 'data-page="adult"', s2, count=1)
+        if TAG not in s2: s2 = s2.replace('<meta name="viewport"', TAG + '\n<meta name="viewport"', 1)
+        if s2 != s: open(p, "w", encoding="utf-8").write(s2); fixed += 1
+        thin.append(slug); continue
+    if s2 != s: open(p, "w", encoding="utf-8").write(s2); s = s2; fixed += 1
     m = s[s.find("<main"):s.find("</main>")]
     m = re.sub(r'<p class="note">.*?</p>', "", m, flags=re.S)
     words = len(re.sub(r"<[^>]+>", " ", m).split())
