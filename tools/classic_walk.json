@@ -481,5 +481,151 @@
    ],
    "tip": "Full armour and plenty of ammo – the final fight is tough. Reward: $30,000 and the Hunter helicopter."
   }
+ },
+ "gta-3": {
+  "Give Me Liberty": {
+   "steps": [
+    "After the opening cutscene on the bridge, get into the waiting car with 8-Ball.",
+    "Drive to the hideout marked on the radar and step inside to change out of the prison clothes.",
+    "Get back in the car and drive 8-Ball to Luigi's club in the Red Light District.",
+    "Stop in the marker outside the club to finish."
+   ],
+   "tip": "There is no timer and no wanted level here – use the drive to learn the controls and the radar blips before the real work starts."
+  },
+  "Luigi's Girls": {
+   "steps": [
+    "Wait outside the club while 8-Ball talks to Luigi.",
+    "Drive to the clinic shown on the radar to collect Misty.",
+    "Stop in the marker and wait for her to get in.",
+    "Drive her back to Luigi's club to finish."
+   ],
+   "tip": "Drive carefully – a wrecked car means finding a new one with her inside. Passing this mission gives you $1,500 and your first safehouse."
+  },
+  "Don't Spank Ma Bitch Up": {
+   "steps": [
+    "Read Luigi's letter, then pick up the baseball bat from the marked alley.",
+    "Drive to Portland Harbor and find the dealer.",
+    "Knock him down with the bat and take his Stallion.",
+    "Get the car resprayed at the Pay 'n' Spray, then park it inside Luigi's lock-up."
+   ],
+   "tip": "Don't shoot or ram the Stallion – it is the car you have to deliver. The respray clears any wanted level you picked up."
+  },
+  "Drive Misty For Me": {
+   "steps": [
+    "Drive to the building in Hepburn Heights marked on the radar.",
+    "Honk the horn so Misty comes out and gets in.",
+    "Drive her to Joey's Garage in Trenton.",
+    "Walk into the garage to meet Joey and finish."
+   ],
+   "tip": "This is an easy delivery – the only way to fail is to damage the car or attack Misty, so avoid gang areas on the way."
+  },
+  "Mike Lips Last Lunch": {
+   "steps": [
+    "Drive to Marco's Bistro in Saint Mark's and take Mike Forelli's Idaho parked outside.",
+    "Drive it to 8-Ball's garage in Harwood to get a bomb fitted.",
+    "Rush the car back to its parking spot outside the bistro before the timer ends.",
+    "Park it, arm the bomb and walk away – the mission ends when Mike drives off."
+   ],
+   "tip": "Time is short, so plan the fastest route to Harwood before you take the car. Keep the Idaho in good shape – a smoking car looks suspicious and may fail the job."
+  },
+  "Farewell 'Chunky' Lee Chong": {
+   "steps": [
+    "Go to the Ammu-Nation shown on the radar and pick up the free pistol Joey arranged.",
+    "Drive into Chinatown, which is Triad territory.",
+    "Find Chunky Lee Chong at his noodle stand.",
+    "Take him out before he escapes – his guards will fight back."
+   ],
+   "tip": "Approach in a car so you can retreat if the Triads swarm you. Aim at Chunky first; once he is down the mission is passed."
+  },
+  "Van Heist": {
+   "steps": [
+    "Find the armoured Securicar driving around Portland (it shows on the radar).",
+    "Ram it several times with your car – bullets won't hurt it.",
+    "When the guards panic and jump out, take the van.",
+    "Drive it to Joey's lock-up at Portland Harbor and leave it inside."
+   ],
+   "tip": "Use a heavy car for ramming and hit the van from the side. A wanted level is likely, so lose the police before pulling into the lock-up."
+  },
+  "Cipriani's Chauffeur": {
+   "steps": [
+    "Meet Toni Cipriani at Joey's Garage and let him get in.",
+    "Drive him to the laundry in Chinatown and wait with the engine running.",
+    "When the Triads ambush Toni, get him back in the car and drive away fast.",
+    "Take him to Momma's Restaurante in Saint Mark's."
+   ],
+   "tip": "Park facing the exit so you can drive off instantly. Toni can be hurt in the ambush, so don't wait around outside the laundry."
+  },
+  "Dead Skunk in the Trunk": {
+   "steps": [
+    "Drive to Greasy Joe's diner at Callahan Point and get into the Manana parked there.",
+    "Fight off or out-drive the Forelli cars that attack you.",
+    "Drive the Manana to the car crusher in Harwood.",
+    "Park it in the crusher and step out to finish."
+   ],
+   "tip": "Don't let the Manana get destroyed – it is a weak car. If the Forelli cars block you, step out, deal with them, then carry on."
+  },
+  "The Getaway": {
+   "steps": [
+    "Drive to the robbers' hideout and honk the horn.",
+    "Wait for all three robbers to get in.",
+    "Take them to the bank in Chinatown before 5 o'clock in-game.",
+    "When they run out, lose the police and drive them back to the hideout."
+   ],
+   "tip": "You need a car with four seats. Leave early – the bank closes at 5. A quick Pay 'n' Spray stop is the easiest way to clear the wanted level."
+  },
+  "Taking Out the Laundry": {
+   "steps": [
+    "Collect the grenades 8-Ball left at his autoyard in Harwood.",
+    "Find the first Triad laundry truck on the radar and follow it.",
+    "Destroy it with grenades or by attacking it until it blows up.",
+    "Repeat for the remaining trucks to finish."
+   ],
+   "tip": "Throw grenades ahead of the moving truck rather than straight at it. The Triads will turn hostile in Chinatown after this mission."
+  },
+  "The Pick-Up": {
+   "steps": [
+    "Read Toni's note at Momma's Restaurante.",
+    "Drive to the laundry in Chinatown and pick up the cash briefcase in the alley.",
+    "Fight off the Triads who block the alley.",
+    "Take the money back to Momma's Restaurante in Saint Mark's."
+   ],
+   "tip": "Arrive with full health and armour if you can – the ambush comes from both ends of the alley, so back into a corner."
+  },
+  "Salvatore's Called a Meeting": {
+   "steps": [
+    "Collect the black limo and Joey from Joey's Garage.",
+    "Pick up Luigi at his club, then Toni at Momma's Restaurante.",
+    "Break through the Triad ambush and barricade of laundry trucks.",
+    "Drive into the garage at Salvatore's Gentlemen's Club in Saint Mark's."
+   ],
+   "tip": "The limo is long and slow to turn – take wide corners. Keep moving through the ambush; stopping lets the Triads damage the car."
+  },
+  "Triads and Tribulations": {
+   "steps": [
+    "Meet the Leone mobsters and drive into the gang war in Chinatown.",
+    "Find and take out the first Triad warlord and his crew.",
+    "Do the same for the second warlord.",
+    "At the third location, throw grenades over the wall to finish."
+   ],
+   "tip": "Your mobster partners help in fights, so keep them alive and stay behind cover. Grenades are the safest tool at the final spot."
+  },
+  "Blow Fish": {
+   "steps": [
+    "Go to 8-Ball's autoyard in Harwood and take the rigged Trashmaster.",
+    "Drive slowly – bumping into things can set the bomb off.",
+    "Enter the Turtle Head fishing factory in Chinatown.",
+    "Park the truck by the target, arm the bomb and run before it explodes."
+   ],
+   "tip": "Take quiet streets and brake early: the Trashmaster is heavy. This mission ends the Triad storyline and unlocks Salvatore's missions."
+  },
+  "I Scream, You Scream": {
+   "steps": [
+    "Answer El Burro's payphone in Hepburn Heights.",
+    "Pick up the bomb case he left in Harwood.",
+    "Find and take an ice cream van.",
+    "Park it near the warehouse in Atlantic Quays, wait for the mafiosos to gather, then walk away and set it off."
+   ],
+   "tip": "Play the van's jingle and wait until a crowd forms before you detonate. Stand well clear of the van first."
+  }
  }
 }
