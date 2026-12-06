@@ -626,6 +626,153 @@
     "Park it near the warehouse in Atlantic Quays, wait for the mafiosos to gather, then walk away and set it off."
    ],
    "tip": "Play the van's jingle and wait until a crowd forms before you detonate. Stand well clear of the van first."
+  },
+  "Chaperone": {
+   "steps": [
+    "Go to Salvatore's mansion in Saint Mark's and watch the cutscene where he asks you to look after Maria while he holds a meeting.",
+    "Take the black limo out of the garage and drive Maria to her contact Chico at the rail station on the Chinatown waterfront.",
+    "Pull up next to Chico and wait while Maria talks to him; he tells her about a party at a warehouse in Atlantic Quays.",
+    "Drive Maria to the warehouse party and wait outside in the limo.",
+    "When the police raid the party, Maria runs back to the car – drive off, lose the wanted level and take her back to the mansion garage."
+   ],
+   "tip": "A limo is long and slow to turn, so lose the police on wide roads and avoid alleys; a respray at a Pay 'n' Spray clears the wanted level fast."
+  },
+  "Cutting the Grass": {
+   "steps": [
+    "Visit Salvatore at his mansion; he suspects Curly Bob, a worker at Luigi's club, of passing Leone secrets to the Colombian Cartel.",
+    "Drive to Luigi's club in the Red Light District and wait for Curly Bob to walk out and get into a taxi.",
+    "Follow the taxi at a distance – if you drive too close or ram it, Curly will notice you and the mission fails.",
+    "The taxi stops at Portland Harbor, where Curly meets Catalina and Miguel and gives away the family's secrets.",
+    "Once the meeting ends, take Curly out before he escapes to finish the job."
+   ],
+   "tip": "Keep the taxi just inside the radar range rather than right behind it; a slow, quiet car makes the tail much easier."
+  },
+  "Bomb Da Base: Act I": {
+   "steps": [
+    "After Salvatore asks you to destroy the Cartel's ship, the mission marker leads you to 8-Ball's bomb shop in Harwood.",
+    "Drive to the shop and knock on the door to talk with 8-Ball.",
+    "8-Ball agrees to help with the ship but says the job will cost money, which you must bring for Act II."
+   ],
+   "tip": "This short part only sets up the next mission, so start saving cash now – side jobs like taxi or police missions help you collect the money faster."
+  },
+  "Bomb Da Base: Act II": {
+   "steps": [
+    "Collect $100,000 in cash, then return to 8-Ball's place in Harwood and knock again.",
+    "8-Ball's hands are still injured, so he sets the bomb while you cover him; he gives you a sniper rifle.",
+    "Drive with 8-Ball to Portland Harbor and climb to the high vantage point overlooking the Cartel ship.",
+    "Fire the first shot as the signal, then pick off every Cartel guard on the deck as 8-Ball walks through the ship.",
+    "Keep watching his route until he plants the bomb and escapes – the ship explodes and the mission is passed."
+   ],
+   "tip": "Clear the guards closest to 8-Ball's path first; if he takes too much damage the mission fails, so do not move on until his way is safe."
+  },
+  "Last Requests": {
+   "steps": [
+    "Salvatore congratulates you on the ship job and asks for one last favour: take a car with a body in it from the Red Light District to the crusher.",
+    "On the way, Maria sends a pager message warning you that the car is a trap.",
+    "Ignore the car and drive to the small slip under the Callahan Bridge at Callahan Point.",
+    "Meet Maria and Asuka Kasen, then take the boat with both of them across the water to Newport, Staunton Island.",
+    "After the cutscene, Asuka points you to a new safehouse in Belleville – Staunton Island is now unlocked."
+   ],
+   "tip": "Leave the trap car alone completely; after this mission the Leone Mafia turns hostile in Portland, so drive carefully when you go back there."
+  },
+  "The Crook": {
+   "steps": [
+    "Answer Marty Chonks' phone call at the Bitch'n' Dog Food Factory in Portland and get into the car he leaves for you.",
+    "Drive to the bank manager's location shown on the radar and pick him up.",
+    "Take him back to the dog food factory and wait while Marty deals with him.",
+    "Drive the car to the crusher at the Portland car yard, step out and let the crane lift it to destroy the evidence."
+   ],
+   "tip": "This is the first of four short Marty jobs; they are easy money early in the game and unlock one after another."
+  },
+  "The Thieves": {
+   "steps": [
+    "Take the next call at the payphone near the dog food factory and get into Marty's car.",
+    "Pick up the two thieves at the marked location and drive them to the factory.",
+    "After the drop-off, take the car to a Pay 'n' Spray to change its colour and hide the evidence.",
+    "Bring the freshly sprayed car back to the factory and get out to pass."
+   ],
+   "tip": "The nearest Pay 'n' Spray is close by in Portland, so this one takes only a few minutes; avoid crashing so the car stays in good shape."
+  },
+  "The Wife": {
+   "steps": [
+    "Take Marty's next call and get the car from inside the factory yard.",
+    "Drive to Classic Nails in the Red Light District and pick up Marty's wife.",
+    "Bring her back to the Bitch'n' Dog Food Factory.",
+    "Get rid of the car by driving it into the sea near Portland Beach and swim or walk back to shore."
+   ],
+   "tip": "Jump out on the shore just before the car rolls into the water – Claude cannot swim, so falling in with the car ends the mission."
+  },
+  "Her Lover": {
+   "steps": [
+    "Answer the last of Marty's calls and get into the car waiting for you.",
+    "Pick up Carl, the man at the marked location, who thinks he is going to meet someone.",
+    "Drive him to the dog food factory to finish Marty's final job."
+   ],
+   "tip": "After this mission Marty's phone goes quiet – the next chain of phone jobs comes from El Burro in Hepburn Heights."
+  },
+  "Turismo": {
+   "steps": [
+    "Answer El Burro's call in Hepburn Heights; he wants you to win a street race that starts near the old school hall by the Callahan Bridge.",
+    "Get a fast car – a sports car like the Banshee or Infernus is ideal – and drive into the starting grid marker.",
+    "Race through every checkpoint around Portland in order.",
+    "Cross the last checkpoint in first place to win."
+   ],
+   "tip": "Learn the route on the radar before the start and brake early for tight corners; in the Definitive Edition winning in under 180 seconds also unlocks the 'By a Mile' achievement."
+  },
+  "Trial By Fire": {
+   "steps": [
+    "Take El Burro's call; he wants revenge on the Triads who wrecked his car.",
+    "Drive to the edge of Chinatown and pick up the flamethrower he has hidden there.",
+    "Hunt down Triad members around Chinatown and take out 25 of them before the two-minute timer ends.",
+    "Keep moving between groups – the counter on screen shows how many are left."
+   ],
+   "tip": "Triads gather in groups on the Chinatown streets, so short bursts on a crowd save fuel and time; stay out of your own fire so you do not catch light."
+  },
+  "Sayonara Salvatore": {
+   "steps": [
+    "Asuka Kasen asks you to prove your loyalty to the Yakuza by taking out Salvatore Leone.",
+    "Get a long-range weapon – a sniper rifle is best – and travel back to Portland.",
+    "Wait near Luigi's club in the Red Light District until Salvatore comes out with his bodyguards.",
+    "Take him out before he reaches his car and escapes, then deal with the Mafia guards and leave the area."
+   ],
+   "tip": "Find a rooftop or a high spot near the club before Salvatore arrives; if he gets into his car you can still chase it, but it is much harder."
+  },
+  "Under Surveillance": {
+   "steps": [
+    "Visit Asuka's condo, meet her brother Kenji, and learn that an FBI surveillance team is watching the Yakuza.",
+    "Find three groups of watchers within 6 minutes 30 seconds; you can deal with them in any order.",
+    "One pair waits on the small island in the Belleville Park lake, and another pair sits in a black van in Bedford Point.",
+    "The last group of six armed men is on the balconies of a tower opposite Kenji's casino in Torrington.",
+    "Take out all three groups before the timer ends to pass."
+   ],
+   "tip": "Start with the casino tower group while you have full health, since they are the most dangerous; a sniper rifle from a distance keeps you out of their range."
+  },
+  "Paparazzi Purge": {
+   "steps": [
+    "Go to Asuka's condo and read the note saying a reporter has been spying on her and Maria.",
+    "Head to the marina, take the police boat and chase the reporter across the bay.",
+    "Use the boat's machine gun to stop his boat while he circles around Portland.",
+    "If he gets back to the marina, he runs to a car – chase him on the road and stop him to finish."
+   ],
+   "tip": "Fire in short bursts and stay right behind his boat; ending it on the water is much quicker than the car chase."
+  },
+  "Payday For Ray": {
+   "steps": [
+    "Asuka sends you to deliver a payment to a police officer she knows.",
+    "Answer a chain of ringing payphones around Staunton Island; each call sends you to the next booth.",
+    "The last call sends you to the toilet block in Belleville Park.",
+    "Meet Ray Machowski there, hand over the money and listen to the favours he wants – his own missions unlock afterwards."
+   ],
+   "tip": "Each phone has a time limit, so use a fast car and look at the radar before you set off; this mission adds Ray as a new contact."
+  },
+  "Two-Faced Tanner": {
+   "steps": [
+    "Read Asuka's note: one of the Yakuza drivers, Tanner, is an undercover police officer.",
+    "Drive to Kenji's casino in Torrington, where Tanner gets into his car and drives away.",
+    "Chase him and ram his car until he bails out, while dealing with a high wanted level.",
+    "Take Tanner out as soon as he is on foot to pass the mission."
+   ],
+   "tip": "Use a heavy, fast car for ramming and keep pushing his car into walls; once it starts smoking he usually bails out."
   }
  }
 }
