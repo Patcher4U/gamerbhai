@@ -94,8 +94,7 @@ for m, s in made.items(): w = w.replace(f"<b>{e(m)}</b>", f'<b><a href="{s}">{e(
 SWK = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "side_walk.json"), encoding="utf-8"))
 for k, v in SWK.items():
     w = re.sub(r'<h3>' + re.escape(e(v["name"])) + r'(?=[ <])', f'<h3><a href="gta-6-{k}-mission">{e(v["name"])}</a>', w, count=1)
-if 'href="gta-6-side-missions"' not in w: w = w.replace('Side missions &amp; missables</h2>', 'Side missions &amp; missables</h2>
-    <p class="note">🧭 Full step-by-step guides for every one: <a href="gta-6-side-missions">all 44 GTA 6 side missions with rewards</a>.</p>', 1)
+if 'href="gta-6-side-missions"' not in w: w = w.replace('Side missions &amp; missables</h2>', 'Side missions &amp; missables</h2>\n    <p class="note">🧭 Full step-by-step guides for every one: <a href="gta-6-side-missions">all 44 GTA 6 side missions with rewards</a>.</p>', 1)
 open(wp, "w", encoding="utf-8").write(w)
 
 # ---------------- chapter hub pages
