@@ -56,6 +56,9 @@ for gk in ORDER:
         if nxt: rows += f'<tr><td><b>After</b></td><td><a href="{nxt["slug"]}">{e(nxt["name"])}</a></td></tr>'
         body = sec("01", "Mission at a glance", f'<div class="gtable"><table class="cheats cw"><tbody>{rows}</tbody></table></div>')
         body += sec("02", "What happens", f'<p>{e(m["desc"])}</p><p class="note">Summary from the <a href="{wiki}" rel="nofollow noopener" target="_blank">GTA Wiki</a> (CC BY-SA 3.0).</p>')
+        CW = json.load(open(os.path.join(HERE, "classic_walk.json"), encoding="utf-8")) if os.path.exists(os.path.join(HERE, "classic_walk.json")) else {}
+        cw = CW.get(gk, {}).get(n)
+        if cw: body += sec("🧭", f"How to complete “{e(n)}”", "<ol>" + "".join(f"<li>{e(x)}</li>" for x in cw["steps"]) + f'</ol><p>💡 <b>Tip:</b> {e(cw["tip"])}</p>')
         hn, hc, hs = g["heal"]
         body += sec("03", "Tips", f'<ul><li>💾 Save at a safehouse before starting – if you fail, you restart with full health and your weapons.</li>'
                     f'<li>❤️ Low on health? The <a href="{hs}">{e(hn)} cheat</a> is {e(hc)}. See <a href="{g.get("cheats", gk + "-cheats")}">all {e(g["name"])} cheats</a> (cheats can block achievements/trophies).</li>'
