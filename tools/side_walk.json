@@ -1,0 +1,602 @@
+{
+ "brets-hunting-decks": {
+  "name": "Bret's Hunting Decks",
+  "who": "Jason",
+  "start": "After Veteran Hunted (Bret texts some time after Coffee Break in Chapter 2), Bret marks hunting spots with purple icons. They stay open after the story.",
+  "reward": "Cash per animal (more for clean kills); all 15 decks count toward 100%, and a special animal unlocks the Fair Game trophy.",
+  "steps": [
+   "Finish Veteran Hunted as Jason.",
+   "Open Map → Activities (dumbbell) → Target Deck to see what Bret wants.",
+   "Travel to a purple hunting marker and hunt the requested animal.",
+   "Bring it back to Bret and check the deck again after each delivery.",
+   "Repeat until all 15 decks are complete."
+  ],
+  "tip": "Clean kills pay more, so use a suitable rifle. Animal locations: <a href=\"gta-6-legendary-animals\">legendary animals</a>."
+ },
+ "bring-out-the-chimp": {
+  "name": "Bring Out the Chimp",
+  "who": "Lucia or Jason",
+  "start": "Talk to the Dodos Rising protesters under the yellow canopy beside the freeway south of VCIA, then wait for Noah's text. Can be done before or after Sisters of the Sea.",
+  "reward": "Moves the Dodos Rising story on toward Twin Flames.",
+  "steps": [
+   "Talk to Noah, the man with the megaphone at the protest.",
+   "When he texts, go to the pink dodo marker just south of the protest – his boat is under the bridge.",
+   "At the lab, photograph all seven marked monkey cages and the marked chimps (the minimap shows any you missed).",
+   "At the SCOOP truck, line the forklift up with the cage and lift it.",
+   "Follow Noah back to the dock."
+  ],
+  "tip": "Missed a photo? The remaining targets show on the minimap – no need to search every room."
+ },
+ "brother-to-brother": {
+  "name": "Brother to Brother",
+  "who": "Jason",
+  "start": "After Bumper to Bumper and Race Against Yago, wait a few days for Yago's message, then use the back door of El Rincón Notorio in Little Cuba.",
+  "reward": "Yago's Elegy car (keep it or sell it at a Pay 'n' Spray), plus whatever a fence pays for the bag.",
+  "steps": [
+   "Bring lots of ammo – this becomes a long gunfight.",
+   "Meet Yago and Manuel and drive to the deal in west Vice City; park in the marked space.",
+   "When it goes wrong, grab the dropped bag and get back to the car with Yago.",
+   "Follow Yago to the overturned car and use the rescue prompt.",
+   "Keep or sell his Elegy afterwards."
+  ],
+  "tip": "The rescue choice changes your <a href=\"gta-6-criminal-profile-explained\">Criminal Profile</a>, but Yago's fate is fixed either way."
+ },
+ "buddy": {
+  "name": "Buddy?",
+  "who": "Lucia or Jason",
+  "start": "After Check Out McKittrick Farm and Collect Chemicals for Kyle, wait for Kyle's strange text marking his farm in Kelly County – it can take several in-game weeks (late Chapter 2 to mid Chapter 3).",
+  "reward": "$5,000 via BuckMe if you side with the police and stop Kyle in time; nothing otherwise.",
+  "steps": [
+   "Keep playing other missions until Kyle's last text arrives.",
+   "For the paid ending: tell the officers you're Kyle's friend, follow the agent and put on the hazmat suit.",
+   "Defeat the mutated Kyle before he overpowers the officers.",
+   "For the other ending: avoid the police chief, watch the barn, then approach Kyle afterwards."
+  ],
+  "tip": "Only the police route pays <b>$5,000</b> – and you must beat Kyle quickly."
+ },
+ "bumper-to-bumper": {
+  "name": "Bumper to Bumper",
+  "who": "Jason",
+  "start": "After Join a Street Race, wait a few days for it to appear at Yago's restaurant in Little Cuba. A lock icon means come back in the afternoon or evening.",
+  "reward": "$500",
+  "steps": [
+   "Meet Yago at his restaurant.",
+   "Drive his car to the marked mod shop – Yago pays for everything.",
+   "Fit Full Kits → Custom Street Racing Build, then Nitrous Boost.",
+   "Go back to the race meet, follow Yago through the crowd and finish the race.",
+   "Lose the wanted level, then drive to the regroup marker in north Vice City."
+  ],
+  "tip": "Locked marker? Sleep at your apartment and return later in the day. Race tips: <a href=\"gta-6-fastest-cars\">fastest cars</a>."
+ },
+ "check-out-mckittrick-farm": {
+  "name": "Check Out McKittrick Farm",
+  "who": "Lucia or Jason",
+  "start": "Chapter 2. Read Kyle's job flyer on the wall outside the Starlet Motel reception in Kelly County.",
+  "reward": "$400 and Kyle as a contact.",
+  "steps": [
+   "Read the flyer – without it the job never appears.",
+   "Go to the airstrip just east of the motel and talk to Kyle after he lands; choose Accept.",
+   "Take off in the crop duster (speed down the strip, then pull back on the left stick).",
+   "Pick Spray Chemicals on the wheel and spray the field Kyle marks.",
+   "Land, park at the airstrip and talk to Kyle."
+  ],
+  "tip": "This starts Kyle's whole side story – next is Collect Chemicals for Kyle."
+ },
+ "climbing-the-cellerichain": {
+  "name": "Climbing the Cellerichain",
+  "who": "Lucia",
+  "start": "Chapter 3, as Lucia: Andy calls and texts her new address in Belville, Leonard County (usually after Mami Knows Best and Car Service).",
+  "reward": "Cellerica welcome-kit items (cap and more). No cash.",
+  "steps": [
+   "Visit Andy's Belville house and take the welcome kit from the kitchen counter.",
+   "Drop her first parcel at the table in the Waning Sands backyard.",
+   "Return for Andy's promo photo, then leave the second parcel at the North Vice City market stall.",
+   "Take the third parcel from Andy's garage to the Ambrosia address.",
+   "Refuse the stranger who asks for it and wait for the homeowner to open the garage."
+  ],
+  "tip": "Don't hand the last parcel to the stranger – wait for the real homeowner."
+ },
+ "collect-chemicals-for-kyle": {
+  "name": "Collect Chemicals for Kyle",
+  "who": "Lucia or Jason",
+  "start": "About a day after Check Out McKittrick Farm, Kyle texts and marks a compound in Leonard County (Chapter 2).",
+  "reward": "$1,000, plus special strawberries at Kyle's farm that briefly boost all stats.",
+  "steps": [
+   "Ask the woman at the gate to let you in.",
+   "Go to the white van at the far end and check the chemicals.",
+   "Pay the asking price ($5,000) or bargain – reportedly down to about $3,000.",
+   "If the gate sticks on the way out, step out of the van to open it.",
+   "Drive to Kyle's barn and park inside."
+  ],
+  "tip": "Bargaining too hard or refusing starts a chase – the next stop is Kyle's barn either way."
+ },
+ "collect-moses-gift": {
+  "name": "Collect Moses' Gift",
+  "who": "Lucia or Jason",
+  "start": "Deliver all six cars in Steal Vehicles for Moses; he then texts about a gift at his shop in Port Gellhorn.",
+  "reward": "Moses' Sultan, a unique street racer.",
+  "steps": [
+   "Wait for Moses' text after the final delivery.",
+   "Go to his Port Gellhorn shop.",
+   "Open the smaller garage beside the main one and take the Sultan."
+  ],
+  "tip": "Register the Sultan to keep it, or sell it for quick cash. Car list: <a href=\"gta-6-vehicles\">GTA 6 vehicles</a>."
+ },
+ "deliver-packages-pilot-pete": {
+  "name": "Deliver Packages (Pilot Pete)",
+  "who": "Jason",
+  "start": "After both Pete's Deliveries runs (Southpoint Airfield and Avery Allen & Co.), Pete messages a couple of days later and marks the job in Leonard County.",
+  "reward": "$20,000 if all seven packages arrive in time.",
+  "steps": [
+   "Start at the Leonard County marker as Jason.",
+   "Fly to the supplier and land in the field beside him to load up.",
+   "Drop a package at each of the seven marked zones.",
+   "Finish all seven before 08:00 in-game."
+  ],
+  "tip": "Plan a tight route between drop zones – the 08:00 deadline is what decides the <b>$20,000</b>."
+ },
+ "dodo-rise": {
+  "name": "Dodo, Rise!",
+  "who": "Lucia",
+  "start": "After Twin Flames (which needs Sisters of the Sea and Bring Out the Chimp), wait for a text from an unknown number and set its marker.",
+  "reward": "$5,000 from Yvonne, sent later.",
+  "steps": [
+   "At Emerald Springs zoo (east of Port Gellhorn), talk to the guard right of the welcome sign.",
+   "Use Focus to see green Sprunk arrows and follow them past the gift shop and wooden bridge to the glass incubation room.",
+   "Take the egg and leave by the rear door near the computer.",
+   "Drive the fan boat to Jeff's RV, then buy a Sprunk from the green machine at the food stand.",
+   "Follow the dirt-bike trail to get the bag back, visit PetPep in Capri through the alley, then escape to the watchtower."
+  ],
+  "tip": "Lost the trail in the zoo? Turn on Focus – the arrows only show then."
+ },
+ "dunks-robbery-tips": {
+  "name": "Dunk's Robbery Tips",
+  "who": "Lucia",
+  "start": "After the Chapter 2 mission Slam Dunk, Dunk becomes a fence and later calls with robbery leads.",
+  "reward": "Whatever you steal and fence through Dunk.",
+  "steps": [
+   "Finish Slam Dunk – Dunk pays $1,700 through BuckMe the next day.",
+   "When he calls, he marks two robbery spots.",
+   "Open Map → Robberies (money bag) and pick a purple Dunk lead.",
+   "Do the job and sell the loot to Dunk."
+  ],
+  "tip": "More robbery targets and fences: <a href=\"gta-6-robberies\">robberies guide</a>."
+ },
+ "freddies-defenses": {
+  "name": "Retest Freddie's Defenses",
+  "who": "Lucia or Jason",
+  "start": "Any chapter. Break into Freddie's compound in North Leonard County once and talk to him on the bunker intercom; a few days later he invites you back.",
+  "reward": "Cash from Freddie (reported $5,000–$10,000), his Dubster vehicle if you stay for the hurricane; counts toward the Strangers &amp; Freaks trophy.",
+  "steps": [
+   "First visit: use the loader on the east side to move the loose container and reveal the entrance, then reach the intercom.",
+   "After his invite, climb the northeast water tower onto the roof and cross to the bunker.",
+   "Watch for the scripted traps on the way.",
+   "Meet Freddie at the bunker door and take the tour.",
+   "Choose to leave or stay as the hurricane hits."
+  ],
+  "tip": "Staying through the hurricane is reported to earn his unique <b>Dubster</b>. More: <a href=\"gta-6-secrets\">secrets</a>."
+ },
+ "gellhorns-missing-tourists": {
+  "name": "Gellhorn's Missing Tourists",
+  "who": "Lucia or Jason",
+  "start": "Chapter 2 or later: inspect a missing-persons poster in the Starlet Motel office or outside the 247 south of Delights in Port Gellhorn.",
+  "reward": "Completes the tip-line investigation (Kelly County Tip Line contact).",
+  "steps": [
+   "Read a poster to add the Kelly County Tip Line contact.",
+   "In the overgrown building north of Moses' shop, inspect the three locker photos.",
+   "Search the sunken car in the C-shaped pond between the airstrip and town.",
+   "Check the pink trunk east of the Pay 'n' Spray and the trailer floorboards by the water tower west of Hank's Waffles.",
+   "Interact with each find twice to report it; the third report sends you back to the trophy room."
+  ],
+  "tip": "Each clue needs <b>two</b> interactions – the second one files the report."
+ },
+ "help-kirk-find-mr-mangrove": {
+  "name": "Help Kirk Find Mr. Mangrove",
+  "who": "Lucia",
+  "start": "After Search for the Skunk Ape and Search for Tree Effigies, Kirk texts a few days later. Lucia only, at night, Chapter 2 or later – start at Kirk's helicopter at Cottonmouth Lake.",
+  "reward": "Mister Mangrove Laird 350 tranquilizer rifle; $10,000 only if you shoot Mr. Mangrove.",
+  "steps": [
+   "Go to Cottonmouth Lake as Lucia after dark and board Kirk's helicopter.",
+   "Follow the spotlight until the creature reaches a shack.",
+   "Check the right-hand shack and lift Mr. Mangrove.",
+   "Play the frog section through three groups of flies to the docks, then fly east to the helicopter.",
+   "Back as Lucia, make the final choice."
+  ],
+  "tip": "Marker missing? It only appears for Lucia at night. Shooting pays <b>$10,000</b>; sparing him still finishes the story."
+ },
+ "hometown-heroes": {
+  "name": "Hometown Heroes",
+  "who": "Jason and Lucia",
+  "start": "A few days after The Impaler, Billy texts and marks the Thrillbilly Mud Club in Kelly County. Arrive as either character – your partner joins in the opening scene.",
+  "reward": "$10,000 and The Lone Rider trophy.",
+  "steps": [
+   "Stock up on ammo and armour – it's mostly combat.",
+   "As Jason, drive the customised Police Impaler to the track and bump the racers until control switches to Lucia.",
+   "Follow Billy to the office, grab the cash from the open safe and get back to the bikes.",
+   "Stay with Billy when he stops.",
+   "As Jason, reach the sugar factory, find Lucia upstairs, get everyone out and drive clear."
+  ],
+  "tip": "Armour up before you go – the sugar-factory fight is the hardest part. Pays <b>$10,000</b>."
+ },
+ "join-a-street-race": {
+  "name": "Join a Street Race",
+  "who": "Jason",
+  "start": "A few minutes after Dealer's Choice, Manuel adds Jason to a group chat and marks a race in Salton, Vice City.",
+  "reward": "Up to $3,000 for first place (minus the $600–$900 rental).",
+  "steps": [
+   "Check Jason's messages (not Lucia's) for Manuel's invite.",
+   "Bring at least $600 – rentals cost $600 to $900.",
+   "At the Salton meet, pick a rental car.",
+   "Finish the marked course as high as you can.",
+   "Talk to Yago afterwards."
+  ],
+  "tip": "The <b>$900</b> car has the best stats and makes first place ($3,000) far easier. This starts Yago's story – next is Bumper to Bumper."
+ },
+ "mall-rats": {
+  "name": "Mall Rats",
+  "who": "Lucia or Jason (solo)",
+  "start": "After Thrillbillies and Twist Wrist, Smash, Grab, Billy calls much later in Chapter 3 (around Credit Check). Go behind the Malibu in Ocean Beach – alone.",
+  "reward": "$12,000 from Billy.",
+  "steps": [
+   "Send your partner away – the job won't start with them.",
+   "Come well armed (an explosive opens the safe faster).",
+   "Ride with Billy's bikers through the parking garage into the mall.",
+   "At the jewellery store, take the displays and the back-room safe.",
+   "Get back to the bikes, follow the escape route and climb into the van."
+  ],
+  "tip": "Bring a sticky bomb or other explosive for the safe – it saves a lot of time. Pays <b>$12,000</b>."
+ },
+ "maritime-disputes": {
+  "name": "Maritime Disputes",
+  "who": "Jason",
+  "start": "After Island Dreams, at least three dive sites and the Check in with Kenton scene, Kenton calls Jason in Chapter 3 about the medallions.",
+  "reward": "This Was No Boat Accident trophy; Kenton then marks the last two dive sites.",
+  "steps": [
+   "Go to Kenton's shop in Key Lento – he isn't there.",
+   "Take his boat to the marker in Gambit Bay and board the cargo ship.",
+   "Suit up and dive south of the marker; follow the plane debris along the trench to the wreck.",
+   "Attach a lift balloon to each crate.",
+   "Grab a speargun, swim back into the hull, take the rifle by the stairs and fight to cargo bay D.",
+   "Free Kenton and escape before the ship sinks."
+  ],
+  "tip": "Pick up the rifle by the stairs inside the hull – the speargun alone is weak for the fight to bay D."
+ },
+ "missing-person": {
+  "name": "Missing Person",
+  "who": "Lucia or Jason",
+  "start": "After reporting all three bodies in Gellhorn's Missing Tourists, return to the trophy room in the abandoned building north of Moses' shop. Decide first whether to bring your partner – it changes the mission.",
+  "reward": "Jason–Lucia relationship boost; on the mine route, Alvan West's glasses and weapons in the tunnels. Counts toward Strangers &amp; Freaks.",
+  "steps": [
+   "The front shutter is locked – crawl in through the hole on the northeast side and check the lockers.",
+   "As the other character, go to the Kalaga Reservoir mine.",
+   "Follow the passage and move the rocks to free your partner.",
+   "Go deeper for the confrontation – listen for the voice in the side passages.",
+   "Return to your partner and help them out of the hole."
+  ],
+  "tip": "Search the tunnels on the mine route for free weapons. More strange encounters: <a href=\"gta-6-secrets\">secrets</a>."
+ },
+ "pay-the-cellerica-fee": {
+  "name": "Pay the Cellerica Fee",
+  "who": "Lucia",
+  "start": "After all three Climbing the Cellerichain deliveries, Andy calls Lucia about joining. Listed under Map → Story, no marker.",
+  "reward": "None – it costs $5,000 (refunded at the end of Andy's story).",
+  "steps": [
+   "Keep playing as Lucia until Andy calls.",
+   "Open BuckMe on Lucia's phone and send Andy $5,000.",
+   "The objective clears instantly – wait for the campus invite (Peach!)."
+  ],
+  "tip": "Don't worry about the money: Andy gives the <b>$5,000 back</b> after Puff Puff Pass."
+ },
+ "peach": {
+  "name": "Peach!",
+  "who": "Lucia",
+  "start": "After Pay the Cellerica Fee, keep playing as Lucia until Andy texts; the Cellerica campus in Belville is marked.",
+  "reward": "Lucia joins Cellerica, continuing Andy's story. No cash.",
+  "steps": [
+   "At the Belville marker, sit on the bench – Andy then appears.",
+   "Follow her tour to the yoga room.",
+   "Go through the white side door and use the box of clothes.",
+   "Finish the initiation and travel to Cecilia's house.",
+   "Sit on the lobby sofa for the video call, then go outside to Andy."
+  ],
+  "tip": "Andy only shows up once you <b>sit on the bench</b> at the marker."
+ },
+ "petes-deliveries-avery-allen-co": {
+  "name": "Pete's Deliveries: Avery Allen & Co.",
+  "who": "Jason",
+  "start": "After The Last Mile: Backseat Pilot, Pete marks this and Southpoint Airfield together – do them in any order.",
+  "reward": "$20,000 if all seven packages arrive in time.",
+  "steps": [
+   "Take the seaplane at the Kelly County airstrip.",
+   "Land on the water beside the supplier to load up.",
+   "Drop a package at each of the seven marked points.",
+   "Finish before 14:00 in-game."
+  ],
+  "tip": "Avoid the <b>red circles</b> on the map – flying into one gives you a wanted level and wastes time."
+ },
+ "petes-deliveries-southpoint-airfield": {
+  "name": "Pete's Deliveries: Southpoint Airfield",
+  "who": "Jason",
+  "start": "After The Last Mile: Backseat Pilot, Pete marks this and Avery Allen & Co. together. Start at Southpoint Airfield in Mariana County.",
+  "reward": "$20,000 if all seven packages arrive in time.",
+  "steps": [
+   "Start the run – the deadline is 20:00 (about two in-game hours).",
+   "Land in the supplier's field; a gunfight starts.",
+   "Don't fight – grab the bag, jump back in and take off.",
+   "Drop a package at each of the seven points before 20:00."
+  ],
+  "tip": "Skipping the gunfight is the key to beating the clock. All three Pete runs: <b>$60,000</b> total."
+ },
+ "puff-puff-pass": {
+  "name": "Puff Puff Pass",
+  "who": "Lucia",
+  "start": "After Read the Label, keep playing as Lucia until Cecilia calls you to the warehouse in Belville (takes a while).",
+  "reward": "$10,000, Andy's $5,000 fee returned, and the Road to Rehabilitation trophy.",
+  "steps": [
+   "Follow Felix through the warehouse and upstairs.",
+   "Protect Andy during the escape.",
+   "Drive to Cecilia's mansion; in the lobby take the right-hand door and climb to the room at the end of the corridor.",
+   "Finish the confrontation and watch the reunion."
+  ],
+  "tip": "This ends Andy's story – you get <b>$15,000</b> back in total counting the returned fee."
+ },
+ "randys-wish-list": {
+  "name": "Randy's Wish List",
+  "who": "Lucia or Jason",
+  "start": "Added after the Chapter 3 mission Clonin' Keys, Makin' G's, which gives you the Key Cloner. Stays available after the story.",
+  "reward": "Cash per car based on condition (often $30,000+ for a perfect one); the Supply &amp; Demand trophy for the full list.",
+  "steps": [
+   "Open Map → Robberies → Randy's Wish List – the Zorrusso is already ticked.",
+   "Scan cars with WAiNK around the Vice Beach hotels and check Randy's fixed markers.",
+   "Steal each listed model (the Key Cloner helps).",
+   "Deliver it to the green RK icon in west Vice City.",
+   "Repeat for all 16 models."
+  ],
+  "tip": "Condition decides the pay – drive carefully and avoid damage for the biggest payouts. Money guide: <a href=\"gta-6-how-to-get-2-million\">how to get $2 million</a>."
+ },
+ "read-the-label": {
+  "name": "Read the Label",
+  "who": "Lucia",
+  "start": "After Peach!, keep playing as Lucia until Cecilia's message marks a spot in North Vice City.",
+  "reward": "$1,800 via BuckMe.",
+  "steps": [
+   "Go to the North Vice City marker and deal with the two men by the van.",
+   "Get in the van and drive to the Cellerica warehouse in Belville.",
+   "Stop fully inside the yellow parking bay."
+  ],
+  "tip": "Mission not ending at the warehouse? You're not fully inside the <b>yellow bay</b>."
+ },
+ "search-for-the-skunk-ape": {
+  "name": "Search for the Skunk Ape",
+  "who": "Lucia or Jason",
+  "start": "Chapter 1 or later. Read a Skunk Ape flyer (one is at Skeeter's bar in Hamlet), then call Kirk – he's at Pelican River in Mariana County, at night only.",
+  "reward": "$1,000 from Kirk (some players report $500).",
+  "steps": [
+   "Read the flyer and call Kirk to mark his truck.",
+   "Go after dark (sleep if it's daytime).",
+   "Follow the drone to the search circle.",
+   "Inspect the feeding site near the centre and the claw marks on the tree just east.",
+   "Chase the creature to the carving and zoom in, then run to the truck when the boar appears."
+  ],
+  "tip": "Kirk is only there <b>at night</b>. Next: Search for Tree Effigies."
+ },
+ "search-for-tree-effigies": {
+  "name": "Search for Tree Effigies",
+  "who": "Lucia or Jason",
+  "start": "After Search for the Skunk Ape, wait for Kirk's text; a large search area appears in the Pelican Valley swamps.",
+  "reward": "Unlocks the final Kirk mission (Mr. Mangrove).",
+  "steps": [
+   "Wait for Kirk's text – keep doing other missions.",
+   "Go into the marked search area in Pelican Valley.",
+   "Find and inspect three carvings on tree trunks, in any order."
+  ],
+  "tip": "There are more than three carvings – if one spot is empty, keep searching inside the circle."
+ },
+ "search-the-dive-sites": {
+  "name": "Search the Dive Sites",
+  "who": "Jason",
+  "start": "After Island Dreams, Kenton marks wrecks with purple treasure-chest icons (he's the green KR icon in Key Lento). He goes quiet after Chapter 1 and returns by text in Chapter 2–3.",
+  "reward": "Cash per treasure sold to Kenton; This Was No Boat Accident trophy for the whole strand.",
+  "steps": [
+   "Pick a purple treasure-chest wreck on the map.",
+   "Dive and sweep with the metal detector until it turns green, then grab the chest.",
+   "Take the finds back to Kenton.",
+   "Repeat across all seven wrecks.",
+   "Track sets under Progress → Collections → Kenton's Treasures."
+  ],
+  "tip": "Kenton gone quiet? Call Brian as Jason in Chapter 2 to bring his text sooner. Detector tips: <a href=\"gta-6-island-dreams-mission\">Island Dreams</a>."
+ },
+ "sisters-of-the-sea": {
+  "name": "Sisters of the Sea",
+  "who": "Lucia or Jason",
+  "start": "Find the Dodos Rising protest (purple question mark) outside the Vice City Oceanarium on Catalan Key, talk to Rosebud and wait a few days for her text. Can appear early – check the map daily.",
+  "reward": "Rosebud's healing crystal. No cash.",
+  "steps": [
+   "Drive to the Oceanarium on Catalan Key, north of Key Lento, and talk to Rosebud.",
+   "When she texts, return at night.",
+   "Dive for the lost crystal – Focus highlights it on the bottom.",
+   "Give it back and follow Rosebud past the dolphin tank.",
+   "Drive the marked orca truck to the coast northeast of Key Lento, then lose the wanted level after the release."
+  ],
+  "tip": "Can't find the crystal? Turn on <b>Focus</b> underwater. This plus Bring Out the Chimp unlocks Twin Flames."
+ },
+ "spin-on-this": {
+  "name": "Spin On This",
+  "who": "Jason",
+  "start": "Unlocks after clearing enough Kitty Litter labs in Take Out Kitty Litter. Starts at a diner outside Grayson in Lummox County.",
+  "reward": "$10,000 and the Spin On This! trophy.",
+  "steps": [
+   "Put on armour and pick a long gun <b>before</b> reaching the diner – you can't change after.",
+   "Ride with Tyrone and Dook to the motel to the east.",
+   "Take the left staircase to the green door and check the trapdoor.",
+   "Go back to reception through the kitchen and take the clerk's key.",
+   "Unlock the lower room and hit both marked vats upstairs.",
+   "Join Tyrone at the pipe, run to its far exit and finish the chase."
+  ],
+  "tip": "Gear up early – there's no chance once the cutscene starts. Pays <b>$10,000</b>."
+ },
+ "steal-vehicles-for-moses": {
+  "name": "Steal Vehicles for Moses",
+  "who": "Lucia or Jason",
+  "start": "After the Chapter 2 mission Daily Driver, Moses texts car requests one at a time.",
+  "reward": "Yosemite 1500 $1,850 · Futo $1,500 · Hellion $1,400 · Bandito $3,350 · Vamos $4,200 · Nightblade $6,310, plus condition bonuses.",
+  "steps": [
+   "Read Moses' message – a search area appears for each car.",
+   "Yosemite 1500: Bastion Street. Futo: Draper Island Docks.",
+   "Then the Hellion and Bandito as he sends them.",
+   "Vamos: Grayson. Nightblade: Ambrosia.",
+   "Deliver each to his Port Gellhorn shop in good condition."
+  ],
+  "tip": "Undamaged cars earn a bonus. Finishing all six unlocks <a href=\"gta-6-collect-moses-gift-mission\">Moses' Gift</a> – a free Sultan."
+ },
+ "tail-the-security-van": {
+  "name": "Tail the Security Van",
+  "who": "Lucia or Jason",
+  "start": "After VCIA Takedown (Chapter 4), Yasmani calls about the first vault job (That's Where the Money Is...). Start at Café Orquídea in Ocean Beach.",
+  "reward": "About $80,000 in marked bills from the first vault; Yasmani then sells van tips for $10,000 each.",
+  "steps": [
+   "Park your getaway car nearby, go inside Café Orquídea and sit by the window.",
+   "Follow the marked security van to the bank.",
+   "Complete the vault with your partner.",
+   "Escape and take the haul to Yasmani."
+  ],
+  "tip": "Grab everything in the vault for the full <b>~$80,000</b>. Later van tips need his payday-loan job done first."
+ },
+ "take-out-kitty-litter": {
+  "name": "Take Out Kitty Litter",
+  "who": "Jason",
+  "start": "Chapter 3, right after Here, Kitty Kitty. Ask Tyrone or Dook for more leads; labs can be cleared after the story too.",
+  "reward": "$2,000–$2,500 per lab from Tyrone via BuckMe.",
+  "steps": [
+   "Go to a purple search area as Jason.",
+   "Look for the building with pink smoke – trailers, garages or apartments.",
+   "Deal with any guards.",
+   "Destroy the equipment inside with fire or explosives (shoot the gas canisters).",
+   "Ask Tyrone or Dook for the next lead."
+  ],
+  "tip": "You don't need a lead – visiting a search area yourself works. Clearing enough labs unlocks <a href=\"gta-6-spin-on-this-mission\">Spin On This</a>."
+ },
+ "the-final-flush": {
+  "name": "The Final Flush",
+  "who": "Lucia or Jason (solo)",
+  "start": "Any chapter. Scan a No Flushers poster with WAiNK (one is in the men's toilet on Corsair Key), reply TRUTH, then visit Frank's Waffles in Tequesta at night.",
+  "reward": "A permanent boost to maximum stamina.",
+  "steps": [
+   "Scan the poster and reply TRUTH to the text.",
+   "At Frank's Waffles after dark, give Dr. Merle the code <b>00-00-02</b>.",
+   "Take his van to the coast and follow him into the treatment plant.",
+   "Upstairs in the marked building, use the console until the lights turn green, then pull the lever.",
+   "Follow Merle down, send him through the chamber, then use it yourself before security arrives."
+  ],
+  "tip": "A padlock icon means daytime – come back at night. The reward is a <b>permanent stamina</b> upgrade."
+ },
+ "the-impaler": {
+  "name": "The Impaler",
+  "who": "Lucia or Jason",
+  "start": "A few days after Mall Rats, Billy calls and Wyman texts. Reply to Wyman to mark the police impound in Ambrosia, Kelly County.",
+  "reward": "Sets up Hometown Heroes ($10,000).",
+  "steps": [
+   "Reply to Wyman's text – nothing appears until you do.",
+   "Climb the impound fence.",
+   "Deal with the two officers by the black-and-white cruiser at the back.",
+   "Take the Police Impaler and press the gate button on the way out.",
+   "Lose the wanted level and leave the car in the marked tunnel."
+  ],
+  "tip": "Knock the officers out quietly to keep your heat low. Next: Hometown Heroes."
+ },
+ "the-last-mile-backseat-pilot": {
+  "name": "The Last Mile: Backseat Pilot",
+  "who": "Jason",
+  "start": "About half a day after Passing the Torch, Pete texts; go to the airstrip by Port Gellhorn (Wild Hog Airfield, Kelly County).",
+  "reward": "$20,000 if all seven packages arrive in time.",
+  "steps": [
+   "Get in the seaplane – you have two in-game hours.",
+   "Land on the water next to the supplier to load up.",
+   "Fly over all seven drop points and release a package at each.",
+   "Route around the red circles on the map."
+  ],
+  "tip": "Plan your route first – the red zones give you a wanted level. Unlocks Pete's two follow-up runs."
+ },
+ "the-last-mile-passing-the-torch": {
+  "name": "The Last Mile: Passing the Torch",
+  "who": "Jason",
+  "start": "Pete phones early in Chapter 4, after Pool Day. Go to Sundown Private Airfield in Leonard County.",
+  "reward": "$12,000 via BuckMe, plus Pete's KZ-59 Assault Rifle.",
+  "steps": [
+   "Go through the red door at the back of the hangar.",
+   "Take the KZ-59 rifle from the table.",
+   "Open the safe with code <b>3718</b> and take everything.",
+   "Fly Pete's plane over the three marked drop sites (Cross / A to release).",
+   "Land at the airstrip south of Port Gellhorn and taxi up to the hangar."
+  ],
+  "tip": "Don't miss the <b>KZ-59</b> – it's a unique gun: <a href=\"gta-6-unique-weapons\">unique weapons</a> · <a href=\"gta-6-safe-codes\">safe codes</a>."
+ },
+ "the-unknown-stuntman": {
+  "name": "The Unknown Stuntman",
+  "who": "Lucia or Jason",
+  "start": "Chapter 3, no prerequisites. A poster in the Bayside apartment lobby points to the park at the south end of Ocean Beach.",
+  "reward": "Completes the stuntman encounter.",
+  "steps": [
+   "Go to the park at the south end of Ocean Beach and talk to the stuntman in white.",
+   "Walk to the far end of the track and fix the canister on the ramp.",
+   "Go back to the start of the ramp.",
+   "Light the fuse on the front of the bike.",
+   "Talk to the engineer and choose Give Details."
+  ],
+  "tip": "Short and can't be failed – a quick one to tick off. More oddities: <a href=\"gta-6-secrets\">secrets</a>."
+ },
+ "twin-flames": {
+  "name": "Twin Flames",
+  "who": "Lucia or Jason",
+  "start": "After Sisters of the Sea and Bring Out the Chimp, Tyler texts and marks a pink dodo at a gas station in Watson Bay.",
+  "reward": "Unlocks Dodo, Rise! ($5,000).",
+  "steps": [
+   "Meet Tyler and Steve at the Watson Bay gas station and drive their truck into the work site.",
+   "Use the alarm beside the white door of the red building.",
+   "Valve puzzle: the black/red line leads to the first valve; the lower pink line to the second valve from the left.",
+   "Climb to the drill control and interact.",
+   "Lift the bar and carry Steve to Tyler, then reach the exit."
+  ],
+  "tip": "Carrying Steve out decides who survives – take him with you."
+ },
+ "veteran-hunted": {
+  "name": "Veteran Hunted",
+  "who": "Jason (alone)",
+  "start": "After Coffee Break in Chapter 2, Bret texts Jason (only Jason). His cabin is in Lummox County in the far north. Lucia can't be with you.",
+  "reward": "$500 and the Killtelligence SM-69 hunting rifle; unlocks Bret's Hunting Decks.",
+  "steps": [
+   "Switch to Jason, leave Lucia behind and go to Bret's cabin.",
+   "Take the SM-69 rifle and drive Bret's truck to the hunting marker.",
+   "Use Focus to see the scent trail and study the deer.",
+   "Make the kill, load it into the truck.",
+   "Back at the cabin, carry it into the processing area."
+  ],
+  "tip": "Marker missing? Play as Jason for a while – Lucia never gets Bret's text. Next: <a href=\"gta-6-brets-hunting-decks-mission\">Bret's Hunting Decks</a>."
+ },
+ "yasmanis-atm-jobs": {
+  "name": "Yasmani's ATM Jobs",
+  "who": "Lucia or Jason",
+  "start": "Chapter 3, some time after Yasmani's Jewelry Jobs – he sells robbery tips for a fee. You need a car with a winch.",
+  "reward": "Marked bills from each machine, sold to a fence.",
+  "steps": [
+   "Sell Yasmani the jewellery loot at his shop in Little Cuba and wait for his offer.",
+   "Buy an ATM tip.",
+   "Take the winch-equipped vehicle parked behind his shop (or fit a winch at a mod shop).",
+   "Use the vehicle prompt at the marked machine and escape."
+  ],
+  "tip": "Marked bills need the Dye Pack Jammer from Credit Check before a fence takes them – see <a href=\"gta-6-robberies\">robberies</a>."
+ },
+ "yasmanis-payday-loans-jobs": {
+  "name": "Yasmani's Payday Loans Jobs",
+  "who": "Lucia or Jason",
+  "start": "Chapter 3, after Yasmani's ATM jobs. Payday loan stores open after Credit Check (Dye Pack Jammer).",
+  "reward": "Marked bills from each store, sold to a fence; also needed before Yasmani sells security van tips.",
+  "steps": [
+   "Open Map → Robberies → Payday Loans and pick a green hand icon.",
+   "Handle the teller, then open the rear safe.",
+   "Lose the wanted level and fence the bills.",
+   "Do two stores for Yasmani's job (seven exist across Vice-Dale and Kelly counties)."
+  ],
+  "tip": "Finished stores turn bright green on the map. Doing these unlocks Yasmani's $10,000 van tips: <a href=\"gta-6-tail-the-security-van-mission\">Tail the Security Van</a>."
+ }
+}

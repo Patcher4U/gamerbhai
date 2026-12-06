@@ -135,7 +135,7 @@ write("gta-6-relationship", "GTA 6 Relationship Guide: All 4 Levels & How to Rai
 
 # ---------- batch 3: player FAQ and hidden secrets
 G3 = json.load(open(os.path.join(HERE, "gta6_guides3.json"), encoding="utf-8"))
-MORE3 = MORE2.replace('<a href="walkthrough">all missions</a>', '<a href="gta-6-questions-answered">44 player questions</a> · <a href="gta-6-secrets">secrets &amp; hidden encounters</a> · <a href="gta-6-wanted-level">wanted level</a> · <a href="walkthrough">all missions</a>')
+MORE3 = MORE2.replace('<a href="walkthrough">all missions</a>', '<a href="gta-6-questions-answered">44 player questions</a> · <a href="gta-6-secrets">secrets &amp; hidden encounters</a> · <a href="gta-6-wanted-level">wanted level</a> · <a href="gta-6-side-missions">side missions</a> · <a href="walkthrough">all missions</a>')
 FAQ = G3["faq"]; allq = [qa for v in FAQ.values() for qa in v]
 LINKS = {"search area": '<a href="gta-6-wanted-level">search area</a>', "money guide": '<a href="guides#money">money guide</a>', "Family Savings": '<a href="gta-6-how-to-get-2-million">Family Savings</a>', "Criminal Profile": '<a href="gta-6-criminal-profile-explained">Criminal Profile</a>', "cheat": '<a href="gta-6-cheats-kaise-lagaye">cheat</a>'}
 def linkify(t):
@@ -301,6 +301,33 @@ write("gta-6-beginner-tips", "GTA 6 Beginner Tips: 21 Things to Know Before You 
        ("How do you keep money safe in GTA 6?", "Deposit it at an ATM with the BuckMe app. Pocket cash is lost when you're Busted or Wasted; purchases over $1,000 come from checking."),
        ("How do you get fuel in GTA 6?", "Tap D-pad Down to see the gauge, then use Index → Vehicles → Gas Stations to route to the nearest pump and press Cross / A there."),
        ("How do you fast travel in GTA 6?", "Take a bus or train and hold Triangle / Y to skip the ride, or call a taxi or RydeMe and skip the trip for a fee.")])
+
+# ---------- batch 7: side missions (tools/side_walk.json)
+def clip_d(t, n=158): return t if len(t) <= n else t[:t.rfind(' ', 0, n - 1)].rstrip(' ,.:–-') + '…'
+strip = lambda s: re.sub(r"<[^>]+>", "", s).replace("&amp;", "&")
+SW = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "side_walk.json"), encoding="utf-8"))
+SIDES = sorted(SW.items(), key=lambda kv: kv[1]["name"].lower())
+for key, S in SIDES:
+    nm = S["name"]; slug = f"gta-6-{key}-mission"
+    others = " · ".join(f'<a href="gta-6-{k}-mission">{e(v["name"])}</a>' for k, v in SIDES if k != key)
+    body = sec("01", "At a glance", f'<ul><li>🎮 <b>Play as:</b> {e(S["who"])}</li><li>🚦 <b>How it starts:</b> {e(S["start"])}</li><li>💰 <b>Reward:</b> {S["reward"]}</li></ul>')
+    body += sec("🧭", f"{e(nm)} step-by-step walkthrough", "<ol>" + "".join(f"<li>{x}</li>" for x in S["steps"]) + f'</ol><p>💡 <b>Tip:</b> {S["tip"]}</p>')
+    body += sec("02", "More GTA 6 side missions", f'<p><a href="gta-6-side-missions">All {len(SIDES)} side missions</a> · <a href="walkthrough">main story missions</a></p><p class="note">{others}</p>')
+    body += MORE3 + CRED("https://gtafieldguide.com/missions/side-missions/")
+    t = f"GTA 6 {nm} Side Mission Walkthrough"
+    if len(t) > 60: t = f"GTA 6 {nm} Walkthrough"
+    write(slug, t, clip_d(f"GTA 6 {nm} side mission: how to start it ({S['who']}), every step and the reward – {strip(S['reward'])}"),
+          "GTA 6 · SIDE MISSION", f"GTA 6 {nm}", f"🧭 How to unlock <b>{e(nm)}</b>, what to do and what you get.", body,
+          [(f"How do you start {nm} in GTA 6?", strip(S["start"])), (f"What is the reward for {nm} in GTA 6?", strip(S["reward"]))])
+rows = [[f'<a href="gta-6-{k}-mission"><b>{e(v["name"])}</b></a>', e(v["who"]), v["reward"]] for k, v in SIDES]
+body = '  <div class="warnbox">🧭 Side missions unlock through texts, flyers and phone calls as the story goes on. Many stay open after the ending, and several count toward 100% and trophies.</div>\n'
+body += sec("01", f"All {len(SIDES)} GTA 6 side missions", tbl(["Side mission", "Play as", "Reward"], rows))
+body += sec("02", "Best-paying side missions", '<p>Pilot Pete\'s three package runs pay <b>$20,000</b> each, Mall Rats pays $12,000, and Hometown Heroes, Spin On This and Puff Puff Pass pay $10,000. Randy\'s Wish List can pay $30,000+ per perfect car. Full money plan: <a href="gta-6-how-to-get-2-million">how to get $2 million</a>.</p>')
+body += MORE3 + CRED("https://gtafieldguide.com/missions/side-missions/")
+write("gta-6-side-missions", f"GTA 6 Side Missions: All {len(SIDES)} With Rewards", f"All {len(SIDES)} GTA 6 side missions: how each one unlocks, who can play it and the reward – Pilot Pete, Yago, Kyle, Kenton, Bret, Billy, Andy, Moses and more.",
+      "GTA 6 · SIDE MISSIONS", "GTA 6 Side Missions", f"🧭 {len(SIDES)} side missions, how they unlock and what they pay.", body,
+      [("How many side missions are in GTA 6?", f"This guide covers {len(SIDES)} side missions and side strands, from Moses' car requests to Pilot Pete's deliveries."),
+       ("Which GTA 6 side mission pays the most?", "Pilot Pete's package runs pay $20,000 each, and Randy's Wish List can pay $30,000 or more for a perfect car.")])
 
 sm_path = os.path.join(SITE, "sitemap.xml"); sm = open(sm_path, encoding="utf-8").read()
 for s in pages:
