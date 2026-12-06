@@ -214,6 +214,186 @@
     "Finish the chase to complete the story."
    ],
    "tip": "Bring full armour and lots of ammo – it's long. Pays $250,000."
+  },
+  "In the Beginning": {
+   "steps": [
+    "Watch the opening: CJ lands in Los Santos and is picked up by Officer Tenpenny's C.R.A.S.H. unit, who take his cash.",
+    "You are dropped in Ballas territory with nothing but a BMX nearby – get on it.",
+    "Follow the radar route back to Grove Street, staying on the road and away from the Ballas car that chases you.",
+    "Ride into the marker outside the Johnson House to end the mission."
+   ],
+   "tip": "Pedal by tapping the sprint button rather than holding it, and cut across the grass verges when the Ballas car gets close – it cannot follow as tightly as a bike."
+  },
+  "Big Smoke": {
+   "steps": [
+    "Walk into the Johnson House and look around – CJ finds his mother's photo.",
+    "Meet Sweet, Ryder and Big Smoke outside; the gang is attacked by the Ballas in a drive-by.",
+    "Grab a BMX and follow the others back through the alleys to Grove Street.",
+    "Drive Big Smoke home to his house in Idlewood in his car."
+   ],
+   "tip": "This mission is mainly a tutorial for riding and following targets. Hold back slightly on the bike so you don't crash into the group in tight corners."
+  },
+  "Ryder": {
+   "steps": [
+    "Go to Ryder's house on Grove Street and pick him up.",
+    "Drive to the barber shop and choose a new haircut for CJ.",
+    "Take Ryder to the Well Stacked Pizza Co. and eat to restore health.",
+    "When Ryder holds up the pizzeria, escape the police and drive him back home."
+   ],
+   "tip": "Eating fills health but too much food raises CJ's fat stat – one meal is plenty. This mission unlocks barbers, restaurants and tattoo parlours."
+  },
+  "Tagging Up Turf": {
+   "steps": [
+    "Collect the spray can and follow Sweet to the first Ballas tag nearby.",
+    "Aim at the tag and hold fire until it is fully covered with a Grove Street tag.",
+    "Drive into Idlewood and paint over the remaining Ballas tags shown on the radar.",
+    "For the last tags, deal with the Ballas guarding them, then spray and return to Grove Street."
+   ],
+   "tip": "Stand a short distance from the wall and sweep the spray across – it covers faster. Spraying all 100 tags around Los Santos later is one of the game's collectibles."
+  },
+  "Drive-Thru": {
+   "steps": [
+    "Get in Big Smoke's car with Sweet and Ryder and drive to Cluckin' Bell.",
+    "Order the food at the drive-thru – the Ballas car drives past.",
+    "Chase the Ballas car while your passengers shoot at it until it is destroyed.",
+    "Lose the wanted level at a Pay 'n' Spray and drive the gang back to Grove Street."
+   ],
+   "tip": "Stay right behind or beside the Ballas car so your homies have a clear shot. Remember Big Smoke's order – it became one of the most quoted lines in GTA history."
+  },
+  "Nines and AK's": {
+   "steps": [
+    "Drive Big Smoke to Emmet's alley in Willowfield.",
+    "Buy a pistol from Emmet and practise shooting the bottles on the wall.",
+    "Use lock-on aiming to shoot the parked car until it blows up.",
+    "Drop Smoke off, then visit a Binco shop to buy new clothes."
+   ],
+   "tip": "Practise locking on and switching targets here – the same controls are used for every shootout in the game. This mission unlocks the Binco, Sub Urban and ProLaps clothing stores."
+  },
+  "Drive-By": {
+   "steps": [
+    "Pick up Sweet, Ryder and Big Smoke in a four-door car.",
+    "Drive into Ballas territory and find the gang members shown on the radar.",
+    "Drive slowly past each group so your passengers can shoot them.",
+    "Lose the police at a Pay 'n' Spray and take everyone back to Grove Street."
+   ],
+   "tip": "Your passengers shoot from both sides, so drive slowly in a straight line past the targets. If the car is badly damaged, swap it before you reach the last group."
+  },
+  "Sweet's Girl": {
+   "steps": [
+    "Answer Sweet's call and get a car as quickly as possible.",
+    "Drive to the house where Sweet and his girlfriend are pinned down.",
+    "Shoot the attacking gang members before Sweet's health runs out.",
+    "Get Sweet and his girlfriend into a car, escape the pursuers and drive them to safety."
+   ],
+   "tip": "There is a timer on Sweet's health, so take the fastest route and park close to the house. A sub-machine gun or shotgun clears the attackers quickly."
+  },
+  "OG Loc": {
+   "steps": [
+    "Drive Sweet and Big Smoke to the police station to collect OG Loc.",
+    "Take Loc to Freddy's house – Freddy runs away on a motorbike.",
+    "Chase Freddy across Los Santos on the bike while Loc is your passenger, and take him down.",
+    "Drive OG Loc to the Burger Shot where he starts his new job."
+   ],
+   "tip": "Freddy's bike is fast and agile; a car with good acceleration helps. Shoot at his tyres from close range rather than ramming him on corners."
+  },
+  "Running Dog": {
+   "steps": [
+    "Drive Big Smoke to East Los Santos.",
+    "After the argument with the two Vagos, one runs away – chase him.",
+    "Follow him through the alleys, over fences and across the railway.",
+    "Take him down before he escapes, then return to Big Smoke."
+   ],
+   "tip": "Sprinting drains stamina early in the game, so tap the sprint button. If you lose him briefly, watch the red marker on the radar."
+  },
+  "Wrong Side of the Tracks": {
+   "steps": [
+    "Drive Big Smoke to Unity Station where the Vagos are meeting the Rifa.",
+    "The Vagos escape on a train – Smoke rides on the back of your dirt bike.",
+    "Ride alongside the train so Smoke can shoot the four Vagos on the carriages.",
+    "Keep pace until all four are down, then take Smoke back."
+   ],
+   "tip": "Ride on the side of the train where the Vagos are standing and stay level with them – Smoke can only hit targets close to him. The bike's speed is just enough; avoid poles and crossings."
+  },
+  "Just Business": {
+   "steps": [
+    "Drive Big Smoke to the Atrium in Commerce.",
+    "Fight through the Russian Mafia gunmen inside the building alongside Smoke.",
+    "Escape on the motorbike while Smoke shoots back at the chasing cars and trucks.",
+    "Follow the route through the storm drains and back to Smoke's house."
+   ],
+   "tip": "Grab the health and armour in the Atrium before going outside. On the bike, simply steer – Smoke does all the shooting. Watch for the truck that drops off the bridge."
+  },
+  "Life's a Beach": {
+   "steps": [
+    "Visit OG Loc at the Burger Shot in Marina.",
+    "Drive to the beach party in Santa Maria Beach.",
+    "Win the dance minigame by pressing the buttons in time with the music.",
+    "Steal the sound van and drive it back to OG Loc's house without wrecking it."
+   ],
+   "tip": "The dance gets easier if you watch the arrow as it crosses the line, not before. The van is slow – avoid the chasing partygoers by using side streets."
+  },
+  "House Party": {
+   "steps": [
+    "Return to OG Loc's house in the evening for the party.",
+    "When the Ballas arrive, fight off the first wave with Sweet.",
+    "Follow Sweet through the alleys, defending Grove Street from more Ballas.",
+    "Clear the last attackers to end the mission."
+   ],
+   "tip": "Pick up armour beforehand and bring an SMG – the waves are short but come from several sides. Stay behind cover near the houses."
+  },
+  "Gray Imports": {
+   "steps": [
+    "Go to the warehouse in Ocean Docks where the Ballas and the Russians meet.",
+    "Sneak in or fight through the guards inside the warehouse.",
+    "Find and eliminate the Russian arms dealer.",
+    "Escape the docks and lose any wanted level."
+   ],
+   "tip": "Crouching and using the silenced pistol keeps guards from noticing you. This mission makes the Silenced 9mm available at Ammu-Nation."
+  },
+  "Reuniting the Families": {
+   "steps": [
+    "Pick up Sweet, Big Smoke and Ryder and drive to the Jefferson Motel.",
+    "When the police raid the meeting, fight your way along the motel balcony.",
+    "Escape in a car with the gang while the police and a helicopter chase you.",
+    "Lose the pursuit and get everyone back to Grove Street."
+   ],
+   "tip": "Drive under bridges and through tight streets to break the helicopter's line of fire. Heavy weapons help here, so bring armour and an SMG."
+  },
+  "The Green Sabre": {
+   "steps": [
+    "Head to meet Sweet – but answer Cesar's call first.",
+    "Watch the cutscene that reveals Big Smoke and Ryder's betrayal.",
+    "Rush across Los Santos to the fight where Sweet is outnumbered.",
+    "Clear the Ballas and get to Sweet – then the story moves out of the city."
+   ],
+   "tip": "This is the end of the first Los Santos chapter. After it you lose access to Los Santos for a while, so finish any unsaved progress before starting."
+  },
+  "Badlands": {
+   "steps": [
+    "Drive to Mount Chiliad and find the cabin where the witness is hiding.",
+    "Get past or take out the guards on the way up the hill.",
+    "Chase the witness when he flees in his car and stop him.",
+    "Photograph the scene with the camera as proof, then return to Angel Pine."
+   ],
+   "tip": "A motorbike or off-road car makes the climb much easier. Keep the camera ready – the mission is not complete until the photo is taken."
+  },
+  "First Date": {
+   "steps": [
+    "Drive to the bar in Fern Ridge to meet Catalina.",
+    "Watch the cutscene where Catalina introduces herself.",
+    "Look at the four robbery targets she offers on the map.",
+    "Choose one of the robberies to start next (Tanker Commander is closest if you are in Dillimore)."
+   ],
+   "tip": "There is no fight in this mission – it opens the Catalina robbery missions. Doing them in any order is allowed, but all four must be done to progress."
+  },
+  "Tanker Commander": {
+   "steps": [
+    "Travel to Dillimore and find the petrol tanker trailer and truck.",
+    "Hook the tanker trailer to the truck by reversing into it.",
+    "Drive the tanker carefully to the delivery point shown on the radar.",
+    "Keep the trailer attached and avoid heavy damage until it is delivered."
+   ],
+   "tip": "The trailer explodes if it takes too much damage, so take corners slowly and avoid oncoming traffic. Reward: $5,000."
   }
  },
  "gta-vice-city": {
