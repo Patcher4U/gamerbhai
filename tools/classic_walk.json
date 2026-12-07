@@ -1767,6 +1767,159 @@
     "Park outside to finish and unlock the Bohan safehouse."
    ],
    "tip": "This ends the Broker chapter. New contacts in Bohan, like Manny and Elizabeta, open up afterwards."
+  },
+  "Call and Collect": {
+   "steps": [
+    "Drive to the small park beside the Humboldt River off Union Drive East, where Francis McReary says his blackmailer is waiting.",
+    "When you arrive, Francis texts you the man's phone number. Dial it from your phone and watch the people in the park.",
+    "Look for the one person who answers a call at the same moment. You can call twice, and his ringtone and the echo of his voice help you find him.",
+    "After the second call he runs. Chase him down before he gets away to finish the job."
+   ],
+   "tip": "Stand in the middle of the park before dialling so you can see every bench. If you pick the wrong person the target flees early."
+  },
+  "Holland Nights": {
+   "steps": [
+    "Head to the housing projects on Uranium Street in East Holland, where Clarence Little is hiding.",
+    "Enter the building and deal with his armed guards as you climb the stairs floor by floor.",
+    "Clarence keeps running upward until he reaches the roof. Follow him without losing sight of him.",
+    "On the roof you choose to spare him or finish him. Either way, escape the police wanted level to complete the mission."
+   ],
+   "tip": "A sniper rifle from the tower crane across the street lets you finish this from long range and skip the stairway fight."
+  },
+  "Lure": {
+   "steps": [
+    "Go to the Feltzer parked on Union Drive East; Francis has left a sniper rifle inside it.",
+    "Drive to Denver Avenue in East Holland, where Clarence's right-hand man is staying.",
+    "Climb onto the roof of the building across the street to get a clear view of his window.",
+    "Draw him to the window (for example by shooting the cable dish so his TV stops working) and take the shot."
+   ],
+   "tip": "Making him walk to the TV or window gives you a clean, standing target and avoids a chase."
+  },
+  "Harboring a Grudge": {
+   "steps": [
+    "Pick up Packie McReary and drive him to the docks in Fishmarket North.",
+    "Follow Packie as he climbs and shimmies up the RS Haul depot. This mission teaches the climbing controls.",
+    "From the roof, watch a boat unload its cargo into a Yankee truck guarded by Triads.",
+    "Clear the Triads, then steal the truck and deliver it to the drop-off point to finish."
+   ],
+   "tip": "Shoot from the rooftop first. The height gives you cover and a better view than fighting on the ground."
+  },
+  "Waste Not Want Knots": {
+   "steps": [
+    "Grab a four-door car and pick up Packie and his crew, then drive to the waste plant on Colony Island.",
+    "On the way Packie explains the plan: hit an Ancelotti cash operation, take the money and leave by boat.",
+    "Fight through the junkyard and warehouse with the crew, keeping Packie alive as he rushes ahead.",
+    "Grab the money, run to the dock at the back and escape by boat to complete the mission."
+   ],
+   "tip": "Let Packie and the crew draw fire while you stay in cover. Packie often charges in and can go down quickly."
+  },
+  "Three Leaf Clover": {
+   "steps": [
+    "Meet Packie, Michael and Derrick at the McReary house in Dukes and drive to the Bank of Liberty in Chinatown, Algonquin.",
+    "Masks on: Michael watches the lobby while you, Packie and Derrick head down to the vault.",
+    "After grabbing the money, fight your way out past a huge police and NOOSE response on the street.",
+    "Escape through Emerald Station and the subway tunnels, then lose the police to finish this classic heist."
+   ],
+   "tip": "Use cover constantly in the street fight and follow Packie's route to the subway. Rushing ahead gets Niko surrounded."
+  },
+  "Actions Speak Louder than Words": {
+   "steps": [
+    "Collect the bomb from an alley on Inchon Avenue near the McReary house.",
+    "Drive to Feldspar Street next to Drusilla's and plant the bomb on Tony Black's parked Cognoscenti.",
+    "When Tony drives off, follow him to an old factory in North Holland without getting too close or being spotted.",
+    "Wait at a safe distance, set off the bomb, deal with the survivors and escape the police."
+   ],
+   "tip": "Keep a few car lengths back while tailing. Driving close behind him or ramming him will fail the mission."
+  },
+  "I Need Your Clothes, Your Boots, and Your Motorcycle": {
+   "steps": [
+    "At the McReary house, Gerry asks Niko to dress as an Albanian gangster to stir up trouble between two gangs.",
+    "Put on the outfit and take the PCJ-600 motorbike provided for you.",
+    "Ride to Star Junction, where the Ancelotti capo Frankie Garone is meeting someone. He spots you and flees on his own bike.",
+    "Chase Frankie through the busy streets and stop him before he escapes to finish the mission."
+   ],
+   "tip": "Bikes are fast but fragile in GTA IV. Shoot from the bike while staying on the main road instead of following him through tight turns."
+  },
+  "Smackdown": {
+   "steps": [
+    "Take a police car (some are parked at the Acter Police Station) and use its computer to search for Bucky Sligo.",
+    "The computer shows his hangout, a Burger Shot in Westdyke, Alderney. Drive there in the police car.",
+    "Derrick tells you to stay in the cruiser to spook Bucky, so he drives back to his house where his crew is.",
+    "Follow him home and defeat Bucky and his gang to complete the mission."
+   ],
+   "tip": "The police car is the key: arriving in it makes Bucky run home and saves you from hunting each gang member separately."
+  },
+  "A Long Way to Fall": {
+   "steps": [
+    "Ray Boccino texts you a picture of Alonzo, one of his men. Go to Westminster Towers to find him.",
+    "Make Alonzo tell you where Teddy Benavidez is. You can then let him go or deal with him.",
+    "Go up to the 20th floor and clear Teddy's apartment of his guards.",
+    "Teddy escapes onto the building. Chase him and finish the mission before he gets away."
+   ],
+   "tip": "Dealing with Alonzo quietly stops him from warning Teddy, so the guards upstairs are slower to react."
+  },
+  "Taking in the Trash": {
+   "steps": [
+    "Ray sends Niko to help Luca Silvestri and two sanitation workers collect hidden bags from around Algonquin.",
+    "Drive the Trashmaster garbage truck to each marked stop while the workers check the bins.",
+    "Once the right bags are found, a rival crew chases you in an Oracle car.",
+    "Lose the chasers in the slow, heavy truck and deliver the bags to finish the mission."
+   ],
+   "tip": "The Trashmaster is tough but slow. Take wide roads and use its weight to push the chasing car off the road."
+  },
+  "Museum Piece": {
+   "steps": [
+    "Go to the Libertonian museum in Middle Park, Algonquin, and meet Johnny Klebitz at the side entrance.",
+    "Inside, the deal with buyer Isaac Roth is ambushed. Johnny runs with the money and the deal falls apart.",
+    "Use cover to fight your way through the museum halls and down the stairs.",
+    "Grab the armor pickup when you can, get out of the building and escape the police."
+   ],
+   "tip": "This mission connects to the GTA IV add-on stories. Take it slowly room by room, because enemies come at you from both sides."
+  },
+  "No Way on the Subway": {
+   "steps": [
+    "Ray and Phil Bell tell Niko that the money and the stones from the museum deal are missing.",
+    "Go to an alley off Vauxite Street in Northwood to confront two bikers from The Lost MC.",
+    "They flee on bikes. Take a bike and chase them until they leave the road and continue on foot.",
+    "Follow the last biker down into the subway tunnels and catch him to complete the mission."
+   ],
+   "tip": "Watch out for trains in the tunnels. Stay to the side of the tracks while you chase the biker."
+  },
+  "Babysitting": {
+   "steps": [
+    "Meet Derrick on the dock in Alderney City; he arrives in a Squalo speedboat.",
+    "Drive the boat to a ship anchored off the north tip of Alderney while Derrick explains the deal with his contact Kim.",
+    "Escort Kim's boat along the safe route and protect it from attackers in boats and a helicopter.",
+    "Keep both boats in one piece until the drop-off to finish the mission."
+   ],
+   "tip": "Let Derrick shoot while you focus on driving. Keep close to Kim's boat so attackers can't pick it off."
+  },
+  "Tunnel of Death": {
+   "steps": [
+    "Derrick learns that Aiden O'Malley is being moved from a police station to the state prison, and wants him stopped.",
+    "Packie calls with the details: a Biff truck with a rocket launcher has been left behind the Tinkle Building in Alderney City.",
+    "Grab the weapon and get ahead of the heavily guarded police convoy.",
+    "Attack the convoy, deal with the escort and complete the hit before escaping the police."
+   ],
+   "tip": "Pick a spot where the convoy must slow down, such as a tunnel exit, so you get a clear shot at the right vehicle."
+  },
+  "Blood Brothers": {
+   "steps": [
+    "Go to Lancet Courtyard Park. Both Francis and Derrick McReary have asked Niko to kill the other brother.",
+    "Climb the scaffolding and ride the window-cleaning platform up to the roof of the office building.",
+    "Walk to the marker and get the sniper rifle ready. You can call Francis first; he offers more money.",
+    "Choose which brother to shoot. This is one of GTA IV's big story choices and changes later scenes."
+   ],
+   "tip": "Picking Francis gives a bigger cash reward and a useful police contact; picking Derrick changes some later dialogue. Save before you decide."
+  },
+  "Undertaker": {
+   "steps": [
+    "Packie calls to tell Niko to wear a suit to the funeral. Buy one at Perseus if you don't own one.",
+    "Go to Suffolk Church for the service. Afterwards, Albanian gangsters attack the gathering.",
+    "Fight off each wave and protect the hearse from being destroyed.",
+    "Drive the hearse carefully to the cemetery, then deal with the last group of attackers there."
+   ],
+   "tip": "Drive the hearse slowly. It handles badly and too much damage fails the mission."
   }
  }
 }
