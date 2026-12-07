@@ -1586,5 +1586,187 @@
    ],
    "tip": "Ending B – Franklin kills Michael. Trevor and Franklin get the payout."
   }
+ },
+ "gta-4": {
+  "The Cousins Bellic": {
+   "steps": [
+    "Watch the opening scene as Niko Bellic arrives in Liberty City by boat and meets his cousin Roman at the docks.",
+    "Get into Roman's taxi and follow the yellow route on the mini-map to his apartment in Hove Beach.",
+    "Listen to Roman's stories on the way; the drive teaches basic steering, braking and the GPS route.",
+    "Park outside the apartment to finish the mission and unlock your first safehouse."
+   ],
+   "tip": "This is the driving tutorial, so take it slow. Cars in GTA IV feel heavier than in older games, so brake early before corners."
+  },
+  "It's Your Call": {
+   "steps": [
+    "Answer Roman's call and pick him up outside the cab depot.",
+    "Drive him to the shop he asks for; on the way he hands Niko his old mobile phone.",
+    "When the loan sharks appear, drive away and keep moving until they give up.",
+    "Drop Roman back at the depot to finish."
+   ],
+   "tip": "The phone you get here is used for almost every future mission, so get used to opening it with the up arrow on the D-pad or keyboard."
+  },
+  "Three's a Crowd": {
+   "steps": [
+    "Drive Roman's cab to the subway station and pick up Mallorie and her friend Michelle.",
+    "Take Michelle home first, following the GPS route.",
+    "Mallorie then guides Niko to a clothing store in Hove Beach.",
+    "Walk inside and buy an outfit to complete the mission."
+   ],
+   "tip": "Clothing stores let you change Niko's look for free after this. Some friends react better to smarter outfits on dates."
+  },
+  "First Date": {
+   "steps": [
+    "Call Michelle on the phone at the time she suggests and pick her up from her apartment.",
+    "Drive her to the bowling alley on Firefly Island.",
+    "Play the bowling minigame: line up, set power and spin, then release.",
+    "Drive Michelle home safely; avoid crashing so she stays happy."
+   ],
+   "tip": "You do not have to win at bowling. Smooth driving and arriving on time matter more for her like rating."
+  },
+  "Bleed Out": {
+   "steps": [
+    "Head to the cab depot after Roman calls in a panic about the loan sharks.",
+    "Chase the loan sharks who are roughing up Roman and win the fist fight in the alley.",
+    "Follow the last one who escapes by car and stop him before he gets away.",
+    "Return to Roman once all three are dealt with."
+   ],
+   "tip": "Lock on and use the dodge and counter buttons in melee fights; countering is faster than trading punches."
+  },
+  "Easy Fare": {
+   "steps": [
+    "Pick up Roman's regular passenger, Jermaine, at the marked spot.",
+    "Drive him to the lockup he asks for while the police start chasing.",
+    "Lose your wanted level by leaving the flashing search area on the mini-map, or drive into a Pay 'n' Spray.",
+    "Drop Jermaine off once the police are gone."
+   ],
+   "tip": "This mission teaches the GTA IV wanted system: escape the circle on the radar and stay out of police sight until the stars stop flashing."
+  },
+  "Jamaican Heat": {
+   "steps": [
+    "Pick up Little Jacob near the bar and drive him to his meeting in a Hove Beach alley.",
+    "Wait in the car and watch the meeting; when it goes wrong, get out.",
+    "Take cover behind walls or cars and shoot the attackers with the pistol you are given.",
+    "Drive Jacob back once everyone is cleared."
+   ],
+   "tip": "This is the cover and aiming tutorial. Stay in cover and pop out only to fire; enemies here are weak but numerous."
+  },
+  "Bull in a China Shop": {
+   "steps": [
+    "Answer Vlad's call and drive to the shop that owes him money.",
+    "Smash the shop window to get the owner's attention.",
+    "Threaten the owner until he hands over the cash.",
+    "Drive the money back to Vlad at the Comrades Bar."
+   ],
+   "tip": "Do not shoot the owner; the goal is to collect the debt, not start a firefight."
+  },
+  "Hung Out to Dry": {
+   "steps": [
+    "Drive to the laundromat that has not paid Vlad.",
+    "When the owner runs, chase him on foot through the alleys and streets.",
+    "Stay close and tackle or corner him when he stops.",
+    "Make him agree to pay, then leave the area."
+   ],
+   "tip": "Use sprint taps to keep up; he tires before Niko does. Avoid hitting him with a car or the mission fails."
+  },
+  "Clean Getaway": {
+   "steps": [
+    "Take the train to the station Vlad tells you about.",
+    "Find and steal the marked car parked nearby.",
+    "Drive it through a car wash to clean it up.",
+    "Deliver the car to Vlad's garage without too much damage."
+   ],
+   "tip": "The subway is a fast way to cross the city later in the game. Press the enter button near a train door to ride."
+  },
+  "Ivan the Not So Terrible": {
+   "steps": [
+    "Drive to the spot where Ivan is hiding and confront him.",
+    "Chase Ivan across rooftops and ledges in Hove Beach.",
+    "When he ends up hanging off a ledge, you choose to finish him or let him go.",
+    "Leave the area to complete the mission."
+   ],
+   "tip": "Both choices give the same reward; it only changes a little dialogue. Jump only at marked gaps to avoid falling."
+  },
+  "Uncle Vlad": {
+   "steps": [
+    "Go to the Comrades Bar after Roman's call and confront Vlad.",
+    "When he drives off, chase his car through Broker and Hove Beach.",
+    "Stay behind him and shoot or ram to stop the car.",
+    "Finish the confrontation under the bridge to end the Vlad storyline."
+   ],
+   "tip": "Keep the chase close but do not pass him. Shooting from the car (drive-by) works well on the straight roads near the beach."
+  },
+  "Crime and Punishment": {
+   "steps": [
+    "Meet Mikhail Faustin and Dimitri Rascalov at Faustin's house.",
+    "Steal a police car from the marked area without getting a high wanted level.",
+    "Use the police siren to pull over the van on the route Dimitri gives you.",
+    "Take the van and drive it to the garage to finish."
+   ],
+   "tip": "Police cars give you the siren and the police computer. Approach unseen, or the cops will chase you right away."
+  },
+  "Rigged to Blow": {
+   "steps": [
+    "Pick up the truck loaded with explosives from the marked location.",
+    "Drive it to the garage across town before the timer ends, avoiding big crashes.",
+    "Park the truck inside the garage and walk away to a safe distance.",
+    "Use the phone to detonate the explosives."
+   ],
+   "tip": "Drive carefully: heavy damage to the truck can fail the mission. Take main roads rather than tight back streets."
+  },
+  "Logging On": {
+   "steps": [
+    "Meet Roman, who introduces Niko to his friend Brucie Kibbutz.",
+    "Drive to the internet cafe in Broker.",
+    "Sit at a computer and use the in-game internet to set up Niko's email account.",
+    "Read the first messages to finish."
+   ],
+   "tip": "Many later side jobs and dates come by email, so check the internet cafe or your phone often."
+  },
+  "Search and Delete": {
+   "steps": [
+    "Steal a police car so you can use its computer.",
+    "Open the police database and search for the target Brucie wants.",
+    "Drive to the address the computer gives you.",
+    "Find the target and take him out, then lose any wanted level."
+   ],
+   "tip": "Police cars can also show Most Wanted side missions; doing them later earns money and armor."
+  },
+  "Easy as Can Be": {
+   "steps": [
+    "Drive to where the target's prized car is parked.",
+    "Steal the car and fight off or escape the gang protecting it.",
+    "Lose the pursuers and avoid damaging the car.",
+    "Deliver it to Brucie's lockup to complete the mission."
+   ],
+   "tip": "Shoot out the gang's tires before driving off, or they will keep chasing you across Broker."
+  },
+  "The Master and the Molotov": {
+   "steps": [
+    "Meet Dimitri, who asks Niko to deal with Faustin.",
+    "Drive to the Perestroika club in Hove Beach.",
+    "Fight through Faustin's guards inside the club.",
+    "Chase Faustin onto the roof and finish the job."
+   ],
+   "tip": "Pick up the armor near the club entrance if you see it. The guards on the stairs are the biggest threat."
+  },
+  "Russian Revolution": {
+   "steps": [
+    "Go to the warehouse with Roman to collect Niko's payment from Dimitri.",
+    "After the scene, fight your way out of the ambush as gunmen pour in.",
+    "Use crates and pillars for cover and keep moving toward the exit.",
+    "Escape the area and lose your wanted level."
+   ],
+   "tip": "Use the stairs and catwalks; staying on the ground floor leaves you surrounded. A shotgun helps in close quarters."
+  },
+  "Roman's Sorrow": {
+   "steps": [
+    "Watch the scene as Roman's apartment and cab depot are destroyed by fire.",
+    "Drive Roman across the bridge to Bohan.",
+    "Head to the new safehouse marked on the map.",
+    "Park outside to finish and unlock the Bohan safehouse."
+   ],
+   "tip": "This ends the Broker chapter. New contacts in Bohan, like Manny and Elizabeta, open up afterwards."
+  }
  }
 }
