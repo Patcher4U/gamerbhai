@@ -561,7 +561,8 @@
    "steps": [
     "Get in the boat.",
     "Hit every checkpoint through the jumps.",
-    "Finish before the timer runs out."
+    "Finish before the timer runs out.",
+    "Pass through the final checkpoint before the clock hits zero to win."
    ],
    "tip": "Line up straight before each ramp – landing sideways slows you down."
   },
@@ -571,7 +572,7 @@
     "Drop bombs on the Cuban dealers' targets.",
     "Hit them all before the plane runs out of fuel."
    ],
-   "tip": "Fly low and slow over each target before dropping."
+   "tip": "Fly low and slow over each target before dropping. If the plane crashes, the attempt is over, so take your time on each run."
   },
   "Dirty Lickin's": {
    "steps": [
@@ -583,6 +584,7 @@
   },
   "Alloy Wheels of Steel": {
    "steps": [
+    "Visit Mitch Baker's biker gang at The Greasy Chopper to start the race.",
     "Get on the bike.",
     "Follow the checkpoints around Downtown.",
     "Finish first."
@@ -611,10 +613,11 @@
     "Go to the police station.",
     "Break Cam Jones out and escape together."
    ],
-   "tip": "Lose the wanted level before going back to the Malibu."
+   "tip": "Lose the wanted level before going back to the Malibu. Keep Cam Jones out of the crossfire – if he dies, the mission fails."
   },
   "The Shootist": {
    "steps": [
+    "Meet Phil Cassidy at the Downtown Ammu-Nation shooting range.",
     "Go to the shooting range.",
     "Shoot the targets as fast and accurately as you can.",
     "Beat Phil Cassidy's score."
@@ -623,6 +626,7 @@
   },
   "The Driver": {
    "steps": [
+    "Talk to Hilary King after his Malibu Club challenge starts the race.",
     "Race against Hilary King.",
     "Follow the checkpoints through the streets.",
     "Beat him to the finish."
@@ -660,6 +664,139 @@
     "Chase and kill Lance, then confront Sonny Forelli."
    ],
    "tip": "Full armour and plenty of ammo – the final fight is tough. Reward: $30,000 and the Hunter helicopter."
+  },
+  "An Old Friend": {
+   "steps": [
+    "After leaving Ken Rosenberg's office, drive to the Ocean View Hotel on Ocean Drive.",
+    "Walk upstairs to Tommy's room to trigger the phone call.",
+    "Listen as Sonny Forelli asks about the ambushed deal and orders Tommy to recover the money and the goods."
+   ],
+   "tip": "This is a story-only mission with no combat – it simply moves the story on, so save at the hotel afterwards."
+  },
+  "Cap the Collector": {
+   "steps": [
+    "Take Ken's call and go to the Print Works, where Earnest Kelly has been hurt by Forelli collectors.",
+    "Check the radar for each business that is being taxed – the collectors are marked as they move between your properties.",
+    "Chase down every collector and stop them before they escape with the cash.",
+    "Once all collectors are dealt with, the mission passes and the final showdown with Sonny gets closer."
+   ],
+   "tip": "A fast car and an SMG for drive-by shooting make this much easier – some collectors drive off as soon as you arrive."
+  },
+  "Cabmaggedon": {
+   "steps": [
+    "Get into a Kaufman Cab at the depot and accept the special pick-up request.",
+    "Drive to Viceport and sound the horn at the marked spot.",
+    "When the gate opens, rival VC Cabs drivers attack – the trap is led by their owner in a zebra-striped cab.",
+    "Ram and shoot the leader's cab until it is wrecked to finish off VC Cabs for good."
+   ],
+   "tip": "Bring a strong weapon and repair your cab first. Passing this mission makes Kaufman Cabs an asset earning up to $5,000."
+  },
+  "Autocide": {
+   "steps": [
+    "Answer the payphone outside the Washington Mall to get Mr. Black's list of six targets.",
+    "Take out Mike Griffin on the billboard near the mall, then the security guard Dick Tanner.",
+    "Find Marcus Hammond and Franco Carter in the Bobcat near the Vice Point jewellery store.",
+    "Deal with Nick Kong on the boat near Avery Carrington's construction site.",
+    "Finish with Charlie Dilson, who rides a PCJ-600 along Ocean Drive."
+   ],
+   "tip": "A sniper rifle handles the billboard target safely, and a car is best for catching Dilson on his bike."
+  },
+  "Check Out at the Check In": {
+   "steps": [
+    "Go to the payphone inside Escobar International Airport and pick up the sniper rifle Mr. Black left you.",
+    "Watch the businessman talk to the woman at the check-in desk and wait until the conversation ends.",
+    "Take the shot, grab his briefcase and fight off his gunmen while you escape the police.",
+    "Deliver the briefcase to the Downtown Ammu-Nation to finish."
+   ],
+   "tip": "Shooting too early can blow the job – wait for the conversation to end. A Pay 'n' Spray on the way helps lose the wanted level."
+  },
+  "Loose Ends": {
+   "steps": [
+    "Answer the ringing payphone in Little Havana to hear Mr. Black's orders.",
+    "Drive to the Cherry Popper Ice Cream Factory and fight through the guards in the compound.",
+    "Climb to the roof, clear out everyone at the deal and pick up the briefcase.",
+    "Take the briefcase to the helipad at Escobar International Airport."
+   ],
+   "tip": "Bring body armour and a shotgun or M4 – the roof is crowded and the fight starts as soon as you get close."
+  },
+  "Gun Runner": {
+   "steps": [
+    "Meet Phil Cassidy at his depot – stand back, because one of his stills explodes on arrival.",
+    "Follow the radar to Pedro Garcia's weapons trucks.",
+    "Ram the trucks until crates fall out, then smash the crates and collect the weapons.",
+    "Take out Pedro Garcia's gunmen to complete the job."
+   ],
+   "tip": "Pick up every crate: the .357, SPAS 12, M60 and Mac 10 you collect are some of the best weapons for later missions."
+  },
+  "Hog Tied": {
+   "steps": [
+    "Visit Mitch Baker at The Greasy Chopper – the bikers want their stolen Angel bike back.",
+    "Head to the gang compound behind the Downtown Ammu-Nation.",
+    "Ride a bike up the stairs of a nearby building and jump onto the Ammu-Nation roof to get inside.",
+    "Take out the guards, grab Mitch's bike and ride it back to The Greasy Chopper while the gang chases you in vans."
+   ],
+   "tip": "The rooftop jump takes practice – line up straight and keep full speed. Avoid crashing the Angel on the way back, because the bike must survive."
+  },
+  "Spilling the Beans": {
+   "steps": [
+    "After buying the Print Works, talk to Earnest Kelly about the counterfeiting rumour.",
+    "Visit Kent Paul at the Malibu Club, who points you to the boss of a shipping company at Viceport.",
+    "Drive to the ship at Viceport and fight your way past the gang guarding it.",
+    "Get the information from the boss, then return to the Print Works."
+   ],
+   "tip": "Bring a sniper rifle to thin out guards on the ship from a distance before you board."
+  },
+  "Friendly Rivalry": {
+   "steps": [
+    "Get into a Kaufman Cab at the Kaufman Cabs depot after taking Doris's call.",
+    "Find the rival VC Cabs taxis marked on the radar.",
+    "Ram or shoot three VC Cabs until each one is destroyed."
+   ],
+   "tip": "Use a weapon for drive-by shooting instead of only ramming – your own taxi takes a lot of damage otherwise. Get it repaired at a Pay 'n' Spray if it starts smoking."
+  },
+  "V.I.P.": {
+   "steps": [
+    "Get into a Kaufman Cab at the depot and accept Doris's V.I.P. job on Starfish Island.",
+    "Drive to Starfish Island and sound the horn to call the passenger out.",
+    "A VC Cabs taxi cuts in and takes him – damage it until he jumps out and gets into your cab.",
+    "Drive the V.I.P. to Escobar International Airport."
+   ],
+   "tip": "Drive carefully on the way to the airport: if your taxi is wrecked, the mission fails."
+  },
+  "Road Kill": {
+   "steps": [
+    "Go to the payphone next to the Washington Mall when Mr. Black calls.",
+    "Read the instructions left under the payphone.",
+    "Track down Carl Pearson, the pizza delivery rider, on the radar.",
+    "Stop him before he finishes his deliveries."
+   ],
+   "tip": "Use a fast car to catch his scooter, or a sniper rifle while he is stopped at a delivery."
+  },
+  "Cop Land": {
+   "steps": [
+    "At the Vercetti Estate, Lance explains the bomb at the Tarbrush Café in North Point Mall failed to go off.",
+    "Drive to Vice Point with Lance and get two police uniforms from officers there.",
+    "Walk into the mall dressed as a cop, past the police and soldiers, and set off the bomb at the café.",
+    "Escape the five-star wanted level and lose the police."
+   ],
+   "tip": "Plan a Pay 'n' Spray route first – this mission gives you a five-star wanted level. It also counts towards unlocking Cap the Collector."
+  },
+  "Messing with the Man": {
+   "steps": [
+    "Visit Mitch Baker at The Greasy Chopper, who wants proof that Tommy is tough enough.",
+    "Cause chaos around the city – wreck cars and take on the police – to fill up the chaos meter.",
+    "Reach the target before the timer runs out."
+   ],
+   "tip": "Explosives are fastest: blowing up several cars at once fills the meter quickly. Stay near busy roads with lots of traffic."
+  },
+  "Sunshine Autos Import Garage": {
+   "steps": [
+    "Buy Sunshine Autos in Little Havana after the Shakedown mission.",
+    "Check the four lists in the garage – each list names cars you must find and steal.",
+    "Deliver each car undamaged to the Sunshine Autos garage.",
+    "Each finished list pays $20,000 and adds a reward car (Deluxo, Sabre Turbo, Sandking, Hotring Racer) to the showroom."
+   ],
+   "tip": "Cars must be undamaged on delivery, so use a Pay 'n' Spray first if you scrape one. All four lists together pay $80,000."
   }
  },
  "gta-3": {
