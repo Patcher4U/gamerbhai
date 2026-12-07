@@ -1271,5 +1271,320 @@
    ],
    "tip": "Pick up weapons from fallen gunmen as you go, and save the rocket launcher shots for the helicopter at the end."
   }
+ },
+ "gta-5": {
+  "Prologue": {
+   "steps": [
+    "As Michael, follow the on-screen prompts to take the hostages at the Ludendorff bank.",
+    "As Trevor, use the explosive charge on the vault door, then grab the cash.",
+    "Fight through the police outside and switch between Michael and Trevor when prompted.",
+    "Drive the getaway car to the train-track escape and play through the ending scene."
+   ],
+   "tip": "It's a tutorial – nothing can be lost here. It teaches cover, aiming and character switching."
+  },
+  "Franklin and Lamar": {
+   "steps": [
+    "Meet Lamar at Simeon's dealership.",
+    "Pick up a car each and race Lamar across Los Santos.",
+    "Follow Lamar and bring the cars back to Simeon's without heavy damage."
+   ],
+   "tip": "Use Franklin's special ability (slow-motion driving) on tight corners."
+  },
+  "Complications": {
+   "steps": [
+    "Break into Michael's house through the side gate and take the car from the garage.",
+    "Michael ambushes you in the back seat – follow his directions.",
+    "Crash the car through the showroom window into Simeon's dealership.",
+    "As Michael, beat Simeon up and walk out."
+   ],
+   "tip": "Just follow Michael's directions – this mission unlocks Michael as a playable character."
+  },
+  "Chop": {
+   "steps": [
+    "Meet Lamar and Chop at Lamar's house.",
+    "Drive to the meeting at the railway yard.",
+    "Use Chop to sniff out the Ballas gang member who runs.",
+    "Chase him on foot and by train and take him down."
+   ],
+   "tip": "Let Chop lead – he finds the target quicker than you can."
+  },
+  "Casing the Jewel Store": {
+   "steps": [
+    "Go with Lester to Vangelico in Rockford Hills.",
+    "Put on the camera glasses Lester gives you.",
+    "Walk into Vangelico and photograph the vents, cameras, alarm keypad and security.",
+    "Climb onto the roof via the construction site to photograph the vent access.",
+    "Back at the garment factory, plan the heist with Lester."
+   ],
+   "tip": "Take every photo prompt – the approach (loud or smart) unlocks based on what you scout."
+  },
+  "Carbine Rifles": {
+   "steps": [
+    "Follow the police truck carrying the rifles.",
+    "Stop it with a car or shoot the driver.",
+    "Take the truck and lose the cops before delivering it."
+   ],
+   "tip": "Needed only for the loud approach of the jewel store heist."
+  },
+  "Bugstars Equipment": {
+   "steps": [
+    "Find the Bugstars van parked at the depot.",
+    "Steal it without being spotted by workers.",
+    "Drive it to the garment factory."
+   ],
+   "tip": "Needed for the smart approach of the jewel store heist."
+  },
+  "BZ Gas Grenades": {
+   "steps": [
+    "Find the security van carrying the gas grenades.",
+    "Stop the van and take it.",
+    "Lose the police and deliver it to the garment factory."
+   ],
+   "tip": "Smart-approach prep mission – the gas knocks out the people inside Vangelico."
+  },
+  "Scouting the Port": {
+   "steps": [
+    "As Trevor, drive with Wade and Floyd to the Port of Los Santos.",
+    "Put on a dock-worker disguise.",
+    "Use the dock machinery and take the photos the mission marks."
+   ],
+   "tip": "Combat-free – just follow the markers carefully."
+  },
+  "Minisub": {
+   "steps": [
+    "Go to the freighter at the docks.",
+    "Climb aboard and deal with the guards.",
+    "Take the submarine and get it off the boat."
+   ],
+   "tip": "Prep mission for The Merryweather Heist (offshore approach)."
+  },
+  "Cargobob": {
+   "steps": [
+    "Get into Fort Zancudo (fly in or drive through the gate).",
+    "Steal the Cargobob helicopter.",
+    "Escape the army and lose your wanted level."
+   ],
+   "tip": "Fly low and fast to avoid army jets. Prep for The Merryweather Heist (freighter approach)."
+  },
+  "The Hotel Assassination": {
+   "steps": [
+    "As Franklin, go to the sniper spot on the building opposite the Vinewood hotel.",
+    "Wait for Brett Lowrey and shoot him.",
+    "Escape the police."
+   ],
+   "tip": "Invest in Betta Pharmaceuticals before the hit, then sell after – Lester's stock tip is how players make millions."
+  },
+  "Blitz Play Intro": {
+   "steps": [
+    "Meet Steve Haines and Dave Norton with Michael, Franklin and Trevor.",
+    "Learn the plan to rob the armoured truck."
+   ],
+   "tip": "Quick story setup – no combat."
+  },
+  "Masks": {
+   "steps": [
+    "Go to the mask shop at Vespucci Beach.",
+    "Buy the masks."
+   ],
+   "tip": "Prep for Blitz Play."
+  },
+  "Boiler Suits": {
+   "steps": [
+    "Go to Ammu-Nation.",
+    "Buy the boiler suits."
+   ],
+   "tip": "Prep for Blitz Play."
+  },
+  "Trash Truck": {
+   "steps": [
+    "Find and steal the garbage truck.",
+    "Deliver it to the marked spot."
+   ],
+   "tip": "Blitz Play prep."
+  },
+  "Tow Truck": {
+   "steps": [
+    "Steal a tow truck.",
+    "Deliver it to the marked spot."
+   ],
+   "tip": "Blitz Play prep."
+  },
+  "Blitz Play": {
+   "steps": [
+    "Block the armoured truck with the garbage truck.",
+    "Use the tow truck to drag it out of the way.",
+    "Blow the back doors and grab the bonds.",
+    "Fight off the police and escape with the bonds."
+   ],
+   "tip": "Hire Chef as a gunman for an easier fight. Bring heavy weapons."
+  },
+  "Eye in the Sky": {
+   "steps": [
+    "As Trevor, fly the helicopter with the scanner.",
+    "Scan the people in the area to find the target.",
+    "Follow the target from above."
+   ],
+   "tip": "The scanner needs you to hover steadily over the target."
+  },
+  "Deep Inside": {
+   "steps": [
+    "As Franklin, go to Backlot City.",
+    "Get the JB 700 off the film set.",
+    "Escape the studio and deliver it to Devin's garage."
+   ],
+   "tip": "Unlocks the JB 700 for purchase."
+  },
+  "Paleto Score Setup": {
+   "steps": [
+    "Scout the Paleto Bay bank and police station with Michael, Trevor and Lester.",
+    "Pick your crew."
+   ],
+   "tip": "Choose the best crew you can afford – they keep more of the cut but you lose less."
+  },
+  "Military Hardware": {
+   "steps": [
+    "Hijack the military convoy.",
+    "Steal the military hardware.",
+    "Escape and lose your wanted level."
+   ],
+   "tip": "Unlocks the Combat PDW at Ammu-Nation."
+  },
+  "The Paleto Score": {
+   "steps": [
+    "Rob the Paleto Bay bank with your crew.",
+    "Fight through the police.",
+    "Get through the army barricade on foot and get to the train."
+   ],
+   "tip": "Bring body armour; the army fight is tough. The payout is $464,395 before cuts."
+  },
+  "Derailed": {
+   "steps": [
+    "As Michael and Trevor, hijack the Merryweather train.",
+    "Get on the train and steal the cargo.",
+    "Escape when the train derails."
+   ],
+   "tip": "Move quickly – Merryweather reinforcements arrive fast."
+  },
+  "Surveying the Score": {
+   "steps": [
+    "Scout the Union Depository with Michael, Franklin, Trevor and Lester.",
+    "Take photos and check the security."
+   ],
+   "tip": "First part of the Big Score setup – combat-free."
+  },
+  "Pack Man": {
+   "steps": [
+    "As Franklin, steal the last car on Devin's list.",
+    "Escape the police.",
+    "Deliver all the cars on the car carrier to Devin."
+   ],
+   "tip": "Drive the carrier carefully – damaged cars lower Devin's payment."
+  },
+  "Fresh Meat": {
+   "steps": [
+    "As Franklin, find the Triads holding Michael.",
+    "Rescue Michael before he's killed.",
+    "Escape the meat factory."
+   ],
+   "tip": "Unlocks Michael as playable again."
+  },
+  "Cleaning out the Bureau": {
+   "steps": [
+    "Follow the janitor home.",
+    "Steal his ID and uniform.",
+    "Prepare for the FIB building job."
+   ],
+   "tip": "Setup for The Bureau Raid."
+  },
+  "Architect's Plans": {
+   "steps": [
+    "As Franklin, find architect Chip Peterson.",
+    "Steal his briefcase.",
+    "Escape."
+   ],
+   "tip": "Setup for The Bureau Raid."
+  },
+  "Fire Truck": {
+   "steps": [
+    "Find and steal the fire truck.",
+    "Deliver it to the marked spot."
+   ],
+   "tip": "Prep for The Bureau Raid (fire crew approach)."
+  },
+  "Reuniting the Family": {
+   "steps": [
+    "As Michael, invite the family to therapy.",
+    "Drive everyone to the session.",
+    "Follow along with the family scenes."
+   ],
+   "tip": "After this, Michael can hang out with Amanda and the kids."
+  },
+  "The Ballad of Rocco": {
+   "steps": [
+    "As Michael, chase Rocco Pelosi and his partner.",
+    "Kill both of them.",
+    "Escape the area."
+   ],
+   "tip": "Use a fast car – they speed off quickly."
+  },
+  "Legal Trouble": {
+   "steps": [
+    "As Michael, chase Devin's lawyer, who has taken the studio's film.",
+    "Follow her to the airport.",
+    "Get the film back and return to the studio."
+   ],
+   "tip": "Use a fast car – she has a head start."
+  },
+  "Planning the Big Score": {
+   "steps": [
+    "Plan the Union Depository heist with Michael, Franklin, Trevor and Lester.",
+    "Choose the approach: subtle or obvious.",
+    "Pick your crew."
+   ],
+   "tip": "Subtle needs extra prep but pays less damage; obvious is louder and riskier."
+  },
+  "Stingers": {
+   "steps": [
+    "Steal the police transporter from the South Los Santos station.",
+    "Escape the police."
+   ],
+   "tip": "Prep for the obvious approach of The Big Score."
+  },
+  "Gauntlet": {
+   "steps": [
+    "Find three Bravado Gauntlets across the map.",
+    "Take each to a mod shop and modify them.",
+    "Store them at the marked spot."
+   ],
+   "tip": "Prep for The Big Score – fix and upgrade each car fully."
+  },
+  "Driller": {
+   "steps": [
+    "Steal the driller from the La Mesa warehouse.",
+    "Deliver it to the marked spot."
+   ],
+   "tip": "Prep for the obvious approach of The Big Score."
+  },
+  "Sidetracked": {
+   "steps": [
+    "Steal a train in the Grand Senora Desert.",
+    "Drive it to the marked spot."
+   ],
+   "tip": "Prep for The Big Score."
+  },
+  "Something Sensible": {
+   "steps": [
+    "As Franklin, chase Trevor.",
+    "Kill him to complete Steve Haines' request."
+   ],
+   "tip": "Ending A – Franklin kills Trevor. Both ending payouts go to Michael and Franklin."
+  },
+  "The Time's Come": {
+   "steps": [
+    "As Franklin, chase Michael to the power station.",
+    "Kill him to complete Devin Weston's request."
+   ],
+   "tip": "Ending B – Franklin kills Michael. Trevor and Franklin get the payout."
+  }
  }
 }
