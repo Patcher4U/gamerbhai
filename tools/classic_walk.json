@@ -1920,6 +1920,222 @@
     "Drive the hearse carefully to the cemetery, then deal with the last group of attackers there."
    ],
    "tip": "Drive the hearse slowly. It handles badly and too much damage fails the mission."
+  },
+  "Deconstruction for Beginners": {
+   "steps": [
+    "Drive Playboy X to the construction site in Castle Gardens, south Algonquin.",
+    "Open the Cavalcade parked in the alley on South Parkway to pick up an assault rifle, a sniper rifle and grenades.",
+    "Either ride the window-cleaning platform up to the rooftop with Playboy or stay on the sidewalk below.",
+    "Snipe the three lookouts standing on the cranes, then fight down through the site to finish the foreman and his crew."
+   ],
+   "tip": "The rooftop gives the cleanest angle on all three cranes. Save the grenades for groups hiding behind the site's stacked materials."
+  },
+  "Photo Shoot": {
+   "steps": [
+    "Drive to Swingers Park and stop outside the basketball court without walking in.",
+    "Use the camera on Niko's phone to photograph the three men standing together and send the picture to Playboy X.",
+    "Wait until Playboy replies and tells you which man is the target, Bridges.",
+    "Take down Bridges, then deal with or escape from his two armed bodyguards."
+   ],
+   "tip": "Do not get too close or fire early: the bodyguards open up and Bridges runs off on foot. A rifle from range makes this quick."
+  },
+  "Ruff Rider": {
+   "steps": [
+    "Head to the Videogeddon arcade in Chinatown, where Jayvon and Cherise are together.",
+    "When Jayvon spots Niko and flees on a motorbike, decide whether to spare Cherise or not.",
+    "Grab the nearby sports bike and chase Jayvon through Algonquin until you can stop him.",
+    "Collect Dwayne's money and bring it to him at the Cluckin' Bell to finish."
+   ],
+   "tip": "Shooting from the bike while riding straight is easier than trying to ram him. Sparing Cherise does not change the reward."
+  },
+  "Hostile Negotiation": {
+   "steps": [
+    "Answer Mallorie's call and drive to the Xero Gas warehouse in Industrial, Bohan.",
+    "Go in carefully and use cover near the entrance; Dimitri's men are spread over several floors.",
+    "Fight up to the top floor, where a captor holds Roman with a gun to his head, and take that man out with one careful shot.",
+    "Follow Roman out and drive him back to the Bohan safehouse."
+   ],
+   "tip": "Use free aim for the hostage shot so you do not hit Roman. Finishing this unlocks the Middle Park East safehouse in Algonquin."
+  },
+  "Street Sweeper": {
+   "steps": [
+    "Drive from Manny's community centre to the garage on Windmill Street.",
+    "As you arrive, some gang members jump in a car and try to escape: stop them first.",
+    "Return to the garage and clear out the rest of the gang inside.",
+    "Call Manny afterwards to collect payment."
+   ],
+   "tip": "Shoot the fleeing car's driver or tyres straight away; chasing it across Bohan wastes time and invites police attention."
+  },
+  "Luck of the Irish": {
+   "steps": [
+    "Go to the tenement building in South Bohan and climb to the roof to collect the sniper rifle.",
+    "Take position at the yellow marker; the game runs a short sniper tutorial here.",
+    "When Packie McReary's meeting at the dry cleaner turns into a shootout, pick off the attackers from above.",
+    "Watch for extra gunmen arriving at the rear and the one wrestling with Packie, then go down and help him finish the last attacker."
+   ],
+   "tip": "Hold your breath (zoomed aim steadies) for long shots. This mission unlocks sniper rifles and SMGs in the underground gun shops."
+  },
+  "Buoys Ahoy": {
+   "steps": [
+    "Meet a panicked Bernie Crane at Pier 45 in southeast Algonquin.",
+    "Take him out by speedboat toward the coast off Firefly Island.",
+    "When Dimitri's men attack by boat, shoot their boats down as you race across the water.",
+    "If any reach land, follow and finish them on shore, then go back to Bernie."
+   ],
+   "tip": "Keep the boat moving in wide circles so enemy shots miss. The reward includes an Infernus sports car delivered for Niko."
+  },
+  "Union Drive": {
+   "steps": [
+    "Find a car and pick Bernie up from his apartment in Middle Park West.",
+    "Drive him to the meeting in Northwood with the people blackmailing him.",
+    "When the meeting goes sour, chase the blackmailers as they drive off and stop them before they reach the news station.",
+    "Collect Bernie and take him safely home."
+   ],
+   "tip": "A four-door with good acceleration helps here. Drive-by shooting on straight stretches ends the chase faster than ramming."
+  },
+  "No. 1": {
+   "steps": [
+    "Ride with Brucie to Freetown Avenue in Willis and collect the Comet parked there.",
+    "Drive the Comet to the race start; the marker puts you at the back of the grid.",
+    "Win the street race by hitting every checkpoint in order.",
+    "Drop Brucie at his loft after the race; he gives Niko the car and becomes a friend you can call."
+   ],
+   "tip": "Brake before tight corners and avoid oncoming traffic rather than trying to bump rivals. Brucie's friend ability is a free helicopter ride across the city."
+  },
+  "Paper Trail": {
+   "steps": [
+    "Meet Little Jacob at the salvage yard off Grummer Road and climb into the helicopter.",
+    "Fly south and find the target helicopter over Algonquin.",
+    "Follow it without attacking until it flies out over the water, away from civilians.",
+    "Pull alongside on its right so Jacob can fire the rocket, then land at the Union Drive East helipad."
+   ],
+   "tip": "Matching the target's height matters more than speed. Hover slightly behind it until the game tells you it is over open water."
+  },
+  "Dust Off": {
+   "steps": [
+    "Pick up a car near the Civilization Committee and follow the helicopter that takes off.",
+    "Track it from the expressway until it lands near the sports plaza in Westminster.",
+    "Fight through the armed guards at the dock and landing pad.",
+    "Take the helicopter and fly it to Francis International Airport, shaking off the last guard who grabs on."
+   ],
+   "tip": "A fast car keeps the helicopter in view; if you lose it, watch the radar blip. After this mission the helicopter is fitted out for a later job."
+  },
+  "Wrong is Right": {
+   "steps": [
+    "Go to Oleg Minkov's house in Hove Beach and search it; the place is empty.",
+    "Read the email on his computer that points to a meeting outside a jewellery shop.",
+    "Get a vehicle and drive to the shop to watch the meeting.",
+    "When Oleg flees, chase him down before he escapes."
+   ],
+   "tip": "Park with a clear view of the shop before the meeting starts so you are ready to give chase immediately."
+  },
+  "Entourage": {
+   "steps": [
+    "Go to Grand Easton Terminal and get into the middle car of a three-car convoy.",
+    "Pick up Bobby Jefferson and keep your place between the two escort cars.",
+    "When roadblocks lead into an ambush, get out and fight the attackers while keeping Jefferson safe.",
+    "Drive him away, lose the cars that chase you and deliver him to City Hall."
+   ],
+   "tip": "Stay in cover near the car during the ambush and watch for the rocket attacker first. Do not race ahead of the convoy before the ambush."
+  },
+  "Dining Out": {
+   "steps": [
+    "Drive to Mr. Fuk's Rice Box in Alderney City.",
+    "Go inside and head for the manager's office at the back.",
+    "Question the manager about where Kim is hiding; if he is hurt first, check the kitchen instead.",
+    "Catch Kim as he tries to leave through the kitchen and stop him escaping."
+   ],
+   "tip": "Let the manager talk; it tells you the exit route and saves a chase. Kim is quick, so keep him in sight once he runs."
+  },
+  "Liquidize the Assets": {
+   "steps": [
+    "Drive to the guarded compound in Alderney.",
+    "Climb the fence to get in rather than using the front gate.",
+    "Take out the first guards, then hold off the larger wave that follows.",
+    "Destroy every smuggling van, including the one parked out of sight."
+   ],
+   "tip": "Grenades or a rocket launcher make short work of the vans. Check the radar for the last van if the objective does not complete."
+  },
+  "Pegorino's Pride": {
+   "steps": [
+    "Get into Pegorino's car and drive to the old refinery in Acter Industrial Park.",
+    "Go to the vantage point and watch over the meeting with a rifle.",
+    "When the meet turns into an ambush, protect Pegorino and rescue him.",
+    "Chase down the attackers to recover Pegorino's offering, then drive him home."
+   ],
+   "tip": "Use the rifle scope to clear gunmen around Pegorino quickly; he is the one who must survive."
+  },
+  "Payback": {
+   "steps": [
+    "Drive to the diner on Mueri Street in Acter and stop at the marker.",
+    "When the rival crew spots Niko and speeds off in a black Coquette, chase them.",
+    "Follow them through streets and alleys to their pickup point.",
+    "Clear out the whole crew there, then lose your wanted level."
+   ],
+   "tip": "The Coquette is fast; a sports car or bike keeps up best. Do not destroy it early: they lead you to the rest of the group."
+  },
+  "Trespass": {
+   "steps": [
+    "Drive to the old Sprunk factory near Port Tudor.",
+    "Pick your entry: the old service tunnel or straight through the front.",
+    "Fight through the factory and onto the roof to reach Chubby Charlie.",
+    "When he escapes on a helicopter skid, shoot him off or bring the chopper down."
+   ],
+   "tip": "The tunnel route avoids the heaviest front-door fight. An assault rifle is enough to down the helicopter if you aim at the cockpit."
+  },
+  "Pest Control": {
+   "steps": [
+    "Visit Pegorino's house in Westdyke and sit in on the meeting with Ray and Phil Bell.",
+    "Wait for Pegorino's call about an hour of game time later.",
+    "Head to Cod Row in East Holland, then follow updates as Ray heads toward a chop shop in BOABO.",
+    "Take down Ray and his bodyguards before he reaches safety."
+   ],
+   "tip": "Catching Ray's car on the road is easier than fighting at the chop shop. Use a fast vehicle and drive-by fire."
+  },
+  "She's a Keeper": {
+   "steps": [
+    "Drive to the old safehouse in Leftwood where Gracie is being kept.",
+    "After Gordon puts her in the car, drive her to the new hideout in Northwood.",
+    "Shake off the chasing cars on the way.",
+    "Arrive at the Northwood safehouse with Gracie unhurt."
+   ],
+   "tip": "Balance speed and care: heavy crashes injure Gracie and fail the mission, but driving too slowly lets the pursuers box you in."
+  },
+  "The Holland Play": {
+   "steps": [
+    "Meet Playboy X at his penthouse; he asks Niko to kill Dwayne.",
+    "Take Dwayne's call too, who asks for the opposite.",
+    "Choose whose side to take when the mission's second part starts.",
+    "Carry out the choice: chase Playboy through the streets or go after Dwayne at his club."
+   ],
+   "tip": "Siding with Dwayne gives Playboy's penthouse, an outfit and a new friend; siding with Playboy pays $25,000. Neither choice changes the main ending."
+  },
+  "That Special Someone": {
+   "steps": [
+    "Pick Roman up from Firefly Island after the U.L. Paper contact calls.",
+    "Drive to the cargo area at Francis International Airport.",
+    "Hear Darko Brevic out in the scene that follows.",
+    "Decide his fate, then drive Roman to Brucie's place."
+   ],
+   "tip": "This choice only changes a little dialogue later, so choose what feels right for Niko's story."
+  },
+  "A Revenger's Tragedy": {
+   "steps": [
+    "Meet Little Jacob, who is waiting in a car in Alderney.",
+    "Follow the sports car carrying Pegorino's men without losing it.",
+    "Reach the abandoned casino and fight your way inside.",
+    "Chase Dimitri Rascalov when he escapes by boat, follow in the helicopter with Jacob, and finish the fight on Happiness Island."
+   ],
+   "tip": "This is the finale of the Deal ending. Bring full armour and plenty of rifle ammo before you start."
+  },
+  "Out of Commission": {
+   "steps": [
+    "Join Roman and Jacob in the car in Alderney after the wedding scene.",
+    "Follow Pegorino's men to the old casino on the north shore.",
+    "Fight through the casino until Pegorino runs to a boat.",
+    "Chase him on a dirt bike, jump into the helicopter, then shoot down his escape and end it on Happiness Island."
+   ],
+   "tip": "This is the finale of the Revenge ending. The bike jump onto the helicopter is automatic if you ride straight up the ramp at speed."
   }
  }
 }
