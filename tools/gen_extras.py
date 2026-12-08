@@ -314,8 +314,7 @@ GA = [(V, "endings", "Endings", "🎬", "Endings_in_GTA_V", "all three GTA 5 end
       (SA, "8-track", "8-Track", "🏁", "8-Track", "how to win the 8-Track stadium race"),
       (SA, "dirt-track", "Dirt Track", "🏍️", "Dirt_Track", "how to win the Dirt Track stadium race"),
       (SA, "respect", "Respect", "🤝", "Respect", "how Respect works, what raises it and what it unlocks"),
-      (SA, "fat", "Fat & Muscle", "🍔", "Fat", "how CJ gets fat, how eating and the gym work and how body shape affects the game"),
-      (SA, "hot-coffee", "Hot Coffee", "☕", "Hot_Coffee", "the Hot Coffee controversy: what was found in the game files and what happened next")]
+      (SA, "fat", "Fat & Muscle", "🍔", "Fat", "how CJ gets fat, how eating and the gym work and how body shape affects the game"))]  # hot-coffee removed Dec 2026 (adult topic, AdSense)
 def acts(GA, pre):
   for i, g in enumerate(GA):
     if not g: continue
