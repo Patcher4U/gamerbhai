@@ -1710,193 +1710,225 @@
    "name": "Health, Armor & Ammo",
    "effect": "Refill health and ammo, repair vehicle, and advanced weapons set",
    "phone": "482-555-0100",
-   "episode": ""
+   "episode": "",
+   "tip": "Dial it in the middle of a long gunfight, such as a mission with several waves of enemies, instead of hunting for pickups. It refills health and armour, tops up ammo and fixes your current car, which makes it the most useful all-in-one cheat in the game. Cheat use is recorded in the game's stats, and on console it can stop achievements or trophies from unlocking in that session, so try it on a spare save."
   },
   {
    "name": "Health & Armor",
    "effect": "Refill health and armor, repair vehicle",
    "phone": "362-555-0100",
-   "episode": ""
+   "episode": "",
+   "tip": "A quick fix when you are low on health but do not want to change your weapons. It also repairs the car you are sitting in, so it can rescue a smoking getaway vehicle during a chase. Call the number again whenever you need another refill. Cheat use is recorded in the game's stats, and on console it can stop achievements or trophies from unlocking in that session, so try it on a spare save."
   },
   {
    "name": "Weapon Set 1",
    "effect": "Advanced weapons set and refill ammo (Baseball Bat, Combat Pistol, Combat Shotgun, SMG, Carbine Rifle, Combat Sniper, Grenades and RPG)",
    "phone": "486-555-0100",
-   "episode": ""
+   "episode": "",
+   "tip": "This gives the stronger weapon set with full ammo, including a sniper rifle and an RPG, so it is handy for helicopter fights and long-range targets. Calling it again simply refills ammunition for every weapon in the set. Cheat use is recorded in the game's stats, and on console it can stop achievements or trophies from unlocking in that session, so try it on a spare save."
   },
   {
    "name": "Weapon Set 2",
    "effect": "Poor weapons set and refill ammo (Knife, Pistol, Pump Shotgun, Micro-SMG, Assault Rifle, Combat Sniper, Molotov Cocktail and RPG)",
    "phone": "486-555-0150",
-   "episode": ""
+   "episode": "",
+   "tip": "This is the weaker 'starter' set, useful when you want pistols, a pump shotgun and Molotovs for close-range play. Note that it replaces weapons in the same slots, so you may lose a better gun you were carrying. Cheat use is recorded in the game's stats, and on console it can stop achievements or trophies from unlocking in that session, so try it on a spare save."
   },
   {
    "name": "Change Weather",
    "effect": "Cycles weather sequentially to the next condition in the same order as the timecyc.dat file; there are eight different weather conditions",
    "phone": "468-555-0100",
-   "episode": ""
+   "episode": "",
+   "tip": "Each call moves the weather one step forward, so dial it several times to reach the condition you want, for example a sunny sky for screenshots or rain and fog for a darker look. It does not change the time of day. Cheat use is recorded in the game's stats, and on console it can stop achievements or trophies from unlocking in that session, so try it on a spare save."
   },
   {
    "name": "Remove Wanted Level",
    "effect": "Clear wanted level",
    "phone": "267-555-0100",
-   "episode": ""
+   "episode": "",
+   "tip": "It clears all stars instantly, which is the fastest way out of a five-star police chase in free roam. During some missions the wanted level is scripted and may come back, so you may still need to escape normally. Cheat use is recorded in the game's stats, and on console it can stop achievements or trophies from unlocking in that session, so try it on a spare save."
   },
   {
    "name": "Raise Wanted Level",
    "effect": "Increase wanted level by one star",
    "phone": "267-555-0150",
-   "episode": ""
+   "episode": "",
+   "tip": "Use it when you want a police chase to practise escapes or to test a fast car. Each call adds one star; call it several times for SWAT vans and NOOSE units. Pair it with the Remove Wanted Level number to end the chase. Cheat use is recorded in the game's stats, and on console it can stop achievements or trophies from unlocking in that session, so try it on a spare save."
   },
   {
    "name": "Spawn FIB Buffalo",
    "effect": "FIB Buffalo",
    "phone": "227-555-0100",
-   "episode": ""
+   "episode": "",
+   "tip": "The FIB Buffalo is an unmarked government muscle car with a siren, strong acceleration and good weight for ramming. The vehicle appears close to you on the road, so step onto an open street first; in tight alleys or indoors it may not spawn. Like any traffic car it can be stored in a safehouse parking spot. Cheat use is recorded in the game's stats, and on console it can stop achievements or trophies from unlocking in that session, so try it on a spare save."
   },
   {
    "name": "Spawn Cognoscenti",
    "effect": "Cognoscenti",
    "phone": "227-555-0142",
-   "episode": ""
+   "episode": "",
+   "tip": "The Cognoscenti is a large luxury saloon: comfortable and stable, but heavier and slower to turn than a sports car. The vehicle appears close to you on the road, so step onto an open street first; in tight alleys or indoors it may not spawn. Like any traffic car it can be stored in a safehouse parking spot. Cheat use is recorded in the game's stats, and on console it can stop achievements or trophies from unlocking in that session, so try it on a spare save."
   },
   {
    "name": "Spawn Comet",
    "effect": "Comet",
    "phone": "227-555-0175",
-   "episode": ""
+   "episode": "",
+   "tip": "The Comet is a fast, light sports car with sharp handling, a good choice for street races and quick trips across Algonquin. The vehicle appears close to you on the road, so step onto an open street first; in tight alleys or indoors it may not spawn. Like any traffic car it can be stored in a safehouse parking spot. Cheat use is recorded in the game's stats, and on console it can stop achievements or trophies from unlocking in that session, so try it on a spare save."
   },
   {
    "name": "Spawn Jetmax",
    "effect": "Jetmax",
    "phone": "938-555-0100",
-   "episode": ""
+   "episode": "",
+   "tip": "The Jetmax is a fast speedboat. Stand near water, such as a dock or the shore, before calling the number so it can appear in the water. Cheat use is recorded in the game's stats, and on console it can stop achievements or trophies from unlocking in that session, so try it on a spare save."
   },
   {
    "name": "Spawn Annihilator",
    "effect": "Annihilator",
    "phone": "359-555-0100",
-   "episode": ""
+   "episode": "",
+   "tip": "The Annihilator is an armed police helicopter with mounted guns. Call it from an open area like a rooftop helipad or a wide park, because it needs space to appear. Cheat use is recorded in the game's stats, and on console it can stop achievements or trophies from unlocking in that session, so try it on a spare save."
   },
   {
    "name": "Spawn Super GT",
    "effect": "Super GT",
    "phone": "227-555-0168",
-   "episode": ""
+   "episode": "",
+   "tip": "The Super GT is a smooth, high-speed sports car that is easy to control, which makes it a strong pick for races. The vehicle appears close to you on the road, so step onto an open street first; in tight alleys or indoors it may not spawn. Like any traffic car it can be stored in a safehouse parking spot. Cheat use is recorded in the game's stats, and on console it can stop achievements or trophies from unlocking in that session, so try it on a spare save."
   },
   {
    "name": "Spawn NRG 900",
    "effect": "NRG 900",
    "phone": "625-555-0100",
-   "episode": ""
+   "episode": "",
+   "tip": "The NRG 900 is a fast sport bike. Bikes are quick through traffic, but a crash throws you off, so wear armour first. The vehicle appears close to you on the road, so step onto an open street first; in tight alleys or indoors it may not spawn. Like any traffic car it can be stored in a safehouse parking spot. Cheat use is recorded in the game's stats, and on console it can stop achievements or trophies from unlocking in that session, so try it on a spare save."
   },
   {
    "name": "Spawn Sanchez",
    "effect": "Sanchez",
    "phone": "625-555-0150",
-   "episode": ""
+   "episode": "",
+   "tip": "The Sanchez is a light dirt bike that handles jumps, stairs and rough ground well, perfect for stunt jumps. The vehicle appears close to you on the road, so step onto an open street first; in tight alleys or indoors it may not spawn. Like any traffic car it can be stored in a safehouse parking spot. Cheat use is recorded in the game's stats, and on console it can stop achievements or trophies from unlocking in that session, so try it on a spare save."
   },
   {
    "name": "Spawn Turismo",
    "effect": "Turismo",
    "phone": "227-555-0147",
-   "episode": ""
+   "episode": "",
+   "tip": "The Turismo is a fast, low sports car with strong grip that suits motorways and long straight roads. The vehicle appears close to you on the road, so step onto an open street first; in tight alleys or indoors it may not spawn. Like any traffic car it can be stored in a safehouse parking spot. Cheat use is recorded in the game's stats, and on console it can stop achievements or trophies from unlocking in that session, so try it on a spare save."
   },
   {
    "name": "Spawn Innovation",
    "effect": "Innovation",
    "phone": "245-555-0100",
-   "episode": "The Lost and Damned"
+   "episode": "The Lost and Damned",
+   "tip": "This number works in The Lost and Damned. The Innovation is a custom chopper-style bike that is comfortable for cruising with the club. The vehicle appears close to you on the road, so step onto an open street first; in tight alleys or indoors it may not spawn. Like any traffic car it can be stored in a safehouse parking spot. Cheat use is recorded in the game's stats, and on console it can stop achievements or trophies from unlocking in that session, so try it on a spare save."
   },
   {
    "name": "Spawn Double T Custom",
    "effect": "Double T Custom",
    "phone": "245-555-0125",
-   "episode": "The Lost and Damned"
+   "episode": "The Lost and Damned",
+   "tip": "This number works in The Lost and Damned. The Double T Custom is a sporty bike that is quicker and sharper than most choppers. The vehicle appears close to you on the road, so step onto an open street first; in tight alleys or indoors it may not spawn. Like any traffic car it can be stored in a safehouse parking spot. Cheat use is recorded in the game's stats, and on console it can stop achievements or trophies from unlocking in that session, so try it on a spare save."
   },
   {
    "name": "Spawn Hexer",
    "effect": "Hexer",
    "phone": "245-555-0150",
-   "episode": "The Lost and Damned"
+   "episode": "The Lost and Damned",
+   "tip": "This number works in The Lost and Damned. The Hexer is the classic biker-club chopper, stable at speed but slow to turn. The vehicle appears close to you on the road, so step onto an open street first; in tight alleys or indoors it may not spawn. Like any traffic car it can be stored in a safehouse parking spot. Cheat use is recorded in the game's stats, and on console it can stop achievements or trophies from unlocking in that session, so try it on a spare save."
   },
   {
    "name": "Spawn Hakuchou Custom",
    "effect": "Hakuchou Custom",
    "phone": "245-555-0199",
-   "episode": "The Lost and Damned"
+   "episode": "The Lost and Damned",
+   "tip": "This number works in The Lost and Damned. The Hakuchou Custom is one of the fastest bikes in the episode. The vehicle appears close to you on the road, so step onto an open street first; in tight alleys or indoors it may not spawn. Like any traffic car it can be stored in a safehouse parking spot. Cheat use is recorded in the game's stats, and on console it can stop achievements or trophies from unlocking in that session, so try it on a spare save."
   },
   {
    "name": "Spawn Slamvan",
    "effect": "Slamvan",
    "phone": "826-555-0100",
-   "episode": "The Lost and Damned"
+   "episode": "The Lost and Damned",
+   "tip": "This number works in The Lost and Damned. The Slamvan is a lowered custom van, heavy and good for ramming. The vehicle appears close to you on the road, so step onto an open street first; in tight alleys or indoors it may not spawn. Like any traffic car it can be stored in a safehouse parking spot. Cheat use is recorded in the game's stats, and on console it can stop achievements or trophies from unlocking in that session, so try it on a spare save."
   },
   {
    "name": "Spawn Gang Burrito",
    "effect": "Gang Burrito",
    "phone": "826-555-0150",
-   "episode": "The Lost and Damned"
+   "episode": "The Lost and Damned",
+   "tip": "This number works in The Lost and Damned. The Gang Burrito is a van with room for several gang members, useful for group rides. The vehicle appears close to you on the road, so step onto an open street first; in tight alleys or indoors it may not spawn. Like any traffic car it can be stored in a safehouse parking spot. Cheat use is recorded in the game's stats, and on console it can stop achievements or trophies from unlocking in that session, so try it on a spare save."
   },
   {
    "name": "Spawn Bullet GT",
    "effect": "Bullet GT",
    "phone": "227-555-9666",
-   "episode": "The Ballad of Gay Tony"
+   "episode": "The Ballad of Gay Tony",
+   "tip": "This number works in The Ballad of Gay Tony. The Bullet GT is a very fast sports car, one of the best for races. The vehicle appears close to you on the road, so step onto an open street first; in tight alleys or indoors it may not spawn. Like any traffic car it can be stored in a safehouse parking spot. Cheat use is recorded in the game's stats, and on console it can stop achievements or trophies from unlocking in that session, so try it on a spare save."
   },
   {
    "name": "Spawn APC",
    "effect": "APC",
    "phone": "272-555-8265",
-   "episode": "The Ballad of Gay Tony"
+   "episode": "The Ballad of Gay Tony",
+   "tip": "This number works in The Ballad of Gay Tony. The APC is an armoured vehicle with a mounted cannon; it is slow but very tough, and it can drive in water. Cheat use is recorded in the game's stats, and on console it can stop achievements or trophies from unlocking in that session, so try it on a spare save."
   },
   {
    "name": "Explosive Punches",
    "effect": "Luis throws explosive punches",
    "phone": "276-555-2666",
-   "episode": "The Ballad of Gay Tony"
+   "episode": "The Ballad of Gay Tony",
+   "tip": "This number works in The Ballad of Gay Tony. Melee hits from Luis cause small explosions, so stay away from fuel and parked cars you want to keep, and avoid using it near friendly characters during missions. Cheat use is recorded in the game's stats, and on console it can stop achievements or trophies from unlocking in that session, so try it on a spare save."
   },
   {
    "name": "Spawn Buzzard",
    "effect": "Buzzard",
    "phone": "359-555-2899",
-   "episode": "The Ballad of Gay Tony"
+   "episode": "The Ballad of Gay Tony",
+   "tip": "This number works in The Ballad of Gay Tony. The Buzzard is a small attack helicopter with guns and rockets. Call it from an open space such as a rooftop or park. Cheat use is recorded in the game's stats, and on console it can stop achievements or trophies from unlocking in that session, so try it on a spare save."
   },
   {
    "name": "Spawn Parachute",
    "effect": "Parachute",
    "phone": "359-555-7272",
-   "episode": "The Ballad of Gay Tony"
+   "episode": "The Ballad of Gay Tony",
+   "tip": "This number works in The Ballad of Gay Tony and gives a parachute. Climb a tall building or fly a helicopter high, jump, and open the chute to practise base jumps across the city. Cheat use is recorded in the game's stats, and on console it can stop achievements or trophies from unlocking in that session, so try it on a spare save."
   },
   {
    "name": "Explosive Sniper Rounds",
    "effect": "Explosive sniper rounds",
    "phone": "486-555-2526",
-   "episode": "The Ballad of Gay Tony"
+   "episode": "The Ballad of Gay Tony",
+   "tip": "This number works in The Ballad of Gay Tony. Sniper shots explode on impact, which makes it easy to take out vehicles from a distance. Keep a safe range, because blasts near you still hurt. Cheat use is recorded in the game's stats, and on console it can stop achievements or trophies from unlocking in that session, so try it on a spare save."
   },
   {
    "name": "Spawn Akuma",
    "effect": "Akuma",
    "phone": "625-555-0200",
-   "episode": "The Ballad of Gay Tony"
+   "episode": "The Ballad of Gay Tony",
+   "tip": "This number works in The Ballad of Gay Tony. The Akuma is a light, very fast street bike with quick acceleration. The vehicle appears close to you on the road, so step onto an open street first; in tight alleys or indoors it may not spawn. Like any traffic car it can be stored in a safehouse parking spot. Cheat use is recorded in the game's stats, and on console it can stop achievements or trophies from unlocking in that session, so try it on a spare save."
   },
   {
    "name": "Spawn Vader",
    "effect": "Vader",
    "phone": "625-555-3273",
-   "episode": "The Ballad of Gay Tony"
+   "episode": "The Ballad of Gay Tony",
+   "tip": "This number works in The Ballad of Gay Tony. The Vader is a sport bike with good balance between speed and control. The vehicle appears close to you on the road, so step onto an open street first; in tight alleys or indoors it may not spawn. Like any traffic car it can be stored in a safehouse parking spot. Cheat use is recorded in the game's stats, and on console it can stop achievements or trophies from unlocking in that session, so try it on a spare save."
   },
   {
    "name": "Spawn Floater",
    "effect": "Floater",
    "phone": "938-555-0150",
-   "episode": "The Ballad of Gay Tony"
+   "episode": "The Ballad of Gay Tony",
+   "tip": "This number works in The Ballad of Gay Tony. The Floater is a small boat; stand by the water before calling so it can appear. Cheat use is recorded in the game's stats, and on console it can stop achievements or trophies from unlocking in that session, so try it on a spare save."
   },
   {
    "name": "TBoGT Weapon Set",
    "effect": "Advanced weapons set and refill ammo (Knife, Pistol .44, Explosive Shotgun, Assault SMG, Advanced MG, Advanced Sniper, Grenade Launcher, Sticky Bombs)",
    "phone": "486-555-0100",
-   "episode": "The Ballad of Gay Tony"
+   "episode": "The Ballad of Gay Tony",
+   "tip": "In The Ballad of Gay Tony the weapon number gives the episode's stronger guns, such as the explosive shotgun, assault SMG and sticky bombs. Calling again refills ammo for the whole set. Cheat use is recorded in the game's stats, and on console it can stop achievements or trophies from unlocking in that session, so try it on a spare save."
   }
  ],
  "gta-liberty-city-stories": [
