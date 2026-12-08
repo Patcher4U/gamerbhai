@@ -103,7 +103,7 @@ for gk in ORDER:
         body = sec("01", "The code", f'<div class="gtable"><table class="cheats cw"><tbody>{rows}</tbody></table></div>')
         eff = c.get("effect", n)
         ep = f' This cheat is from the <b>{e(c["episode"])}</b> episode (Episodes from Liberty City).' if c.get("episode") else ""
-        body += sec("02", "What it does", f'<p>{e(eff[:1].upper() + eff[1:])}.{ep}</p>')
+        body += sec("02", "What it does", f'<p>{e(eff[:1].upper() + eff[1:])}.{ep}</p>' + (f'<h3>Tips and side effects</h3><p>{e(c["tip"])}</p>' if c.get("tip") else ""))
         body += sec("03", "How to enter it", g["how"])
         rel = [x for x in cheats if x is not c and x["grp"] == c["grp"]][:8] or [x for x in cheats if x is not c][:6]
         body += (f'  <section class="reveal"><h2><span class="n">04</span>More {e(g["name"])} cheats</h2><div class="grid">'

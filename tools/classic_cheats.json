@@ -1135,14 +1135,16 @@
    "effect": "Replenish player health; if driving vehicle, replenish health and fixes tires of vehicle",
    "ps": "R1, R2, L1, Circle, Left, Down, Right, Up, Left, Down, Right, Up",
    "pc": "ASPIRINE",
-   "xbox": "RT, RB, LT, B, Left, Down, Right, Up, Left, Down, Right, Up"
+   "xbox": "RT, RB, LT, B, Left, Down, Right, Up, Left, Down, Right, Up",
+   "tip": "Use it in the middle of a long shootout, such as the mansion attack in Rub Out, instead of running back for a health pickup. In a car it also repairs the vehicle and its tyres, so it can save a damaged getaway car. Remember that cheats are counted in your stats, so avoid them on a save you want to keep clean."
   },
   {
    "name": "Full Armor",
    "effect": "Replenish player armor",
    "ps": "R1, R2, L1, Cross, Left, Down, Right, Up, Left, Down, Right, Up",
    "pc": "PRECIOUSPROTECTION",
-   "xbox": "RT, RB, LT, A, Left, Down, Right, Up, Left, Down, Right, Up"
+   "xbox": "RT, RB, LT, A, Left, Down, Right, Up, Left, Down, Right, Up",
+   "tip": "Armour soaks up bullets before your health drops, so enter this right before a gunfight starts, not after you are already hurt. It pairs well with Full Health for hard missions like Keep Your Friends Close. A cheaper legal option is buying body armour at Ammu-Nation or collecting the armour pickups hidden around the city."
   },
   {
    "name": "Weapon Set 1",
@@ -1156,14 +1158,16 @@
    "effect": "Intermediate weapons set (Katana, Detonator Grenade, .357, Stubby Shotgun, Mac 10, M4, .308 Sniper, Rocket Launcher)",
    "ps": "R1, R2, L1, R2, Left, Down, Right, Up, Left, Down, Down, Left",
    "pc": "PROFESSIONALTOOLS",
-   "xbox": "RT, RB, LT, RB, Left, Down, Right, Up, Left, Down, Down, Left"
+   "xbox": "RT, RB, LT, RB, Left, Down, Right, Up, Left, Down, Down, Left",
+   "tip": "This set gives a good all-round loadout with a rocket launcher and sniper rifle, handy for missions where you need range. Entering a new weapon set replaces weapons in the same slots, so you may lose a gun you bought. If you only need ammo, re-enter the same set to top up."
   },
   {
    "name": "Weapon Set 3",
    "effect": "Advanced weapons set (Chainsaw, Grenades, .357, S.P.A.S. 12, SMG, M4, .308 Sniper, Minigun)",
    "ps": "R1, R2, L1, R2, Left, Down, Right, Up, Left, Down, Down, Down",
    "pc": "NUTTERTOOLS",
-   "xbox": "RT, RB, LT, RB, Left, Down, Right, Up, Left, Down, Down, Down"
+   "xbox": "RT, RB, LT, RB, Left, Down, Right, Up, Left, Down, Down, Down",
+   "tip": "Set 3 is the strongest of the three because it includes the minigun, which is great for clearing groups of enemies fast. The minigun is slow to aim, so switch to the M4 for single targets. Like the other sets, it overwrites weapons you already carry in the same slots."
   },
   {
    "name": "Spawn Sabre Turbo",
@@ -1240,7 +1244,8 @@
    "effect": "Aggressive drivers",
    "ps": "R2, Circle, R1, L2, Left, R1, L1, R2, L2",
    "pc": "MIAMITRAFFIC",
-   "xbox": "RB, B, RT, LB, Left, RT, LT, RB, LB"
+   "xbox": "RB, B, RT, LB, Left, RT, LT, RB, LB",
+   "tip": "Drivers ram each other and ignore the road, which makes the city chaotic and fun for screenshots. It makes timed driving missions and races much harder because cars will cut in front of you. If you save the game with it active it can stay on, so turn it off by entering the code again before saving."
   },
   {
    "name": "Black Traffic",
@@ -1275,7 +1280,8 @@
    "effect": "Cars can drive/hover over water",
    "ps": "Right, R2, Circle, R1, L2, Square, R1, R2",
    "pc": "SEAWAYS",
-   "xbox": "Right, RB, B, RT, LB, X, RT, RB"
+   "xbox": "Right, RB, B, RT, LB, X, RT, RB",
+   "tip": "Cars can drive across the sea as if it were a road, which is a fun shortcut between the two islands. Be careful: if you slow down too much or stop, the car sinks, and Tommy cannot swim in Vice City. Re-enter the code to turn it off before you use a boat or start a mission near water."
   },
   {
    "name": "Flying Cars",
@@ -1289,14 +1295,16 @@
    "effect": "Low gravity for boats, boats control like plane in air",
    "ps": "",
    "pc": "AIRSHIP",
-   "xbox": ""
+   "xbox": "",
+   "tip": "Boats can lift off and fly when they reach high speed, so a fast boat like the Jetmax works best. It is useful for reaching hidden packages on rooftops and islands. Landing on water is safe, but crashing on land can blow the boat up, so save first."
   },
   {
    "name": "Invisible Cars",
    "effect": "Only the wheels of cars are visible",
    "ps": "Triangle, L1, Triangle, R2, Square, L1, L1",
    "pc": "WHEELSAREALLINEED",
-   "xbox": "Y, LT, Y, RB, X, LT, LT"
+   "xbox": "Y, LT, Y, RB, X, LT, LT",
+   "tip": "Only the wheels of cars stay visible, which makes driving strange and fun to film. It also makes it hard to judge the size of other vehicles, so avoid it in races and chase missions. Enter the code again to switch it off."
   },
   {
    "name": "Vehicle Changes",
@@ -1324,63 +1332,72 @@
    "effect": "Increase wanted level by two stars",
    "ps": "R1, R1, Circle, R2, Left, Right, Left, Right, Left, Right",
    "pc": "YOUWONTTAKEMEALIVE",
-   "xbox": "RT, RT, B, RB, Left, Right, Left, Right, Left, Right"
+   "xbox": "RT, RT, B, RB, Left, Right, Left, Right, Left, Right",
+   "tip": "Adds two stars to your wanted level each time you enter it. It is useful for practising escapes, testing the Pay 'n' Spray, or finding police and army vehicles to steal. Collect a police bribe or use Remove Wanted Level when you are done."
   },
   {
    "name": "Remove Wanted Level",
    "effect": "Remove all wanted level",
    "ps": "R1, R1, Circle, R2, Up, Down, Up, Down, Up, Down",
    "pc": "LEAVEMEALONE",
-   "xbox": "RT, RT, B, RB, Up, Down, Up, Down, Up, Down"
+   "xbox": "RT, RT, B, RB, Up, Down, Up, Down, Up, Down",
+   "tip": "Clears all wanted stars instantly, so it is a quick escape from the police or army. The legal ways are police bribe icons, a Pay 'n' Spray respray, or changing clothes at a clothing shop. Some missions keep a fixed wanted level, so the cheat may not help there."
   },
   {
    "name": "Sunny Weather",
    "effect": "Sunny/clear weather",
    "ps": "R2, Cross, L1, L1, L2, L2, L2, Down",
    "pc": "ALOVELYDAY",
-   "xbox": "RB, A, LT, LT, LB, LB, LB, Down"
+   "xbox": "RB, A, LT, LT, LB, LB, LB, Down",
+   "tip": "Sets the weather to sunny and clear, which gives the best visibility for driving and long-range shooting. The weather stays sunny for a while before it changes naturally again. Weather cheats are cosmetic and do not affect missions."
   },
   {
    "name": "Cloudy Weather",
    "effect": "Light clouds",
    "ps": "R2, Cross, L1, L1, L2, L2, L2, Triangle",
    "pc": "APLEASANTDAY",
-   "xbox": "RB, A, LT, LT, LB, LB, LB, Y"
+   "xbox": "RB, A, LT, LT, LB, LB, LB, Y",
+   "tip": "Switches the sky to a cloudy look. It is purely visual and is popular for screenshots with a softer light. Enter Sunny Weather to bring back clear skies."
   },
   {
    "name": "Stormy Weather",
    "effect": "Stormy weather",
    "ps": "R2, Cross, L1, L1, L2, L2, L2, Circle",
    "pc": "CATSANDDOGS",
-   "xbox": "RB, A, LT, LT, LB, LB, LB, B"
+   "xbox": "RB, A, LT, LT, LB, LB, LB, B",
+   "tip": "Brings rain, dark clouds and lightning. Wet roads make cars slide more, so take corners slowly. It is a good way to see Vice City's storm effects, which otherwise appear only rarely."
   },
   {
    "name": "Foggy Weather",
    "effect": "Foggy weather",
    "ps": "R2, Cross, L1, L1, L2, L2, L2, Cross",
    "pc": "CANTSEEATHING",
-   "xbox": "RB, A, LT, LT, LB, LB, LB, A"
+   "xbox": "RB, A, LT, LT, LB, LB, LB, A",
+   "tip": "Thick fog covers the city and draw distance drops a lot, which makes driving and sniping harder. It can make the game feel moody for photos. Switch it off with Sunny Weather before a driving mission."
   },
   {
    "name": "Overcast Weather",
    "effect": "Overcast weather",
    "ps": "R2, Cross, L1, L1, L2, L2, L2, Square",
    "pc": "ABITDRIEG",
-   "xbox": "RB, A, LT, LT, LB, LB, LB, X"
+   "xbox": "RB, A, LT, LT, LB, LB, LB, X",
+   "tip": "Makes the sky grey and overcast, which slightly darkens the city. It does not affect driving or gameplay. The weather will change on its own after some time, or you can enter another weather cheat."
   },
   {
    "name": "Skinny Tommy",
    "effect": "Gives Tommy thin arms/legs",
    "ps": "",
    "pc": "PROGRAMMER",
-   "xbox": ""
+   "xbox": "",
+   "tip": "A purely cosmetic cheat that makes Tommy look very thin. Unlike San Andreas, Vice City has no fitness system, so it has no effect on gameplay. Changing outfits at a safehouse or clothing shop returns Tommy to his normal shape."
   },
   {
    "name": "Fat Tommy",
    "effect": "Gives Tommy thick arms/legs",
    "ps": "",
    "pc": "DEEPFRIEDMARSBARS",
-   "xbox": ""
+   "xbox": "",
+   "tip": "This only changes how Tommy looks; it does not affect his health, speed or stamina. It is a fun visual cheat for photos. Enter Skinny Tommy to make him thin, or change clothes at a safehouse to get his normal look back."
   },
   {
    "name": "Women Follow Tommy",
@@ -1394,35 +1411,40 @@
    "effect": "Nearby pedestrians will enter Tommy's vehicle",
    "ps": "",
    "pc": "HOPINGIRL",
-   "xbox": ""
+   "xbox": "",
+   "tip": "Nearby pedestrians climb into your car as passengers when you stop. It is a fun novelty cheat but can get in the way when a mission needs a specific passenger. Drive off quickly or re-enter the code to stop it."
   },
   {
    "name": "Faster Gameplay",
    "effect": "Increase game speed by 2, up to x4 normal speed",
    "ps": "Triangle, Up, Right, Down, L2, L1, Square",
    "pc": "ONSPEED",
-   "xbox": "Y, Up, Right, Down, LB, LT, X"
+   "xbox": "Y, Up, Right, Down, LB, LT, X",
+   "tip": "The whole game runs faster, including the in-game clock and timers. That can make timed missions harder because enemies and traffic react faster too. It is best for messing around in free roam; re-enter the code to return to normal speed."
   },
   {
    "name": "Slow Motion",
    "effect": "Decrease game speed by half, down to x0.25 normal speed",
    "ps": "Triangle, Up, Right, Down, Square, R2, R1",
    "pc": "BOOOOOORING",
-   "xbox": "Y, Up, Right, Down, X, RB, RT"
+   "xbox": "Y, Up, Right, Down, X, RB, RT",
+   "tip": "Everything moves slower, which helps you aim during shootouts and land difficult stunt jumps. Mission timers still count down normally relative to the game, so some timed tasks feel easier. Enter it more than once to slow things down further, then use Faster Gameplay or a reload to reset."
   },
   {
    "name": "Faster Clock",
    "effect": "Speed up game clock",
    "ps": "Circle, Circle, L1, Square, L1, Square, Square, Square, L1, Triangle, Circle, Triangle",
    "pc": "LIFEISPASSINGMEBY",
-   "xbox": "B, B, LT, X, LT, X, X, X, LT, Y, B, Y"
+   "xbox": "B, B, LT, X, LT, X, X, X, LT, Y, B, Y",
+   "tip": "Each in-game minute passes much faster, so day turns into night quickly. This helps when a mission or shop only opens at certain hours, for example waiting for night-time. It does not change how fast characters move, only the clock."
   },
   {
    "name": "Tommy Smokes",
    "effect": "Makes Tommy smoke a cigarette",
    "ps": "",
    "pc": "CERTAINDEATH",
-   "xbox": ""
+   "xbox": "",
+   "tip": "Tommy performs a short smoking animation. It is a cosmetic emote and has no gameplay effect. It is one of the lesser-known Vice City codes and mostly used for fun or screenshots."
   },
   {
    "name": "Armed Pedestrians",
@@ -1436,14 +1458,16 @@
    "effect": "Pedestrians hate Tommy (irreversible)",
    "ps": "Down, Up, Up, Up, Cross, R2, R1, L2, L2",
    "pc": "NOBODYLIKESME",
-   "xbox": "Down, Up, Up, Up, A, RB, RT, LB, LB"
+   "xbox": "Down, Up, Up, Up, A, RB, RT, LB, LB",
+   "tip": "Pedestrians will start fighting Tommy on sight, which makes walking around dangerous. Combine it with a weapon set if you want a challenge, but avoid it during missions where you need to stay on foot. Saving with it active can keep it on, so reload an older save if the city stays hostile."
   },
   {
    "name": "Riot Mode",
    "effect": "Pedestrian riot (irreversible)",
    "ps": "Down, Left, Up, Left, Cross, R2, R1, L2, L1",
    "pc": "FIGHTFIGHTFIGHT",
-   "xbox": "Down, Left, Up, Left, A, RB, RT, LB, LT"
+   "xbox": "Down, Left, Up, Left, A, RB, RT, LB, LT",
+   "tip": "Pedestrians fight each other all over the city, so streets fill with brawls. It can cause wrecked cars and fires near you, so keep moving. Do not save with riot mode on, because it may stay active and make later missions much harder."
   },
   {
    "name": "Show Media Level",
@@ -1478,7 +1502,8 @@
    "effect": "Play as Lance Vance",
    "ps": "Circle, L2, Left, Cross, R1, L1, Cross, L1",
    "pc": "LOOKLIKELANCE",
-   "xbox": "B, LB, Left, A, RT, LT, A, LT"
+   "xbox": "B, LB, Left, A, RT, LT, A, LT",
+   "tip": "Tommy's model changes to Lance Vance, his partner in the story. You keep your weapons and can still do most things, but some cutscenes may look odd. Changing clothes at a safehouse brings Tommy back."
   },
   {
    "name": "Play as Jezz Torrent",
@@ -1506,7 +1531,8 @@
    "effect": "Play as Ricardo Diaz",
    "ps": "L1, L2, R1, R2, Down, L1, R2, L2",
    "pc": "CHEATSHAVEBEENCRACKED",
-   "xbox": "LT, LB, RT, RB, Down, LT, RB, LB"
+   "xbox": "LT, LB, RT, RB, Down, LT, RB, LB",
+   "tip": "You play as Ricardo Diaz, the drug lord Tommy deals with early in the story. It is a cosmetic model swap only. Visit a safehouse or clothing shop and change outfit to return to Tommy."
   },
   {
    "name": "Play as Sonny Forelli",
@@ -1907,12 +1933,14 @@
   {
    "name": "Raise Wanted Level",
    "effect": "Raise Wanted Level",
-   "ps": "L1, R1, Square, L1, R1, Triangle, L1, R1"
+   "ps": "L1, R1, Square, L1, R1, Triangle, L1, R1",
+   "tip": "Adds stars to Toni's wanted level each time you enter it. Use it to find police or army vehicles or to practise escaping. Lose the stars at a Pay 'n' Spray or with Never Wanted. At four or more stars SWAT and FBI units join the chase, and at the highest levels the army arrives, so make sure you have armour and a fast car before testing it. Entering the code during a mission can make that mission much harder."
   },
   {
    "name": "Never Wanted",
    "effect": "Never Wanted",
-   "ps": "L1, L1, Triangle, R1, R1, X, Square, Circle"
+   "ps": "L1, L1, Triangle, R1, R1, X, Square, Circle",
+   "tip": "The police stop chasing Toni so you can explore Liberty City freely. Some story missions use a set wanted level and may not behave properly with it on. Enter the code again to switch it off. It is handy when you want to sightsee, hunt for hidden packages or practise driving without police cars blocking the road. Cheat codes on the PSP and PS2 versions must be typed quickly during normal gameplay, so if nothing happens, try again a little faster."
   },
   {
    "name": "Sunny Weather",
@@ -1942,7 +1970,8 @@
   {
    "name": "Spawn Rhino Tank",
    "effect": "Spawn Rhino",
-   "ps": "L1, L1, Left, L1, L1, Right, Triangle, Circle"
+   "ps": "L1, L1, Left, L1, L1, Right, Triangle, Circle",
+   "tip": "Spawns a Rhino tank right beside Toni. Its armour and cannon make it the strongest vehicle in the game, though it is slow. Keep it away from water, where it sinks. Press the fire button to shoot the cannon, and drive into traffic to push cars out of the way. The police and army will still chase you, but they struggle to stop a tank, which makes it one of the most popular cheats in the game."
   },
   {
    "name": "Faster Clock",
@@ -2017,7 +2046,8 @@
   {
    "name": "Spawn Trashmaster",
    "effect": "Spawn Trashmaster",
-   "ps": "Triangle, Circle, Down, Triangle, Circle, Up, L1, L1"
+   "ps": "Triangle, Circle, Down, Triangle, Circle, Up, L1, L1",
+   "tip": "Spawns a Trashmaster garbage truck next to you. It is slow but heavy enough to push cars aside. It is mostly a novelty vehicle for fun. You can enter the code again to spawn several trucks one after another to build a roadblock or set up a crash scene. Because it is so slow, pick a different vehicle for any timed mission or race."
   },
   {
    "name": "Drive on Water",
@@ -2054,27 +2084,32 @@
   {
    "name": "Full Armor",
    "effect": "Full armor",
-   "ps": "Up, Down, Left, Right, Square, Square, L1, R1"
+   "ps": "Up, Down, Left, Right, Square, Square, L1, R1",
+   "tip": "Fills Victor's armour bar, which takes damage before health. Enter it right before a big shootout. Armour can also be bought at Ammu-Nation or found as pickups around the city."
   },
   {
    "name": "Weapon Set 1",
    "effect": "Weapons (tier 1)",
-   "ps": "Left, Right, X, Up, Down, Square, Left, Right"
+   "ps": "Left, Right, X, Up, Down, Square, Left, Right",
+   "tip": "Gives a basic set of weapons for early missions. Entering a weapon set replaces weapons in the same slots, so you might lose a gun you bought. Re-enter it to refill ammo."
   },
   {
    "name": "Weapon Set 2",
    "effect": "Weapons (tier 2)",
-   "ps": "Left, Right, Square, Up, Down, Triangle, Left, Right"
+   "ps": "Left, Right, Square, Up, Down, Triangle, Left, Right",
+   "tip": "A mid-level weapon set with stronger guns for tougher missions. Like the other sets, it overwrites weapons in matching slots. Re-entering it refills ammo."
   },
   {
    "name": "Weapon Set 3",
    "effect": "Weapons (tier 3)",
-   "ps": "Left, Right, Triangle, Up, Down, Circle, Left, Right"
+   "ps": "Left, Right, Triangle, Up, Down, Circle, Left, Right",
+   "tip": "The strongest weapon set, with heavy weapons for big fights. It is best for missions with many enemies. It replaces weapons in the same slots."
   },
   {
    "name": "Destroy All Cars",
    "effect": "Destroy all cars",
-   "ps": "L1, R1, R1, Left, Right, Square, Down, R1"
+   "ps": "L1, R1, R1, Left, Right, Square, Down, R1",
+   "tip": "Blows up every vehicle near you at once. It can clear a traffic jam but also damages you if you are too close, so step away from cars first. It will also destroy mission vehicles, which can fail the mission."
   },
   {
    "name": "Faster Clock",
@@ -2094,22 +2129,26 @@
   {
    "name": "$250,000 Money",
    "effect": "$250,000",
-   "ps": "Up, Down, Left, Right, X, X, L1, R1"
+   "ps": "Up, Down, Left, Right, X, X, L1, R1",
+   "tip": "Adds $250,000 to Victor's cash straight away. Money is very useful early in Vice City Stories for buying businesses through the empire system, which then earn more money. It counts as a cheat in your stats, so use it on a separate save if you care about a clean save."
   },
   {
    "name": "Full Health",
    "effect": "Full health",
-   "ps": "Up, Down, Left, Right, Circle, Circle, L1, R1"
+   "ps": "Up, Down, Left, Right, Circle, Circle, L1, R1",
+   "tip": "Restores Victor's health to full, a quick fix in the middle of a difficult mission. Health pickups and hospitals are the normal ways to heal. Remember the cheat counter in the stats screen records each use."
   },
   {
    "name": "Never Wanted",
    "effect": "Never Wanted",
-   "ps": "Up, Right, Triangle, Triangle, Down, Left, X, X"
+   "ps": "Up, Right, Triangle, Triangle, Down, Left, X, X",
+   "tip": "Stops the police from chasing you so you can explore freely. Some missions set a fixed wanted level as part of the story and may not work properly while it is on. Enter the code again to switch it off before story missions. It is handy when you want to sightsee, hunt for hidden packages or practise driving without police cars blocking the road. Cheat codes on the PSP and PS2 versions must be typed quickly during normal gameplay, so if nothing happens, try again a little faster."
   },
   {
    "name": "Raise Wanted Level",
    "effect": "Raise wanted level",
-   "ps": "Up, Right, Square, Square, Down, Left, Circle, Circle"
+   "ps": "Up, Right, Square, Square, Down, Left, Circle, Circle",
+   "tip": "Adds stars to your wanted level each time you enter it. It is handy for getting police or army vehicles, or for practising escapes. Use Never Wanted or a Pay 'n' Spray to lose the stars afterwards. At four or more stars SWAT and FBI units join the chase, and at the highest levels the army arrives, so make sure you have armour and a fast car before testing it. Entering the code during a mission can make that mission much harder."
   },
   {
    "name": "Overcast Weather",
@@ -2139,42 +2178,50 @@
   {
    "name": "Peds Attack You",
    "effect": "Pedestrians attack",
-   "ps": "Down, Triangle, Up, X, L1, R1, L1, R1"
+   "ps": "Down, Triangle, Up, X, L1, R1, L1, R1",
+   "tip": "Pedestrians become aggressive and attack Victor. It is a challenge mode for free roam. Do not save with it on, because it can stay active in your save."
   },
   {
    "name": "Armed Pedestrians",
    "effect": "Pedestrians have weapons",
-   "ps": "Up, L1, Down, R1, Left, Circle, Right, Triangle"
+   "ps": "Up, L1, Down, R1, Left, Circle, Right, Triangle",
+   "tip": "Pedestrians carry and use weapons, so street fights can turn into gunfights. It makes free roam far more dangerous. Avoid saving with it active, or the city may stay hostile."
   },
   {
    "name": "Riot Mode",
    "effect": "Pedestrians riot",
-   "ps": "R1, L1, L1, Down, Left, Circle, Down, L1"
+   "ps": "R1, L1, L1, Down, Left, Circle, Down, L1",
+   "tip": "Pedestrians start fighting each other across Vice City. It creates a lot of chaos and fires, so stay mobile. Do not save while it is on."
   },
   {
    "name": "Spawn Rhino Tank",
    "effect": "Spawn Rhino tank",
-   "ps": "Up, L1, Down, R1, Left, L1, Right, R1"
+   "ps": "Up, L1, Down, R1, Left, L1, Right, R1",
+   "tip": "Drops a Rhino tank next to you. The tank is very tough and its cannon destroys cars in one shot, but it is slow. It is good for escaping high wanted levels; just avoid deep water, where it will sink. Press the fire button to shoot the cannon, and drive into traffic to push cars out of the way. The police and army will still chase you, but they struggle to stop a tank, which makes it one of the most popular cheats in the game."
   },
   {
    "name": "Spawn Trashmaster",
    "effect": "Spawn Trashmaster",
-   "ps": "Down, Up, Right, Triangle, L1, Triangle, L1, Triangle"
+   "ps": "Down, Up, Right, Triangle, L1, Triangle, L1, Triangle",
+   "tip": "Spawns a Trashmaster garbage truck beside you. It is slow but heavy, so it can push other cars out of the way. It is mostly a fun or novelty vehicle. You can enter the code again to spawn several trucks one after another to build a roadblock or set up a crash scene. Because it is so slow, pick a different vehicle for any timed mission or race."
   },
   {
    "name": "Perfect Handling",
    "effect": "Perfect handling",
-   "ps": "Down, Left, Up, L1, R1, Triangle, Circle, X"
+   "ps": "Down, Left, Up, L1, R1, Triangle, Circle, X",
+   "tip": "Cars grip the road much better, making high-speed turns easy. It helps in races and chase missions where you keep spinning out. It does not make cars faster, only easier to control."
   },
   {
    "name": "Chrome Cars",
    "effect": "Chrome traffic",
-   "ps": "Right, Up, Left, Down, Triangle, Triangle, L1, R1"
+   "ps": "Right, Up, Left, Down, Triangle, Triangle, L1, R1",
+   "tip": "Gives cars a shiny chrome finish. It is a cosmetic cheat that does not change speed or handling. It is popular for screenshots; re-enter the code to turn it off."
   },
   {
    "name": "Commit Suicide",
    "effect": "Commit suicide",
-   "ps": "Right, Right, Circle, Circle, L1, R1, Down, X"
+   "ps": "Right, Right, Circle, Circle, L1, R1, Down, X",
+   "tip": "Kills Victor instantly, and you respawn at the hospital, losing your weapons and some cash. It is mainly used to get out of a stuck situation, such as falling under the map. Saving often is a better habit than relying on this."
   }
  ],
  "gta-chinatown-wars": [
