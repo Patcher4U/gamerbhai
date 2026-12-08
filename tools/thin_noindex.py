@@ -15,11 +15,11 @@ thin, fixed = [], 0
 ADULT = re.compile(r"child porn|pornograph|internet porn|porn ?star|\bnude\b|\bxxx\b|xxx ?mags|hot coffee mod", re.I)
 # Dec 2026 (account not approved): list items / table rows with adult wording are removed outright instead of only
 # noindexing the page, so former "adult" pages become normal pages again (data-page restored to "article").
-ADULT_ROW = r"child porn|pornograph|internet porn|porn ?stars?|\bnude\b|\bxxx\b|xxx ?mags|hot coffee|sex (?:kitten|lard)|pussycat|masturbat|genital|ass licker"
+ADULT_ROW = r"child porn|pornograph|internet porn|porn ?stars?|\bnude\b|\bxxx\b|xxx ?mags|hot coffee|sex (?:kitten|lard)|pussycat|masturbat|genital|ass licker|\bporn\b|sexual predator|knowledge about sex"
 DROP = re.compile(r"<(li|tr)\b[^>]*>(?:(?!<\1\b)(?!</\1>).)*?(?:" + ADULT_ROW + r")(?:(?!<\1\b).)*?</\1>", re.I | re.S)
 # AdSense (account "wasn't approved", 8 Dec 2026): soften profanity / drug / sex-work words in visible text on EVERY page.
 # href/src values and full URLs are skipped, so slugs such as dont-spank-ma-bitch-up stay valid.
-SOFT = [(r"fuck(\w*)", lambda m: "f*ck" + m.group(1)), (r"shit(s|ty|ter|ster)?", lambda m: "sh*t" + (m.group(1) or "")),
+SOFT = [(r"motherfuck(\w*)", lambda m: "m*therf*ck" + m.group(1)), (r"porn studio", lambda m: "film studio"), (r"fuck(\w*)", lambda m: "f*ck" + m.group(1)), (r"shit(s|ty|ter|ster)?", lambda m: "sh*t" + (m.group(1) or "")),
         (r"bitch(es|in|z)?", lambda m: "b*tch" + (m.group(1) or "")), (r"whore(s)?", lambda m: "wh*re" + (m.group(1) or "")),
         (r"(cocaine|heroin)", lambda m: "contraband"), (r"prostitution", lambda m: "street crime"),
         (r"(prostitute|hooker)(s)?", lambda m: "street worker" + (m.group(2) or "")), (r"stripper(s)?", lambda m: "dancer" + (m.group(1) or "")),
