@@ -14,6 +14,27 @@ thin, fixed = [], 0
 # AdSense safety: pages with adult wording (mostly quoted GTA Wiki text) get no ads (data-page="adult", in app.js MONEY.noAdPages) and noindex
 ADULT = re.compile(r"child porn|pornograph|internet porn|porn ?star|\bnude\b|\bxxx\b|xxx ?mags|hot coffee mod", re.I)
 DROP = re.compile(r"<(li|tr)\b[^>]*>(?:(?!</\1>).)*?child pornography.*?</\1>", re.I | re.S)
+# AdSense (account "wasn't approved", 8 Dec 2026): soften profanity / drug / sex-work words in visible text on EVERY page.
+# href/src values and full URLs are skipped, so slugs such as dont-spank-ma-bitch-up stay valid.
+SOFT = [(r"fuck(\w*)", lambda m: "f*ck" + m.group(1)), (r"shit(s|ty|ter|ster)?", lambda m: "sh*t" + (m.group(1) or "")),
+        (r"bitch(es|in|z)?", lambda m: "b*tch" + (m.group(1) or "")), (r"whore(s)?", lambda m: "wh*re" + (m.group(1) or "")),
+        (r"(cocaine|heroin)", lambda m: "contraband"), (r"prostitution", lambda m: "street crime"),
+        (r"(prostitute|hooker)(s)?", lambda m: "street worker" + (m.group(2) or "")), (r"stripper(s)?", lambda m: "dancer" + (m.group(1) or ""))]
+SOFT = [(re.compile(r"\b" + p + r"\b", re.I), fn) for p, fn in SOFT]
+def _case(fn):
+    return lambda m: (lambda r: r[:1].upper() + r[1:] if m.group(0)[:1].isupper() else r)(fn(m))
+SKIP_BLOCK = re.compile(r"(<script(?![^>]*ld\+json)[^>]*>.*?</script>|<style[^>]*>.*?</style>|(?:href|src)=\"[^\"]*\"|https?://[^\s\"'<]+)", re.S | re.I)
+def soften(s):
+    parts = SKIP_BLOCK.split(s)
+    for i in range(0, len(parts), 2):
+        for rx, fn in SOFT: parts[i] = rx.sub(_case(fn), parts[i])
+    return "".join(parts)
+softened = 0
+for f in sorted(os.listdir(SITE)):
+    if not f.endswith(".html"): continue
+    p = os.path.join(SITE, f); s0 = open(p, encoding="utf-8").read(); s1 = soften(s0)
+    if s1 != s0: open(p, "w", encoding="utf-8").write(s1); softened += 1
+print(f"softened wording on {softened} pages")
 for f in sorted(os.listdir(SITE)):
     if not f.endswith(".html"): continue
     slug = f[:-5]
