@@ -94,7 +94,8 @@
    "xbox": "RB, RB, B, RT, Left, Right, Left, Right, Left, Right",
    "ps": "R1, R1, Circle, R2, Left, Right, Left, Right, Left, Right",
    "pc": "FUGITIVE",
-   "phone": "1-999-384-48483"
+   "phone": "1-999-384-48483",
+   "tip": "In GTA 5, using any cheat disables trophies and achievements until you reload a save or restart the game, and cheats never work in GTA Online. Each use adds one star, up to five. It is handy for practising police escapes, testing getaway cars or filming chases in the Rockstar Editor. Save first, because at four or five stars the police send helicopters and roadblocks quickly; use Lower Wanted Level (LAWYERUP) to calm things down again."
   },
   {
    "name": "Lower Wanted Level",
@@ -102,7 +103,8 @@
    "xbox": "RB, RB, B, RT, Right, Left, Right, Left, Right, Left",
    "ps": "R1, R1, Circle, R2, Right, Left, Right, Left, Right, Left",
    "pc": "LAWYERUP",
-   "phone": "1-999-529-93787"
+   "phone": "1-999-529-93787",
+   "tip": "In GTA 5, using any cheat disables trophies and achievements until you reload a save or restart the game, and cheats never work in GTA Online. Each use removes one star, so enter it several times to clear a high wanted level. It works instantly, even in the middle of a chase, but during missions that force a wanted level the police can come straight back. Hiding out of sight is a free alternative that does not block trophies."
   },
   {
    "name": "Explosive Melee Attacks",
@@ -134,7 +136,8 @@
    "xbox": "RT, A, LB, LB, LT, LT, LT, X",
    "ps": "R2, X, L1, L1, L2, L2, L2, Square",
    "pc": "MAKEITRAIN",
-   "phone": "1-999-625-348-7246"
+   "phone": "1-999-625-348-7246",
+   "tip": "In GTA 5, using any cheat disables trophies and achievements until you reload a save or restart the game, and cheats never work in GTA Online. Every time you enter it the weather jumps to the next type in a fixed cycle (clear, cloudy, smog, fog, overcast, rain, thunder and more), so keep entering it until you reach the sky you want. It is popular for photos and Snapmatic shots. Weather returns to normal as the game moves on, and some missions set their own weather."
   },
   {
    "name": "Slippery Cars",
@@ -142,7 +145,8 @@
    "xbox": "Y, RB, RB, Left, RB, LB, RT, LB",
    "ps": "Triangle, R1, R1, Left, R1, L1, R2, L1",
    "pc": "SNOWDAY",
-   "phone": "1-999-766-9329"
+   "phone": "1-999-766-9329",
+   "tip": "In GTA 5, using any cheat disables trophies and achievements until you reload a save or restart the game, and cheats never work in GTA Online. Slippery Cars cuts tyre grip so every vehicle slides around corners as if driving on ice. It is fun for drifting, but it makes races, chases and timed missions much harder, so turn it off before a story mission by entering the same code again."
   },
   {
    "name": "Slow Motion",
@@ -259,17 +263,20 @@
    "name": "Fast Swim",
    "effect": "Fast Swim",
    "pc": "GOTGILLS",
-   "phone": "1-999-468-44557"
+   "phone": "1-999-468-44557",
+   "tip": "In GTA 5, using any cheat disables trophies and achievements until you reload a save or restart the game, and cheats never work in GTA Online. Fast Swim makes your character swim much faster for a short time, which helps with the underwater collectibles off the coast and with long swims back to shore after a boat or plane goes down. It does not give infinite breath, so still watch the lung meter when diving, and enter the code again when the effect ends."
   },
   {
    "name": "Director Mode",
    "effect": "Director Mode",
-   "phone": "1-999-57825368"
+   "phone": "1-999-57825368",
+   "tip": "In GTA 5, using any cheat disables trophies and achievements until you reload a save or restart the game, and cheats never work in GTA Online. Dialling this number on the in-game phone opens Director Mode straight away, the same mode you normally reach through the Rockstar Editor. It lets you place actors, change weather and time, and stage scenes for video clips. It exists only on the PS4, Xbox One, PC and newer versions; save your story progress first because the game reloads when you leave."
   },
   {
    "name": "Black Cellphone",
    "effect": "Black Cellphone",
-   "phone": "1-999-367-3767"
+   "phone": "1-999-367-3767",
+   "tip": "In GTA 5, using any cheat disables trophies and achievements until you reload a save or restart the game, and cheats never work in GTA Online. This phone number gives a black skin to the character's in-game phone. It is purely cosmetic: it does not unlock vehicles, weapons or money and has no effect on missions. Because it still counts as a cheat, trophies and achievements are switched off for that session, so it is best used after you have earned the ones you want."
   }
  ],
  "gta-san-andreas": [
@@ -2285,140 +2292,160 @@
    "effect": "Weapon pack 1",
    "ds": "R, Up, B, Down, Left, R, B, Right",
    "psp": "R1, Up, X, Down, Left, R1, X, Right",
-   "phone": "LOADOA"
+   "phone": "LOADOA",
+   "tip": "Weapon Pack 1 gives Huang a ready-made set of weapons with ammo so you can skip a trip to Ammu-Nation. Each of the four packs contains a different mix, so try them all to find the loadout that suits you. Cheats can be recorded in your stats, so save at a safehouse first."
   },
   {
    "name": "Weapon Pack 2",
    "effect": "Weapon pack 2",
    "ds": "R, Up, A, Down, Left, R, A, Right",
    "psp": "R1, Up, Circle, Down, Left, R1, Circle, Right",
-   "phone": "LOADOB"
+   "phone": "LOADOB",
+   "tip": "Weapon Pack 2 gives Huang a second set of weapons with ammo. Entering a pack replaces weapons in the same slot, so if you already bought a better gun of that type it may be swapped out. Save at a safehouse before trying it, because cheats can be noted in your stats."
   },
   {
    "name": "Weapon Pack 3",
    "effect": "Weapon pack 3",
    "ds": "R, Up, Y, Down, Left, R, Y, Right",
    "psp": "R1, Up, Square, Down, Left, R1, Square, Right",
-   "phone": "LOADOC"
+   "phone": "LOADOC",
+   "tip": "Weapon Pack 3 hands out another weapon set with ammo. It is useful before gang-war style missions and rampages where you burn through bullets quickly. As with the other packs, new weapons replace the ones you carry in the same slot, so save first if you want to keep your current loadout."
   },
   {
    "name": "Weapon Pack 4",
    "effect": "Weapon pack 4",
    "ds": "R, Up, X, Down, Left, R, X, Right",
    "psp": "R1, Up, Triangle, Down, Left, R1, Triangle, Right",
-   "phone": "LOADOD"
+   "phone": "LOADOD",
+   "tip": "Weapon Pack 4 is the last of the four weapon sets and is the best choice for heavy fights. It refills ammo as well, so you can enter it again when you run low. Remember that each pack swaps out the weapon in the same slot, and save before using cheats because they can be counted in your stats."
   },
   {
    "name": "Full Armor",
    "effect": "Armor",
    "ds": "L, L, R, B, B, A, A, R",
    "psp": "L1, L1, R1, X, X, Circle, Circle, R1",
-   "phone": "SHELLY"
+   "phone": "SHELLY",
+   "tip": "Full Armor fills Huang's armour bar instantly. Armour soaks up damage before your health starts to drop, so enter it just before a big shootout or police chase. It does not refill health; combine it with Full Health (LIFEUP on mobile) for full protection. Save first because cheats can be counted in your stats."
   },
   {
    "name": "Full Health",
    "effect": "Health",
    "ds": "L, L, R, A, A, B, B, R",
    "psp": "L1, L1, R1, Circle, Circle, X, X, R1",
-   "phone": "LIFEUP"
+   "phone": "LIFEUP",
+   "tip": "Full Health restores Huang's health bar to the maximum. It is most useful in long missions where hospitals and health pickups are far away. It does not give armour or remove your wanted level, so you still need to escape the police afterwards. Save first because cheats can be counted in your stats."
   },
   {
    "name": "Raise Wanted Level",
    "effect": "Wanted level up",
    "ds": "L, L, R, Y, Y, X, X, R",
    "psp": "L1, L1, R1, Square, Square, Triangle, Triangle, R1",
-   "phone": "COPIN"
+   "phone": "COPIN",
+   "tip": "This cheat adds a wanted star. It is handy for practising the game's police escape system, where you lose stars by ramming police cars off the road. Do not use it during missions with a time limit, and save first because cheats can be counted in your stats."
   },
   {
    "name": "Lower Wanted Level",
    "effect": "Wanted level down",
    "ds": "R, X, X, Y, Y, R, L, L",
    "psp": "",
-   "phone": "COPOUT"
+   "phone": "COPOUT",
+   "tip": "This cheat removes your wanted stars so the police stop chasing you. It is a quick way out when a chase goes wrong, but in missions that force a wanted level the police may return. On PSP there is no button code for it, so use the DS or mobile version or lose the cops the normal way."
   },
   {
    "name": "Explosive Pistol Rounds",
    "effect": "Explosive eagle",
    "ds": "L, R, X, Y, A, B, Up, Down",
    "psp": "L1, R1, Triangle, Square, Circle, X, Up, Down",
-   "phone": "BOOMCAN"
+   "phone": "BOOMCAN",
+   "tip": "Explosive Pistol Rounds makes pistol bullets explode on impact, which turns a basic handgun into a strong weapon against vehicles. Be careful at close range, because the blast can hurt Huang too. Save first, since cheats can be counted in your stats."
   },
   {
    "name": "Sunny Weather",
    "effect": "Sunny",
    "ds": "Up, Down, Left, Right, A, B, L, R",
    "psp": "Up, Down, Left, Right, Circle, X, L1, R1",
-   "phone": ""
+   "phone": "",
+   "tip": "Sunny Weather sets clear, bright skies over Liberty City. It is purely cosmetic and makes it easier to see the map on the small screen. The weather changes again naturally as time passes. Save first because cheats can be counted in your stats."
   },
   {
    "name": "Extra Sunny Weather",
    "effect": "Extra sunny",
    "ds": "Up, Down, Left, Right, B, X, L, R",
    "psp": "Up, Down, Left, Right, X, Triangle, L1, R1",
-   "phone": ""
+   "phone": "",
+   "tip": "Extra Sunny Weather makes the sky even brighter than the normal sunny setting. It is a cosmetic change only and does not affect missions or traffic. The weather will change again by itself later. Save before using cheats because they can be counted in your stats."
   },
   {
    "name": "Cloudy Weather",
    "effect": "Cloud",
    "ds": "Up, Down, Left, Right, X, Y, L, R",
    "psp": "Up, Down, Left, Right, Triangle, Square, L1, R1",
-   "phone": ""
+   "phone": "",
+   "tip": "Cloudy Weather fills the sky with clouds. It only changes the look of the city and does not affect gameplay. The game moves to other weather on its own after a while. Save first because cheats can be counted in your stats."
   },
   {
    "name": "Rainy Weather",
    "effect": "Rain",
    "ds": "Up, Down, Left, Right, Y, A, L, R",
    "psp": "Up, Down, Left, Right, Square, Circle, L1, R1",
-   "phone": ""
+   "phone": "",
+   "tip": "Rainy Weather starts a rain shower. Wet roads in Chinatown Wars are mostly a visual change, so driving stays the same. The weather clears on its own later. Save first because cheats can be counted in your stats."
   },
   {
    "name": "Heavy Rain",
    "effect": "Heavy rain",
    "ds": "Up, Down, Left, Right, A, X, R, L",
    "psp": "Up, Down, Left, Right, Circle, Triangle, R1, L1",
-   "phone": ""
+   "phone": "",
+   "tip": "Heavy Rain makes the downpour much stronger, which can make the small top-down view harder to read during chases. Use Sunny Weather to clear it if it gets in the way. Save first because cheats can be counted in your stats."
   },
   {
    "name": "Stormy Weather",
    "effect": "Storm",
    "ds": "Up, Down, Left, Right, B, Y, R, L",
    "psp": "Up, Down, Left, Right, X, Square, R1, L1",
-   "phone": ""
+   "phone": "",
+   "tip": "Stormy Weather brings dark skies and a storm over Liberty City. It is a cosmetic effect that some players like for atmosphere. Enter Sunny Weather if you want clear skies back. Save first because cheats can be counted in your stats."
   },
   {
    "name": "Foggy Weather",
    "effect": "Fog",
    "ds": "Up, Down, Left, Right, Y, B, R, L",
    "psp": "Up, Down, Left, Right, Square, X, R1, L1",
-   "phone": ""
+   "phone": "",
+   "tip": "Foggy Weather covers the city in fog and reduces how far you can see, which makes navigation harder. It is a cosmetic effect only; use Sunny Weather to remove it. Save first because cheats can be counted in your stats."
   },
   {
    "name": "Skip 1 Hour",
    "effect": "Jump 1 hour",
    "ds": "",
    "psp": "",
-   "phone": "JUMPHR"
+   "phone": "JUMPHR",
+   "tip": "This whiteboard code on the iPhone and Android versions moves the clock forward one hour. It helps when a mission, shop or dealer is only available at certain times of day. There is no DS or PSP code for it. Save first because cheats can be counted in your stats. To enter it, open the whiteboard in a safehouse and drag the letters into place; a confirmation appears when the code is accepted. You can enter it several times in a row to move the clock forward step by step, which gives finer control than the six-hour and one-day codes."
   },
   {
    "name": "Skip 6 Hours",
    "effect": "Jump 6 hours",
    "ds": "",
    "psp": "",
-   "phone": "JUMPHRS"
+   "phone": "JUMPHRS",
+   "tip": "This whiteboard code on the iPhone and Android versions moves the clock forward six hours, a quick way to switch between day and night. There is no DS or PSP code for it. Save first because cheats can be counted in your stats."
   },
   {
    "name": "Skip 1 Day",
    "effect": "Jump 1 day",
    "ds": "",
    "psp": "",
-   "phone": "JUMPDAY"
+   "phone": "JUMPDAY",
+   "tip": "This whiteboard code on the iPhone and Android versions moves the game forward a full day. It can help when you are waiting for something that changes daily. There is no DS or PSP code for it. Save first because cheats can be counted in your stats. To enter it, open the whiteboard in any safehouse and drag the letters into place; a confirmation appears when it works. Use it carefully, because skipping a full day also moves time-based events forward, and you cannot turn the clock back once it has jumped."
   },
   {
    "name": "$10,000 Money",
    "effect": "Get $10,000",
    "ds": "",
    "psp": "",
-   "phone": "CASHIN"
+   "phone": "CASHIN",
+   "tip": "This whiteboard code on the iPhone and Android versions adds $10,000 to Huang's cash. That is enough for weapons, armour and safehouse items early in the game. There is no DS or PSP version of this code. Save first because cheats can be counted in your stats."
   }
  ]
 }
