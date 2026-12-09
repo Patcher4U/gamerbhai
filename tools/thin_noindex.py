@@ -10,7 +10,7 @@ MIN = 150
 CORE = {"index", "faq", "news", "trailers", "price", "community", "404", "about", "map", "countries", "story", "walkthrough", "guides",
         "articles", "pc", "contest", "privacy", "terms", "contact"}
 TAG = '<meta name="robots" content="noindex, follow">'
-thin, fixed = [], 0
+thin, fixed, copied = [], 0, 0
 # AdSense safety: pages with adult wording (mostly quoted GTA Wiki text) get no ads (data-page="adult", in app.js MONEY.noAdPages) and noindex
 ADULT = re.compile(r"child porn|pornograph|internet porn|porn ?star|\bnude\b|\bxxx\b|xxx ?mags|hot coffee mod", re.I)
 # Dec 2026 (account not approved): list items / table rows with adult wording are removed outright instead of only
@@ -43,16 +43,25 @@ print(f"softened wording on {softened} pages")
 for f in sorted(os.listdir(SITE)):
     if not f.endswith(".html"): continue
     slug = f[:-5]
-    if slug in CORE or slug.startswith("gta-6-") or slug.startswith("gta-6"): continue
+    if slug in CORE: continue
     p = os.path.join(SITE, f); s = open(p, encoding="utf-8").read()
     if "<main" not in s: continue
+    if slug.startswith("gta-6") and 'note">From the <a' not in s: continue  # GTA 6 pages: only the copied-wiki rule applies
     s2 = DROP.sub("", s)
     if ADULT.search(s2[s2.find("<main"):s2.find("</main>")]):
         s2 = re.sub(r'data-page="[^"]*"', 'data-page="adult"', s2, count=1)
         if TAG not in s2: s2 = s2.replace('<meta name="viewport"', TAG + '\n<meta name="viewport"', 1)
         if s2 != s: open(p, "w", encoding="utf-8").write(s2); fixed += 1
         thin.append(slug); continue
-    s2 = s2.replace('data-page="adult"', 'data-page="article"', 1)
+    # AdSense (9 Dec 2026, account "wasn't approved - meet program policies"): pages whose main text is GTA Wiki prose
+    # copied word for word (gen_prose / gen_extras "From the GTA Wiki" pages, mission pages that only have the wiki summary
+    # and no own walkthrough) are copied content: no ads (data-page="wiki", MONEY.noAdPages) + noindex. Own walkthrough -> back to normal.
+    if 'note">From the <a' in s2 or ('Summary from the <a' in s2 and "How to complete" not in s2):
+        s2 = re.sub(r'data-page="[^"]*"', 'data-page="wiki"', s2, count=1)
+        if TAG not in s2: s2 = s2.replace('<meta name="viewport"', TAG + '\n<meta name="viewport"', 1)
+        if s2 != s: open(p, "w", encoding="utf-8").write(s2); fixed += 1
+        thin.append(slug); copied += 1; continue
+    s2 = s2.replace('data-page="adult"', 'data-page="article"', 1).replace('data-page="wiki"', 'data-page="article"', 1)
     if s2 != s: open(p, "w", encoding="utf-8").write(s2); s = s2; fixed += 1
     m = s[s.find("<main"):s.find("</main>")]
     m = re.sub(r'<p class="note">.*?</p>', "", m, flags=re.S)
@@ -70,4 +79,4 @@ open(sm_path, "w", encoding="utf-8").write(sm)
 inx = os.path.join(ROOT, "indexnow.json")
 if os.path.exists(inx):
     j = json.load(open(inx, encoding="utf-8")); j["urlList"] = re.findall(r"<loc>(.*?)</loc>", sm); json.dump(j, open(inx, "w", encoding="utf-8"))
-print(f"thin pages: {len(thin)}; files changed: {fixed}; sitemap {n0} -> {sm.count('<url>')}")
+print(f"copied-wiki pages (no ads, noindex): {copied}; thin pages: {len(thin)}; files changed: {fixed}; sitemap {n0} -> {sm.count('<url>')}")
