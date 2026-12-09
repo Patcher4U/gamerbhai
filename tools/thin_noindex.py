@@ -34,6 +34,14 @@ def soften(s):
     for i in range(0, len(parts), 2):
         for rx, fn in SOFT: parts[i] = rx.sub(_case(fn), parts[i])
     return "".join(parts)
+def wiki_prose_share(s):
+    """Share of main-content words that sit in long (20+ word) paragraphs/cells on a GTA Wiki-credited page
+    without our own walkthrough or cheat tips; those long passages are wiki prose."""
+    if "CC BY-SA" not in s or "How to complete" in s or "cross-checked" in s: return 0
+    m = s[s.find("<main"):s.find("</main>")]
+    tot = len(re.sub(r"<[^>]+>", " ", m).split())
+    cells = (re.sub(r"<[^>]+>", " ", x).split() for x in re.findall(r"<(?:p|td|li)>(.*?)</(?:p|td|li)>", m, flags=re.S))
+    return sum(len(c) for c in cells if len(c) >= 20) / max(tot, 1)
 softened = 0
 for f in sorted(os.listdir(SITE)):
     if not f.endswith(".html"): continue
@@ -56,22 +64,24 @@ for f in sorted(os.listdir(SITE)):
     # AdSense (9 Dec 2026, account "wasn't approved - meet program policies"): pages whose main text is GTA Wiki prose
     # copied word for word (gen_prose / gen_extras "From the GTA Wiki" pages, mission pages that only have the wiki summary
     # and no own walkthrough) are copied content: no ads (data-page="wiki", MONEY.noAdPages) + noindex. Own walkthrough -> back to normal.
-    if 'note">From the <a' in s2 or ('Summary from the <a' in s2 and "How to complete" not in s2):
+    if 'note">From the <a' in s2 or ('Summary from the <a' in s2 and "How to complete" not in s2) or wiki_prose_share(s2) >= 0.4:
         s2 = re.sub(r'data-page="[^"]*"', 'data-page="wiki"', s2, count=1)
         if TAG not in s2: s2 = s2.replace('<meta name="viewport"', TAG + '\n<meta name="viewport"', 1)
         if s2 != s: open(p, "w", encoding="utf-8").write(s2); fixed += 1
         thin.append(slug); copied += 1; continue
     s2 = s2.replace('data-page="adult"', 'data-page="article"', 1).replace('data-page="wiki"', 'data-page="article"', 1)
-    if s2 != s: open(p, "w", encoding="utf-8").write(s2); s = s2; fixed += 1
-    m = s[s.find("<main"):s.find("</main>")]
+    m = s2[s2.find("<main"):s2.find("</main>")]
     m = re.sub(r'<p class="note">.*?</p>', "", m, flags=re.S)
     words = len(re.sub(r"<[^>]+>", " ", m).split())
-    if words >= MIN:
-        if TAG in s: open(p, "w", encoding="utf-8").write(s.replace(TAG + "\n", "").replace(TAG, "")); fixed += 1
+    if words >= MIN:  # full page: indexed, ads allowed
+        s2 = s2.replace('data-page="thin"', 'data-page="article"', 1).replace(TAG + "\n", "").replace(TAG, "")
+        if s2 != s: open(p, "w", encoding="utf-8").write(s2); fixed += 1
         continue
+    # thin page: noindex + no ads (data-page="thin" in MONEY.noAdPages), Dec 2026 AdSense clean-up
     thin.append(slug)
-    if TAG not in s:
-        s = s.replace('<meta name="viewport"', TAG + '\n<meta name="viewport"', 1); open(p, "w", encoding="utf-8").write(s); fixed += 1
+    s2 = s2.replace('data-page="article"', 'data-page="thin"', 1)
+    if TAG not in s2: s2 = s2.replace('<meta name="viewport"', TAG + '\n<meta name="viewport"', 1)
+    if s2 != s: open(p, "w", encoding="utf-8").write(s2); fixed += 1
 sm_path = os.path.join(SITE, "sitemap.xml"); sm = open(sm_path, encoding="utf-8").read(); n0 = sm.count("<url>")
 T = set(thin)
 sm = "".join(l for l in sm.splitlines(True) if not (m2 := re.search(r"<loc>https://gamerbhai\.com/([^<]+?)(?:\.html)?</loc>", l)) or m2.group(1) not in T)

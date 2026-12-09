@@ -55,9 +55,10 @@ for gk in ORDER:
         if prev: rows += f'<tr><td><b>Before</b></td><td><a href="{prev["slug"]}">{e(prev["name"])}</a></td></tr>'
         if nxt: rows += f'<tr><td><b>After</b></td><td><a href="{nxt["slug"]}">{e(nxt["name"])}</a></td></tr>'
         body = sec("01", "Mission at a glance", f'<div class="gtable"><table class="cheats cw"><tbody>{rows}</tbody></table></div>')
-        body += sec("02", "What happens", f'<p>{e(m["desc"])}</p><p class="note">Summary from the <a href="{wiki}" rel="nofollow noopener" target="_blank">GTA Wiki</a> (CC BY-SA 3.0).</p>')
         CW = json.load(open(os.path.join(HERE, "classic_walk.json"), encoding="utf-8")) if os.path.exists(os.path.join(HERE, "classic_walk.json")) else {}
         cw = CW.get(gk, {}).get(n)
+        # AdSense (Dec 2026): copied wiki summary only when we have no own walkthrough (those pages are noindex + no ads)
+        if not cw: body += sec("02", "What happens", f'<p>{e(m["desc"])}</p><p class="note">Summary from the <a href="{wiki}" rel="nofollow noopener" target="_blank">GTA Wiki</a> (CC BY-SA 3.0).</p>')
         if cw: body += sec("🧭", f"How to complete “{e(n)}”", "<ol>" + "".join(f"<li>{e(x)}</li>" for x in cw["steps"]) + f'</ol><p>💡 <b>Tip:</b> {e(cw["tip"])}</p>')
         hn, hc, hs = g["heal"]
         body += sec("03", "Tips", f'<ul><li>💾 Save at a safehouse before starting – if you fail, you restart with full health and your weapons.</li>'
@@ -68,7 +69,7 @@ for gk in ORDER:
         body += '  <p class="note">Unofficial fan guide, not affiliated with Rockstar Games.</p>\n'
         title = f"{g['name']} “{n}” Mission Walkthrough"
         bits = [f"mission {i + 1} of {N}"] + ([f"given by {m['giver']}"] if m["giver"] else []) + ([f"reward: {m['reward']}"] if m["reward"] else [])
-        desc = clip(f"{g['name']} “{n}” ({', '.join(bits)}). {m['desc']}")
+        desc = clip(f"{g['name']} “{n}” ({', '.join(bits)}). " + (f"Step-by-step guide: {cw['steps'][0]}" if cw else m['desc']))
         lead = f'{g["emoji"]} Mission {i + 1} of {N}' + (f' · {e(m["region"])}' if m["region"] else "") + (f' · Given by <b>{e(m["giver"])}</b>' if m["giver"] else "")
         ld = [crumbs([("Home", ""), (f"{g['name']} missions", f"{gk}-missions"), (n, m["slug"])])]
         open(os.path.join(SITE, m["slug"] + ".html"), "w", encoding="utf-8").write(
