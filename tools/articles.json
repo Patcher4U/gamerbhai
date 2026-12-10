@@ -1,5 +1,72 @@
 [
  {
+  "slug": "gta-6-national-library-of-france",
+  "date": "2026-12-11",
+  "emoji": "📚",
+  "title": "GTA 6 Joins France's National Library: What Rockstar Donated to the BnF",
+  "seo": "GTA 6 Archive at the National Library of France",
+  "desc": "Rockstar gave the National Library of France (BnF) a copy of GTA 6 and a hard drive of never-published development documents and sketches. What is in the archive, who can see it, and why it matters.",
+  "lead": "On 3 December 2026 Rockstar Games handed part of the GTA 6 development archive to the Bibliothèque nationale de France (BnF) in Paris. It is one of the first times a studio this big has given a national library not just its game, but a record of how the game was made.",
+  "sections": [
+   [
+    "Quick facts",
+    "<div class=\"gtable\"><table class=\"cheats cw\"><tbody><tr><td>Date</td><td>3 December 2026</td></tr><tr><td>Place</td><td>BnF François-Mitterrand site, Paris</td></tr><tr><td>What was given</td><td>A copy of GTA 6 and a hard drive of internal development material</td></tr><tr><td>Also deposited</td><td>The original score, by Xavier de Rosnay of the French duo Justice</td></tr><tr><td>Who can see it</td><td>Researchers with library permission, from early 2027</td></tr></tbody></table></div>"
+   ],
+   [
+    "What is in the archive",
+    "The drive holds internal documents and sketches from the roughly eight years GTA 6 was in development – material Rockstar had never shown in public. Rockstar's vice president of technology, Alex Hadjadj, described the files as internal documents that were never made public. Some websites have claimed the drive also contains early playable builds of the game, but the library's own announcement does not mention builds, and it gives no file count or size, so treat that claim as unconfirmed."
+   ],
+   [
+    "Can you see the files?",
+    "Not online, and not as a normal visitor. The BnF says researchers will be able to consult the archive from early 2027, and only with the library's authorisation. So do not expect a leak of design documents or concept art – it is a preservation project, not a public exhibition. Anything you see online claiming to be \"BnF GTA 6 files\" should be treated as fake until the library or Rockstar says otherwise."
+   ],
+   [
+    "Why the BnF collects games",
+    "France has kept video games under its legal deposit system since 1992, so the BnF already holds thousands of games and consoles. What is new here is the depth: instead of only the finished game, the library now keeps working documents that show how the game was designed. Hadjadj said it meant a lot to the team that their work would sit in the same library as the manuscripts of writers such as Victor Hugo, Marcel Proust and Colette."
+   ],
+   [
+    "The music: Justice",
+    "At the same ceremony Xavier de Rosnay, one half of the electronic duo Justice, deposited the original music written for the game. If you want to hear what Vice City sounds like in-game, see our <a href=\"gta-6-radio-stations-soundtrack\">GTA 6 radio stations and soundtrack guide</a>."
+   ],
+   [
+    "What it means for players",
+    "Nothing changes in the game itself – this is not an update or new content. But it is a strong sign of how seriously GTA 6 is being treated as a piece of culture, alongside its <a href=\"gta-6-metacritic-score-reviews\">review scores</a> and <a href=\"gta-6-sales-record\">record-breaking sales</a>. For the story the archive helped create, read our <a href=\"story\">GTA 6 story guide</a> or meet the <a href=\"gta-6-characters\">main characters</a>."
+   ]
+  ],
+  "faq": [
+   [
+    "Did Rockstar give GTA 6 to a library?",
+    "Yes. On 3 December 2026 Rockstar donated a copy of GTA 6 and a hard drive of unpublished development documents and sketches to the National Library of France (BnF) in Paris."
+   ],
+   [
+    "Can I download the GTA 6 BnF archive?",
+    "No. It is not online. Researchers can ask the BnF for permission to consult it from early 2027."
+   ],
+   [
+    "Does the archive include early builds of GTA 6?",
+    "Some sites say so, but the library's announcement only mentions documents and sketches, so early builds are not confirmed."
+   ],
+   [
+    "Who made the GTA 6 score given to the BnF?",
+    "Xavier de Rosnay of the French duo Justice deposited the game's original score at the same event."
+   ]
+  ],
+  "sources": [
+   [
+    "Euronews: GTA VI design documents join collections of France's national library",
+    "https://www.euronews.com/2026/12/03/gta-vi-design-documents-join-collections-of-frances-national-library"
+   ],
+   [
+    "eXputer: Rockstar donates GTA VI development archive to National Library of France",
+    "https://exputer.com/news/games/rockstar-gta-6-archive-national-library-of-france/"
+   ],
+   [
+    "GamesRadar+: GTA 6 development archives will be preserved at the National Library of France",
+    "https://www.gamesradar.com/games/grand-theft-auto/gta-6-development-archives-will-be-preserved-at-the-national-library-of-france-alongside-historic-artifacts-from-the-most-famous-artists-of-all-time/"
+   ]
+  ]
+ },
+ {
   "slug": "gta-6-cast-voice-actors",
   "date": "2026-12-10",
   "emoji": "🎭",
