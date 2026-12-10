@@ -399,11 +399,12 @@
  "gta-vice-city": {
   "In The Beginning...": {
    "steps": [
-    "After the opening scene, get in Lance's car.",
-    "Drive Lance to his hotel, then to the Ocean View Hotel.",
-    "Walk into the hotel to unlock your first safehouse."
+    "Watch the opening: the deal at the Viceport docks is ambushed and both the money and the goods are lost.",
+    "Take control of Ken Rosenberg's Admiral and drive Ken to his office, K. Rosenberg & Co. in Washington Beach.",
+    "Ken goes inside; follow the pink blip south to the Ocean View Hotel in Ocean Beach.",
+    "Walk into the hotel entrance marker to finish the mission and unlock your first safehouse."
    ],
-   "tip": "Save at the Ocean View Hotel straight away – it's your only safehouse at the start."
+   "tip": "There is no time limit and no enemies, so drive carefully and learn the streets. Save at the Ocean View Hotel straight away: it is your only safehouse and save point at the start of the game."
   },
   "The Party": {
    "steps": [
@@ -415,11 +416,12 @@
   },
   "Back Alley Brawl": {
    "steps": [
-    "Drive to Ammu-Nation with Lance and pick up a pistol.",
-    "Go to the back alley in Washington Beach.",
-    "Kill Leo Teal and his guards, then escape."
+    "Visit Ken Rosenberg's office, then drive to the Malibu Club in Vice Point and talk to Kent Paul inside.",
+    "Kent points you to a chef in Ocean Beach. Drive to the alley behind the hotel where he works.",
+    "Beat the chef (Leo Teal) in a fist fight and pick up the phone he drops.",
+    "Lance Vance arrives and throws you a pistol as more chefs come round the corner. Take them all down."
    ],
-   "tip": "Buy body armour first if you can. You get a free cellphone and pistol from this."
+   "tip": "Approach the chef with full health, because the first part is melee only. When the other chefs appear, keep moving and use cover. Reward: $200, the phone that later missions call you on, and Jury Fury unlocks."
   },
   "Jury Fury": {
    "steps": [
@@ -495,11 +497,12 @@
   },
   "The Fastest Boat": {
    "steps": [
-    "Go to the boatyard in Viceport.",
-    "Steal the speedboat Diaz wants.",
-    "Escape the guards and race to the marked dock."
+    "Visit Ricardo Diaz at his Starfish Island mansion; he wants a new speedboat built at the Viceport boatyard.",
+    "Go to the boatyard and get on board the Squalo.",
+    "Escape the guards and boats that chase you.",
+    "Deliver the boat to the jetty marked on your map."
    ],
-   "tip": "Keep the throttle open and avoid other boats – the chasers are fast."
+   "tip": "Keep the throttle open and use open water rather than narrow channels where the chasers catch up. Reward: $4,000; Supply and Demand unlocks."
   },
   "Sir, Yes Sir!": {
    "steps": [
@@ -527,11 +530,12 @@
   },
   "All Hands On Deck!": {
    "steps": [
-    "Board Cortez's yacht.",
-    "Defend it from the French agents' attacks with the gun.",
-    "Shoot down the helicopters and boats until Cortez escapes."
+    "Go to Colonel Cortez's yacht at the Ocean Bay Marina; he must leave Vice City quickly.",
+    "Stay on deck as the yacht sails out and take a mounted gun or your own weapons.",
+    "Shoot down the attack helicopters and boats that come after the yacht.",
+    "Keep the yacht safe until Cortez sails clear of the city."
    ],
-   "tip": "Prioritise the helicopters. Reward: $5,000 and the Speeder boat."
+   "tip": "Helicopters do the most damage, so target them first and use a rifle with lots of ammo. Reward: $5,000 and a Speeder boat that re-spawns where the yacht used to be."
   },
   "Rub Out": {
    "steps": [
@@ -543,28 +547,30 @@
   },
   "Shakedown": {
    "steps": [
-    "Go to the North Point Mall.",
-    "Smash shop windows and threaten owners until each pays protection.",
-    "Escape the police afterwards."
+    "After taking over Diaz's mansion, Lance says some shops refuse to pay protection money.",
+    "Drive to the North Point Mall in Vice Point.",
+    "Smash the windows of the shop fronts until the on-screen goal is reached.",
+    "Your wanted level rises as you go, so escape the police and lose the stars to finish."
    ],
-   "tip": "Use a bat on the shop fronts – it's fast and doesn't use ammo."
+   "tip": "A melee weapon or a few shots from outside the shop is enough for each window. Shooting the windows from a motorbike avoids the police who spawn inside the mall. Reward: $2,000, the .308 Sniper at Ammu-Nation, property purchases, and Bar Brawl unlocks."
   },
   "Bar Brawl": {
    "steps": [
-    "Go to the bar in Ocean Beach with your gang.",
-    "Fight DBP Security in the bar.",
-    "Chase and kill the ones who flee."
+    "At the mansion Lance says a bar in Ocean Beach refuses to pay because another gang already protects it.",
+    "Take two of your mobsters, get in the Sentinel outside and drive to the bar.",
+    "Shoot the armed thugs guarding the front stairs, then clear out the security men inside.",
+    "Chase down and destroy the armoured Securicars that try to escape."
    ],
-   "tip": "Let your gang take some of the heat. Unlocks the SPAS 12."
+   "tip": "Let your two mobsters soak up some fire and keep an eye on your armour. Each Securicar you destroy pays a $1,000 bonus. Reward: $4,000, Cop Land unlocks, and the SPAS 12 shotgun is sold at Ammu-Nation."
   },
   "Stunt Boat Challenge": {
    "steps": [
-    "Get in the boat.",
-    "Hit every checkpoint through the jumps.",
-    "Finish before the timer runs out.",
-    "Pass through the final checkpoint before the clock hits zero to win."
+    "After you take Leo Teal's phone, Umberto Robina calls you to Cafe Robina in Little Havana.",
+    "Umberto's men test whether you can drive. Board the boat with Rico.",
+    "Drive through every checkpoint, including narrow canals and a jump over the Leaf Links golf course.",
+    "Finish the course within three minutes without wrecking the boat."
    ],
-   "tip": "Line up straight before each ramp – landing sideways slows you down."
+   "tip": "Line the boat up straight before each ramp, since landing sideways costs speed. Running over the golfers at Leaf Links pays a small $100 bonus. Reward: $1,000, and Cannon Fodder and Juju Scramble unlock."
   },
   "Bombs Away!": {
    "steps": [
@@ -576,20 +582,21 @@
   },
   "Dirty Lickin's": {
    "steps": [
-    "Climb to the sniper position.",
-    "Snipe the Cubans before they overrun the Haitians.",
-    "Keep enough Haitians alive."
+    "Visit Auntie Poulet's shack in Little Haiti; she says her Haitians are in a street fight with the Cubans.",
+    "Pick up the sniper rifle from the table in her house.",
+    "Run to the rooftop that overlooks the fight.",
+    "Pick off the Cubans, especially those who pull out weapons, before they defeat the Haitians."
    ],
-   "tip": "Shoot Cubans near the front of the fight first."
+   "tip": "Watch for Cubans who sneak in weapons and shoot them first. Do not hit the Haitians by mistake. Reward: $5,000, and Trojan Voodoo unlocks if you have also finished Naval Engagement."
   },
   "Alloy Wheels of Steel": {
    "steps": [
-    "Visit Mitch Baker's biker gang at The Greasy Chopper to start the race.",
-    "Get on the bike.",
-    "Follow the checkpoints around Downtown.",
-    "Finish first."
+    "Kent Paul asks you to find protection for a Love Fist concert. Go to the Greasy Chopper bar in Downtown.",
+    "Talk to Big Mitch Baker. He will only help a member of his biker club.",
+    "To join, beat his bikers in a motorcycle race; get on the bike outside.",
+    "Follow the checkpoints and cross the line in first place."
    ],
-   "tip": "Practise the course once – shortcuts through alleys help a lot."
+   "tip": "Lean forward on straights and brake early before tight corners, because the bikes flip easily. Reward: $1,000, and Messing with the Man unlocks."
   },
   "Publicity Tour": {
    "steps": [
@@ -601,61 +608,66 @@
   },
   "Checkpoint Charlie": {
    "steps": [
-    "Take the boat from the boatyard.",
-    "Collect the drug packages scattered on the ocean.",
-    "Get them all before time runs out."
+    "Buy the Boatyard in Viceport and start the mission at the small docks next to it.",
+    "Get into one of the two boats waiting at the jetty.",
+    "Drive through every checkpoint on the water before the timer runs out; each checkpoint is a hidden package.",
+    "Finish the course to pass. Five harder versions can then be played from the same spot."
    ],
-   "tip": "Reward: $5,000; finishing all boat races too gives $50,000."
+   "tip": "Slow down slightly before sharp turns, since boats slide a lot. Reward: $5,000 and the Boatyard becomes an asset earning up to $2,000 a day. Finishing all six levels pays $50,000 in total, and the last level can be replayed for $15,000 each time."
   },
   "No Escape?": {
    "steps": [
-    "Get a police uniform and car.",
-    "Go to the police station.",
-    "Break Cam Jones out and escape together."
+    "At the Malibu Club, Ken says the safecracker you need, Cam Jones, is held at the Washington Beach police station.",
+    "Go to the station and put on the police uniform inside, keeping your weapons away.",
+    "Find the key card in the building, then open the cells and free Cam.",
+    "Fight your way out with Cam, lose the wanted level at a Pay 'n' Spray and drive him home to Little Havana."
    ],
-   "tip": "Lose the wanted level before going back to the Malibu. Keep Cam Jones out of the crossfire – if he dies, the mission fails."
+   "tip": "Do not draw a weapon while in disguise or the officers open fire straight away. The officers here carry Uzis, so take armour and a strong gun. Keep Cam out of the crossfire: if he dies the mission fails."
   },
   "The Shootist": {
    "steps": [
-    "Meet Phil Cassidy at the Downtown Ammu-Nation shooting range.",
-    "Go to the shooting range.",
-    "Shoot the targets as fast and accurately as you can.",
-    "Beat Phil Cassidy's score."
+    "At the Malibu Club, Cam recommends Phil Cassidy as the best shooter in town for the job.",
+    "Drive to the Ammu-Nation shooting range in Downtown and talk to Phil.",
+    "Phil challenges you to a contest over three rounds: moving targets first, then pop-up targets in windows and doorways.",
+    "Score more than 60 points in total to win and recruit Phil."
    ],
-   "tip": "Aim for the center of each target – accuracy beats speed."
+   "tip": "In round one the far target is worth three points and the near one one point, so aim at the back row. You have a full minute each round, so take steady shots instead of rushing. Leaving the range fails the mission."
   },
   "The Driver": {
    "steps": [
-    "Talk to Hilary King after his Malibu Club challenge starts the race.",
-    "Race against Hilary King.",
-    "Follow the checkpoints through the streets.",
-    "Beat him to the finish."
+    "After buying the Malibu Club, go to the office upstairs where Ken and Phil talk about finding a getaway driver.",
+    "Hilary King is waiting outside in his Sabre Turbo and will only join the crew if you beat him in a street race.",
+    "Get into the Sentinel and follow the checkpoints across the city.",
+    "Cross the finish line before Hilary to win him over."
    ],
-   "tip": "Bring a fast car with good handling. Avoid crashing into traffic."
+   "tip": "The Sabre Turbo is faster in a straight line, so win on the corners and take clean racing lines. Passing the police HQ in Washington Beach gives you a wanted level, but the police only chase you, so do not stop to fight them."
   },
   "The Job": {
    "steps": [
-    "Plan the heist with your crew at the Malibu.",
-    "Rob El Banco Corrupto Grande.",
-    "Fight your way out and escape the police."
+    "Meet Cam, Phil and Hilary at the Malibu Club for the final plan and pick up the security guard disguise.",
+    "Drive the crew to El Banco Corrupto Grande in Little Havana and get into the vault area.",
+    "Protect Cam while he cracks the vault, then fight your way out through the guards and police.",
+    "Get into the getaway car and lose your wanted level before driving back to the Malibu."
    ],
-   "tip": "Bring armour and a strong gun. Reward: $50,000 and the Malibu asset."
+   "tip": "Buy body armour and a strong rifle or shotgun first. Keep the crew alive, because if Cam dies the job fails. Reward: $50,000, Gun Runner unlocks, and the Malibu Club becomes an asset earning up to $10,000 a day."
   },
   "Boomshine Saigon": {
    "steps": [
-    "Phil is injured – drive him to a surgeon.",
-    "Get there before time runs out.",
-    "Avoid crashing on the way."
+    "Go to Phil's Place in Little Haiti, where Phil shows off his homemade explosives.",
+    "An accident leaves Phil badly hurt, and the fumes make Tommy's driving unsteady.",
+    "Put Phil in the car and drive him to the hospital in West Haven before time runs out.",
+    "Phil refuses the first hospital, so follow the new marker to a quiet spot to finish."
    ],
-   "tip": "Reward: $4,000 and Phil's weapons for sale."
+   "tip": "The car steers strangely during this mission, so drive slowly around corners and avoid police cars: passing them gives you a wanted level. The mission unlocks Phil's weapons for sale at his place."
   },
   "Hit the Courier": {
    "steps": [
-    "Find the courier.",
-    "Kill him and take the plates.",
-    "Escape the police."
+    "Buy the Print Works in Little Havana and meet Earnest and Lance there.",
+    "Drive down to the docks in Viceport and wait for the courier to arrive at the meeting.",
+    "Chase the courier when he runs and take him down to collect the printing plates.",
+    "Lose your wanted level and bring the plates back to the Print Works."
    ],
-   "tip": "Reward: $5,000; the print works then earns money daily."
+   "tip": "Use a fast car for the chase and shoot at the courier's vehicle to slow it down. Reward: $5,000 and the Print Works earns up to $8,000 a day. It also counts towards unlocking Cap the Collector."
   },
   "Keep Your Friends Close...": {
    "steps": [
