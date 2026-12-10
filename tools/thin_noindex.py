@@ -57,7 +57,7 @@ for f in sorted(os.listdir(SITE)):
     # AdSense (Dec 2026): the 58 "GTA 6 price in <country>" pages are one template with the currency swapped (doorway pages).
     # Only the main-audience ones stay indexed with ads; the rest: noindex + no ads (data-page="doorway"). countries.html is the hub.
     if slug.startswith("gta-6-price-in-"):
-        keep = slug in ("gta-6-price-in-pakistan", "gta-6-price-in-india")
+        keep = True  # 10 Dec 2026: Search Console shows these are the site's top traffic (China, Egypt, Vietnam, USA...) -> all stay indexed with ads
         s2 = s.replace('data-page="doorway"', 'data-page="country"', 1).replace(TAG + "\n", "") if keep else \
              s.replace('data-page="country"', 'data-page="doorway"', 1).replace('<meta name="viewport"', ("" if TAG in s else TAG + "\n") + '<meta name="viewport"', 1)
         if s2 != s: open(p, "w", encoding="utf-8").write(s2); fixed += 1
