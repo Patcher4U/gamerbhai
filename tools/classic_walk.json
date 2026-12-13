@@ -1482,11 +1482,13 @@
   },
   "Minisub": {
    "steps": [
-    "Go to the freighter at the docks.",
-    "Climb aboard and deal with the guards.",
-    "Take the submarine and get it off the boat."
+    "For the offshore approach to The Merryweather Heist, Trevor needs the yellow submersible hanging off the freighter in the Port of Los Santos.",
+    "Sneak aboard the ship and use the control panel to release the cables – or snipe the cables from a distance so the sub drops into the water.",
+    "Deal with or avoid the single guard on deck.",
+    "Get into the sub and pilot it to the marked spot in the port, where Floyd lifts it out with a crane onto a flatbed truck.",
+    "Tie down the sub with Floyd and drive it to the port warehouse for safekeeping."
    ],
-   "tip": "Prep mission for The Merryweather Heist (offshore approach)."
+   "tip": "Sniping the cables is the fastest option and keeps you off the ship. Drive the flatbed slowly – the load is heavy."
   },
   "Cargobob": {
    "steps": [
@@ -1513,31 +1515,42 @@
   },
   "Masks": {
    "steps": [
-    "Go to the mask shop at Vespucci Beach.",
-    "Buy the masks."
+    "Wait for Lester's text after Blitz Play Intro; any of the three characters can do this prep.",
+    "Drive to the clothing shop on the Vespucci Beach boardwalk, marked on the map with a mask icon.",
+    "Walk into the shop and browse the mask racks; you need three masks, one for each member of the crew.",
+    "Pick any style you like – all three can be the same mask and the cost is small.",
+    "Leave the shop once all three are bought; the prep is ticked off on the heist board."
    ],
-   "tip": "Prep for Blitz Play."
+   "tip": "There is no combat or chase here, so it is a good one to finish on the way to another prep. The masks you choose are the ones the crew wears during Blitz Play."
   },
   "Boiler Suits": {
    "steps": [
-    "Go to Ammu-Nation.",
-    "Buy the boiler suits."
+    "After the Blitz Play Intro, Lester asks for three matching work outfits for the crew.",
+    "Switch to Michael, Franklin or Trevor and drive to the Ammu-Nation in Strawberry, south Los Santos.",
+    "Go to the counter and buy the three boiler suits shown in the shop menu.",
+    "Walk out of the store; the prep completes as soon as the purchase is made."
    ],
-   "tip": "Prep for Blitz Play."
+   "tip": "It is the quickest prep in the game – no wanted level and no fight. While you are inside Ammu-Nation, top up ammo and body armour for the armoured truck job that follows."
   },
   "Trash Truck": {
    "steps": [
-    "Find and steal the garbage truck.",
-    "Deliver it to the marked spot."
+    "Lester texts that the crew needs a garbage truck to block the armoured van in Blitz Play.",
+    "Look for a moving garbage truck in Mirror Park, La Mesa or East Vinewood; the area is marked on the map.",
+    "Pull the driver out or wait until it stops, then get in – stealing it gives you a two-star wanted level.",
+    "Lose the police first: use side streets, alleys and dark underpasses to break line of sight.",
+    "Once the stars are gone, drive the truck to the FIB warehouse in El Burro Heights to finish."
    ],
-   "tip": "Blitz Play prep."
+   "tip": "The garbage truck is slow and wide, so avoid freeways while the cops are chasing. A spray shop is another quick way to clear the wanted level before delivery."
   },
   "Tow Truck": {
    "steps": [
-    "Steal a tow truck.",
-    "Deliver it to the marked spot."
+    "Lester asks for a large tow truck for the second half of the Blitz Play plan.",
+    "Drive to the auto repair shop on Elysian Island near the docks, where the truck is parked.",
+    "A mechanic works on a car next to it and will start a fist fight – deal with him or drive off quickly before he follows in his car.",
+    "Make sure you take the big Yankee-style tow truck, not the small pickup-style one.",
+    "Drive it carefully to the FIB warehouse in El Burro Heights to complete the prep."
    ],
-   "tip": "Blitz Play prep."
+   "tip": "Drive away fast and the mechanic usually gives up. The tow truck's job in the heist is to drag the blocked armoured van into place, so keep it in one piece."
   },
   "Blitz Play": {
    "steps": [
@@ -1573,11 +1586,13 @@
   },
   "Military Hardware": {
    "steps": [
-    "Hijack the military convoy.",
-    "Steal the military hardware.",
-    "Escape and lose your wanted level."
+    "Lester texts after the Paleto Score Setup: the crew needs military gear to rob the Paleto Bay bank.",
+    "Find the army convoy (a Barracks truck escorted by two Crusader jeeps) in the Grand Senora Desert, on one of two random routes heading toward Fort Zancudo.",
+    "Stop the convoy before it reaches the base – a sticky bomb or grenade on the escorts, or ramming them off the road, works well.",
+    "Take the Barracks truck carrying two crates of hardware; the soldiers use pistols, rifles and SMGs, so stay in cover.",
+    "Lose the military and drive the truck to Trevor's office in Sandy Shores, then park behind it to finish."
    ],
-   "tip": "Unlocks the Combat PDW at Ammu-Nation."
+   "tip": "Hit the convoy early, well away from Fort Zancudo – entering the base brings a much bigger response. The Barracks truck is tougher than normal but can still be destroyed, so don't blow it up with the escorts."
   },
   "The Paleto Score": {
    "steps": [
@@ -1589,18 +1604,23 @@
   },
   "Derailed": {
    "steps": [
-    "As Michael and Trevor, hijack the Merryweather train.",
-    "Get on the train and steal the cargo.",
-    "Escape when the train derails."
+    "Ron arrives at Trevor's trailer and explains that Merryweather is moving valuable cargo by train.",
+    "As Trevor, ride the Sanchez dirt bike to the tracks east of Sandy Shores and use the rocks beside the line to jump onto the moving train.",
+    "Ride along the container cars, hopping the gaps, until you reach the locomotive and take control of it.",
+    "Skip the Merryweather stop at Paleto Bay and crash the train on the Cassidy Creek bridge so the cargo falls into the river.",
+    "As Michael in a scuba suit, take the dinghy up the creek, dive down, open the target container and recover the device before escaping."
    ],
-   "tip": "Move quickly – Merryweather reinforcements arrive fast."
+   "tip": "Keep a steady speed on the bike – braking hard on the train roof makes the jumps harder. Underwater, follow the marker and watch your air."
   },
   "Surveying the Score": {
    "steps": [
-    "Scout the Union Depository with Michael, Franklin, Trevor and Lester.",
-    "Take photos and check the security."
+    "Michael, Franklin and Trevor meet Lester at the Vanilla Unicorn to start planning the Union Depository job.",
+    "As Michael and Franklin, drive to the Union Depository and check the front entrance and garage – there is a three-hour in-game window.",
+    "Switch to Trevor, fly the Frogger with Lester from Sandy Shores Airfield to Downtown Los Santos.",
+    "Follow two Securicars on a practice run along Innocence Boulevard from the air, without getting too close.",
+    "Watch them pass through the tunnel under the Integrity Tower, which Lester picks as the place to hit the gold."
    ],
-   "tip": "First part of the Big Score setup – combat-free."
+   "tip": "Fly high enough that the vans don't notice you. This mission has no fighting – it is all surveillance."
   },
   "Pack Man": {
    "steps": [
@@ -1612,34 +1632,42 @@
   },
   "Fresh Meat": {
    "steps": [
-    "As Franklin, find the Triads holding Michael.",
-    "Rescue Michael before he's killed.",
-    "Escape the meat factory."
+    "Michael has gone missing; Lester traces his phone signal back to Los Santos.",
+    "As Franklin, meet Trevor at the Strawberry safehouse and learn that the Triads grabbed Michael.",
+    "Follow the signal to the meat-processing plant where Michael is held.",
+    "Sneak in, free Michael, and fight your way out together through the Triad gang.",
+    "Escape the area to finish."
    ],
-   "tip": "Unlocks Michael as playable again."
+   "tip": "Use cover near the doors and let Michael help in the fight. After this mission Michael becomes playable again."
   },
   "Cleaning out the Bureau": {
    "steps": [
-    "Follow the janitor home.",
-    "Steal his ID and uniform.",
-    "Prepare for the FIB building job."
+    "At the garment factory, Dave Norton and Steve Haines ask Michael to destroy evidence held inside FIB Headquarters.",
+    "Drive with Lester to the FIB building's parking garage and watch the cars that leave.",
+    "Follow the janitor Lester picked out, Harvey Molina, to his home without being spotted.",
+    "Wait for the right moment to take his ID card and uniform so the crew can enter as cleaning staff.",
+    "Drive back to Lester to finish the setup for The Bureau Raid."
    ],
-   "tip": "Setup for The Bureau Raid."
+   "tip": "Keep plenty of distance while tailing – driving too close fails the mission. This is mostly story and a slow tail, with no big firefight."
   },
   "Architect's Plans": {
    "steps": [
-    "As Franklin, find architect Chip Peterson.",
-    "Steal his briefcase.",
-    "Escape."
+    "After Cleaning out the Bureau, Franklin is sent to follow architect Chip Peterson, who has plans of the FIB building.",
+    "Trail Peterson through the Mile High Club construction site in Downtown Los Santos and up the work elevator to the upper floors.",
+    "Get his briefcase: a quiet stealth takedown or simply holding him up both work.",
+    "Drive the plans back to the Darnell Bros. garment factory where Michael and Lester are waiting.",
+    "Choose how to enter the FIB building: the covert fire-crew approach or the roof-entry approach."
    ],
-   "tip": "Setup for The Bureau Raid."
+   "tip": "The covert approach unlocks the Fire Truck and getaway vehicle preps; the roof approach unlocks none. Crouch while following Peterson so he does not spot you."
   },
   "Fire Truck": {
    "steps": [
-    "Find and steal the fire truck.",
-    "Deliver it to the marked spot."
+    "If you chose the covert approach, Lester texts that the crew needs an LSFD fire engine.",
+    "Either dial 911 on the phone and ask for the fire department so a truck comes to you, or steal one from a fire station.",
+    "Take the fire truck – this always gives a one-star wanted level.",
+    "Lose the police, then drive the truck to the garment factory to complete the prep."
    ],
-   "tip": "Prep for The Bureau Raid (fire crew approach)."
+   "tip": "Calling 911 is faster and is needed for the gold medal. One star is easy to lose in a big truck if you keep off the main roads."
   },
   "Reuniting the Family": {
    "steps": [
@@ -1667,40 +1695,50 @@
   },
   "Planning the Big Score": {
    "steps": [
-    "Plan the Union Depository heist with Michael, Franklin, Trevor and Lester.",
-    "Choose the approach: subtle or obvious.",
-    "Pick your crew."
+    "Michael, Trevor, Franklin and Lester meet at the Vanilla Unicorn to plan the Union Depository heist.",
+    "Choose the approach: Subtle (stop the gold vans in the tunnel) or Obvious (drill into the vault and fight out).",
+    "Pick the crew: a gunman, a driver and a hacker; skilled ones take a bigger cut.",
+    "Each approach unlocks its own set of prep missions to complete next."
    ],
-   "tip": "Subtle needs extra prep but pays less damage; obvious is louder and riskier."
+   "tip": "Stingers, for example, is a Subtle prep and Driller is an Obvious one. Gunmen with more skill protect your share of the gold."
   },
   "Stingers": {
    "steps": [
-    "Steal the police transporter from the South Los Santos station.",
-    "Escape the police."
+    "After choosing the Subtle approach for The Big Score, Lester texts about a van loaded with stingers (spike strips).",
+    "Drive to the marked yard and climb over the wall rather than going in through the gate.",
+    "Sneak up on the single guard patrolling near the van and knock him out quietly.",
+    "Take the van and drive it to the hiding spot under the Olympic Freeway, behind the club.",
+    "The stingers are used in the heist to stop the gold-carrying vans in the tunnel."
    ],
-   "tip": "Prep for the obvious approach of The Big Score."
+   "tip": "Stay crouched and approach the guard from behind – being spotted turns a simple prep into a chase. No other enemies guard the van."
   },
   "Gauntlet": {
    "steps": [
-    "Find three Bravado Gauntlets across the map.",
-    "Take each to a mod shop and modify them.",
-    "Store them at the marked spot."
+    "Lester emails all three characters: the crew needs three modified Bravado Gauntlets.",
+    "Michael's is on the top floor of the multi-storey car park in Pillbox Hill; Trevor's is behind the Vangelico store in Rockford Hills; Franklin's is outside a hotel in Mission Row.",
+    "Take each car to a Los Santos Customs shop and buy the upgrades shown on screen (Franklin's needs a quick repair first).",
+    "Deliver each Gauntlet to the nearby lockup marked on the map.",
+    "Repeat for all three cars; there is no time limit, and any Gauntlet can be used."
    ],
-   "tip": "Prep for The Big Score – fix and upgrade each car fully."
+   "tip": "Switch characters to collect the cars faster. Keep some money ready for the upgrades. These cars are used during The Big Score."
   },
   "Driller": {
    "steps": [
-    "Steal the driller from the La Mesa warehouse.",
-    "Deliver it to the marked spot."
+    "After choosing the Obvious approach, Lester texts that the large drilling machine (the Cutter) is in a warehouse in East Los Santos.",
+    "Drive to the warehouse and scout it – armed guards patrol the area.",
+    "Sneak in and take the Cutter without raising the alarm, as Lester recommends.",
+    "Drive the slow machine to the marked drop-off to finish the prep."
    ],
-   "tip": "Prep for the obvious approach of The Big Score."
+   "tip": "Stealth is easier than a gunfight because the Cutter is very slow to escape in. Take out lone guards quietly first if you need to."
   },
   "Sidetracked": {
    "steps": [
-    "Steal a train in the Grand Senora Desert.",
-    "Drive it to the marked spot."
+    "Lester texts that he has an aerial crane ready to steal a train for The Big Score.",
+    "One character diverts the freight train at the Davis Quartz quarry by switching the track.",
+    "Switch to the character flying the Skylift helicopter and hook the train wagons with the crane.",
+    "Carry the wagons through the air to Sandy Shores Airfield and set them down to finish."
    ],
-   "tip": "Prep for The Big Score."
+   "tip": "Hover slowly when you line up the hook. Fly carefully with the heavy load – sharp turns make the wagons swing."
   },
   "Something Sensible": {
    "steps": [
