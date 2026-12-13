@@ -1715,6 +1715,150 @@
     "Kill him to complete Devin Weston's request."
    ],
    "tip": "Ending B – Franklin kills Michael. Trevor and Franklin get the payout."
+  },
+  "Repossession": {
+   "steps": [
+    "Meet Lamar at Simeon's dealership and drive with him to the back alley by Vespucci Beach.",
+    "Check the lock-up garages for the bike Simeon wants back.",
+    "When the Vagos open fire, take cover and shoot the fuel leaking from the crashed car to clear the yard.",
+    "Chase the owner when he escapes on the bike, stop him, then ride it to the car wash in Strawberry."
+   ],
+   "tip": "Stay in cover behind the garage walls during the shootout and let Lamar draw fire. The chase is short, so a quick car is enough."
+  },
+  "Father/Son": {
+   "steps": [
+    "Start as Michael or Franklin and get into Amanda's car after Jimmy calls about the stolen yacht.",
+    "Chase the truck towing the yacht along the Great Ocean Highway and Del Perro Freeway.",
+    "As Franklin, jump onto the boat when Michael pulls alongside and fight off the thieves on deck.",
+    "Help get Jimmy off the yacht and back into the car before it is lost on the freeway."
+   ],
+   "tip": "Keep Michael's car right beside the trailer; falling behind makes the jump fail. Traffic in the chase is scripted, so the same cars appear each time."
+  },
+  "The Long Stretch": {
+   "steps": [
+    "Drive Lamar and Stretch to the Ammu-Nation and buy the pump shotgun with a flashlight.",
+    "Go to the warehouse for the 'deal'; it is a Ballas ambush.",
+    "Fight your way through the dark building, using the flashlight to spot enemies.",
+    "Escape with Lamar and Stretch, lose the police and drop them off."
+   ],
+   "tip": "If you are short of cash, Lamar lends Franklin the money for the shotgun. Move slowly in the warehouse and clear each room from cover."
+  },
+  "Friend Request": {
+   "steps": [
+    "Visit Lester's house in El Burro Heights as Michael and take the bag he gives you.",
+    "Buy the 'youthful' outfit at SubUrban on Power Street (Lester gives $200 if you are broke).",
+    "Walk into the Lifeinvader office, head to the IT room and plant the device in the prototype phone.",
+    "Watch the launch on TV and call Lester when told."
+   ],
+   "tip": "Walk calmly inside the office; running makes staff suspicious. This mission is the first one Lester plans, and it sets up the Jewel Store heist."
+  },
+  "The Jewel Store Job": {
+   "steps": [
+    "Follow the plan you picked in Casing the Jewel Store: the Smart (tear gas) or Loud approach.",
+    "Inside Vangelico, smash the display cases quickly before the timer runs out.",
+    "Leave on the motorbikes and ride through the storm drains to lose the police.",
+    "Meet at the truck, drive back to the garment factory and split the cut."
+   ],
+   "tip": "The Smart approach with a good crew is easier and keeps more of the take. A skilled driver and gunman cost more but lose less money on the run."
+  },
+  "Nervous Ron": {
+   "steps": [
+    "As Trevor, meet Ron at the trailer, then ride a Blazer to the Ammu-Nation for a sniper rifle with scope and suppressor.",
+    "Meet Ron at the water tower north of Sandy Shores Airfield and wait for night.",
+    "Cover Ron through the sniper scope as he sneaks in, taking out the watching bikers.",
+    "Shoot down the helicopter that appears, then finish the job at the airfield."
+   ],
+   "tip": "The suppressor keeps the bikers from spotting you. Lead your shots slightly when aiming at the moving helicopter."
+  },
+  "Friends Reunited": {
+   "steps": [
+    "As Trevor, hear Wade's news about \"Michael De Santa\" and drive with him to Stab City.",
+    "Sneak around the trailer park, taking out guards quietly.",
+    "Plant sticky bombs on the marked trailers, then move to a safe distance and detonate them.",
+    "Drive to Los Santos with Wade, stop at the Vinewood Hills lookout, then go to the Vespucci Beach apartment."
+   ],
+   "tip": "Crouch and stay behind the trailers so the whole park does not turn on you at once. This mission moves Trevor's story to Los Santos."
+  },
+  "Dead Man Walking": {
+   "steps": [
+    "As Michael, meet Dave Norton at the Galileo Observatory and drive to the coroner's office.",
+    "Search the morgue rooms for the right body.",
+    "When the FIB set-up fails, fight your way out of the building.",
+    "Shoot out the window, climb out, lose the cops and drive to the oil derricks."
+   ],
+   "tip": "Hold the narrow corridors in the morgue and let enemies come to you. Body armour from your safehouse helps a lot."
+  },
+  "Three's Company": {
+   "steps": [
+    "Meet Dave and the FIB agents, then take the helicopter to the IAA building.",
+    "As Michael, rappel down the side of the building to the office window and grab the target.",
+    "As Franklin, use the sniper rifle from the nearby rooftop to cover Michael and Trevor.",
+    "As Trevor, fly away and shoot down the chasing helicopters, then land at the meeting point."
+   ],
+   "tip": "Switch to Franklin often; he has the best view of the attackers. This is the first mission with all three playable heroes."
+  },
+  "The Merryweather Heist": {
+   "steps": [
+    "Follow the plan from Scouting the Port: the Freighter (sea) or Offshore (submarine) approach.",
+    "As Michael, swim to the freighter and fight through the guards to the cargo.",
+    "Switch to Franklin's sniper post or Trevor's chopper to clear threats as the plan demands.",
+    "Escape with the device, lose the pursuers and deliver it to the drop-off point."
+   ],
+   "tip": "The Offshore approach uses Trevor's helicopter and a mini-sub and is calmer; the Freighter route is more combat-heavy. Both reach the same ending."
+  },
+  "Caida Libre": {
+   "steps": [
+    "As Michael, go to the Galileo Observatory and climb into the back of the Burrito van with the heavy rifle.",
+    "Find the jet in the scope and aim at the red box in front of it to hit the engine.",
+    "Hit the plane three times to bring it down, then switch to Trevor.",
+    "Chase the falling jet on a Sanchez through Harmony and Sandy Shores and recover the documents."
+   ],
+   "tip": "The radar is hidden while aiming, so look for the jet in the top-left of the scope first. On the bike, cut corners off-road to keep up."
+  },
+  "Minor Turbulence": {
+   "steps": [
+    "As Trevor, take the crop duster from McKenzie Field and fly to the Merryweather cargo plane.",
+    "Follow it while staying close to the ground to avoid radar.",
+    "Fly up to the rear ramp and fly the duster inside the cargo plane.",
+    "Take out the guards, take the controls, fly back towards McKenzie Field, climb and parachute to safety."
+   ],
+   "tip": "Match the cargo plane's speed before entering the ramp; going too fast crashes the duster. Do not let the plane drift towards Los Santos."
+  },
+  "Monkey Business": {
+   "steps": [
+    "Meet Michael, Franklin and Trevor at Cape Catfish; Haines and Norton join the job.",
+    "As Michael, take the Dinghy with the agents, dive to the underwater shaft and cut the grate with the torch.",
+    "Move through Humane Labs with the stun gun, grab the chemical weapon and fight out when the alarm sounds.",
+    "Let Trevor and Franklin handle the escape and take the item to the drop-off."
+   ],
+   "tip": "Stun staff before they raise the alarm to keep the lab quiet longer. Body armour helps in the final shootout."
+  },
+  "The Bureau Raid": {
+   "steps": [
+    "Follow the plan from the Architect's Plans: the Covert (fire crew) or Roof (helicopter) approach.",
+    "Go up the FIB building and hack the computer on the target floor.",
+    "Fight back down through the offices and stairwells as the alarms go off.",
+    "Escape the building, lose the police and return to the meeting point."
+   ],
+   "tip": "The Covert route avoids most of the early fighting. Bring a light machine gun or carbine for the stairwell fights."
+  },
+  "Lamar Down": {
+   "steps": [
+    "After Tanisha visits, drive Franklin to the Paleto Forest sawmill (arrive without a wanted level).",
+    "Move into an assault position; Michael and Trevor take positions too.",
+    "Clear the Ballas and find Lamar.",
+    "Lead Lamar to the sawmill exit and drive him back to his house."
+   ],
+   "tip": "Switch to whoever has the best view: Michael's sniper position helps a lot. Keep Lamar close so he is not left behind."
+  },
+  "The Big Score": {
+   "steps": [
+    "Pick an approach: Subtle (stinger the security vans in the tunnel) or Obvious (drill into the vault from a neighbouring building).",
+    "Subtle: drop the stinger before 8:00am, follow the manager into the depository and keep the roads clear for the vans.",
+    "Obvious: drill through the wall, plant charges on the vault doors and defend the crew from the NOOSE team.",
+    "Escape the Merryweather and police response and take the gold to the drop-off."
+   ],
+   "tip": "The Subtle approach is the calmer one; the Obvious route is a long gunfight. This is the final heist of the story."
   }
  },
  "gta-4": {
