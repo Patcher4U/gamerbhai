@@ -1282,6 +1282,124 @@
     "Free Maria at the dam, pick up the rocket launcher and shoot down Catalina's helicopter to finish the game."
    ],
    "tip": "Pick up weapons from fallen gunmen as you go, and save the rocket launcher shots for the helicopter at the end."
+  },
+  "Introduction": {
+   "steps": [
+    "This is not a playable mission: it is the opening set of cutscenes that plays every time you start a new game.",
+    "Claude, Catalina and a Cartel accomplice rob the Liberty City Bank; at the getaway, Catalina shoots the accomplice, betrays Claude and leaves with Miguel.",
+    "Claude is arrested and sentenced, and is moved in a police convoy across the Callahan Bridge together with 8-Ball.",
+    "Cartel gunmen ambush the convoy to free another prisoner; the bridge is blown up, Portland is cut off from the rest of the city, and Claude escapes with 8-Ball."
+   ],
+   "tip": "Watch it once to understand the story - Catalina's betrayal is the reason for Claude's revenge across all three islands. When control returns, Give Me Liberty starts right away."
+  },
+  "Smack Down": {
+   "steps": [
+    "Visit Kenji at his casino in Torrington, Staunton Island, to start the mission.",
+    "Get a fast car and start hunting the Yardie street dealers marked on the radar around the city.",
+    "Take each dealer out quickly - once a dealer has sold his stock he leaves the street and you lose that target.",
+    "Kill at least 8 dealers to pass; every dealer after the eighth adds $1,000 to the $10,000 base reward."
+   ],
+   "tip": "Drive-bys from a quick car work well because the dealers are spread out. Expect the Yardies nearby to shoot back, so keep health and armour topped up."
+  },
+  "Espresso-2-Go!": {
+   "steps": [
+    "Start the mission with Asuka at the Fort Staunton construction site; you get eight minutes to destroy nine Espresso-2-Go stalls the Cartel uses as fronts.",
+    "Portland has two stalls: in Saint Mark's opposite Salvatore's club, and opposite the Portland Harbor entrance.",
+    "Staunton Island has five: Belleville Park, east of the Newport car park, by the church in Bedford Point, near a statue in Torrington, and behind the church west of Love Media.",
+    "Shoreside Vale has the last two: west of the Shoreside Lift Bridge at Francis International Airport, and outside the Pike Creek hospital.",
+    "Wreck all nine before the timer ends to earn $40,000."
+   ],
+   "tip": "Plan a route that does Staunton first, then the two islands at the ends, so you never double back. Explosives or a fast car save valuable seconds at each stall."
+  },
+  "S.A.M.": {
+   "steps": [
+    "Meet Asuka and Maria at the construction site in Fort Staunton; a Cartel plane with illegal cargo is landing at Francis International Airport.",
+    "Drive to the jetty in Bedford Point, collect the Rocket Launcher there and take the boat across to the south end of the airport.",
+    "Deal with the Cartel guards at the airport exit, then wait for the plane to land.",
+    "Destroy the plane with the rocket launcher, quickly pick up the scattered packages on the runway, escape the police and drive back to the construction site for $45,000."
+   ],
+   "tip": "Arriving by boat avoids the airport security, as Asuka suggests. Have a plan to lose the wanted level - a Pay 'n' Spray on Staunton Island is close to the finish."
+  },
+  "Bling-bling Scramble": {
+   "steps": [
+    "Answer the ringing payphone in Liberty Campus; King Courtney of the Uptown Yardies wants proof that you can drive.",
+    "Bring a fast car of your choice to the north side of the Liberty Memorial Coliseum, where three rivals wait in a Patriot, a Cheetah and a Bobcat.",
+    "When the race starts, follow the checkpoints around Staunton Island and grab as many as you can.",
+    "Finish ahead of the rivals for the best payout - the reward is up to $15,000."
+   ],
+   "tip": "Bring a car that is both quick and tough, such as a Banshee or Cheetah. The checkpoint route can change between attempts (three paths on PS2, two on PC and The Definitive Edition)."
+  },
+  "Uzi Rider": {
+   "steps": [
+    "After King Courtney's call, two Yardies arrive in a Perennial - get in and drive them to Hepburn Heights in Portland.",
+    "Stay in the car the whole time; if you get out, the Yardies think you are running away and turn on you.",
+    "Kill at least ten Diablo gang members, by drive-by or by running them over.",
+    "Drive the Yardies back to their turf and drop them off to earn $10,000."
+   ],
+   "tip": "Running the Diablos over is usually faster and safer than drive-bys. The Pay 'n' Spray in Portland's Red Light District repairs the Perennial and clears your wanted level mid-mission."
+  },
+  "Gangcar Round-up": {
+   "steps": [
+    "King Courtney wants three gang cars for attacks on his rivals: a Mafia Sentinel, a Yakuza Stinger and a Diablo Stallion.",
+    "Find each car in its gang's territory - Mafia in Saint Mark's, Diablos in Hepburn Heights (both Portland) and the Yakuza on Staunton Island.",
+    "Drive each one carefully to the garage in an alleyway in Newport, Staunton Island; the cars must not be wrecked.",
+    "Deliver all three to finish the mission and earn $10,000."
+   ],
+   "tip": "Gang members open fire when you steal their cars, so grab a car and leave fast. If a car gets badly damaged, use a Pay 'n' Spray before delivering it."
+  },
+  "Kingdom Come": {
+   "steps": [
+    "King Courtney sends you to collect an Esperanto from a parking lot in Bedford Point.",
+    "When you get in the car, the trap springs: it is a setup by Catalina, and vans block the parking lot entrances.",
+    "A stream of suicide attackers runs at you from the vans - keep your distance and shoot them before they reach you.",
+    "Destroy every van and attacker to clear the lot and finish the mission ($10,000)."
+   ],
+   "tip": "Bring a strong weapon and armour: an M16 or rockets make short work of the vans. This mission ends your work for King Courtney after his betrayal."
+  },
+  "Uzi Money": {
+   "steps": [
+    "Answer D-Ice's payphone in Wichita Gardens, Shoreside Vale; you get unlimited Uzi ammunition for the job.",
+    "Get a car and head into Purple Nines territory nearby.",
+    "Take out the required number of Purple Nines with drive-bys before the two-and-a-half-minute timer runs out.",
+    "Avoid shooting the Red Jacks; they are hostile to you here as well, so keep moving."
+   ],
+   "tip": "Look left or right while driving to aim drive-bys and keep the car rolling slowly through groups of gang members. A tougher car survives the return fire longer."
+  },
+  "Toyminator": {
+   "steps": [
+    "D-Ice asks you to destroy three Securicars driven by the Purple Nines.",
+    "Get into the TOYZ van that is provided for the job.",
+    "From the van, launch the explosive RC Bandit cars and steer them into each Securicar.",
+    "Destroy all three Securicars to earn $10,000."
+   ],
+   "tip": "Park the van close to a Securicar's route before launching an RC Bandit - the toy car has a short range and timer. Detonate it right under the target for a sure kill."
+  },
+  "Rigged to Blow": {
+   "steps": [
+    "Answer the payphone in Wichita Gardens: someone has planted a bomb in D-Ice's Infernus.",
+    "Get in the Infernus and drive it to the garage in Saint Mark's, Portland, where the bomb is defused; too much damage sets it off.",
+    "After the bomb is removed, return the car to D-Ice's original parking spot in perfect condition.",
+    "Repair any damage first, then park and step out of the car to collect $20,000."
+   ],
+   "tip": "Drive slowly on clear roads and avoid traffic; the Infernus is fast but fragile here. Completing it unlocks Bullion Run."
+  },
+  "Bullion Run": {
+   "steps": [
+    "D-Ice wants the platinum bullion a plane scattered around Pike Creek, Shoreside Vale.",
+    "You have six minutes; the bars can only be picked up from a vehicle, which gets slower as it fills up.",
+    "Drop loads off at D-Ice's garage just east of the area, then go back for more.",
+    "Deliver at least 30 pieces to pass - the reward is up to $25,000."
+   ],
+   "tip": "A large vehicle loses less speed with a full load. Collecting bars quickly adds wanted stars, but entering the lock-up clears them, so unload often."
+  },
+  "Rumble": {
+   "steps": [
+    "D-Ice sets up a final showdown with the last of the Purple Nines.",
+    "Meet his brother, who leads you to the fight location.",
+    "The rule is bats only - use a baseball bat and fight alongside D-Ice's brother.",
+    "Beat every remaining Purple Nine to pass and earn $10,000; the Red Jacks are left as the only Southside Hoods."
+   ],
+   "tip": "Bring full health and armour before you start, and let the gang members come to you one at a time instead of charging into the group."
   }
  },
  "gta-5": {
