@@ -1458,11 +1458,13 @@
   },
   "Bugstars Equipment": {
    "steps": [
-    "Find the Bugstars van parked at the depot.",
-    "Steal it without being spotted by workers.",
-    "Drive it to the garment factory."
+    "As Michael, drive to the Bugstars warehouse at the Port of Los Santos that Lester marks on the map.",
+    "Skip the front gate: walking in that way makes the workers hostile, and drawing a weapon gets you a two-star wanted level.",
+    "Go round to the rear entrance instead and creep in with stealth mode on.",
+    "Take out the one worker near the middle van with a stealth attack, then get in the Bugstars Burrito van.",
+    "Drive out the back quietly and leave the van at Lester's drop-off point. Lester then tells you about the BZ gas grenades for the next setup."
    ],
-   "tip": "Needed for the smart approach of the jewel store heist."
+   "tip": "Gold medal 'Sneaky Pest' needs the van stolen without being detected. Don't drive too close to the back wall when leaving, because the worker there can hear the engine."
   },
   "BZ Gas Grenades": {
    "steps": [
@@ -1679,11 +1681,13 @@
   },
   "The Ballad of Rocco": {
    "steps": [
-    "As Michael, chase Rocco Pelosi and his partner.",
-    "Kill both of them.",
-    "Escape the area."
+    "As Michael, go to Backlot City, where Rocco Pelosi and his partner Gianni are attacking Solomon Richards.",
+    "After the cutscene, Michael is facing Rocco's red Fugitive as it starts to drive off.",
+    "Chase the car through Vinewood, or take Rocco out from range straight away with Michael's slow-motion ability.",
+    "Once both targets are down, lose any wanted level and leave the area.",
+    "Solomon calls to thank you. You can accept his invitation and return to his office for a short scene that shows Michael's new producer credit."
    ],
-   "tip": "Use a fast car – they speed off quickly."
+   "tip": "For the 3:00 gold time, use Michael's special ability the moment control starts and take Rocco out before the car gets moving. Gianni then gets out and is easy to finish."
   },
   "Legal Trouble": {
    "steps": [
@@ -1897,6 +1901,96 @@
     "Escape the Merryweather and police response and take the gold to the drop-off."
    ],
    "tip": "The Subtle approach is the calmer one; the Obvious route is a long gunfight. This is the final heist of the story."
+  },
+  "Mr. Philips": {
+   "steps": [
+    "The mission opens in Sandy Shores, where Trevor hears a news report that tells him Michael is alive in Los Santos.",
+    "An argument with the Lost MC turns into a fight. Follow Ron to the bikers' trailer park and push in from the entrance road.",
+    "Clear the park using cover behind the trailers. Some bikers try to escape on motorbikes, so take them down before they reach the road.",
+    "Drive with Ron to the Aztecas leader Ortega's trailer and push it into the river with your truck.",
+    "Choose whether to spare Ortega or not. Either way, Trevor ends up running Blaine County's criminal businesses."
+   ],
+   "tip": "Gold medal 'No Survivors' means no fleeing biker can get away. Clear the left entrance road first, use Trevor's rage ability, and shoot the gas canisters next to the trail."
+  },
+  "Fame or Shame": {
+   "steps": [
+    "Start at Michael's house. After a family argument, Trevor arrives and joins Michael.",
+    "Drive with Trevor to the Maze Bank Arena, where Tracey is auditioning for the Fame or Shame talent show.",
+    "After Michael and Trevor storm the stage, host Lazlow runs and escapes in his red Dilettante.",
+    "Your car has been towed, so take the Phantom truck parked nearby and chase Lazlow through Los Santos.",
+    "Stay on him until his car runs out of fuel in the Los Santos storm drain. Trevor tells him to stay away from Tracey, and the mission ends."
+   ],
+   "tip": "Gold medal 'Fastest Speed' asks for the Phantom's top speed. Use the long straights on Hawick and Davis Avenue and avoid poles and traffic. The chase can't be lost, so drive cleanly rather than bumping Lazlow."
+  },
+  "Predator": {
+   "steps": [
+    "As Franklin, with Chop beside you, chase the O'Neil brothers' Dubsta along the Great Ocean Highway into Raton Canyon.",
+    "The brothers crash after swerving to miss an elk and run into the woods. Check the wreck, then call Trevor for air support.",
+    "As Trevor, fly the Frogger from Sandy Shores Airfield to Franklin's position.",
+    "Switch to Michael and use the thermal-scope sniper rifle. Watch the heat shapes carefully, because deer look similar to people.",
+    "The last brother hides behind a rock and fires rockets. Switch to Franklin and let Chop track him down, then fly everyone back to the airfield."
+   ],
+   "tip": "Starting the mission as Franklin skips the opening cutscene and helps with the 9:00 gold time. Don't fire at the water, because missed shots lower your accuracy score (70% needed)."
+  },
+  "Bury the Hatchet": {
+   "steps": [
+    "Trevor and Michael argue at the De Santa house. Trevor asks who is really buried in Michael's grave, then storms off.",
+    "Both of them travel to Ludendorff in North Yankton: Trevor by plane from Sandy Shores, Michael through Los Santos International Airport.",
+    "As Michael, drive through the snow to the cemetery while the flashbacks to the 2004 robbery play.",
+    "At the grave, the old secret comes out and the two have a standoff before Wei Cheng's Triads arrive.",
+    "Fight your way back to the car through the cemetery and woods. The mission ends with Michael captured and Trevor flying home."
+   ],
+   "tip": "Gold needs 20 headshots and 80% accuracy, so use Michael's slow-motion ability in the cemetery shootout. Skip cutscenes and fly straight to the airfield at the end to beat 11:00."
+  },
+  "The Wrap Up": {
+   "steps": [
+    "As Michael, meet Dave Norton at a lookout at the Kortz Center. A four-way standoff begins when Steve Haines, Sanchez, the IAA and a corrupt FIB team arrive.",
+    "When a Merryweather Buzzard helicopter turns up, the meeting becomes a gunfight. Get into cover straight away.",
+    "Switch to Trevor, who is sniping from a nearby hill, to protect Michael and Dave and shoot down the helicopter.",
+    "As Michael, fight down to the courtyard, reach Dave and get him out of the museum.",
+    "Escape the last Merryweather helicopter by losing it or destroying it, then meet Trevor behind the pawn shop in Morningwood."
+   ],
+   "tip": "Gold medal 'Buzz Off!' means shooting down the pursuing helicopter rather than outrunning it, so keep a rifle with plenty of ammo. Skip cutscenes to finish within 7:00."
+  },
+  "Meltdown": {
+   "steps": [
+    "As Michael, collect your tuxedo from the Ponsonbys store off Portola Drive.",
+    "Ride in the limousine with Jimmy to the Meltdown premiere at the Oriental Theater on Vinewood Boulevard. You can skip the drive.",
+    "After meeting Solomon and Lazlow, Devin Weston tells you he has sent Merryweather to the De Santa house.",
+    "Race home with Jimmy before the two-minute timer runs out.",
+    "Fight off the mercenaries inside the house room by room until your family is safe. Michael then tells everyone to lie low."
+   ],
+   "tip": "The two-minute drive is tight, so take a fast car and cut through Rockford Hills. In the house, clear each room from a doorway corner instead of running into the middle."
+  },
+  "The Third Way": {
+   "steps": [
+    "Choose option C, 'Deathwish', on Franklin's phone after the final heist, then visit Lester to make a plan that saves Michael and Trevor.",
+    "Pick up Lamar and drive to the foundry. Michael and Trevor put their argument aside and set up the ambush.",
+    "Fight off the FIB agents and Merryweather mercenaries. First help Lamar at the entrance, then send Michael to help Trevor.",
+    "Once the foundry is clear, Lester gives you the locations of the targets who betrayed the trio.",
+    "Each protagonist deals with one target in turn, then Trevor brings the last one to the clifftop meeting for the final scene."
+   ],
+   "tip": "For the 21:30 gold time, skip cutscenes and don't worry about stealth at Weston's mansion. Do Michael's target first, then Trevor's, then Franklin's, so nobody makes a long drive at the end."
+  },
+  "I Fought the Law...": {
+   "steps": [
+    "Meet Devin Weston and Molly Schultz at the Alta construction site. They want an Entity XF and a Cheetah stolen.",
+    "As Franklin, take the F620 to the Tataviam Truckstop on the Senora Freeway and challenge the owners to a race.",
+    "Race north up the freeway. Near Grapeseed, control switches to Michael, who is riding a police bike with Trevor.",
+    "Follow the cars through Paleto Bay and pull them over on the Cassidy Creek Bridge, then take both cars.",
+    "Drive the cars back to Hayes Autos without damage. Devin tells you that you'll only be paid once all five cars are collected."
+   ],
+   "tip": "The bonus goals are 'Tight Squeeze' (race between two trucks just after the start) and 'Bus Passed' (go between a bus and a car near the Los Santos Freeway turn). Watch for them early in the race."
+  },
+  "Mr. Richards": {
+   "steps": [
+    "As Michael, meet producer Solomon Richards at Backlot City. His star Milton McIlroy and director Anton Beaudelaire won't work on Meltdown.",
+    "Drive to the building in East Los Santos where their agent Rocco Pelosi is keeping them.",
+    "Sneak up to the roof without alerting anyone. Use stealth attacks or a suppressed weapon on the workers who block the way.",
+    "On the roof, beat Rocco in a fist fight, then get into the Frogger helicopter with Milton and Anton.",
+    "Fly low and fast, under bridges and close to buildings, until they agree to work. Then fly back to the studio, where Solomon makes Michael an associate producer."
+   ],
+   "tip": "If you are spotted before the roof, Rocco moves his clients and the mission fails, so go slowly. Gold also wants three stealth takedowns and the mission finished within 10:00."
   }
  },
  "gta-4": {
