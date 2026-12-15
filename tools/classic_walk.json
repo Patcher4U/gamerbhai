@@ -118,11 +118,13 @@
   },
   "Air Raid": {
    "steps": [
-    "At Zero's shop, man the gun turret on the roof.",
-    "Shoot down Berkley's RC planes before they reach the transmitters.",
-    "Keep at least one transmitter alive until the attack ends."
+    "Visit Zero RC, Carl's new business, where Zero reveals that his rival Berkley is back in town.",
+    "Berkley launches an attack on the shop's rooftop with RC Barons.",
+    "Head to the roof and use the mounted minigun, which has infinite ammo.",
+    "Shoot down the RC planes before they destroy the transmitters.",
+    "Once the attack ends, Zero thanks Carl and plans the counterattack."
    ],
-   "tip": "Focus on planes closest to the transmitters first. Pays $3,000."
+   "tip": "Focus on planes closest to the transmitters rather than random ones. Short bursts keep the minigun accurate. Pays $3,000."
   },
   "Supply Lines...": {
    "steps": [
@@ -174,11 +176,13 @@
   },
   "Highjack": {
    "steps": [
-    "Get in Cesar's car and chase the truck on the highway.",
-    "Jump from the car onto the truck when alongside.",
-    "Throw the driver out and drive the truck to the marked drop-off."
+    "Mike Toreno reveals he is alive and asks Carl to steal a tanker truck from a rival agency, a two-man job.",
+    "Cesar joins you; ride a motorbike after the tanker heading across the Garver Bridge.",
+    "Match the truck's speed and pull alongside so Cesar can jump onto it.",
+    "Once Cesar has taken the truck, hop aboard and take over driving.",
+    "Deliver the tanker to the garage in Doherty — it must be stolen before it reaches Foster Valley or the mission fails."
    ],
-   "tip": "Stay level with the truck's cab before jumping. Pays $7,000."
+   "tip": "Drive smoothly next to the cab and avoid swerving — Cesar only jumps when you hold position for a moment. Keep away from oncoming traffic on the bridge. Pays $7,000."
   },
   "Verdant Meadows": {
    "steps": [
@@ -394,6 +398,186 @@
     "Keep the trailer attached and avoid heavy damage until it is delivered."
    ],
    "tip": "The trailer explodes if it takes too much damage, so take corners slowly and avoid oncoming traffic. Reward: $5,000."
+  },
+  "Mountain Cloud Boys": {
+   "steps": [
+    "Visit Woozie's apartment in Chinatown, San Fierro, where a bodyguard leads Carl upstairs and Woozie properly introduces himself.",
+    "Drive Woozie to the storehouse where a missing Triad was meant to attend a meeting.",
+    "Inside the open courtyard the Blood Feather Triads have already been wiped out, and the Da Nang Boys arrive in the alleyway.",
+    "Fight off the Da Nang Boys alongside Woozie, then escape in the Sentinel parked nearby.",
+    "Two more Da Nang cars chase you on the way out; once Woozie deals with them, drive him back to his apartment."
+   ],
+   "tip": "Woozie can handle himself, so focus on the gunmen in front of you and use the courtyard walls as cover. Grab body armour before you start — the alley fight comes in several waves."
+  },
+  "Ran Fa Li": {
+   "steps": [
+    "Return to Woozie's apartment to meet Ran Fa Li, leader of the Red Gecko Tong, who only communicates through his interpreter.",
+    "Woozie explains that the Da Nang Boys are moving into San Fierro, so Ran Fa Li lets Carl prove himself with one job.",
+    "Head to the airport and get into the car that has a package left inside it.",
+    "Drive the car to the lockup in Esplanade North while Da Nang Boys chase you on FCR-900 bikes and in Mananas, Sabres and Sadlers.",
+    "Park in the lockup to finish the mission."
+   ],
+   "tip": "Keep the car moving and avoid narrow streets where the chasing cars can box you in. A quick stop at a Pay 'n' Spray is not an option here, so drive cleanly — every crash makes the car easier to destroy."
+  },
+  "Amphibious Assault": {
+   "steps": [
+    "Visit Woozie, who wants a tracking bug planted on the Da Nang Boys' freighter in San Fierro Bay. Your lung capacity stat must be high enough or the game asks you to train it first by diving.",
+    "Go to Esplanade North near Pier 69 and dive into the water.",
+    "Swim underwater through the rock formation, staying away from the patrol boats and the ship's searchlights.",
+    "Climb aboard quietly and make your way to the back of the ship, avoiding guards or taking them out silently.",
+    "Plant the bug, slip back into the water and swim back to the dock at Esplanade North."
+   ],
+   "tip": "Swim underwater as much as possible — the searchlights and patrol boats only spot you on the surface. If your lung capacity is low, practise diving at any beach before starting."
+  },
+  "Architectural Espionage": {
+   "steps": [
+    "Meet Woozie in the storage room of the Four Dragons Casino to start planning the Caligula's vault heist.",
+    "Head to the City Planning Department, where the building's blueprints are kept under heavy security.",
+    "Create a diversion to get past the staff, reach the blueprints and photograph them with the camera.",
+    "Once the alarm sounds, fight your way out of the building.",
+    "Lose your wanted level and take the film back to the Four Dragons Casino to be developed."
+   ],
+   "tip": "Bring a strong weapon such as an SMG or shotgun and full armour — the escape is the hard part. Have a fast car parked close to the exit so you can lose the police quickly."
+  },
+  "Dam and Blast": {
+   "steps": [
+    "With Millie's keycard in hand, the next heist step is cutting the power to Las Venturas.",
+    "Fly or parachute to the Sherman Dam, the hydroelectric plant that supplies the city.",
+    "Sneak into the dam's facilities and plant remote explosives on each of the main generators.",
+    "Once the charges are set, climb to the roof as the guards close in.",
+    "Escape by diving from the control tower into the water below and swim to safety."
+   ],
+   "tip": "Use a silenced pistol or knife to deal with guards quietly inside the dam. Count the generators as you go so you don't leave one without a charge."
+  },
+  "Deconstruction": {
+   "steps": [
+    "At the Doherty garage, Kendl complains that workers on the construction site next door have been harassing her.",
+    "Carl goes to the site himself to deal with the building company.",
+    "Destroy all six portable site huts while the workers try to stop you.",
+    "When the foreman hides in a portable toilet, use the bulldozer to push it into the ditch.",
+    "Finish by using the cement mixer on the ditch, which wins Carl the land for his own business."
+   ],
+   "tip": "Explosives or a shotgun make quick work of the huts. The bulldozer is slow, so line it up straight before pushing — finishing this mission also unlocks the Driving School next door."
+  },
+  "Back to School": {
+   "steps": [
+    "After Deconstruction, enter the San Fierro Driving School in Doherty and walk into the red marker.",
+    "Watch the short cutscene where the instructor explains the twelve driving lessons.",
+    "Use the marker by the TV and video player to choose a lesson.",
+    "Pass each test with at least a bronze medal; crashing, stopping or wrecking the car fails it.",
+    "Completing all twelve lessons unlocks the Wang Cars showroom for the garage business."
+   ],
+   "tip": "Scores mostly depend on stopping in the right position and heading, minus damage, so drive carefully rather than fast. Passing everything with gold unlocks bonus vehicles and counts toward 100% completion."
+  },
+  "Black Project": {
+   "steps": [
+    "Meet The Truth at the Verdant Meadows airfield; he wants Carl to break into the secret military base, Area 69.",
+    "The Truth drops you at the edge of the base — you must get inside before sunrise.",
+    "Sneak past the searchlights and patrols to the control tower and open the blast doors, then hurry down before they close. If you trip too many searchlights, use the vent instead.",
+    "Once inside, the alarm sounds; fight through the soldiers to the research lab, where a scientist hands over his keycard.",
+    "Use the keycard to reach the launch bay, take the jetpack and fly it to Arco del Oeste to meet The Truth."
+   ],
+   "tip": "Moving at night while crouched keeps you out of sight. Inside the base, carry plenty of armour and an assault rifle, because the corridors are packed with soldiers."
+  },
+  "Green Goo": {
+   "steps": [
+    "Meet The Truth at the Verdant Meadows airstrip; he hands Carl the jetpack and asks him to rob a heavily guarded train.",
+    "Fly the jetpack towards the train heading out of Prickle Pine.",
+    "Shoot the guards on board while keeping pace with the train.",
+    "Shoot the three blue crates; the last one holds a jar of green goo.",
+    "Pick up the jar and fly back to The Truth at the airstrip."
+   ],
+   "tip": "Stay above and slightly behind the train so the guards have a harder time hitting you. The jetpack can only fire one-handed weapons, so equip a Micro SMG or Tec-9 before taking off."
+  },
+  "Freefall": {
+   "steps": [
+    "Meet Salvatore Leone at Caligula's Palace, who warns that a Shamal full of Forelli hitmen is about to land in Las Venturas.",
+    "Go to Las Venturas Airport and take a Dodo.",
+    "Fly up and catch the Shamal, matching its speed and height.",
+    "Jump from the Dodo into the Shamal, take out the hitmen and the pilot.",
+    "Take the controls and land the Shamal back at the airport."
+   ],
+   "tip": "Climb above the Shamal before jumping — it is much easier to fall onto the plane than catch it from below. Wear a parachute in case you miss."
+  },
+  "Saint Mark's Bistro": {
+   "steps": [
+    "Salvatore orders Carl to fly to Liberty City and remove Marco Forelli at his restaurant, Marco's Bistro.",
+    "Carl takes Kent Paul, Maccer and Rosenberg along, giving them the chance to escape Las Venturas.",
+    "Fly the Shamal from Las Venturas Airport to Liberty City.",
+    "Clear out the Forelli mobsters at the bistro, including Marco.",
+    "Fly back and land the Shamal at Las Venturas Airport to complete the mission."
+   ],
+   "tip": "The flight is long, so stay steady and use the radar. Bring full armour and a strong gun — the restaurant fight is the only combat. Liberty City can only be reached in this mission."
+  },
+  "Interdiction": {
+   "steps": [
+    "Toreno explains Sweet is safe in prison and asks Carl to collect a contraband package.",
+    "Go to Las Brujas, collect a rocket launcher and pick a Bandito, Quad or Sanchez.",
+    "Ride up Arco del Oeste and light the flare to signal the contraband helicopter.",
+    "Shoot down the rival agency helicopters attacking it before they destroy it.",
+    "Pick up the dropped package near the Abandoned Dock north of Verdant Meadows and take it to the garage in Las Brujas."
+   ],
+   "tip": "Lead your rocket shots slightly ahead of the enemy helicopters. The Sanchez is the easiest vehicle for climbing to the top of Arco del Oeste."
+  },
+  "Learning to Fly": {
+   "steps": [
+    "After buying the Verdant Meadows airfield, Toreno calls and insists Carl takes flying lessons.",
+    "Carl agrees because it should help get Sweet out of prison.",
+    "Go to the TV in the airfield's office to start the pilot school.",
+    "Complete all ten lessons, covering take-off, landing, circling, helicopters and more, with at least bronze in each.",
+    "Passing the lessons unlocks the next story missions for Toreno."
+   ],
+   "tip": "Gentle, small stick inputs work best for planes — most failures come from over-steering. Practising in a Dodo beforehand makes the landing tests much easier."
+  },
+  "Toreno's Last Flight": {
+   "steps": [
+    "Woozie traces Toreno to a Maverick helicopter at the SFPD headquarters.",
+    "Drive to Downtown San Fierro and take out the guards around the Maverick.",
+    "When the Maverick takes off, grab the rocket launcher or AK-47 and give chase.",
+    "Follow the helicopter south along the motorway past Foster Valley and through the countryside.",
+    "Destroy it before it drops off its gunmen at the farm near Back o Beyond, or the mission fails."
+   ],
+   "tip": "A fast car and the rocket launcher are the best combination — fire when the helicopter is low and steady. Don't fall too far behind on the motorway."
+  },
+  "Vertical Bird": {
+   "steps": [
+    "Toreno meets Carl outside Madd Dogg's mansion and drives him to Red County with another job.",
+    "Use the Squalo speedboat to reach the assault ship at the Easter Basin Naval Station.",
+    "Enter through the rear of the ship — sneak in with the knife and silenced pistol or fight your way through.",
+    "Disable the ship's S.A.M. sites and steal a Hydra jet.",
+    "Destroy the pursuing Hydras, then blow up the spy ships at Sherman Reservoir and land in a hangar at Verdant Meadows."
+   ],
+   "tip": "Use the Hydra's heat-seeking missiles for enemy jets and the rockets for the boats. Landing is easier if you switch to hover mode before reaching the hangar."
+  },
+  "Up, Up and Away!": {
+   "steps": [
+    "For the casino heist, Carl needs an armoured van; Zero suggests stealing a Leviathan sky-crane helicopter.",
+    "Go to the K.A.C.C. Military Aviation Fuel Depot in Spinybed.",
+    "Get into the compound while fighting off soldiers with M4s.",
+    "Use the mounted gun to shoot down two Hunter helicopters, then take off in the Leviathan.",
+    "Use the magnet to pick up an armoured van from the depot and fly it to the Verdant Meadows airstrip."
+   ],
+   "tip": "Keep the Leviathan steady and hover low before lowering the magnet — fast movements make the van swing. Fly carefully; the van can fall if you hit something."
+  },
+  "Zeroing In": {
+   "steps": [
+    "Zero has built a tracking device that follows a wanted car using its driver's phone calls.",
+    "Get into a car outside the Doherty garage while Zero explains the device.",
+    "Follow the tracked car — a Uranus — through the city.",
+    "Hit its rear corner to spin it (a PIT manoeuvre) so the driver gets out.",
+    "Take the car back to the garage to finish the mission."
+   ],
+   "tip": "The Uranus follows a scripted route through Avispa Country Club and north, so you can cut ahead of it. Use a fast, sturdy car for the PIT hit."
+  },
+  "Customs Fast Track": {
+   "steps": [
+    "Cesar learns that a Jester on the garage's wish list is being loaded at the Easter Basin docks.",
+    "Drive to the docks with Cesar and find that none of the three containers on the ship is marked.",
+    "Use the dock crane to lift each container to the dock so Cesar can open it.",
+    "The third container holds the Jester; security attacks once it is found.",
+    "Defeat three waves of security and drive Cesar and the Jester back to the garage."
+   ],
+   "tip": "Set the containers down gently — dropping them hard wastes time. Take cover behind containers during the security waves."
   }
  },
  "gta-vice-city": {
