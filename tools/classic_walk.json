@@ -2542,6 +2542,166 @@
     "Chase him on a dirt bike, jump into the helicopter, then shoot down his escape and end it on Happiness Island."
    ],
    "tip": "This is the finale of the Revenge ending. The bike jump onto the helicopter is automatic if you ride straight up the ramp at speed."
+  },
+  "Final Destination": {
+   "steps": [
+    "Meet Mikhail and Dimitri at the Perestroika club in Hove Beach; Mikhail is convinced Lenny Petrovic is a police informer and wants him gone.",
+    "Drive towards Bohan. On the way Mikhail calls with an update and the target marker moves to the elevated train station in Chase Point.",
+    "Climb to the platform and confront Lenny. He runs across the tracks while his friend opens fire with a Micro SMG, so take cover and deal with the bodyguard first.",
+    "If Lenny reaches his Banshee, grab a car and chase him. Shoot at the car from behind or ram it hard until it stops, then finish the job.",
+    "Leave the area and lose any wanted level to complete the mission."
+   ],
+   "tip": "You can skip the chase entirely: climb a nearby rooftop before Lenny notices you and take him out from range while he waits on the platform. Calling Dimitri on the way gives extra story dialogue but does not change the outcome."
+  },
+  "No Love Lost": {
+   "steps": [
+    "Visit Mikhail Faustin at his mansion in Beachgate. He is furious that a biker from The Lost MC, Jason Michaels, has been seeing his daughter Anna.",
+    "Drive to the Firefly Island area near Funland and find Jason with Anna outside the hotel.",
+    "After the short scene Jason rides off. Jump on the PCJ-600 parked nearby and chase him through Broker.",
+    "Shoot at Jason during the chase if you can. If he escapes for long enough he calls other Lost members and they stop near Meadows Park for a gunfight.",
+    "Take cover behind cars, clear the bikers and make sure Jason is down, then lose the cops."
+   ],
+   "tip": "Bike chases are easier if you aim with the free-aim drive-by while riding straight lines. Ending the chase early saves you from the bigger Lost MC shootout at the park."
+  },
+  "Escuela of the Streets": {
+   "steps": [
+    "Meet Manny Escuela in Bohan, the self-styled community activist who wants Niko to 'clean the streets' of local gangs.",
+    "Drive Manny to Grand Boulevard and watch the target get into his Stallion.",
+    "Tail the Stallion to Chase Point without getting too close or using the horn; Manny warns you, and too many warnings spook the target and fail the mission.",
+    "Park behind the target at the warehouse. Manny leaves, so you must get inside alone: the front door is locked, so look for another way in such as shooting the lock or climbing round the side.",
+    "Clear everyone inside the warehouse and leave to finish."
+   ],
+   "tip": "Keep about a block of distance during the tail and let other traffic sit between you and the Stallion. Entering the warehouse from the side or roof gives you the advantage of surprise."
+  },
+  "The Puerto Rican Connection": {
+   "steps": [
+    "Visit Manny again in Bohan; this time he wants Niko to deal with old friends of his who are riding the elevated train.",
+    "Drive to the yellow marker under the Algonquin Bridge overpass in BOABO, Broker, and watch the train pass overhead.",
+    "Follow the train on the road below without losing sight of it. It stops at Schottler station in Broker.",
+    "Run up to the platform and take out the three armed targets, or wait outside and follow their car to Beechwood City, staying at a safe distance.",
+    "Once all three are down, lose the police to finish. Niko cuts ties with Manny after this mission."
+   ],
+   "tip": "Destroying the targets' car before they reach it makes them hostile straight away, so either leave it alone or use that to your advantage by waiting in cover near the station exit."
+  },
+  "Final Interview": {
+   "steps": [
+    "Francis McReary tells Niko that a lawyer, Tom Goldberg, holds evidence that could expose him, and he wants it back.",
+    "Go to an internet cafe (or a safehouse computer), open the Goldberg, Ligner & Shyster website and send Niko's CV through the Careers page.",
+    "Wait for the firm to phone with an interview time. Buy a suit and smart shoes at Perseus, and remove any hat or glasses, or the mission will not start.",
+    "Arrive at the law firm on time with no weapon out, speak to the receptionist and follow her to Goldberg's office.",
+    "After the interview scene, deal with Goldberg, take the files from his desk, then fight past building security, escape and lose your wanted level."
+   ],
+   "tip": "Try drawing different weapons in Goldberg's office before acting; he has a funny unique line for each one. If you miss the appointment it is simply moved six in-game hours later."
+  },
+  "Meltdown": {
+   "steps": [
+    "Ray Boccino's diamonds have gone missing again and he suspects Luca, so drive from Drusilla's to Castle Garden City in Algonquin.",
+    "Approach Luca's car and question him and his crew. They deny everything and speed off to blame Niko.",
+    "Take the nearby Banshee and chase them through Star Junction into Middle Park until their car crashes near the fountain.",
+    "Luca's three friends take cover behind the pillars while Luca hides in the park toilets; clear the crew first, then go inside and find him.",
+    "Recover the diamonds and meet Ray on the Quartz Street bridge over Middle Park to hand them back."
+   ],
+   "tip": "Ray only wanted the diamonds returned, but the mission ends the same way either way. Stay close in the chase: the Banshee is much faster than Luca's car, so brake into corners rather than overshooting."
+  },
+  "I'll Take Her": {
+   "steps": [
+    "Gerald McReary is back in prison. Visit him there; he tells Niko to phone his brother Packie.",
+    "Packie's plan is to take Gracie Ancelotti, daughter of the Ancelotti family boss, to force a deal. Use the internet to reply to Gracie's advert selling her pink Feltzer.",
+    "The next day, go to Gracie's house in Alderney and take the car for a test drive with her in the passenger seat.",
+    "Halfway through the drive Niko reveals the plan. Keep control of the car as she grabs the wheel, and drive to the hideout on the marker.",
+    "Hand Gracie over to Gordon at the hideout and call Packie to finish."
+   ],
+   "tip": "Drive smoothly and avoid crashing during the test drive section; heavy damage or a police chase makes the escort much harder. This mission continues in 'Ransom' and 'Diamonds Are a Girl's Best Friend'."
+  },
+  "Late Checkout": {
+   "steps": [
+    "Find Ray Boccino at Drusilla's in a rage after losing both his money and the diamonds. He blames Isaac Roth.",
+    "Drive to the Majestic Hotel in Algonquin where Isaac is staying.",
+    "Fight your way up through the hotel, using doorways and pillars for cover as guards attack on each floor.",
+    "Reach Isaac's suite and take out Isaac and his bodyguard; one associate can be spared if you choose.",
+    "Escape the hotel and lose your wanted level. Niko refuses to work for Ray after this."
+   ],
+   "tip": "Body armour from a gun shop is a must here. Clear each corridor slowly and pick up the ammo and health packs the guards drop before moving to the next floor."
+  },
+  "Flatline": {
+   "steps": [
+    "Visit Jimmy Pegorino at his mansion in Westdyke, Alderney. He believes his guard Anthony Corrado has turned witness and is now recovering in hospital.",
+    "Drive to Westdyke Memorial Hospital. Walk in calmly through reception without drawing a weapon.",
+    "Find the staff locker room and change into the hospital scrubs so you can move around unnoticed.",
+    "Go to Corrado's ward, talk the officer and agent into leaving, and quietly switch off his life-support machine.",
+    "When the police realise what happened, fight your way out through reception and escape the two-star wanted level."
+   ],
+   "tip": "The quiet scrubs route is far safer than storming the hospital. Keep a pistol and SMG ready for the exit fight, and pick up the scrubs during the mission if you want to keep them as an outfit."
+  },
+  "Portrait of a Killer": {
+   "steps": [
+    "Visit the United Liberty Paper contact. He sends a photo of a target who is funding terror groups.",
+    "Get into a police car and use its computer's photo search to identify the target as Adam Dimayev and mark his location.",
+    "Drive to the Kamayshev Import/Export yard in East Island City, Dukes.",
+    "Approach from the right side of the compound and try to take out Dimayev near the small hut before he notices you.",
+    "If he runs, follow him up to the roof of the second level, clearing his men on the way, and finish the job."
+   ],
+   "tip": "No police car nearby? Stealing an FIB Buffalo or any patrol car works, or call the vehicle-spawn phone cheat. A sniper rifle from a safe distance lets you complete it without the rooftop chase."
+  },
+  "Ransom": {
+   "steps": [
+    "Gracie's father does not believe she has really been taken, so Packie needs proof.",
+    "Drive to the Franklin Street apartment building where Gracie is being kept under Gordon's watch.",
+    "Go upstairs to the apartment and open the phone's camera.",
+    "Take a clear picture of Gracie looking straight at the camera; keep trying until she faces you.",
+    "Send the photo and walk out of the building to complete the mission."
+   ],
+   "tip": "This is one of the shortest missions in the game. Make sure Gracie's face fills the frame, because a photo where she looks away will not count."
+  },
+  "Weekend at Florian's": {
+   "steps": [
+    "Ray calls with a lead on Florian Cravic, one of the two men Niko believes betrayed his army unit years ago. Pick up Roman to help.",
+    "Drive to Star Junction in Algonquin and find Talbot Daniels, an acquaintance of Roman's, looking at a painting in the street.",
+    "Get a four-door car so all three can ride together.",
+    "Drive while Talbot gives directions at each junction until you reach Florian's apartment in Middle Park West.",
+    "Watch the scene: Florian now lives as Bernie Crane, and the meeting points Niko towards Darko Brevic instead."
+   ],
+   "tip": "Listen carefully to Talbot's directions as he only calls them when you approach a junction. This mission unlocks Bernie Crane as a contact with more missions afterwards."
+  },
+  "Diamonds Are a Girl's Best Friend": {
+   "steps": [
+    "Meet Packie and Gracie in the car at the Northwood safehouse and drive to the Charge Island sewage works.",
+    "Meet Luis Lopez and Tony Prince, who represent the Ancelotti side, and exchange Gracie for the diamonds.",
+    "Ray Bulgarin's men suddenly attack and grab the diamonds. Take cover and fight through the site with Packie.",
+    "Chase down Bulgarin's man who is holding the diamonds and confront him.",
+    "Watch the diamonds tumble into a passing garbage truck, then drive Packie back to his mother's house to finish."
+   ],
+   "tip": "Bring plenty of assault rifle ammo and armour; the sewage works fight is long. Stay close to Packie and clear enemies ahead of him, because the mission fails if he dies."
+  },
+  "If the Price is Right": {
+   "steps": [
+    "Only on the 'Deal' path: Pegorino sends Niko to collect the payment for a deal between his family and Dimitri Rascalov.",
+    "Pick up Phil Bell and drive to the buyers' compound.",
+    "Dimitri calls to say he has betrayed the buyers too. Trapped inside their territory, Niko and Phil decide to take the money themselves.",
+    "Fight through the warehouse, then chase the man who escapes with the cash and stop his car.",
+    "Take the money, drive Phil to his hideout and collect Niko's share of $250,000."
+   ],
+   "tip": "This is the biggest payday in the game. Before starting, stock up on armour and a carbine rifle; the warehouse has several enemies at height."
+  },
+  "Mr. & Mrs. Bellic": {
+   "steps": [
+    "This wedding mission appears in both endings, but the details depend on your choice in 'One Last Thing'.",
+    "Roman calls the night before his wedding and asks Niko to be at the church in Suffolk at 10 am the next day.",
+    "In the 'Deal' ending Kate refuses to come; in the 'Revenge' ending Kate attends with Niko.",
+    "Arrive at the church in time and watch the cutscene of Roman marrying Mallorie.",
+    "The celebration is interrupted by an attack ordered by the ending's villain (Dimitri in Deal, Jimmy Pegorino in Revenge), and the final mission begins."
+   ],
+   "tip": "Save before 'One Last Thing' so you can play both endings. The rewards differ: Deal gives the $250,000 from 'If the Price is Right', while Revenge gives a different finale and keeps Roman as a character."
+  },
+  "A Dish Served Cold": {
+   "steps": [
+    "Only on the 'Revenge' path: Niko refuses Pegorino's deal and chooses to go after Dimitri Rascalov instead.",
+    "Roman tells Niko that Dimitri is aboard the Platypus, the same ship Niko arrived on, now docked in East Hook.",
+    "Drive to the docks and fight your way onto the ship, clearing Dimitri's men on the deck.",
+    "Push through the corridors down into the cargo hold, where Dimitri is hiding.",
+    "Defeat Dimitri in the final standoff and leave the ship to finish."
+   ],
+   "tip": "Bring armour, a shotgun for the tight ship corridors and a rifle for the deck. Checkpoints are rare inside the ship, so move from cover to cover rather than rushing."
   }
  }
 }
