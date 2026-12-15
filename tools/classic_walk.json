@@ -809,6 +809,46 @@
     "Each finished list pays $20,000 and adds a reward car (Deluxo, Sabre Turbo, Sandking, Hotring Racer) to the showroom."
    ],
    "tip": "Cars must be undamaged on delivery, so use a Pay 'n' Spray first if you scrape one. All four lists together pay $80,000."
+  },
+  "Cannon Fodder": {
+   "steps": [
+    "Visit Umberto Robina at Café Robina in Little Havana; he wants a Haitian van taken from their compound in Little Haiti.",
+    "Grab a four-door car (a Rumpo van is usually parked in the alley next to the café) and pick up the three Cuban gang members.",
+    "Drive to the pizza shop across the road from the alley leading to the compound and meet Rico.",
+    "Clear the Haitian guards at the entrance, then take out the sniper on the wall before your Cuban backup charges in.",
+    "Fight through the yard with the reinforcements, get into the Haitian van with Rico and drive it back to Café Robina."
+   ],
+   "tip": "Pick off the sniper first from behind cover with a rifle. If you rush the alley while he is alive, your Cuban allies (and Tommy) lose health very quickly."
+  },
+  "Juju Scramble": {
+   "steps": [
+    "Go to Auntie Poulet's shack in Little Haiti and watch the cutscene.",
+    "Collect the first of three packages on a rooftop near the junkyard; a SWAT team arrives as soon as you grab it.",
+    "Jump down, take a fast car and head for the second package at a central Little Haiti intersection.",
+    "Pick up the third package outside a building on the edge of Little Haiti while police and FBI units chase you.",
+    "Lose the wanted level or drive carefully back to Auntie Poulet's shack to finish."
+   ],
+   "tip": "Park a quick car near the junkyard before starting. Grab all three packages in one smooth loop and use a Pay 'n' Spray if the heat gets too high before returning."
+  },
+  "Trojan Voodoo": {
+   "steps": [
+    "Start at Café Robina; Umberto wants the Haitian factory in Little Haiti destroyed.",
+    "Find a Voodoo (the Haitian gang car), pick up Pepe and his friends, and drive the disguised car into the compound.",
+    "Inside, plant the three bombs at the marked spots before the timer runs out, shooting any Haitians who come at you.",
+    "When the main exit is blocked, follow the marker to the alternative way out of the compound.",
+    "Get clear before the charges go off to destroy the factory and finish the mission."
+   ],
+   "tip": "Arrive with full armour and an SMG. Plant the bombs in the order the radar shows rather than fighting every gang member — the timer is the real threat."
+  },
+  "Psycho Killer": {
+   "steps": [
+    "Meet Kent Paul and the Love Fist band; they fear a stalker is planning to attack them.",
+    "Drive the band's limo to the signing event at Rock City.",
+    "When the stalker attacks a guard and flees in a Sentinel, give chase immediately.",
+    "Follow him through Downtown — watch for the garbage truck that pulls out of an alley near the Ammu-Nation street.",
+    "Ram or shoot his car until it is destroyed to finish the job."
+   ],
+   "tip": "Bring a fast car or a shotgun for drive-by shooting. The Sentinel is sturdy, so firing while chasing is much quicker than trying to ram it off the road."
   }
  },
  "gta-3": {
@@ -2702,6 +2742,118 @@
     "Defeat Dimitri in the final standoff and leave the ship to finish."
    ],
    "tip": "Bring armour, a shotgun for the tight ship corridors and a rifle for the deck. Checkpoints are rare inside the ship, so move from cover to cover rather than rushing."
+  }
+ },
+ "gta-vice-city-stories": {
+  "Cholo Victory": {
+   "steps": [
+    "Visit Phil's Depot in Viceport; Phil wants to go after the Cholos but is in no state to drive.",
+    "Take the wheel of Phil's Walton and drive him to the police station in Little Havana.",
+    "No Cholos are there, so head on to the West Haven Community Healthcare Centre.",
+    "When a Cholo spots Phil and runs to his car, chase him and stay close so Phil can shoot.",
+    "After the car is destroyed, fix the Walton at a Pay 'n' Spray and drive Phil back to the depot."
+   ],
+   "tip": "The Walton is slow and handles poorly, so don't overshoot corners — staying close behind the Cholo matters more than speed because Phil does all the shooting."
+  },
+  "Jive Drive": {
+   "steps": [
+    "Get the pager message and go to Escobar International Airport to meet the new arrival.",
+    "Victor's younger brother Lance turns up; get into the red Stinger with him.",
+    "When a Cholo Sabre blocks the road, Lance takes the wheel and you control the gun.",
+    "Shoot the pursuing Cholo cars with the Micro SMG (it has unlimited ammo here) through Little Havana and over the ramps.",
+    "Survive the chase until the Stinger lands in Little Haiti and the cutscene ends the mission."
+   ],
+   "tip": "Aim for the chasing cars' engines rather than the drivers; a few bursts set them on fire. You don't steer in this mission, so focus fully on shooting."
+  },
+  "Fear the Repo": {
+   "steps": [
+    "Go to Marty's trailer looking for work and watch the cutscene.",
+    "Marty sends you to repossess three vehicles: a Cheetah, a Sentinel and a Benson delivery van.",
+    "Steal the two cars first and drive each back to the marked loan business lot without wrecking it.",
+    "Take the Benson last — the police chase you as soon as you get in.",
+    "Shake off or outrun the cops and deliver the van to finish."
+   ],
+   "tip": "Do the cars before the van, because the van brings a wanted level. Drive the Cheetah gently: it is fast but fragile and you need it in good shape."
+  },
+  "Waking Up the Neighbors": {
+   "steps": [
+    "Visit Marty's trailer; he says the Cholos are moving in on his repo business.",
+    "Pick up the grenades and head to the first marked Cholo delivery van before it starts its round.",
+    "Throw grenades to destroy each van; each one is guarded by two Cholos with Micro SMGs.",
+    "After the second van, a Cholo Sabre with two gunmen comes after you — deal with them or outrun them.",
+    "Blow up the third van to complete the mission."
+   ],
+   "tip": "Throw grenades from a distance and roll them under the van. Hold the throw button longer to reach further so the guards can't shoot you first."
+  },
+  "High Wire": {
+   "steps": [
+    "Go to the Mendez mansion; Armando needs two seized cargo containers moved before they become evidence.",
+    "Drive to the junkyard in Little Haiti and take the Maverick fitted with a magnet.",
+    "Fly to the police impound in Viceport, hook the first container and drop it at Escobar International Airport.",
+    "Catch the truck carrying the second container before it reaches the Little Havana police station and lift it off.",
+    "Drop the second container at the airport drop point to finish."
+   ],
+   "tip": "Lower the magnet slowly and hover directly above the container. When chasing the truck, fly ahead of it and wait so the container lines up under you."
+  },
+  "Last Stand": {
+   "steps": [
+    "Start at Diaz's mansion; Victor takes a Hunter helicopter for the final assault on Diego Mendez.",
+    "Fly to the Mendez building in Downtown and use the missiles to clear the waves of gunmen on the roofs and terraces.",
+    "When the helicopter is shot down, get out onto the roof before it explodes.",
+    "Fight floor by floor down through the building; the guards carry heavy weapons, so use cover.",
+    "Find and defeat Diego Mendez to complete the final mission of the story."
+   ],
+   "tip": "Stock up on armour and a rifle before starting, because you lose the Hunter mid-mission. Inside, clear each room from the doorway instead of running into the open."
+  },
+  "Domo Arigato Domestoboto": {
+   "steps": [
+    "Get in the van parked outside the Mendez mansion to control the remote Domestobot.",
+    "Guide the robot through the mansion and use its comms arm to track down Armando's safe.",
+    "Complete the household chores the house asks for (such as clearing trash) before time runs out so no one gets suspicious.",
+    "Find the safe and enter the right code to crack it.",
+    "Keep the van safe the whole time to finish and earn $2,000."
+   ],
+   "tip": "Don't guess codes randomly — entering the wrong code 20 times fails the mission. Do each chore as soon as it appears so you never run out of time."
+  },
+  "Say Cheese": {
+   "steps": [
+    "Go to the InterGlobal Films studio; Reni needs a driver for a fast chase scene.",
+    "Head to the jetty and get on the jet ski.",
+    "Follow the course — the cameras start rolling once you reach the first marker.",
+    "Switch to the bike when told and follow the second part of the course.",
+    "Finish the course in time without hitting any cameramen to earn $850."
+   ],
+   "tip": "Take the jet ski corners wide to keep your speed up. On the bike, slow down near the camera crews — a single dead cameraman fails the mission."
+  },
+  "Accidents Will Happen": {
+   "steps": [
+    "Visit Reni at the InterGlobal Films studio to drive in a stunt commercial.",
+    "Get into the Infernus and drive to the starting line.",
+    "Follow the route and smash into the marked stunt cars to keep the action meter high.",
+    "Hit the stunt jump on the route — missing it fails the shoot.",
+    "Finish before the timer runs out with the action bar filled to earn $850."
+   ],
+   "tip": "Hit stunt cars at an angle rather than head-on so the Infernus keeps its speed. The action meter drains constantly, so don't drive long stretches without a hit."
+  },
+  "Marked Men": {
+   "steps": [
+    "Return to Phil's Depot in Viceport; Martinez's men have it in for Phil.",
+    "Drive Phil to his lockup in his truck.",
+    "Get back in the truck when ambushed and eliminate all of Martinez's men.",
+    "Keep both Phil and his Walton in one piece during the fights.",
+    "Drive Phil and the truck safely back to the depot to finish."
+   ],
+   "tip": "Park the Walton behind cover before shooting, since the mission fails if it is destroyed. Clear gunmen from a distance so Phil doesn't charge into the crossfire."
+  },
+  "Lost and Found": {
+   "steps": [
+    "Visit Lance's apartment; he warns that Martinez plans to take Louise when she leaves hospital.",
+    "Pick Louise up at the hospital in Downtown.",
+    "When Lance pages from a burning rooftop, take the Air Ambulance from the hospital roof.",
+    "Fly to Ocean Beach and lower the helicopter near Lance so he can get on.",
+    "Chase the Martinez men escaping by boat and get Lance's money back to finish."
+   ],
+   "tip": "Fly slowly when picking Lance up — hover just above the roof instead of landing on the flames. Keep the boats in view so the chase doesn't fail."
   }
  }
 }
