@@ -99,3 +99,6 @@ inx = os.path.join(ROOT, "indexnow.json")
 if os.path.exists(inx):
     j = json.load(open(inx, encoding="utf-8")); j["urlList"] = re.findall(r"<loc>(.*?)</loc>", sm); json.dump(j, open(inx, "w", encoding="utf-8"))
 print(f"copied-wiki pages (no ads, noindex): {copied}; thin pages: {len(thin)}; files changed: {fixed}; sitemap {n0} -> {sm.count('<url>')}")
+# 16 Dec 2026 (3rd AdSense rejection): pages still marked data-page="wiki" are taken off the site (301 to their hub, links removed).
+import subprocess
+subprocess.run([sys.executable, "-I", os.path.join(HERE, "unpublish_wiki.py"), SITE], check=True)
