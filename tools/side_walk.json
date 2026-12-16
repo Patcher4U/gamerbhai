@@ -598,5 +598,200 @@
    "Do two stores for Yasmani's job (seven exist across Vice-Dale and Kelly counties)."
   ],
   "tip": "Finished stores turn bright green on the map. Doing these unlocks Yasmani's $10,000 van tips: <a href=\"gta-6-tail-the-security-van-mission\">Tail the Security Van</a>."
+ },
+ "pick-up-groceries": {
+  "name": "Pick Up Groceries",
+  "who": "Jason",
+  "start": "Opens after Feng Shui, once Lucia has phoned about her release. Finish it before you collect her from prison in Coming Home.",
+  "reward": "A boost to Jason and Lucia's relationship.",
+  "steps": [
+   "Drive to the marked grocery store in Key Lento and walk in.",
+   "Look for shelf items with pink markers (they also show as pink dots on the minimap) and pick up any three. Each one is paid for the moment you take it, straight from your cash.",
+   "Skip the till: there is nothing to pay at the counter, so just walk out with the bags.",
+   "Open the trunk of your car, put the shopping inside and close it, then drive back to Jason's house.",
+   "At the house, take the bags out of the trunk and carry them indoors. A short scene of Jason stocking the shelves and fridge completes the errand."
+  ],
+  "tip": "This is one of five optional errands before <a href=\"gta-6-coming-home-mission\">Coming Home</a> (with Buy Flowers, Buy Lucia a Necklace, Get The Chop and Get Lucia's Clothes). Doing all of them gives Lucia the warmest welcome home."
+ },
+ "buy-flowers": {
+  "name": "Buy Flowers",
+  "who": "Jason",
+  "start": "Opens after Feng Shui, once Lucia has called about her release. Do it before Coming Home. Carry at least $10.",
+  "reward": "A boost to Jason and Lucia's relationship.",
+  "steps": [
+   "Head to the flower stand marked in the south of Key Lento.",
+   "Talk to the vendor to see the two choices: a Large Bouquet for $10 or Roses for $25.",
+   "Pay for either one. Both finish the errand; the roses get the nicer reaction from the vendor and are the usual pick.",
+   "That's it. The flowers are delivered to the house later, so there is nothing to carry."
+  ],
+  "tip": "Pair it with the other pre-release errands so everything is done before <a href=\"gta-6-coming-home-mission\">Coming Home</a>."
+ },
+ "buy-lucia-a-necklace": {
+  "name": "Buy Lucia a Necklace",
+  "who": "Jason",
+  "start": "Opens after Feng Shui, once Lucia has called about her release. Do it before Coming Home and bring $475 in cash.",
+  "reward": "A relationship boost, plus a necklace Lucia can offer as collateral in Chapter 2.",
+  "steps": [
+   "Drive to The Siren's Chest, the jewellery shop in southern Key Lento, right beside the Barnacle Beauties salon.",
+   "Speak to the clerk. Jason orders a custom gold chain engraved with the name Tommy.",
+   "Pay the $475 to place the order and the errand is complete.",
+   "Short of money? Finish a few more Chapter 1 jobs first, then come back."
+  ],
+  "tip": "This is the costliest of the five errands, but it is the only one that matters later: in Chapter 2 Lucia can use the necklace as collateral, which makes a later situation easier."
+ },
+ "get-the-chop": {
+  "name": "Get The Chop",
+  "who": "Jason",
+  "start": "Opens after Feng Shui, once Lucia has called about her release. Do it before Coming Home.",
+  "reward": "A boost to Jason and Lucia's relationship.",
+  "steps": [
+   "Go to Barnacle Beauties, the hair salon next door to The Siren's Chest in southern Key Lento.",
+   "Talk to the stylist and open the haircut menu.",
+   "Pick any cut that is different from Jason's current one and pay. The style itself does not matter.",
+   "You can also change hair colour or the beard in the same menu, but only the new haircut is needed to finish."
+  ],
+  "tip": "Haircuts are not saved like outfits. If you want an old style back later, you pay for it again. Do this and the necklace in one stop, since the shops are side by side."
+ },
+ "get-lucias-clothes": {
+  "name": "Get Lucia's Clothes",
+  "who": "Jason",
+  "start": "Some time after Feng Shui an Unknown Caller rings Jason. It is Lucia's friend Andy; answer the call so she gets marked on the map.",
+  "reward": "A boost to Jason and Lucia's relationship.",
+  "steps": [
+   "Answer the Unknown Caller. Andy is then marked at the Manatee's Rest bar in northern Key Lento.",
+   "Inside, ask the bartender for Andy. He points to the woman wiping tables; go and talk to her.",
+   "Walk with Andy to her car and take the bag of clothes she hands over.",
+   "Put the bag in the trunk of your own car and close it to complete the errand."
+  ],
+  "tip": "Keep the bag in that same car and drive it to the prison in <a href=\"gta-6-coming-home-mission\">Coming Home</a>. If the clothes are with you, Lucia changes into them at the Rusty Anchor."
+ },
+ "catch-a-bigger-fish": {
+  "name": "Catch a Bigger Fish",
+  "who": "Jason",
+  "start": "After Feng Shui, Cal texts Jason a bet: land a stoplight parrotfish over 2 lbs at a spot he marks in Gambit Bay.",
+  "reward": "A Focus increase and the <b>Baited My Tackle</b> trophy / achievement.",
+  "steps": [
+   "Get a boat. In Chapter 1 use the one tied up at Jason's house; later, any boat works, such as the fishing boats by the Rusty Anchor docks.",
+   "Drive to the marked spot in Gambit Bay, hold D-pad Left for the vehicle menu and choose Anchor so the boat stays put.",
+   "Open the weapon wheel, go to the bottom-right slot and switch to the fishing rod. The basic Small Saltwater Lure is fine.",
+   "Cast, wait for a bite and reel in. Check each catch: only a stoplight parrotfish heavier than 2 lbs counts.",
+   "When you land a big enough one, use the on-screen prompt to send the catch to Cal."
+  ],
+  "tip": "Stay inside the marked area and keep fishing; it can take several catches before a parrotfish of the right size bites."
+ },
+ "clock-out": {
+  "name": "Clock Out",
+  "who": "Jason",
+  "start": "Sometime after Day Release, Lucia may phone to say she finished work early. Choose Accept. The call does not come in every game and may need a higher relationship level.",
+  "reward": "A boost to Jason and Lucia's relationship.",
+  "steps": [
+   "Accept Lucia's call. You now have until 4 p.m. in game time; the clock is on the minimap, the phone and the map screen.",
+   "Drive to the Key Lento Community Center where she works. Arrive in a car: if you turn up on foot she refuses to walk home.",
+   "Once she gets in, drive back to Jason's house. She gets out on arrival and the errand is complete."
+  ],
+  "tip": "If it is already close to 4 p.m. when she calls, go straight there. If the call never arrives, just carry on with the story; nothing is lost."
+ },
+ "meditate-with-lucia": {
+  "name": "Meditate with Lucia",
+  "who": "Jason",
+  "start": "After Down to Earth, Lucia offers to meditate with Jason, usually the next morning at his house. There is no map marker, and it is only available in Chapter 1.",
+  "reward": "One meditation towards the total of 18.",
+  "steps": [
+   "In the morning after Down to Earth, find Lucia in the kitchen of Jason's house and talk to her.",
+   "She says she is going to meditate. Follow her out to the balcony with the workout gear.",
+   "An optional-mission pop-up (a pink door icon) appears at the top right of the screen.",
+   "Hold L2 / LT to focus on Lucia and choose Accept. She walks Jason through a session and the activity completes when it ends."
+  ],
+  "tip": "It is missable: once Chapter 1 ends it is gone. If Lucia is not in the kitchen, sleep or pass a little time and check again."
+ },
+ "steal-the-scooter": {
+  "name": "Steal the Scooter",
+  "who": "Jason",
+  "start": "About an in-game day after Shirley's rum errand, she calls out to Jason again. It disappears for good once you start Tourist Trap.",
+  "reward": "Completes Shirley's second and final errand.",
+  "steps": [
+   "Walk past Shirley's house in Key Lento. If she is chatting with Peggy, come back later. Talk to her and agree to fetch Peggy's mobility scooter.",
+   "Peggy lives directly behind Shirley across the water. Swim over, or walk round by the road.",
+   "The scooter is in Peggy's driveway beside the steps. She shouts at you, but her eyesight is too poor to recognise Jason. Make an excuse or ignore her and hop on.",
+   "Ride back to Shirley by road. Peggy gives chase but trips over about halfway.",
+   "Stay on the scooter when you reach Shirley. She opens her porch; drive the scooter inside to finish."
+  ],
+  "tip": "There is no fight and no wanted level. Do both Shirley errands before <a href=\"gta-6-tourist-trap-mission\">Tourist Trap</a> or they are lost."
+ },
+ "pick-up-a-gun": {
+  "name": "Pick Up a Gun",
+  "who": "Lucia",
+  "start": "Marked on the map after Girls' Trip.",
+  "reward": "The weapon you buy or reclaim.",
+  "steps": [
+   "Follow the marker to Gellhorn Outfitters, the Ammu-Nation in Port Gellhorn, and go in.",
+   "Either buy any gun from the counter (the cheapest new one is the Scorpio Nipper .38 at $495)…",
+   "…or use the green weapon locker to take back a gun you already own, which is free. Either choice completes the errand."
+  ],
+  "tip": "Saving for the motel rent? Use the locker. Optional errands show as black map icons with pink letters and count towards the optional missions on the 100% list."
+ },
+ "impounded-vehicle": {
+  "name": "Impounded Vehicle",
+  "who": "Jason or Lucia",
+  "start": "Lucia's car is impounded after Breakfast Run. The recovery job is one of the four marked after Coffee Break.",
+  "reward": "Lucia's personal car back.",
+  "steps": [
+   "On the map, find the green car icon in Port Gellhorn beside the police station. That is Lucia's car, inside the fenced impound yard.",
+   "Drive through the fence into the yard. The two officers there give you a two-star wanted level straight away.",
+   "Jump into Lucia's car quickly and drive out.",
+   "Get clear of the search area until the stars fade. The car is yours again and the job is done."
+  ],
+  "tip": "This job teaches how impounds work: a personal car used in a crime and left inside the police search area gets towed. Using a stolen car for jobs avoids it. Later you can pay through the Scooter Bros app instead of breaking in. See the <a href=\"gta-6-wanted-level\">wanted level guide</a>."
+ },
+ "thrillbillies": {
+  "name": "Thrillbillies",
+  "who": "Jason or Lucia",
+  "start": "Marked on the map after Coffee Break, where Wyman mentions the Thrillbilly Mud Club. Bring money for two outfits and a bike rental.",
+  "reward": "Up to $2,500 depending on where you finish.",
+  "steps": [
+   "Go into the souvenir shop at the Mud Club entrance and buy clothes for both Jason and Lucia; the objective needs something for each.",
+   "Put the new outfits on and step outside. A scene introduces Billy and his crew (Ricky, Brittney and Wyman), who invite you to race.",
+   "At Roostere's Rentals pick a bike: the Manchez is cheaper, the Sanchez costs more but is faster.",
+   "Ride to the marked start and join the race against 13 other riders.",
+   "You only need to beat at least one of Billy's crew to pass. Higher places pay more, with $2,500 for first."
+  ],
+  "tip": "Take the Sanchez if you can afford it; a better finish easily covers the higher rental. Finishing this unlocks Billy's follow-up job."
+ },
+ "get-your-wheels": {
+  "name": "Get Your Wheels",
+  "who": "Jason or Lucia",
+  "start": "Added to the story list at the start of Chapter 3, after Dealer's Choice and the move to the Bayside apartments.",
+  "reward": "A personal car to use in Vice City.",
+  "steps": [
+   "There is no map marker. Open the map and select the story icon to see the task.",
+   "Option 1: open the Scooter Bros app and pay the retrieval and delivery fee (roughly $700 to $900) to get one of the impounded cars back.",
+   "Option 2: drive any other car to a Pay 'n' Spray and register it. You need a free registered-vehicle slot; if you are full, buy another garage first.",
+   "Doing either one completes the task."
+  ],
+  "tip": "Recovering just one of the two impounded cars is enough; the other can wait."
+ },
+ "race-against-yago": {
+  "name": "Race Against Yago",
+  "who": "Jason",
+  "start": "After Bumper to Bumper, Yago messages Jason some in-game days later in Chapter 3. The marker has an hourglass, so it expires if ignored.",
+  "reward": "Prize money based on your place, $3,800 for first.",
+  "steps": [
+   "As soon as Yago's text arrives, drive to the race meet in Salton.",
+   "Talk to Santiago and choose the second event, Freeway Run, then rent a car for it.",
+   "Drive the course to the finish. Any place completes the objective; the payout rises with your position."
+  ],
+  "tip": "Missable: do it before anything else once the hourglass appears. It leads on to <a href=\"gta-6-brother-to-brother-mission\">Brother to Brother</a>. Earlier race: <a href=\"gta-6-bumper-to-bumper-mission\">Bumper to Bumper</a>."
+ },
+ "its-a-date": {
+  "name": "It's a Date!",
+  "who": "Jason and Lucia together",
+  "start": "Marked on the map right after Heavy Lifting. Both characters must go together.",
+  "reward": "A boost to Jason and Lucia's relationship.",
+  "steps": [
+   "Take Jason and Lucia together to the Courtyard Bar in Stockyard, Vice City. It will not start with one character alone.",
+   "Walk to the bar counter and buy a drink together. That is the only requirement.",
+   "Dance if you like (optional), then walk back out to the street to finish the date."
+  ],
+  "tip": "Do it before <a href=\"gta-6-making-gainz-mission\">Making Gainz</a>: after that mission the pair cannot be seen together in public for a while. It is one of the shortest missions in the game."
  }
 }
