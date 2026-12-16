@@ -102,19 +102,23 @@
   },
   "Wu Zi Mu": {
    "steps": [
-    "Meet Cesar and join the race across Red County.",
-    "Follow the checkpoints through the countryside.",
-    "Finish first to win."
+    "Go to the meeting point in Red County and wait for Cesar, who turns up late for the street race.",
+    "Meet the race organiser Wu Zi Mu, known as Woozie, who explains that winners can take cash or a pink slip.",
+    "Pick a car and line up at the start line against Woozie and the other racers.",
+    "Follow the checkpoints through Blueberry and Blueberry Acres, keeping clean lines on the country roads.",
+    "Cross the finish line at The Panopticon in first place; Woozie congratulates you and invites you to San Fierro as everyone scatters from the police."
    ],
-   "tip": "A fast, grippy car helps on the dirt roads. This race introduces Woozie. Pays $5,000."
+   "tip": "Pick the fastest car offered and avoid cutting across fields, which slows you down more than it saves. Woozie's skill impresses CJ - and he is blind, which is revealed later."
   },
   "Farewell, My Love...": {
    "steps": [
-    "Meet Cesar for the race against Catalina's new boyfriend.",
-    "Follow the checkpoints across Red County.",
-    "Finish first."
+    "Drive to the race meet, where Catalina arrives with her new boyfriend Claude.",
+    "Watch the argument: Catalina says Carl ignored her, then challenges him to a race to prove he is not afraid.",
+    "Get into the ZR-350 and race through the checkpoints across Red County.",
+    "Hold the lead all the way to the finish line near the town of Montgomery.",
+    "Instead of cash or a pink slip, Catalina hands over the deed to a garage in San Fierro, then leaves for Liberty City with Claude."
    ],
-   "tip": "Win to take the ZR-350 – one of the best early sports cars."
+   "tip": "The ZR-350 is quick but light, so brake early for the tight bends near the river. The garage deed is what moves the story to San Fierro, so this race is required."
   },
   "Air Raid": {
    "steps": [
@@ -578,6 +582,126 @@
     "Defeat three waves of security and drive Cesar and the Jester back to the garage."
    ],
    "tip": "Set the containers down gently — dropping them hard wastes time. Take cover behind containers during the security waves."
+  },
+  "Sweet & Kendl": {
+   "steps": [
+    "Ride with Big Smoke to the Vinewood cemetery, where CJ meets his brother Sweet and sister Kendl after five years away.",
+    "Watch the cutscene: Sweet is angry that Carl stayed away, and Kendl leaves to see her boyfriend Cesar, who runs with a rival gang.",
+    "As the group leaves, a Ballas car opens fire in a drive-by and wrecks Smoke's car, so everyone grabs a BMX.",
+    "Follow Smoke and Ryder on the bikes through the streets and into the car park under the freeway while Sweet splits off.",
+    "Keep pedalling with Smoke and Ryder until the Ballas car loses you, then ride back to Grove Street to regroup with Sweet."
+   ],
+   "tip": "Tap the pedal button in rhythm instead of holding it to keep the BMX at top speed. Stay close to Smoke and Ryder - the yellow route marker only updates when you keep up with them."
+  },
+  "King in Exile": {
+   "steps": [
+    "Drive to the trailer in Angel Pine where Cesar and Kendl are lying low after the events in Los Santos.",
+    "Watch the cutscene: Cesar insists Big Smoke is working with C.R.A.S.H. and is behind the trouble on Grove Street.",
+    "Carl refuses to believe that his old friend has turned on the family, and tells Cesar and Kendl to stay out of sight for now.",
+    "He decides to keep watch on the highway between San Fierro and Los Santos for anything suspicious.",
+    "The mission ends after the cutscene and opens the next countryside missions around Angel Pine."
+   ],
+   "tip": "This is a story cutscene with no combat, so it cannot be failed. Use the visit to save at the Angel Pine safehouse nearby before the longer countryside missions."
+  },
+  "Local Liquor Store": {
+   "steps": [
+    "Meet Catalina and ride with her to the liquor store in Blueberry that she plans to rob.",
+    "Another crew gets there first, robs the shop and escapes on four quad bikes; Catalina takes one rider down straight away.",
+    "Jump on a quad with Catalina and chase the remaining three thieves through the Red County fields.",
+    "Take out each rider and stop to pick up the briefcase of cash that each one drops.",
+    "If any reach their hideout in Las Colinas they make a last stand, so finish them quickly, then drive back to Catalina's hideout."
+   ],
+   "tip": "Let Catalina do the shooting from the back seat and focus on staying close. Quads flip easily on hills, so take bumps straight on rather than at an angle. Reward: $1,000."
+  },
+  "Pier 69": {
+   "steps": [
+    "Meet Cesar on a rooftop across from Pier 69 in San Fierro's Esplanade North area.",
+    "Use the sniper rifle to clear the Rifa lookouts on the pier so the Mountain Cloud Boys backup can move in.",
+    "Watch T-Bone Mendez, Ryder and finally Mike Toreno arrive; Toreno spots the trouble from his helicopter and flies off.",
+    "Go down to the pier with Cesar and fight through the guards until you reach T-Bone and defeat him.",
+    "Ryder tries to flee by boat - snipe him from the pier or chase him in a boat to finish the mission."
+   ],
+   "tip": "Stay on the rooftop and use the scope for the first wave; most guards cannot reach you there. If Ryder's boat gets out of range, grab a nearby speedboat rather than wasting sniper shots. Reward: $15,000 and the sniper rifle in Ammu-Nation."
+  },
+  "Puncture Wounds": {
+   "steps": [
+    "At the garage, Cesar complains that a car from the wish list is too fast to catch on the road.",
+    "Carl suggests using stinger spike strips to stop it, and takes a Tampa fitted with three stingers.",
+    "Find the target car and follow it as the driver heads out of San Fierro towards Angel Pine.",
+    "Get in front and drop a stinger in its path to burst the tyres; the driver runs off and leaves the car.",
+    "Take the car to a Pay 'n' Spray to fix the tyres, then deliver it back to the garage in Doherty."
+   ],
+   "tip": "Only drop a stinger when you are directly ahead on a straight road, otherwise it misses. Do not damage the target car too much while chasing it. Reward: $5,000 and the Wang Cars showroom."
+  },
+  "Monster": {
+   "steps": [
+    "Visit the ranch in Tierra Robada, where a mysterious voice who knows about CJ's family wants to see what he can do.",
+    "Listen to the instructions about handling the monster truck and get in.",
+    "Drive through all 35 checkpoints across the rough Tierra Robada countryside.",
+    "Use the truck's big wheels to roll over rocks and small hills rather than steering around them.",
+    "Get back to the ranch before six and a half minutes run out; the faster your time, the bigger the payout."
+   ],
+   "tip": "The monster truck rolls easily on sharp turns, so slow down before bends. Finishing in under 4:20 pays the top prize of $5,000; anything up to 6:30 still pays $1,000."
+  },
+  "Explosive Situation": {
+   "steps": [
+    "After learning the Sindacco family is behind trouble at Woozie's new casino, get Woozie's next job: steal dynamite.",
+    "Drive to Hunter Quarry, where the foremen are getting ready for a blast.",
+    "Get into the quarry, collect the dynamite crates and avoid the security workers.",
+    "Escape the quarry before the charges go off or security overwhelms you.",
+    "Hand the dynamite to Woozie's assistant waiting outside the quarry gates to complete the mission."
+   ],
+   "tip": "Use the quarry vehicles to move quickly between crates and keep away from the blast zone markers. Reward: $7,000."
+  },
+  "Cop Wheels": {
+   "steps": [
+    "With the Sherman Dam generators already rigged for the casino heist, Woozie needs four police motorbikes to use as fake outriders.",
+    "Find the HPV1000 police bikes around Las Venturas, marked on the radar.",
+    "Steal each bike and ride it up the ramps into the Packer truck that circles the Julius Thruway.",
+    "Repeat until all four bikes are loaded, keeping an eye on the time limit.",
+    "Woozie's assistant and mechanic take the truck to the Four Dragons Casino and hide the bikes for the heist."
+   ],
+   "tip": "Each stolen bike adds a wanted level, so get to the Packer quickly - loading a bike clears it. Ride slowly onto the ramps or you will fall off. This is a heist-prep mission with respect as the reward."
+  },
+  "Grove 4 Life": {
+   "steps": [
+    "Return to Grove Street, where Sweet is giving the gang a pep talk about taking back their old turf.",
+    "After an argument about Carl's priorities, the brothers set out together to reclaim territory from the Ballas.",
+    "Drive to the Ballas turf in Idlewood and start a gang war by attacking the gang members there.",
+    "Survive all the waves to take the territory, then drive to the second marked area and win another gang war.",
+    "Drive Sweet back to Grove Street to finish the mission with two new territories."
+   ],
+   "tip": "Bring armour and plenty of SMG or assault rifle ammo. Recruit extra Grove members before each war for support. Reward: $10,000."
+  },
+  "Wear Flowers in Your Hair": {
+   "steps": [
+    "Meet Cesar, Kendl and The Truth at the run-down garage Carl won in Doherty, San Fierro.",
+    "Kendl convinces Carl to turn it into a business, and The Truth knows some people who can help.",
+    "Drive The Truth to Easter Basin to pick up Jethro, then make a few strange stops The Truth asks for.",
+    "Continue to King's to meet Dwaine at his food van, then stop outside the police headquarters.",
+    "Pick up Zero in front of his shop and return to the garage, where the new team meets Cesar."
+   ],
+   "tip": "There is no combat - just drive carefully between the markers. Afterwards Zero's RC shop becomes available to buy, which unlocks more side missions."
+  },
+  "Intensive Care": {
+   "steps": [
+    "Visit Ken Rosenberg at Caligula's, who is caught between the Leone, Forelli and Sindacco families.",
+    "Learn that the Forellis are after Johnny Sindacco, still recovering in hospital, and offer to move him somewhere safe.",
+    "Drive to the hospital, where the receptionist says Johnny has already been taken away in an ambulance.",
+    "Find the right ambulance, ram it until the Forelli men get out, and take it over.",
+    "Drive to Whitewood Estates while avoiding the Forelli backup cars, and hand Johnny over to the Sindacco men."
+   ],
+   "tip": "Check the ambulances on the radar one by one - only the right one triggers the next step. The ambulance is slow, so stay on main roads to outrun pursuers. Reward: $5,000."
+  },
+  "Cut Throat Business": {
+   "steps": [
+    "At the mansion, Madd Dogg sees OG Loc on TV and realises Loc's lyrics came from his stolen rhyme book.",
+    "Carl and Madd Dogg go to the video shoot, where Loc runs off on a Vortex hovercraft.",
+    "Take the second Vortex and chase Loc along the coast to Verona Beach.",
+    "When Loc switches to a go-kart, grab another kart and keep chasing him through the streets.",
+    "Follow him to the record label building in Market, where an executive signs Madd Dogg and ends Loc's career."
+   ],
+   "tip": "Vortex hovercraft handle loosely, so start turns early. Do not wreck Loc's vehicle during the chase - just stay close until he reaches the building."
   }
  },
  "gta-vice-city": {
