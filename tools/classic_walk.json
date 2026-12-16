@@ -93,12 +93,14 @@
   },
   "Small Town Bank": {
    "steps": [
-    "Drive with Catalina to the bank in Palomino Creek.",
-    "Go in, keep the staff and customers under control.",
-    "Open the vault and take the cash.",
-    "Escape the cops and lose your wanted level."
+    "Pick up Catalina and drive to the bank in Palomino Creek, Red County.",
+    "Inside, Catalina hands Carl a shotgun. Keep the staff with their hands up - if anyone lowers them, the alarm goes off.",
+    "Once the alarm sounds, deputies surround the building. Blow open the three ATMs with the shotgun and collect the cash.",
+    "Follow Catalina out through the back door and fight through the deputies in the alleyway; two more wait at the end on police bikes.",
+    "Grab one of the police bikes and chase after Catalina, who is being followed by deputies.",
+    "When the police corner her, pick her up and drive her back to her hideout to finish."
    ],
-   "tip": "Bring armour – police arrive quickly. Pays $10,000."
+   "tip": "Aim at the staff who start lowering their hands to keep the alarm off longer, but the alarm is scripted to go off eventually. On the bike chase, stay close to Catalina and shoot the pursuing deputies from the bike to help her."
   },
   "Wu Zi Mu": {
    "steps": [
@@ -148,11 +150,14 @@
   },
   "Photo Opportunity": {
    "steps": [
-    "Meet Cesar and follow the Ballas car to San Fierro.",
-    "Climb to a high viewpoint over the meeting.",
-    "Use the camera to photograph each gang member at the deal."
+    "Cesar calls about a Ballas car heading out of Los Santos. Pick him up at the marked spot near Blueberry and continue in his Savanna.",
+    "Drive to Angel Pine in Whetstone, where the car was last seen.",
+    "Climb onto the rooftop overlooking the Cluckin' Bell; Carl takes out a camera.",
+    "One by one, four men arrive at the meeting: Ryder with a Ballas member, T-Bone Mendez, a mystery man in a suit, and a fourth man in a Broadway.",
+    "Zoom in and photograph each man's face - the shot only counts when the face is centred and close enough.",
+    "When all four photos are taken, leave Angel Pine with Cesar, who drops Carl off at a filling station."
    ],
-   "tip": "Zoom in before taking each photo – the game only counts clear, close shots."
+   "tip": "Take each photo as soon as the person steps out of their car - if you wait too long they walk under the roof and you cannot get a clear shot. This mission also unlocks the 50 Snapshots collectible camera hunt in San Fierro."
   },
   "T-Bone Mendez": {
    "steps": [
@@ -164,11 +169,14 @@
   },
   "Snail Trail": {
    "steps": [
-    "Hear Tenpenny's order about the journalist.",
-    "Follow the train by car or bike without losing it.",
-    "Take out the journalist before he can meet his contact."
+    "At the Doherty garage, Tenpenny and Pulaski are waiting in the office and order Carl to stop a reporter who is investigating them.",
+    "Collect the sniper rifle Tenpenny left at the construction site behind the garage.",
+    "Go to Cranberry Station across the road and follow the reporter's train to Market Station in Los Santos - stay out of his sight.",
+    "When he gets into a taxi, follow it at a distance; it can take one of three routes to Santa Maria Beach.",
+    "At the end of the Yacht Harbor pier, the reporter meets his contact. Stop them before the meeting ends.",
+    "Lose any wanted level after the job to pass the mission."
    ],
-   "tip": "Stay close to the train the whole way – losing it fails the mission."
+   "tip": "Do not get too close to the taxi or train - if the reporter spots you, he runs and the mission gets harder. A motorbike is the easiest way to keep up with the train along the tracks."
   },
   "Test Drive": {
    "steps": [
@@ -198,12 +206,14 @@
   },
   "Stowaway": {
    "steps": [
-    "Chase the cargo plane down the runway on a bike.",
-    "Ride up the ramp into the plane before it takes off.",
-    "Fight your way to the front and plant the bomb.",
-    "Jump out and parachute to safety."
+    "Meet Toreno at the Verdant Meadows airstrip. Agents arrive with trucks and a big cargo plane, and Toreno wants the plane destroyed.",
+    "Jump on the bike provided and race up behind the plane as it taxis down the runway.",
+    "Dodge the barrels and crates the agents roll out of the cargo door and ride up the ramp before the plane takes off.",
+    "Once inside, fight your way to the front of the hold, taking out the agents on board.",
+    "Plant the satchel charge at the front of the plane.",
+    "Grab a parachute, jump out of the back, and open it to land safely as the plane explodes."
    ],
-   "tip": "Use a fast bike and stay centred on the ramp. Pays $20,000."
+   "tip": "Hold the throttle all the way and steer around the barrels instead of slowing down - if the plane gets too far ahead, the mission fails. Learning to Fly (the parachute test) makes the final jump easy."
   },
   "Breaking the Bank at Caligula's": {
    "steps": [
@@ -216,12 +226,14 @@
   },
   "End of the Line": {
    "steps": [
-    "Fight through Big Smoke's crack palace floor by floor.",
-    "Defeat Big Smoke at the top.",
-    "Chase Tenpenny's fire truck through Los Santos while Sweet hangs on.",
-    "Finish the chase to complete the story."
+    "Get in the car with Sweet at his house in Ganton and drive through the rioting streets to Big Smoke's fortified building in East Los Santos.",
+    "The only door is sealed, so Carl goes in alone: steal the S.W.A.T. tank parked nearby while S.W.A.T. officers and Ballas shoot at you.",
+    "Ram the tank through the marked wall, then enter the ground floor from the back of the yard.",
+    "Fight up through three floors full of heavily armed gang members; heal with the health pick-ups between floors.",
+    "On the top floor, defeat Big Smoke in a shoot-out. When Tenpenny sets the building on fire, grab the goggles near the window and use a fire extinguisher to get out.",
+    "Outside, Sweet is hanging from Tenpenny's fire truck: drive close behind it so Sweet can drop into your car, then chase the truck until the final cutscene at Grove Street."
    ],
-   "tip": "Bring full armour and lots of ammo – it's long. Pays $250,000."
+   "tip": "This is the last story mission, so stock up first: full armour, an M4 or AK-47 and lots of ammo help a lot. During the fire-truck chase, stay right behind the truck and do not shoot it, or Sweet can be hurt. Passing it rewards $250,000."
   },
   "In the Beginning": {
    "steps": [
@@ -702,6 +714,61 @@
     "Follow him to the record label building in Market, where an executive signs Madd Dogg and ends Loc's career."
    ],
    "tip": "Vortex hovercraft handle loosely, so start turns early. Do not wreck Loc's vehicle during the chase - just stay close until he reaches the building."
+  },
+  "Los Desperados": {
+   "steps": [
+    "Talk to Sweet in Grove Street; Cesar arrives and asks Carl to help the Aztecas take back their home turf.",
+    "Recruit two Grove Street members and drive to Unity Station to meet Cesar's veterans Sunny, Hazer and Gal.",
+    "Push into El Corona and clear the first houses by the railway line.",
+    "Follow the alleyway deeper into the district; protect Hazer, who gets hurt in the fight.",
+    "Defeat the last wave of Vagos, who now carry flamethrowers and rocket launchers.",
+    "Once El Corona is clear, Cesar takes Hazer to hospital and the final mission, End of the Line, unlocks."
+   ],
+   "tip": "Shoot the rocket-launcher carriers first and keep your distance from the flamethrowers. Body armour and a good assault rifle make the last wave much easier."
+  },
+  "Misappropriation": {
+   "steps": [
+    "Visit Tenpenny and Pulaski at the house in Prickle Pine, Las Venturas. Tenpenny wants a dossier that could end their careers.",
+    "Drive to Aldea Malvada in Tierra Robada, where federal agents are meeting.",
+    "Take out the man carrying the dossier as fast as you can and grab it before anyone else does.",
+    "If he escapes, he flies off in a helicopter to Las Venturas and then switches to a Buffalo - keep chasing him.",
+    "The chase ends in the bank's underground car park in Roca Escalante, where more agents wait.",
+    "Pick up the dossier, deal with the agents and lose your wanted level."
+   ],
+   "tip": "A sniper rifle from the hill above Aldea Malvada can drop the carrier before he reaches the helicopter and saves a long chase."
+  },
+  "The Da Nang Thang": {
+   "steps": [
+    "Woozie gets a call: the Da Nang Boys have arrived on a freighter in San Fierro Bay with refugees locked in a container.",
+    "Go up to the roof and board Little Lion's Maverick; use the minigun (infinite ammo) to clear Da Nang Boys from the ship.",
+    "A rocket brings the helicopter down - Carl survives, but loses his weapons and is left with only a knife.",
+    "Sneak around the ship, take weapons from fallen enemies and free the refugees in the container.",
+    "Find the Snakehead, the gang's leader, deeper in the ship and defeat him.",
+    "Escape with the refugees on dinghies to complete the mission."
+   ],
+   "tip": "From the helicopter, aim for the men with rocket launchers first. On board, move slowly and use cover - your health is low after the crash."
+  },
+  "You've Had Your Chips": {
+   "steps": [
+    "In Woozie's office at the Four Dragons Casino, a fake casino chip turns up, made by the Sindacco family's plastics factory.",
+    "Carl offers to handle it himself. Drive to the factory in Whitewood Estates, Las Venturas.",
+    "The front gate is guarded, so go round to the side entrance - sneak behind the shipping containers or charge in.",
+    "Inside, fight the guards protecting the chip-making machines.",
+    "Destroy all of the counterfeit-chip machines.",
+    "Return to the Four Dragons to report back and pass the mission."
+   ],
+   "tip": "The sneaky route behind the containers avoids most guards outside. Grenades or satchel charges make quick work of the machines."
+  },
+  "N.O.E.": {
+   "steps": [
+    "Meet Toreno at the Verdant Meadows airstrip; his agents need a package delivered before nightfall.",
+    "Board the Rustler plane with the package attached.",
+    "Fly across the state to Angel Pine while staying low - the radar line on the screen must stay under the limit or you will be detected.",
+    "Drop the package at the marked point in Angel Pine.",
+    "Fly back to Verdant Meadows, still flying low.",
+    "Land at the airstrip to finish; Toreno congratulates Carl."
+   ],
+   "tip": "N.O.E. means 'nap of the earth'. Follow rivers and valleys instead of crossing hills, and if a SAM site locks on, drop lower right away."
   }
  },
  "gta-vice-city": {
@@ -814,11 +881,14 @@
   },
   "Sir, Yes Sir!": {
    "steps": [
-    "Go to the army convoy and steal the Rhino tank.",
-    "Drive it to Cortez's lockup.",
-    "Watch the damage – the tank explodes if it takes too much."
+    "Cortez has a buyer who wants a tank. The Rhino is being escorted by soldiers down the Vice City mainland highway towards the Viceport military warehouse.",
+    "Get ahead of the convoy - it fails if the soldiers reach the warehouse.",
+    "Stop the Rhino: block the road with a vehicle, take out the soldiers, or set the tank on fire to make the driver climb out.",
+    "Jump into the Rhino. A three-star wanted level starts and a self-destruct timer begins.",
+    "Drive the tank across the city to Cortez's lock-up in Little Havana before the timer runs out.",
+    "Park inside the lock-up to complete the mission and earn the cash reward."
    ],
-   "tip": "The tank is tough but slow – stay on main roads and don't fight every car."
+   "tip": "Parking a car across the road makes the convoy stop and lets you take the tank without a long gunfight. The Rhino is slow, so pick the most direct route and do not stop to fight the police."
   },
   "Two Bit Hit": {
    "steps": [
