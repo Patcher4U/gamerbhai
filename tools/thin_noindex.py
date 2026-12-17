@@ -10,6 +10,9 @@ MIN = 150
 CORE = {"index", "faq", "news", "trailers", "price", "community", "404", "about", "map", "countries", "story", "walkthrough", "guides",
         "articles", "pc", "contest", "privacy", "terms", "contact"}
 TAG = '<meta name="robots" content="noindex, follow">'
+# 17 Dec 2026: own written guide sections (tools/own_guides.json) go in first so those pages pass the word count
+import subprocess
+subprocess.run([sys.executable, "-I", os.path.join(HERE, "add_own_guides.py"), SITE], check=True)
 thin, fixed, copied = [], 0, 0
 # AdSense safety: pages with adult wording (mostly quoted GTA Wiki text) get no ads (data-page="adult", in app.js MONEY.noAdPages) and noindex
 ADULT = re.compile(r"child porn|pornograph|internet porn|porn ?star|\bnude\b|\bxxx\b|xxx ?mags|hot coffee mod", re.I)
@@ -37,7 +40,7 @@ def soften(s):
 def wiki_prose_share(s):
     """Share of main-content words that sit in long (20+ word) paragraphs/cells on a GTA Wiki-credited page
     without our own walkthrough or cheat tips; those long passages are wiki prose."""
-    if "CC BY-SA" not in s or "How to complete" in s or "cross-checked" in s: return 0
+    if "CC BY-SA" not in s or "How to complete" in s or "cross-checked" in s or "<!--own-guide-->" in s: return 0
     m = s[s.find("<main"):s.find("</main>")]
     tot = len(re.sub(r"<[^>]+>", " ", m).split())
     cells = (re.sub(r"<[^>]+>", " ", x).split() for x in re.findall(r"<(?:p|td|li)>(.*?)</(?:p|td|li)>", m, flags=re.S))
