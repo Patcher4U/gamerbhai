@@ -1,42 +1,162 @@
 {
-  "gta-3-safehouses": {"h": "How safehouses work in GTA 3", "p": [
-    "GTA 3 keeps things simple: Claude gets one safehouse per island, and each one opens up as the story moves him across Liberty City. The Portland room is yours from the very first mission, Staunton Island unlocks once the Portland chapter wraps up, and Shoreside Vale follows during Donald Love's missions.",
-    "To save, walk into the glowing cassette marker by the door. Saving moves the clock forward and puts you back outside with the same weapons, so it is a good habit before every difficult mission. You cannot save while the police are after you, so lose your wanted level first. The garage next to each safehouse keeps any car you drive inside, which makes it the best place to store a rare vehicle such as a gang car or an armoured truck you want to keep.",
-    "Rewards from hidden packages appear at your safehouses as weapon pickups, so once you have collected a few dozen packages it is worth swinging past home to rearm for free before a hard mission."]},
-  "gta-vice-city-safehouses": {"h": "Which Vice City safehouse to buy", "p": [
-    "Tommy starts in the Ocean View Hotel and gets the Vercetti Estate for free after the mansion takeover mission, but most of the other homes are for sale from the very beginning. Look for the green house icons on the map: walk into the pickup outside, pay the price and the save point is yours for good.",
-    "If money is tight, start with the cheap apartments in Washington Beach and Vice Point, because they give you a save point close to the early missions. The Hyman Condo in Downtown is the most expensive, but it has the biggest garage space in the game, so it is a strong pick for players who collect cars.",
-    "Property purchases count towards the 100% checklist, so you will want them all eventually. A good habit is to buy whichever safehouse is nearest to the next story area, then save there before each mission to cut down the drive."]},
-  "gta-vice-city-stories-safehouses": {"h": "Safehouse tips for Vice City Stories", "p": [
-    "Victor Vance starts the game living in the barracks at Fort Baxter Air Base, and that bed stops working once the army chapter ends. After that, each new home comes from the story rather than from buying it, so keep playing the main missions to unlock save points around the city.",
-    "Vice City Stories puts more weight on your criminal empire than on property shopping. The businesses you take over earn money over time, but only the four homes listed here let you save the game.",
-    "The Clymenus Suite in Vice Point is the last and best safehouse, with the largest garage, so it is the natural home base for late game work. Park your favourite car inside before a long session so it is waiting for you after you reload."]},
-  "gta-liberty-city-stories-safehouses": {"h": "Safehouse tips for Liberty City Stories", "p": [
-    "Toni Cipriani follows the same three island path as the original GTA 3, but the homes are in different neighbourhoods. Portland opens straight away in Saint Mark's, the Staunton Island home unlocks during the Leone missions, and Shoreside Vale comes later once the story crosses the bridge north.",
-    "Each safehouse has a garage, and the Shoreside Vale one has the most space. Park a car inside and it will still be there after you save and reload, which is the easiest way to keep special vehicles from missions.",
-    "Weapons earned by collecting hidden packages show up outside your safehouses, so after a collecting session it is worth stopping at home to grab the free gear."]},
-  "gta-4-safehouses": {"h": "Saving, sleeping and safehouse choices in GTA 4", "p": [
-    "In GTA 4 Niko saves by sleeping in the bed of a safehouse. Sleeping moves the clock forward by a few hours and refills his health, and every safehouse also has a wardrobe for changing outfits and a TV that plays the in-game channels.",
-    "The early Broker apartment is lost when the story moves Niko out, though its parking spot can still be used. After that the homes follow the main storyline across Bohan, Algonquin and Alderney, so new save points open up as each island unlocks.",
-    "Playboy X's penthouse in North Holland is tied to a story choice. Picking Dwayne's side in that decision gives Niko the penthouse as a reward, while the other choice leaves you without that bed, so decide with that in mind if you like having a stylish base in Algonquin. Outside parking spaces at each home will keep one car saved for you."]},
-  "gta-3-vehicles": {"h": "Best GTA 3 cars and how to use them", "p": [
-    "For pure speed the Banshee, Cheetah and Infernus are the cars to look for, and the Stinger is a close fourth. They handle well on Liberty City's tight streets but are fragile, so park them in a safehouse garage if you want to keep one.",
-    "Tougher jobs call for tougher vehicles. The Patriot and the Securicar take a lot of damage before catching fire, and emergency vehicles such as the Ambulance, Firetruck and Police car each start their own side mission when you climb in and press the mission button.",
-    "Gang cars are mostly for show, but a few story missions ask you to steal or use one, so it helps to know which gang drives what. Boats like the Predator and Speeder are the quickest way between islands once the bridges open, and the Rhino tank appears when your wanted level climbs very high."]},
-  "gta-4-weapons": {"h": "How weapons work in GTA 4", "p": [
-    "GTA 4 uses a slot system: Niko can carry one weapon from each type, so picking up a Combat Shotgun replaces the Pump Shotgun you were holding. Choose the version you like best in each slot rather than trying to carry everything.",
-    "Weapons are bought from Little Jacob, who sells from the back of his car once you unlock the service, or from the hidden gun shops around the city. Body armour is sold in the same places and is worth buying before every hard mission.",
-    "The Carbine Rifle and Combat Sniper are the strongest picks for most firefights, while the RPG is the answer to helicopters and armoured cars. Use cover with the lock on system and fire in short bursts, since GTA 4 rewards careful shooting much more than the earlier games did."]},
-  "gta-chinatown-wars-weapons": {"h": "Weapon tips for Chinatown Wars", "p": [
-    "Huang Lee starts with almost nothing, so building your arsenal is part of the early game. Once the Ammu-Nation website unlocks on the in-game PDA, weapons you order are delivered straight to your safehouse, which saves a lot of driving.",
-    "Like the other GTA games, you can carry one weapon from each group at a time. The Carbine Rifle and Assault Rifle cover most fights, the Stubby and Double Barreled Shotguns are deadly up close, and the Minigun and Flame Thrower are top choices for big set pieces.",
-    "Thrown items work very well with the top down camera: Molotov Cocktails and Grenades can clear groups behind cover, and Proximity Mines are great for stopping cars that are chasing you. Remember that some items in this list, such as the Detonator and Time Bomb, are only handed out during certain missions."]},
-  "gta-liberty-city-stories-weapons": {"h": "Weapon tips for Liberty City Stories", "p": [
-    "Liberty City Stories uses the classic slot system, so Toni can hold one weapon from each group. Grabbing a Katana, for example, replaces the Baseball Bat in the melee slot, so check what you are walking over before you pick it up.",
-    "Ammu-Nation stores in each part of the city sell most guns once they open up in the story, and free weapons from hidden packages appear at your safehouses. The M4 and the Laser Sighted Sniper Rifle are among the most reliable choices for the late game.",
-    "Heavy weapons like the Rocket Launcher, M60 and Minigun make the toughest missions far easier, but they are expensive and have limited ammo. Save them for armoured targets and helicopters, and use the cheaper Micro SMG for drive by shooting from a car."]},
-  "gta-vice-city-stories-weapons": {"h": "Weapon tips for Vice City Stories", "p": [
-    "Victor Vance can carry one weapon from each group, so picking up a new shotgun swaps out the old one. Try out the different options early and keep the ones that suit your style.",
-    "Ammu-Nation shops sell most guns as the story unlocks them as the story moves on. The Assault Rifle and Laser Sniper are excellent long range choices, while the Spaz 12 is one of the best close range weapons in any GTA game.",
-    "Use the Camera and Binoculars when a mission asks for them, and keep the Rocket Launcher and Minigun for armoured vehicles and helicopters. Thrown weapons like Grenades are handy for clearing groups of enemies behind cover during empire building fights."]}
+ "gta-3-safehouses": {
+  "h": "How safehouses work in GTA 3",
+  "p": [
+   "GTA 3 keeps things simple: Claude gets one safehouse per island, and each one opens up as the story moves him across Liberty City. The Portland room is yours from the very first mission, Staunton Island unlocks once the Portland chapter wraps up, and Shoreside Vale follows during Donald Love's missions.",
+   "To save, walk into the glowing cassette marker by the door. Saving moves the clock forward and puts you back outside with the same weapons, so it is a good habit before every difficult mission. You cannot save while the police are after you, so lose your wanted level first. The garage next to each safehouse keeps any car you drive inside, which makes it the best place to store a rare vehicle such as a gang car or an armoured truck you want to keep.",
+   "Rewards from hidden packages appear at your safehouses as weapon pickups, so once you have collected a few dozen packages it is worth swinging past home to rearm for free before a hard mission."
+  ]
+ },
+ "gta-vice-city-safehouses": {
+  "h": "Which Vice City safehouse to buy",
+  "p": [
+   "Tommy starts in the Ocean View Hotel and gets the Vercetti Estate for free after the mansion takeover mission, but most of the other homes are for sale from the very beginning. Look for the green house icons on the map: walk into the pickup outside, pay the price and the save point is yours for good.",
+   "If money is tight, start with the cheap apartments in Washington Beach and Vice Point, because they give you a save point close to the early missions. The Hyman Condo in Downtown is the most expensive, but it has the biggest garage space in the game, so it is a strong pick for players who collect cars.",
+   "Property purchases count towards the 100% checklist, so you will want them all eventually. A good habit is to buy whichever safehouse is nearest to the next story area, then save there before each mission to cut down the drive."
+  ]
+ },
+ "gta-vice-city-stories-safehouses": {
+  "h": "Safehouse tips for Vice City Stories",
+  "p": [
+   "Victor Vance starts the game living in the barracks at Fort Baxter Air Base, and that bed stops working once the army chapter ends. After that, each new home comes from the story rather than from buying it, so keep playing the main missions to unlock save points around the city.",
+   "Vice City Stories puts more weight on your criminal empire than on property shopping. The businesses you take over earn money over time, but only the four homes listed here let you save the game.",
+   "The Clymenus Suite in Vice Point is the last and best safehouse, with the largest garage, so it is the natural home base for late game work. Park your favourite car inside before a long session so it is waiting for you after you reload."
+  ]
+ },
+ "gta-liberty-city-stories-safehouses": {
+  "h": "Safehouse tips for Liberty City Stories",
+  "p": [
+   "Toni Cipriani follows the same three island path as the original GTA 3, but the homes are in different neighbourhoods. Portland opens straight away in Saint Mark's, the Staunton Island home unlocks during the Leone missions, and Shoreside Vale comes later once the story crosses the bridge north.",
+   "Each safehouse has a garage, and the Shoreside Vale one has the most space. Park a car inside and it will still be there after you save and reload, which is the easiest way to keep special vehicles from missions.",
+   "Weapons earned by collecting hidden packages show up outside your safehouses, so after a collecting session it is worth stopping at home to grab the free gear."
+  ]
+ },
+ "gta-4-safehouses": {
+  "h": "Saving, sleeping and safehouse choices in GTA 4",
+  "p": [
+   "In GTA 4 Niko saves by sleeping in the bed of a safehouse. Sleeping moves the clock forward by a few hours and refills his health, and every safehouse also has a wardrobe for changing outfits and a TV that plays the in-game channels.",
+   "The early Broker apartment is lost when the story moves Niko out, though its parking spot can still be used. After that the homes follow the main storyline across Bohan, Algonquin and Alderney, so new save points open up as each island unlocks.",
+   "Playboy X's penthouse in North Holland is tied to a story choice. Picking Dwayne's side in that decision gives Niko the penthouse as a reward, while the other choice leaves you without that bed, so decide with that in mind if you like having a stylish base in Algonquin. Outside parking spaces at each home will keep one car saved for you."
+  ]
+ },
+ "gta-3-vehicles": {
+  "h": "Best GTA 3 cars and how to use them",
+  "p": [
+   "For pure speed the Banshee, Cheetah and Infernus are the cars to look for, and the Stinger is a close fourth. They handle well on Liberty City's tight streets but are fragile, so park them in a safehouse garage if you want to keep one.",
+   "Tougher jobs call for tougher vehicles. The Patriot and the Securicar take a lot of damage before catching fire, and emergency vehicles such as the Ambulance, Firetruck and Police car each start their own side mission when you climb in and press the mission button.",
+   "Gang cars are mostly for show, but a few story missions ask you to steal or use one, so it helps to know which gang drives what. Boats like the Predator and Speeder are the quickest way between islands once the bridges open, and the Rhino tank appears when your wanted level climbs very high."
+  ]
+ },
+ "gta-4-weapons": {
+  "h": "How weapons work in GTA 4",
+  "p": [
+   "GTA 4 uses a slot system: Niko can carry one weapon from each type, so picking up a Combat Shotgun replaces the Pump Shotgun you were holding. Choose the version you like best in each slot rather than trying to carry everything.",
+   "Weapons are bought from Little Jacob, who sells from the back of his car once you unlock the service, or from the hidden gun shops around the city. Body armour is sold in the same places and is worth buying before every hard mission.",
+   "The Carbine Rifle and Combat Sniper are the strongest picks for most firefights, while the RPG is the answer to helicopters and armoured cars. Use cover with the lock on system and fire in short bursts, since GTA 4 rewards careful shooting much more than the earlier games did."
+  ]
+ },
+ "gta-chinatown-wars-weapons": {
+  "h": "Weapon tips for Chinatown Wars",
+  "p": [
+   "Huang Lee starts with almost nothing, so building your arsenal is part of the early game. Once the Ammu-Nation website unlocks on the in-game PDA, weapons you order are delivered straight to your safehouse, which saves a lot of driving.",
+   "Like the other GTA games, you can carry one weapon from each group at a time. The Carbine Rifle and Assault Rifle cover most fights, the Stubby and Double Barreled Shotguns are deadly up close, and the Minigun and Flame Thrower are top choices for big set pieces.",
+   "Thrown items work very well with the top down camera: Molotov Cocktails and Grenades can clear groups behind cover, and Proximity Mines are great for stopping cars that are chasing you. Remember that some items in this list, such as the Detonator and Time Bomb, are only handed out during certain missions."
+  ]
+ },
+ "gta-liberty-city-stories-weapons": {
+  "h": "Weapon tips for Liberty City Stories",
+  "p": [
+   "Liberty City Stories uses the classic slot system, so Toni can hold one weapon from each group. Grabbing a Katana, for example, replaces the Baseball Bat in the melee slot, so check what you are walking over before you pick it up.",
+   "Ammu-Nation stores in each part of the city sell most guns once they open up in the story, and free weapons from hidden packages appear at your safehouses. The M4 and the Laser Sighted Sniper Rifle are among the most reliable choices for the late game.",
+   "Heavy weapons like the Rocket Launcher, M60 and Minigun make the toughest missions far easier, but they are expensive and have limited ammo. Save them for armoured targets and helicopters, and use the cheaper Micro SMG for drive by shooting from a car."
+  ]
+ },
+ "gta-vice-city-stories-weapons": {
+  "h": "Weapon tips for Vice City Stories",
+  "p": [
+   "Victor Vance can carry one weapon from each group, so picking up a new shotgun swaps out the old one. Try out the different options early and keep the ones that suit your style.",
+   "Ammu-Nation shops sell most guns as the story unlocks them as the story moves on. The Assault Rifle and Laser Sniper are excellent long range choices, while the Spaz 12 is one of the best close range weapons in any GTA game.",
+   "Use the Camera and Binoculars when a mission asks for them, and keep the Rocket Launcher and Minigun for armoured vehicles and helicopters. Thrown weapons like Grenades are handy for clearing groups of enemies behind cover during empire building fights."
+  ]
+ },
+ "gta-5-abigail-mathers-strangers-and-freaks": {
+  "h": "How to finish Abigail Mathers' submarine hunt",
+  "p": [
+   "Abigail Mathers is a Michael-only stranger who believes a sunken submarine off the coast of Blaine County hides a government secret. Her first job, Death at Sea, asks you to find all 30 pieces of that submarine on the seabed, and it only appears once Michael has bought the Sonar Collections Dock in Paleto Cove, which also gives him the Submersible he needs for the search.",
+   "The pieces are spread along the whole coastline, not just near Paleto Cove, so plan a route instead of diving at random. Take the Submersible out from the dock and work your way around the map in one direction. Use the sonar sweep on the radar: it pings when a piece is nearby, and the beeping speeds up as you close in. Grab each part by moving the sub right next to it.",
+   "Watch out for sharks if you leave the sub to swim, and surface often if you use a scuba suit. Once all 30 parts are collected, call Abigail and meet her for the closing cutscene, What Lies Beneath, which wraps up her story. Neither mission counts towards 100% completion, so this is a side hunt for curious players and achievement chasers."
+  ]
+ },
+ "gta-5-cletus-ewing-strangers-and-freaks": {
+  "h": "Tips for Cletus Ewing's hunting missions",
+  "p": [
+   "Cletus Ewing is Trevor's hunting buddy from Sandy Shores, and his two missions teach you how the hunting system works. In Target Practice you take a sniper rifle and hit a list of targets around Sandy Shores: three satellite dishes, three car tyres and three coyotes. Take your time, hold your breath for a steady shot and use the zoom so you do not waste ammo.",
+   "Fair Game moves to the forest near Bayview Lodge in Paleto Forest. Here the animals can smell and hear you, so crouch, move slowly and keep the wind blowing towards you rather than from behind you. Using the elk call brings an animal closer and makes a clean shot easier. A heart shot or head shot earns a better rating than a lucky hit.",
+   "Finishing Fair Game unlocks Hunting as a free-roam activity at the lodge, where Cletus sends you challenges such as photographing animals or taking down several in a row. Neither story mission counts towards 100% completion, but the hunting challenges are a relaxing break from the main story and a good way to practise long-range shooting."
+  ]
+ },
+ "gta-5-dom-beasley-strangers-and-freaks": {
+  "h": "How to beat Dom Beasley's extreme sports challenges",
+  "p": [
+   "Dom Beasley is an adrenaline addict who asks Franklin to join him for a series of dangerous stunts. All four missions count towards 100% completion, so you will need them for the full checklist. Most of the challenge is about the parachute: open it early enough, steer with the left stick and use the brakes on the shoulder buttons to line up your landing.",
+   "In Risk Assessment you jump from a helicopter over Mount Chiliad, land near the marked spot and then ride a mountain bike down the trail. Keep the bike upright by easing off the pedals before sharp corners. Liquidity Risk has you drive a Blazer quad out of a cargo plane, so stay on the quad as long as the game lets you before opening the chute.",
+   "Targeted Risk is the hardest jump: you leap from the top of the Maze Bank Tower and must land on the back of a moving flatbed truck. Follow the truck from above, open the parachute high, then steer down gently and line up behind the vehicle instead of dropping straight onto it. The last mission, Uncalculated Risk, is mostly a cutscene after a short walk with Dom's dog."
+  ]
+ },
+ "gta-5-hao-strangers-and-freaks": {
+  "h": "How to win Shift Work against Hao",
+  "p": [
+   "Hao is a street racer and tuning expert who challenges Franklin in Pillbox Hill. Shift Work is a single street race against Hao, and it counts towards 100% completion, so you will need to win it before the final checklist is done.",
+   "Pick your best sports car before you go, ideally one upgraded at Los Santos Customs with better engine, brakes and tyres. Franklin's special ability slows time while driving, which is perfect for threading through traffic and taking tight corners cleanly, so save the meter for the busiest parts of the course. Cutting across lanes is fine, but clipping a lamppost costs far more time than braking early.",
+   "Winning the race unlocks Street Races for Franklin, a set of free-roam events around Los Santos that pay out cash and help raise his driving skill. Hao also has a good eye for cars in later Grand Theft Auto releases, so finishing his mission is a nice nod for fans who know him from GTA Online."
+  ]
+ },
+ "gta-5-josh-bernstein-strangers-and-freaks": {
+  "h": "What happens in Josh Bernstein's real estate missions",
+  "p": [
+   "Josh Bernstein is a struggling estate agent who hires Trevor to help him beat a rival. The four missions are short, none of them count towards 100% completion, and they are mostly played for comedy. In Extra Commission you drive around Rockford Hills and nearby areas knocking down 15 For Sale signs that belong to Josh's competitor, Lenny Avery. Follow the markers on the map and drive straight into each sign.",
+   "Closing the Deal sends Trevor to have a word with Lenny, and Surreal Estate asks you to set fire to Josh's own house so he can claim the insurance. Take a jerry can, pour a trail around the marked rooms and step outside before lighting it, then leave the area before the fire service and police arrive.",
+   "It turns out Josh has double-crossed Trevor by tipping off the police. In the last mission, Breach of Contract, you lose your wanted level and confront Josh at his motel, where you choose how his story ends. Either choice finishes the set."
+  ]
+ },
+ "gta-5-mary-ann-quinn-strangers-and-freaks": {
+  "h": "How to beat Mary-Ann Quinn in every race",
+  "p": [
+   "Mary-Ann Quinn is a fitness fanatic who challenges all three main characters. Michael races her on foot in Pacific Bluffs, Franklin takes her on in a triathlon at North Point, and Trevor faces her in a bike race near the Vinewood Sign. Only Franklin's triathlon counts towards 100% completion, but all three are worth doing for the stamina boost.",
+   "The secret to the running and swimming parts is rhythm. Tap the sprint button at a steady pace rather than mashing it as fast as you can, and you will keep up speed without draining your stamina bar. Stay close behind Mary-Ann early on, then overtake in the final stretch. On the bike, tap the pedal button in the same steady way and lean into corners instead of braking.",
+   "If you keep losing, raise the character's Stamina stat first by running, swimming or cycling around the map for a while. The races also unlock Triathlon events for Franklin's character, which help push his Stamina and Lung Capacity even higher."
+  ]
+ },
+ "gta-5-maude-eccles-strangers-and-freaks": {
+  "h": "How to complete Maude Eccles' bail bond jobs",
+  "p": [
+   "Maude Eccles runs a bail bond business from her trailer in Grand Senora Desert and asks Trevor to track down four people who skipped their court dates: Ralph Ostrowski, Larry Tupper, Glenn Scoville and Curtis Weaver. Each job begins with an email from Maude containing a photo of the target and a rough description of where they are hiding.",
+   "Use the photo to match the target, then approach carefully because most of them run away the moment they spot Trevor. Chase on foot or in a fast off-road car, then aim at the target without shooting to make them give up. Once they surrender, put them in your vehicle and drive them back to Maude's place.",
+   "Bringing a bail jumper in alive pays more than the other option, so keep your weapon holstered unless you really need it. None of the four jobs count towards 100% completion, but they are a fun way to explore remote spots in Blaine County such as Mount Chiliad and the desert."
+  ]
+ },
+ "gta-5-omega-strangers-and-freaks": {
+  "h": "Omega's spaceship parts: what you need to know",
+  "p": [
+   "Omega is an alien-obsessed hippie in Sandy Shores who asks Franklin to help him find the parts of a crashed spaceship. Far Out asks you to collect all 50 spaceship parts, which glow and float in place all around San Andreas, from city rooftops to underwater spots and mountain tops. Both of Omega's missions count towards 100% completion.",
+   "The parts hum softly and show as small objects on the radar only when you are close, so a collectible map is the fastest way to grab them all. Bring a helicopter for the high spots and a submarine or scuba gear for the ones underwater. Save the game regularly so a crash does not cost you progress, and collect parts in the same area together to save travel time.",
+   "After the last part is found, Omega calls Franklin to the RON Alternates Wind Farm for The Final Frontier, a short cutscene. Your reward is the Space Docker, a quirky dune buggy that appears outside Omega's garage, and it can be kept in any of Franklin's garages."
+  ]
+ },
+ "gta-5-tonya-wiggins-strangers-and-freaks": {
+  "h": "How Tonya Wiggins' tow truck jobs work",
+  "p": [
+   "Tonya Wiggins is an old friend of Franklin and Lamar who needs help keeping her boyfriend's towing job. She sends Franklin out in a tow truck five times, and all five missions count towards 100% completion. The first two take a car to the LSPD Auto Impound, and the later ones send you to other drop-off points such as a repair shop and a dealership garage.",
+   "Towing feels awkward at first. Reverse slowly up to the front or back of the car, lower the arm with the hook button and wait until the game confirms the vehicle is attached before driving off. Drive smoothly, take corners wide and avoid sudden braking, because a towed car swinging into traffic can come loose or slow you down a lot.",
+   "Tonya's later missions are unlocked step by step as you progress through the story, so they show up again on the map after other missions. Once the set is done you can also take on towing jobs in free roam with the tow truck for some extra cash."
+  ]
+ },
+ "gta-5-sasquatch-hunter-strangers-and-freaks": {
+  "h": "How to complete The Last One",
+  "p": [
+   "The Last One is Trevor's secret final hunt, and it only appears after you reach 100% completion in story mode. A hunter in Raton Canyon tells Trevor that the last Sasquatch roams the hills, and you set off into the forest with a rifle and a tracking job to do.",
+   "The trick is to follow the clues rather than the radar. Look for footprints in the mud, broken branches, scattered fur and listen for distant howls, then head in the direction they point. If you lose the trail, go back to the last clue you found and look around slowly. The chase moves across a large area of the canyon, so be patient.",
+   "In the end the creature turns out to be something much more ordinary than a monster, which makes for one of the game's funniest endings. Completing the mission unlocks the Sasquatch outfit for Trevor, a fun reward for players who have done everything else in the game."
+  ]
+ }
 }
