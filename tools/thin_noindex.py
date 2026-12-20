@@ -6,7 +6,11 @@ GTA 6 pages, core pages and JS-rendered pages are never touched.
 import json, os, re, sys
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE)
 SITE = os.path.abspath(sys.argv[1] if len(sys.argv) > 1 else os.path.join(ROOT, "gta6-site"))
-MIN = 150
+MIN = 300   # 20 Dec 2026: raised from 150 after the 3rd AdSense rejection (717 template pages of 150-300 words looked low value).
+            # Applies to non-GTA 6 pages only; a page is indexed again automatically once its own text passes 300 words.
+ARTICLES = {x["slug"] for x in json.load(open(os.path.join(HERE, "articles.json"), encoding="utf-8"))}
+HUB_KEEP = {"gta-cheats"} | {f"{g}-{k}" for g in ("gta-3", "gta-4", "gta-5", "gta-san-andreas", "gta-vice-city", "gta-online") for k in ("cheats", "missions")}
+PRICE_KEEP = {"china", "egypt", "vietnam", "south-korea", "usa", "netherlands", "pakistan", "india"}  # Search Console traffic + main audience
 CORE = {"index", "faq", "news", "trailers", "price", "community", "404", "about", "map", "countries", "story", "walkthrough", "guides",
         "articles", "pc", "contest", "privacy", "terms", "contact"}
 TAG = '<meta name="robots" content="noindex, follow">'
@@ -60,13 +64,19 @@ for f in sorted(os.listdir(SITE)):
     # AdSense (Dec 2026): the 58 "GTA 6 price in <country>" pages are one template with the currency swapped (doorway pages).
     # Only the main-audience ones stay indexed with ads; the rest: noindex + no ads (data-page="doorway"). countries.html is the hub.
     if slug.startswith("gta-6-price-in-"):
-        keep = True  # 10 Dec 2026: Search Console shows these are the site's top traffic (China, Egypt, Vietnam, USA...) -> all stay indexed with ads
+        # 20 Dec 2026 (after the 3rd AdSense rejection, user approved): keep only the countries with real Search Console
+        # traffic plus the main audience indexed; the other ~50 near-identical pages stay live for visitors but noindex + no ads.
+        keep = slug[len("gta-6-price-in-"):] in PRICE_KEEP
         s2 = s.replace('data-page="doorway"', 'data-page="country"', 1).replace(TAG + "\n", "") if keep else \
              s.replace('data-page="country"', 'data-page="doorway"', 1).replace('<meta name="viewport"', ("" if TAG in s else TAG + "\n") + '<meta name="viewport"', 1)
         if s2 != s: open(p, "w", encoding="utf-8").write(s2); fixed += 1
         if not keep: thin.append(slug)
         continue
     if slug.startswith("gta-6") and 'note">From the <a' not in s: continue  # GTA 6 pages: only the copied-wiki rule applies
+    if slug in ARTICLES or slug in HUB_KEEP:  # own written news articles (any slug) and the main cheat/mission hubs stay indexed
+        s2 = s.replace('data-page="thin"', 'data-page="article"', 1).replace(TAG + "\n", "").replace(TAG, "")
+        if s2 != s: open(p, "w", encoding="utf-8").write(s2); fixed += 1
+        continue
     s2 = DROP.sub("", s)
     if ADULT.search(s2[s2.find("<main"):s2.find("</main>")]):
         s2 = re.sub(r'data-page="[^"]*"', 'data-page="adult"', s2, count=1)
