@@ -60,20 +60,21 @@ for i, a in enumerate(arts):
           "publisher": {"@type": "Organization", "name": "GamerBhai", "logo": {"@type": "ImageObject", "url": "https://gamerbhai.com/img/icons/icon-512.png"}},
           "mainEntityOfPage": url}
     body = [HEAD.format(lang={"ur": "ur-Latn"}.get(a.get("lang", "en"), a.get("lang", "en")), stitle=e(st(a.get("seo") or a["title"])), title=e(a["title"]), desc=e(a["desc"]), url=url, ogtype="article", ld=json.dumps([ld] + ([{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": strip(x)}} for q, x in a["faq"]]}] if a.get("faq") else []), ensure_ascii=False), page="article")]
-    body.append(f'<header class="wrap phero reveal">\n  <div class="kicker">GTA 6 · {e(("UPDATED " if a.get("updated") else "") + fmt(a.get("updated", a["date"])).upper())}</div>\n  <h1><span class="g">{e(a["title"])}</span></h1>\n  <p class="lead">{e(a["lead"])}</p>\n</header>\n<main class="wrap article">\n')
+    body.append(f'<header class="wrap phero reveal">\n  <div class="kicker">{e(a.get("cat", "GTA 6").upper())} · {e(("UPDATED " if a.get("updated") else "") + fmt(a.get("updated", a["date"])).upper())}</div>\n  <h1><span class="g">{e(a["title"])}</span></h1>\n  <p class="lead">{e(a["lead"])}</p>\n</header>\n<main class="wrap article">\n')
     for n, (h, p) in enumerate(a["sections"], 1):
         body.append(f'  <section class="reveal"><h2><span class="n">{n:02d}</span>{e(h)}</h2><div class="glass"><p>{p}</p></div></section>\n')
     if a.get("faq"):
         body.append(f'  <section class="reveal"><h2><span class="n">❓</span>FAQ</h2><div class="glass">' + "".join(f"<h3>{e(q)}</h3><p>{x}</p>" for q, x in a["faq"]) + '</div></section>\n')
     src = " · ".join(f'<a href="{e(u)}" target="_blank" rel="noopener nofollow">{e(t)}</a>' for t, u in a["sources"])
-    UR = a.get("lang") == "ur"
-    note = (f'Zariye (sources): {src}. Maloomat {e(fmt(a["date"]))} ko check ki gayin; game updates ke baad tabdeel ho sakti hain. GamerBhai ek unofficial fan site hai, Rockstar Games se iska koi talluq nahi.' if UR else
+    UR = a.get("lang") == "ur"; CAT = a.get("cat", "GTA 6")
+    note = (f'Zariye (sources): {src}. Maloomat {e(fmt(a["date"]))} ko check ki gayin; game updates ke baad tabdeel ho sakti hain. ' + ("GamerBhai ek unofficial fan site hai, Rockstar Games se iska koi talluq nahi." if CAT == "GTA 6" else "GamerBhai ek independent site hai; zikr kiye gaye studios se iska koi talluq nahi.") if UR else
             f'Quellen: {src}. Stand: {e(a.get("updated", a["date"]))}; Details können sich mit Updates ändern. GamerBhai ist eine inoffizielle Fanseite und gehört nicht zu Rockstar Games.' if a.get("lang") == "de" else
-            f'Sources: {src}. Facts checked {e(fmt(a.get("updated", a["date"])))}; details can change with updates. GamerBhai is an unofficial fan site, not affiliated with Rockstar Games.')
+            f'Sources: {src}. Facts checked {e(fmt(a.get("updated", a["date"])))}; details can change with updates. ' + ('GamerBhai is an unofficial fan site, not affiliated with Rockstar Games.' if CAT == 'GTA 6' else 'GamerBhai is an independent site, not affiliated with the studios mentioned.'))
     body.append(f'  <section class="reveal"><div class="glass"><p class="note">{note}</p></div></section>\n')
-    same = [b for b in arts if b["slug"] != a["slug"] and b.get("lang", "en") == a.get("lang", "en")]
+    same = [b for b in arts if b["slug"] != a["slug"] and b.get("cat", "GTA 6") == CAT and b.get("lang", "en") == a.get("lang", "en")]
+    same += [b for b in arts if b["slug"] != a["slug"] and b.get("cat", "GTA 6") == CAT and b not in same]
     more = (same + [b for b in arts if b["slug"] != a["slug"] and b not in same])[:4]
-    body.append(f'  <section class="reveal"><h2><span class="n">📝</span>{"Aur GTA 6 guides" if UR else ("Mehr GTA 6 Guides" if a.get("lang") == "de" else "More GTA 6 articles")}</h2><div class="grid">' +
+    body.append(f'  <section class="reveal"><h2><span class="n">📝</span>{("Aur " + CAT + " articles") if UR else ("Mehr GTA 6 Guides" if a.get("lang") == "de" else "More " + CAT + " articles")}</h2><div class="grid">' +
                 "".join(f'<a class="glass tilt area" href="{b["slug"]}"><div class="pop"><div class="ic">{b["emoji"]}</div><h3>{e(b["title"])}</h3><p>{e(b["desc"][:110])}…</p></div></a>' for b in more) +
                 f'</div><p class="note"><a href="articles">{"Saare articles →" if UR else ("Alle Artikel →" if a.get("lang") == "de" else "All articles →")}</a></p></section>\n  <div class="ad reveal">Ad</div>\n</main>\n')
     body.append(FOOT)
@@ -86,7 +87,11 @@ hub = [HEAD.format(lang="en", stitle=st("GTA 6 Articles: News, Guides & Explaine
 hub.append('<header class="wrap phero reveal">\n  <div class="kicker">GAMERBHAI ARTICLES</div>\n  <h1><span class="g">GTA 6 Articles</span></h1>\n  <p class="lead">Short, fact-checked explainers on everything people are asking about GTA 6. New ones every week.</p>\n</header>\n<main class="wrap">\n  <section class="reveal"><div class="grid">')
 card = lambda a: f'<a class="glass tilt area" href="{a["slug"]}"><div class="pop"><div class="ic">{a["emoji"]}</div><h3>{e(a["title"])}</h3><p>{e(a["desc"][:120])}…</p><div class="go">{e(fmt(a["date"]))}</div></div></a>'
 ur = [a for a in arts if a.get("lang") == "ur"]
-hub.append("".join(card(a) for a in arts if a.get("lang") != "ur"))
+pop = [a for a in arts if a.get("cat", "GTA 6") != "GTA 6"]   # movies / pop culture (Dec 2026)
+hub.append("".join(card(a) for a in arts if a.get("lang") != "ur" and a not in pop))
+if pop:
+    hub.append('</div></section>\n  <section class="reveal" id="movies"><h2><span class="n">🎬</span>Movies &amp; pop culture</h2><p class="note">Trending films and shows: box office, release dates, runtimes and post-credits scenes.</p><div class="grid">')
+    hub.append("".join(card(a) for a in pop))
 if ur:   # Roman Urdu / Hindi guides get their own section
     hub.append('</div></section>\n  <section class="reveal" id="urdu"><h2><span class="n">🇵🇰</span>Roman Urdu / Hindi guides</h2><p class="note">GTA 6 guides asaan Urdu/Hindi mein: cheats, paise, missions, PC aur Online.</p><div class="grid">')
     hub.append("".join(card(a) for a in ur))
@@ -97,12 +102,14 @@ ip = os.path.join(SITE, "index.html")
 if os.path.exists(ip):
     home = open(ip, encoding="utf-8").read()
     if "<!--guides:start-->" in home:
-        en = [a for a in arts if a.get("lang") != "ur"][:6]; urd = [a for a in arts if a.get("lang") == "ur"][:4]
+        en = [a for a in arts if a.get("lang") != "ur" and a.get("cat", "GTA 6") == "GTA 6"][:6]; urd = [a for a in arts if a.get("lang") == "ur"][:4]
+        pop = [a for a in arts if a.get("cat", "GTA 6") != "GTA 6" and a.get("lang") != "ur"][:3]
         hubs = [("📖", "Full walkthrough", "walkthrough"), ("🎮", "All 17 cheat codes", "guides#cheats"), ("💰", "Money guide", "guides#money"),
                 ("📋", "Missables", "gta-6-missables"), ("📍", "100% tracker", "map"), ("💵", "Price by country", "countries"), ("🕹️", "GTA 5, San Andreas & older: cheats + missions", "gta-cheats"), ("🌐", "GTA Online: heists, missions, ranks", "gta-online")]
         blk = ('<!--guides:start-->\n  <section class="reveal"><h2><span class="n">04</span>Popular GTA 6 guides</h2>'
                '<div class="pops">' + "".join(f'<a class="pc" href="{h}"><div class="c">{i}</div><div class="p">{e(t)}</div></a>' for i, t, h in hubs) + '</div>'
                '<div class="grid">' + "".join(card(a) for a in en) + '</div>'
+               + ('<h3 style="margin-top:22px">🎬 Trending movies</h3><div class="grid">' + "".join(card(a) for a in pop) + '</div>' if pop else '')
                + ('<h3 style="margin-top:22px">🇵🇰 Urdu / Hindi guides</h3><div class="grid">' + "".join(card(a) for a in urd) + '</div>' if urd else '')
                + '<p class="note"><a href="articles">All articles →</a> · <a href="gta-6-chapter-1-walkthrough">Chapter guides →</a></p></section>\n<!--guides:end-->')
         home = re.sub(r"<!--guides:start-->.*?<!--guides:end-->", lambda m: blk, home, flags=re.S)
