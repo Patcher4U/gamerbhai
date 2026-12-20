@@ -179,7 +179,7 @@ function applyText(){
   const page = PAGES.find(p => p.id === PAGE);
   // English keeps the hand-written SEO title from the HTML; other languages get a translated one
   if (!window.__seoTitle) window.__seoTitle = document.title;
-  if (page && !document.body.dataset.seo) document.title = lang === "en" ? window.__seoTitle : (PAGE === "home" ? "GTA 6" : tr(page.nav) + " – GTA 6") + " | GamerBhai";
+  if (page && !document.body.dataset.seo) document.title = lang === "en" ? window.__seoTitle : (PAGE === "home" ? "GamerBhai – " + tr("hH1a") : tr(page.nav) + " | GamerBhai");
   updateHud(false);
 }
 
@@ -266,11 +266,11 @@ function pageName(href){
 }
 /* ---------- first-visit boot screen: GTA-style loading screen with original illustrated scenes (no Rockstar art) ---------- */
 const BOOT_SCENES = ["img/boot/scene1.webp", "img/boot/scene2.webp", "img/boot/scene3.webp", "img/boot/scene4.webp"]; // original AI-painted GamerBhai art (no Rockstar art)
-const BOOT_FILES = ["Streaming Vice City textures (.ytd)", "Loading Leonida map tiles (.ymap)", "Tuning radio stations (.awc)", "Spawning traffic (.ymt)", "Planting palm trees (.ydr)", "Decrypting cheat codes (.gxt2)", "Fueling the getaway car (.yft)", "Waking up Lucia & Jason (.ped)"];
+const BOOT_FILES = ["Streaming Vice City textures (.ytd)", "Loading Leonida map tiles (.ymap)", "Tuning radio stations (.awc)", "Spawning traffic (.ymt)", "Planting palm trees (.ydr)", "Decrypting cheat codes (.gxt2)", "Fueling the getaway car (.yft)", "Popping the popcorn (.mov)"];
 function bootScreen(done){
   const b = document.createElement("div"); b.className = "boot"; b.id = "boot";
   b.innerHTML = `<div class="bslides">${BOOT_SCENES.map((s, i) => `<div class="bslide${i ? "" : " on"}"><img src="${s}" alt="" decoding="async"${i ? ' loading="eager"' : ' fetchpriority="high"'}></div>`).join("")}</div><div class="btint"></div>
-    <div class="blogo"><span>GAMER</span><span>BHAI</span><em>GTA 6 GUIDE</em></div>
+    <div class="blogo"><span>GAMER</span><span>BHAI</span><em>GAMES · MOVIES</em></div>
     <button class="bskip" type="button">Skip ›</button>
     <div class="bload"><i class="bspin"></i><b>LOADING (<span id="bpct">0</span>%)</b><small id="bfile">${BOOT_FILES[0]}</small></div>
     <div class="bready" id="bready">READY TO START</div><div class="bbar"><i id="bbar"></i></div>`;
