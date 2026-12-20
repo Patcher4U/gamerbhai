@@ -87,8 +87,12 @@ hub = [HEAD.format(lang="en", stitle=st("Games & Movies Articles: News, Guides &
 hub.append('<header class="wrap phero reveal">\n  <div class="kicker">GAMERBHAI ARTICLES</div>\n  <h1><span class="g">Games &amp; Movies Articles</span></h1>\n  <p class="lead">Short, fact-checked explainers on what people are asking about right now – GTA 6 and other games first, plus the biggest movies. New ones every week.</p>\n</header>\n<main class="wrap">\n  <section class="reveal"><div class="grid">')
 card = lambda a: f'<a class="glass tilt area" href="{a["slug"]}"><div class="pop"><div class="ic">{a["emoji"]}</div><h3>{e(a["title"])}</h3><p>{e(a["desc"][:120])}…</p><div class="go">{e(fmt(a["date"]))}</div></div></a>'
 ur = [a for a in arts if a.get("lang") == "ur"]
-pop = [a for a in arts if a.get("cat", "GTA 6") != "GTA 6"]   # movies / pop culture (Dec 2026)
-hub.append("".join(card(a) for a in arts if a.get("lang") != "ur" and a not in pop))
+pop = [a for a in arts if a.get("cat", "GTA 6") not in ("GTA 6", "Games")]   # movies / pop culture (Dec 2026)
+games = [a for a in arts if a.get("cat") == "Games" and a.get("lang") != "ur"]   # other games (Dec 2026)
+hub.append("".join(card(a) for a in arts if a.get("lang") != "ur" and a not in pop and a not in games))
+if games:
+    hub.append('</div></section>\n  <section class="reveal" id="games"><h2><span class="n">🎮</span>More games</h2><p class="note">Big news from beyond GTA 6: release dates, free editions, characters and showcases.</p><div class="grid">')
+    hub.append("".join(card(a) for a in games))
 if pop:
     hub.append('</div></section>\n  <section class="reveal" id="movies"><h2><span class="n">🎬</span>Movies &amp; pop culture</h2><p class="note">Trending films and shows: box office, release dates, runtimes and post-credits scenes.</p><div class="grid">')
     hub.append("".join(card(a) for a in pop))
