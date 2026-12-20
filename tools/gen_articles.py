@@ -81,10 +81,10 @@ for i, a in enumerate(arts):
     open(os.path.join(SITE, a["slug"] + ".html"), "w", encoding="utf-8").write("".join(body))
 
 # hub page
-ld = {"@context": "https://schema.org", "@type": "CollectionPage", "name": "GTA 6 Articles", "url": BASE + "articles"}
-hub = [HEAD.format(lang="en", stitle=st("GTA 6 Articles: News, Guides & Explainers"), title="GTA 6 Articles – News, Guides & Explainers", desc="Original GTA 6 articles: reviews, sales, Easter eggs, fastest cars, radio, performance, patches, map size, PC and Online news.",
+ld = {"@context": "https://schema.org", "@type": "CollectionPage", "name": "GamerBhai Articles: Games & Movies", "url": BASE + "articles"}
+hub = [HEAD.format(lang="en", stitle=st("Games & Movies Articles: News, Guides & Explainers"), title="Games & Movies Articles – News, Guides & Explainers", desc="Original, fact-checked articles on trending games and movies: GTA 6 news and guides, box office, release dates and post-credits scenes, in English and Roman Urdu.",
                    url=BASE + "articles", ogtype="website", ld=json.dumps(ld), page="articles")]
-hub.append('<header class="wrap phero reveal">\n  <div class="kicker">GAMERBHAI ARTICLES</div>\n  <h1><span class="g">GTA 6 Articles</span></h1>\n  <p class="lead">Short, fact-checked explainers on everything people are asking about GTA 6. New ones every week.</p>\n</header>\n<main class="wrap">\n  <section class="reveal"><div class="grid">')
+hub.append('<header class="wrap phero reveal">\n  <div class="kicker">GAMERBHAI ARTICLES</div>\n  <h1><span class="g">Games &amp; Movies Articles</span></h1>\n  <p class="lead">Short, fact-checked explainers on what people are asking about right now – GTA 6 and other games first, plus the biggest movies. New ones every week.</p>\n</header>\n<main class="wrap">\n  <section class="reveal"><div class="grid">')
 card = lambda a: f'<a class="glass tilt area" href="{a["slug"]}"><div class="pop"><div class="ic">{a["emoji"]}</div><h3>{e(a["title"])}</h3><p>{e(a["desc"][:120])}…</p><div class="go">{e(fmt(a["date"]))}</div></div></a>'
 ur = [a for a in arts if a.get("lang") == "ur"]
 pop = [a for a in arts if a.get("cat", "GTA 6") != "GTA 6"]   # movies / pop culture (Dec 2026)
@@ -106,7 +106,10 @@ if os.path.exists(ip):
         pop = [a for a in arts if a.get("cat", "GTA 6") != "GTA 6" and a.get("lang") != "ur"][:3]
         hubs = [("📖", "Full walkthrough", "walkthrough"), ("🎮", "All 17 cheat codes", "guides#cheats"), ("💰", "Money guide", "guides#money"),
                 ("📋", "Missables", "gta-6-missables"), ("📍", "100% tracker", "map"), ("💵", "Price by country", "countries"), ("🕹️", "GTA 5, San Andreas & older: cheats + missions", "gta-cheats"), ("🌐", "GTA Online: heists, missions, ranks", "gta-online")]
-        blk = ('<!--guides:start-->\n  <section class="reveal"><h2><span class="n">04</span>Popular GTA 6 guides</h2>'
+        trend = [a for a in arts if a.get("lang") != "ur"][:6]   # newest across all categories
+        blk = ('<!--guides:start-->\n  <section class="reveal"><h2><span class="n">04</span>Trending now</h2>'
+               '<div class="grid">' + "".join(card(a) for a in trend) + '</div></section>\n'
+               '  <section class="reveal"><h2><span class="n">05</span>Popular GTA 6 guides</h2>'
                '<div class="pops">' + "".join(f'<a class="pc" href="{h}"><div class="c">{i}</div><div class="p">{e(t)}</div></a>' for i, t, h in hubs) + '</div>'
                '<div class="grid">' + "".join(card(a) for a in en) + '</div>'
                + ('<h3 style="margin-top:22px">🎬 Trending movies</h3><div class="grid">' + "".join(card(a) for a in pop) + '</div>' if pop else '')

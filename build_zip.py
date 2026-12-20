@@ -25,7 +25,8 @@ for fn in os.listdir(src):
         # speed: Google Fonts must not block rendering (slow/blocked in some countries) -> load async, show fallback font first
         t = re.sub(r'<link href="(https://fonts\.googleapis\.com/css2\?[^"]+)" rel="stylesheet">',
                    lambda m: '<link rel="preload" as="style" href="' + m.group(1) + '" onload="this.onload=null;this.rel=\'stylesheet\'"><noscript><link rel="stylesheet" href="' + m.group(1) + '"></noscript>', t)
-        if 'id="ssrBar"' not in t and _pages:
+        if _pages:  # (re)build the static menu every time so nav changes reach every page
+            t = re.sub(r'\n?<div class="bar" id="ssrBar">.*?</nav></div></div>', "", t, count=1, flags=re.S)
             t = re.sub(r'(<body[^>]*>)', lambda m: m.group(1) + "\n" + ssr_bar(fn), t, count=1)
         if fn == "index.html":  # speed: self-host three.js (cdnjs is slow/blocked in some countries) and let all scripts load without blocking first paint
             t = re.sub(r'<script src="https://cdnjs\.cloudflare\.com/ajax/libs/three\.js/r128/three\.min\.js"></script>', '<script defer src="/js/three.min.js"></script>', t)
