@@ -115,6 +115,8 @@ rp = os.path.join(SITE, "_redirects"); r = read(rp).replace(DYN, "")
 r = re.sub(re.escape(BEGIN) + r".*?" + re.escape(END) + r"\n?", "", r, flags=re.S).rstrip("\n") + "\n"
 r = re.sub(r"^(/\S+) /(\S+) 301$", lambda m: f"{m.group(1)} /{R.get(m.group(2), m.group(2))} 301", r, flags=re.M)   # no redirect chains
 r += BEGIN + "\n" + "".join(f"/{s} /{t} 301\n" for s, t in sorted(R.items())) + END + "\n" + DYN
+to = dict(re.findall(r"^/(\S+) /(\S+) 301$", r, flags=re.M))
+r = re.sub(r"^(/[^:\s]+) /(\S+) 301$", lambda m: f"{m.group(1)} /{to.get(m.group(2), m.group(2))} 301", r, flags=re.M)   # older hand-written rules
 write(rp, r)
 static = sum(1 for l in r.splitlines() if l.startswith("/")) - 1
 assert static < 2000, f"{static} static redirects: Cloudflare Pages ignores everything after 2,000"
