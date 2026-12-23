@@ -887,4 +887,4 @@ a[data-u],.article .glass p a[data-u]{color:inherit;text-decoration:none;cursor:
 a.glass[data-u]{opacity:.72}
 
 /* reading pages: keep the game HUD and mini-map off the text (phone menu button stays) */
-body[data-page="article"] :is(.hud,.radar,.rbars),body[data-page="char"] :is(.hud,.radar,.rbars),body[data-page="walkthrough"] :is(.hud,.radar,.rbars),body[data-page="guides"] :is(.hud,.radar,.rbars){display:none}
+body[data-page="article"] :is(.hud,.radar,.rbars),body[data-page="char"] :is(.hud,.radar,.rbars),body[data-page="walkthrough"] :is(.hud,.radar,.rbars),body[data-page="guides"] :is(.hud,.radar,.rbars),body[data-page="story"] :is(.hud,.radar,.rbars){display:none}

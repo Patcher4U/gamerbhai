@@ -108,7 +108,7 @@ if os.path.exists(ip):
     if "<!--guides:start-->" in home:
         en = [a for a in arts if a.get("lang") != "ur" and a.get("cat", "GTA 6") == "GTA 6"][:6]; urd = [a for a in arts if a.get("lang") == "ur"][:4]
         pop = [a for a in arts if a.get("cat", "GTA 6") not in ("GTA 6", "Games") and a.get("lang") != "ur"][:3]
-        hubs = [("📖", "Full walkthrough", "walkthrough"), ("🎮", "All 17 cheat codes", "guides#cheats"), ("💰", "Money guide", "guides#money"),
+        hubs = [("📖", "Full walkthrough", "walkthrough"), ("🎮", "All 18 cheat codes", "guides#cheats"), ("💰", "Money guide", "guides#money"),
                 ("📋", "Missables", "gta-6-missables"), ("📍", "100% tracker", "map"), ("💵", "Price by country", "countries"), ("🕹️", "GTA 5, San Andreas & older: cheats + missions", "gta-cheats"), ("🌐", "GTA Online: heists, missions, ranks", "gta-online")]
         trend = [a for a in arts if a.get("lang") != "ur"][:6]   # newest across all categories
         blk = ('<!--guides:start-->\n  <section class="reveal"><h2><span class="n">04</span>Trending now</h2>'

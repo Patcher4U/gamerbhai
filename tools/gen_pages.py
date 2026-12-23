@@ -163,7 +163,7 @@ for ch in cheats:
     body += sec("03", "How to enter it", '<ol><li>Press <b>Up</b> on the D-pad to pull out the phone.</li><li>Hold <b>L1 + R1</b> (PS5) or <b>LB + RB</b> (Xbox Series X|S).</li><li>Keep holding and type the D-pad code above.</li></ol><div class="warnbox">⚠️ While a cheat is on, <b>trophies/achievements are off and you can\'t save</b>. Save first, then reload your clean save.</div>')
     rel = [c for c in cheats if c is not ch and GROUP(c["name"]) == grp] or [c for c in cheats if c is not ch][:4]
     body += f'  <section class="reveal"><h2><span class="n">04</span>More {e(grp.lower())} cheats</h2><div class="grid">' + "".join(
-        f'<a class="glass tilt area" href="{c["slug"]}"><div class="pop"><div class="ic">{c["emoji"]}</div><h3>{e(c["name"])}</h3><p class="code">{c["code"]}</p></div></a>' for c in rel[:6]) + '</div><p class="note"><a href="guides#cheats">All 17 confirmed cheats →</a></p></section>\n'
+        f'<a class="glass tilt area" href="{c["slug"]}"><div class="pop"><div class="ic">{c["emoji"]}</div><h3>{e(c["name"])}</h3><p class="code">{c["code"]}</p></div></a>' for c in rel[:6]) + '</div><p class="note"><a href="guides#cheats">All 18 confirmed cheats →</a></p></section>\n'
     body += sec("★", "Sources", '<p class="note">Codes are only listed when several guides give the identical sequence (Vice, GTABase, KeenGamer, GamerTweak, Beebom). Unofficial fan guide, not affiliated with Rockstar Games.</p>')
     ld = [crumbs([("Home", ""), ("Cheats", "guides#cheats"), (n, ch["slug"])]),
           {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [

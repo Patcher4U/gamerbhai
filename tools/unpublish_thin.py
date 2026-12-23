@@ -25,6 +25,11 @@ GAMES = ["gta-chinatown-wars", "gta-liberty-city-stories", "gta-vice-city-storie
          "gta-advance", "gta-london-1969", "gta-4-tlad", "gta-4-tbogt", "gta-6", "gta-5", "gta-4", "gta-3", "gta-2", "gta-1"]
 FIXED = {"gta-the-lost-and-damned-missions": "gta-4-missions", "gta-advance-missions": "guides", "gta-2-cheats": "gta-cheats",
          "gta-london-1969-cheats": "gta-cheats", "gta-5-safehouses": "gta-5-100-percent-completion"}
+# 23 Dec 2026 (approved by Talha): 31 short GTA 6 pages merged into three full guides. Links to them go to the guide instead of being
+# unlinked; the guide itself drops them. gen_pages.py still makes these pages, they are taken off again here.
+MERGED = {"gta-6-prologue-walkthrough": "walkthrough#ch0", **{f"gta-6-chapter-{n}-walkthrough": f"walkthrough#ch{n}" for n in range(1, 6)},
+          **{"gta-6-" + c: "story#" + c for c in ("jason-duval", "lucia-caminos", "brian-heder", "cal-hampton", "boobie-ike", "drequan-priest", "real-dimez", "raul-bautista")}}
+CHEATS6 = "how-to-unlock-gta-6-cheats"
 # hub wording that promised a page for every entry
 TEXT = [("How to enter them, one page per cheat.", "How to enter them."),
         (" – one page per cheat", ""), (" (one page per mission)", ""), ('<p class="note">. ', '<p class="note">'),
@@ -45,9 +50,13 @@ if "--add-thin" in sys.argv:
     store["commit"] = subprocess.run(["git", "rev-parse", "HEAD"], cwd=ROOT, check=True, capture_output=True, text=True).stdout.strip()
     for s, h in pages.items():
         if re.search(r'data-page="(?:thin|doorway)"', h): R[s] = ""
+MERGED.update({s: CHEATS6 for s in set(pages) | set(R) if re.fullmatch(r"gta-6-.+-cheat", s)})
+for s in MERGED:
+    if s in pages: R.setdefault(s, "")
 live = {s for s in pages if s not in R}
 
 def target(s):
+    if s in MERGED: return MERGED[s]
     if s in FIXED: return FIXED[s]
     if s.startswith("gta-6-price-in-"): return "countries"
     g = next((g for g in GAMES if s.startswith(g + "-")), None); c = []
@@ -82,7 +91,15 @@ def crumbs(m):   # JSON-LD breadcrumbs must not point at a removed page
             b["itemListElement"] = [i for i in b["itemListElement"] if str(i.get("item") or i.get("url") or "").rsplit("/", 1)[-1] not in R]
             for n, i in enumerate(b["itemListElement"], 1): i["position"] = n
     return m.group(1) + json.dumps(d, ensure_ascii=False) + "</script>"
+def merged(m, slug):
+    t = MERGED.get(m.group(2))
+    if not t or m.group(2) not in R: return m.group(0)
+    if t.split("#")[0] == slug: return re.sub(r" - chapter guide$", "", m.group(4))
+    return f'<a{m.group(1)} href="{t}"{m.group(3)}>{m.group(4)}</a>'
 def unlink(h, slug):
+    if "gta-6-" in h:   # code tables: the cheat name is enough, one link under the table leads to the full guide
+        h = re.sub(r"(<td>[^<]*)" + ANCHOR.pattern + r"(?=</td>)", lambda m: m.group(1) + m.group(5) if MERGED.get(m.group(3)) == CHEATS6 and m.group(3) in R else m.group(0), h, flags=re.S)
+        h = ANCHOR.sub(lambda m: merged(m, slug), h)
     h = re.sub(r'(<script[^>]*ld\+json[^>]*>)(.*?)</script>', crumbs, h, flags=re.S)
     h = re.sub(r'([ \t]*<p class="note"[^>]*>)((?:(?!</p>).)*)(</p>\n?)', note, h, flags=re.S)
     h = re.sub(r"<li\b[^>]*>\s*" + ANCHOR.pattern + r"\s*</li>\n?", lambda m: "" if dead(m) else m.group(0), h, flags=re.S)
