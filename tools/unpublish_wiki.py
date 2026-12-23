@@ -67,7 +67,10 @@ else: changed = 0
 rp = os.path.join(SITE, "_redirects"); r = open(rp, encoding="utf-8").read()
 r = re.sub(re.escape(BEGIN) + r".*?" + re.escape(END) + r"\n?", "", r, flags=re.S).rstrip("\n") + "\n"
 if unpub:
-    r += BEGIN + "\n" + "".join(f"/{s} /{t} 301\n/{s}.html /{t} 301\n" for s, t in sorted(unpub.items())) + END + "\n"
+    r += BEGIN + "\n" + "".join(f"/{s} /{t} 301\n" for s, t in sorted(unpub.items())) + END + "\n"
 open(rp, "w", encoding="utf-8").write(r)
 json.dump(unpub, open(STORE, "w", encoding="utf-8"), indent=1, sort_keys=True)
 print(f"unpublished {len(wiki)} wiki pages now, {len(unpub)} total in redirects; unlinked on {changed} pages")
+# 23 Dec 2026: the thin pages Talha chose to remove (tools/removed_thin.json) go last, together with the .html rule.
+import subprocess
+subprocess.run([sys.executable, "-I", os.path.join(HERE, "unpublish_thin.py"), SITE], check=True)
