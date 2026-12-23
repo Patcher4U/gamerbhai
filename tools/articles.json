@@ -5411,12 +5411,12 @@
  },
  {
   "slug": "gta-6-next-update",
-  "date": "2026-12-10",
+  "date": "2026-12-24",
   "emoji": "📅",
   "title": "When Is the Next GTA 6 Update? Patch Schedule So Far",
   "seo": "Next GTA 6 Update Date",
-  "desc": "When is the next GTA 6 update? Rockstar doesn't announce dates. So far: 1.002.002 on 23 Nov, 1.003.000 on 30 Nov and 1.003.001 on 8 Dec – roughly one patch a week. Updated 10 December 2026.",
-  "lead": "GTA 6 has had three patches in its first three weeks. Rockstar never announces the next date in advance, but the pattern so far tells you what to expect.",
+  "desc": "When is the next GTA 6 update? Rockstar doesn't announce dates. Three patches came in November and early December (23 Nov, 30 Nov, 8 Dec), then none for over two weeks. Update 1.004 is unconfirmed. Updated 24 December 2026.",
+  "lead": "GTA 6 had three patches in its first three weeks, then the weekly rhythm stopped: as of 24 December 2026 there has been no new update since 8 December. Here is where things stand and what players are waiting for.",
   "sections": [
    [
     "Every GTA 6 update so far",
@@ -5424,11 +5424,15 @@
    ],
    [
     "When will the next one come?",
-    "Rockstar has not announced a date. All three patches came out on a <b>Monday</b>, about a week apart, so many players expect the next one on a Monday in mid-December – but that is a guess from the pattern, not a promise. Before the holidays, game studios often release one last fix and then pause until January."
+    "Rockstar has not announced a date. The first three patches came out on a <b>Monday</b>, about a week apart, but that pattern broke after 8 December: Game Rant noted on 18 December that no update had arrived for ten days, and PlayFront reported on 21 December that the studio was still silent about its timeline. Nothing had been released by 24 December either. Rockstar has said nothing about a holiday break, but if no patch lands this week, many outlets expect the next one only in January 2027. Treat any \"1.004 release date\" you see online as a guess until Rockstar posts patch notes."
    ],
    [
-    "What players want fixed next",
-    "Reports on forums and social media point to remaining mission bugs, autosave problems and performance on base consoles. If a mission is stuck, try our <a href=\"walkthrough\">GTA 6 walkthrough</a> for the exact start point first."
+    "Is update 1.004 coming?",
+    "Update 1.004 is what players call the next patch, but it is <b>not officially confirmed</b> and has no notes yet. The fixes most often requested on Reddit, as summed up by PlayFront, are:<ul><li><b>Police AI</b> – getting a wanted level for defending yourself while aggressive NPCs face no police reaction</li><li><b>Outfits</b> – saved outfits disappearing, and equipped armour overwriting saved sets</li><li><b>Races</b> – rubber-band AI that catches up unfairly near the finish line</li><li>A fishing-bait notice that stays on screen</li><li>More ways to skip time than driving to a safehouse, and a separate volume slider for car radio</li></ul>Older open issues reported by other sites include blurriness on some PS5 setups and a first-person camera glitch. Rockstar has not confirmed fixes for any of these yet."
+   ],
+   [
+    "What you can do meanwhile",
+    "If a mission will not start or keeps failing, check our <a href=\"walkthrough\">GTA 6 walkthrough</a> for the exact start point and requirements first – many \"bugs\" are missions that need an earlier step. It also helps to make a manual save before long missions instead of relying only on autosave."
    ],
    [
     "New content?",
@@ -5442,7 +5446,7 @@
   "faq": [
    [
     "When is the next GTA 6 update?",
-    "Rockstar hasn't announced it. Past patches came on Mondays about a week apart (23 Nov, 30 Nov, 8 Dec)."
+    "Rockstar hasn't announced it. Patches came on 23 Nov, 30 Nov and 8 Dec 2026; none had followed by 24 December, so the next one may slip into January 2027."
    ],
    [
     "What is the latest GTA 6 update?",
@@ -5451,6 +5455,10 @@
    [
     "Has any GTA 6 update added new content?",
     "No. All updates so far only fix bugs."
+   ],
+   [
+    "Is GTA 6 update 1.004 confirmed?",
+    "No. 1.004 is the expected name of the next patch, but Rockstar has not announced it or published patch notes."
    ]
   ],
   "sources": [
@@ -5461,6 +5469,18 @@
    [
     "Game Rant: GTA 6 future updates",
     "https://gamerant.com/gta-6-future-updates-release-december-7-2026/"
+   ],
+   [
+    "Game Rant: new GTA 6 updates have slowed down (18 Dec)",
+    "https://gamerant.com/new-gta-6-updates-slowing-down/"
+   ],
+   [
+    "PlayFront: last chance for a patch before Christmas (21 Dec)",
+    "https://playfront.de/en/gta-6-letzte-chance-auf-einen-patch-vor-weihnachten-spieler-warten-auf-wichtige-fixes/"
+   ],
+   [
+    "tbreak: every GTA 6 update",
+    "https://tbreak.com/gta-6-update/"
    ]
   ]
  },
