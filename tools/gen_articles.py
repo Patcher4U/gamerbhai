@@ -31,10 +31,10 @@ HEAD = """<!doctype html>
 <link rel="icon" type="image/png" href="/img/icons/icon-192.png">
 <link rel="apple-touch-icon" href="/img/icons/apple-touch-icon.png">
 <link rel="manifest" href="/manifest.webmanifest">
-<meta name="theme-color" content="#12061f">
+<meta name="theme-color" content="#150d2b">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;800&family=Inter:wght@400;600;700&family=Noto+Sans+Arabic:wght@400;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@200..900&family=Instrument+Sans:wght@400..700&family=Noto+Sans+Arabic:wght@400;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css?v=1">
 <script type="application/ld+json">{ld}</script>
 </head>
@@ -62,6 +62,7 @@ for i, a in enumerate(arts):
     body = [HEAD.format(lang={"ur": "ur-Latn"}.get(a.get("lang", "en"), a.get("lang", "en")), stitle=e(st(a.get("seo") or a["title"])), title=e(a["title"]), desc=e(a["desc"]), url=url, ogtype="article", ld=json.dumps([ld] + ([{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": strip(x)}} for q, x in a["faq"]]}] if a.get("faq") else []), ensure_ascii=False), page="article")]
     body.append(f'<header class="wrap phero reveal">\n  <div class="kicker">{e(a.get("cat", "GTA 6").upper())} · {e(("UPDATED " if a.get("updated") else "") + fmt(a.get("updated", a["date"])).upper())}</div>\n  <h1><span class="g">{e(a["title"])}</span></h1>\n  <p class="lead">{e(a["lead"])}</p>\n</header>\n<main class="wrap article">\n')
     for n, (h, p) in enumerate(a["sections"], 1):
+        p = re.sub(r"<td>(\d{1,2}) ([A-Z][a-z]{2})</td>", r"<td>\1&nbsp;\2</td>", p)   # dates stay on one line on phones
         body.append(f'  <section class="reveal"><h2><span class="n">{n:02d}</span>{e(h)}</h2><div class="glass"><p>{p}</p></div></section>\n')
     if a.get("faq"):
         body.append(f'  <section class="reveal"><h2><span class="n">❓</span>FAQ</h2><div class="glass">' + "".join(f"<h3>{e(q)}</h3><p>{x}</p>" for q, x in a["faq"]) + '</div></section>\n')
@@ -106,8 +107,9 @@ ip = os.path.join(SITE, "index.html")
 if os.path.exists(ip):
     home = open(ip, encoding="utf-8").read()
     if "<!--guides:start-->" in home:
-        en = [a for a in arts if a.get("lang") != "ur" and a.get("cat", "GTA 6") == "GTA 6"][:6]; urd = [a for a in arts if a.get("lang") == "ur"][:4]
-        pop = [a for a in arts if a.get("cat", "GTA 6") not in ("GTA 6", "Games") and a.get("lang") != "ur"][:3]
+        shown = {a["slug"] for a in [a for a in arts if a.get("lang") != "ur"][:6]}   # in "Trending now": not repeated below
+        en = [a for a in arts if a.get("lang") != "ur" and a.get("cat", "GTA 6") == "GTA 6" and a["slug"] not in shown][:6]; urd = [a for a in arts if a.get("lang") == "ur"][:4]
+        pop = [a for a in arts if a.get("cat", "GTA 6") not in ("GTA 6", "Games") and a.get("lang") != "ur" and a["slug"] not in shown][:3]
         hubs = [("📖", "Full walkthrough", "walkthrough"), ("🎮", "All 18 cheat codes", "guides#cheats"), ("💰", "Money guide", "guides#money"),
                 ("📋", "Missables", "gta-6-missables"), ("📍", "100% tracker", "map"), ("💵", "Price by country", "countries"), ("🕹️", "GTA 5, San Andreas & older: cheats + missions", "gta-cheats"), ("🌐", "GTA Online: heists, missions, ranks", "gta-online")]
         trend = [a for a in arts if a.get("lang") != "ur"][:6]   # newest across all categories

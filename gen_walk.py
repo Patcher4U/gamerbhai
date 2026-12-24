@@ -95,10 +95,10 @@ page = f'''<!doctype html>
 <meta property="og:title" content="GTA 6 Walkthrough – All Story Missions in Order">
 <meta property="og:description" content="Every GTA 6 chapter and mission in order, with missable side missions flagged.">
 <meta property="og:type" content="article">
-<meta name="theme-color" content="#12061f">
+<meta name="theme-color" content="#150d2b">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;800&family=Inter:wght@400;600;700&family=Noto+Sans+Arabic:wght@400;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@200..900&family=Instrument+Sans:wght@400..700&family=Noto+Sans+Arabic:wght@400;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 <script type="application/ld+json">{ld}</script>
 </head>

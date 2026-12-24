@@ -1,5 +1,546 @@
 [
  {
+  "slug": "new-ps5-first-things-to-do",
+  "date": "2026-12-24",
+  "emoji": "🎁",
+  "cat": "Games",
+  "title": "Got a New PS5? 8 Things to Do First, From Moving Your PS4 Saves to Safe Settings",
+  "seo": "New PS5? 8 Things to Do First (Setup Guide)",
+  "desc": "New PS5 for Christmas? Update it, move your PS4 games and saves, protect your account, set spending limits for children and avoid losing your refund.",
+  "lead": "A new PS5 works out of the box, but ten minutes in the right menus can save you lost saves, a hacked account or a surprise bill. Do these in order.",
+  "sections": [
+   [
+    "1. Update the console",
+    "Go to <b>Settings > System > System Software > System Software Update and Settings</b>. If you see Update Available, install it. Do this before you put in a disc, because big games may also want their own update."
+   ],
+   [
+    "2. Move your PS4 or old PS5 data",
+    "<ol><li>Sign in to the same account on both consoles</li><li>Update the old console and sync its trophies</li><li>Put both on the same network and leave them switched on</li><li>On the new PS5 open <b>Settings > System > System Software > Data Transfer</b></li></ol><p>Do this <b>before</b> you start playing. Only one old console can transfer to a PS5, and a child account cannot do it during the first setup.</p>"
+   ],
+   [
+    "3. Lock your account",
+    "Open <b>Settings > Users and Accounts > Security > 2-Step Verification</b>. An authenticator app is a good choice. Write down the backup codes and keep them on paper, because you need them if you lose your phone. Account thefts are in the news right now, so read our <a href=\"psn-account-security-warning\">PSN security guide</a> too."
+   ],
+   [
+    "4. Set limits if a child will use it",
+    "Create a child account, then open <b>Settings > Family and Parental Controls > Family Management</b>. The monthly spending limit for a child starts at zero, and what they spend comes out of the family manager's wallet. You can also set playtime and age levels there. Do not let a child use your adult account, because none of these limits apply to it."
+   ],
+   [
+    "5. Know the refund rule before you download",
+    "PlayStation gives refunds within <b>14 days</b> of buying a game, but only if you have <b>not started downloading or streaming it</b>. If you are unsure about a game, watch some gameplay first and download later."
+   ],
+   [
+    "6. Check your storage",
+    "Look in <b>Settings > Storage</b>. GTA 6 and other big games fill the drive quickly. You can add an M.2 SSD, but check these before you buy one:<ul><li>PCIe Gen4 x4 NVMe, not SATA</li><li>250 GB to 8 TB</li><li>5,500 MB/s or faster is recommended</li><li>It must have a heatsink</li></ul><p>A normal USB drive can store PS5 games, but they have to be moved back before you play them. PS4 games run from it directly.</p>"
+   ],
+   [
+    "7. Save some electricity",
+    "Look in <b>Settings > System > Power Saving</b>. You can choose what stays on in rest mode and turn on Power Saver for games that support it."
+   ],
+   [
+    "8. No internet, or the update is stuck?",
+    "On Christmas Day the network can be busy. If a download stops, press the PS button, open Downloads/Uploads, pick the update and try again. You can also update from a USB stick with the file from PlayStation's website: the folder must be called PS5, with a folder called UPDATE inside it."
+   ],
+   [
+    "What should you play first?",
+    "<ul><li><b>GTA 6:</b> start with our <a href=\"walkthrough\">story walkthrough</a></li><li><b>On a budget:</b> see the <a href=\"ps-plus-january-2027-games\">PS Plus games for January</a></li><li><b>Moving from PS4:</b> read about <a href=\"gta-6-ps4-to-ps5-upgrades\">changing to PS5 for GTA 6</a></li></ul><p>Roman Urdu: <a href=\"new-ps5-setup-urdu\">Naya PS5 liya hai?</a></p>"
+   ]
+  ],
+  "faq": [
+   [
+    "Can I transfer PS4 games to PS5?",
+    "Yes, with Data Transfer over your home network. Do it before you start playing on the new console."
+   ],
+   [
+    "Can I get a refund after downloading a PS5 game?",
+    "Normally no. The refund rule needs the game not to have been downloaded or streamed, unless it is faulty."
+   ],
+   [
+    "Which SSD works in a PS5?",
+    "A PCIe Gen4 x4 M.2 NVMe drive with a heatsink, from 250 GB to 8 TB."
+   ]
+  ],
+  "sources": [
+   [
+    "PlayStation: transfer data from PS4 or PS5",
+    "https://www.playstation.com/en-us/support/hardware/transfer-games-saved-data-ps4-ps5/"
+   ],
+   [
+    "PlayStation: update PS5 system software",
+    "https://www.playstation.com/en-us/support/hardware/ps5/system-software/"
+   ],
+   [
+    "PlayStation: 2-step verification",
+    "https://www.playstation.com/en-us/support/account/2sv-psn-login/"
+   ],
+   [
+    "PlayStation: spending limits for children",
+    "https://www.playstation.com/en-us/support/account/ps5-parental-controls-spending-limits/"
+   ],
+   [
+    "PlayStation: refunds",
+    "https://www.playstation.com/en-us/support/store/ps-store-refund-request/"
+   ],
+   [
+    "PlayStation: M.2 SSD requirements",
+    "https://www.playstation.com/en-us/support/hardware/ps5-install-m2-ssd/"
+   ]
+  ]
+ },
+ {
+  "slug": "new-ps5-setup-urdu",
+  "date": "2026-12-24",
+  "emoji": "🎁",
+  "cat": "Games",
+  "lang": "ur",
+  "title": "Naya PS5 Liya Hai? Sab Se Pehle Yeh 6 Kaam Karein (Roman Urdu)",
+  "seo": "Naya PS5 Setup: Pehle 6 Kaam (Roman Urdu)",
+  "desc": "Naya PS5 liya hai? Update, PS4 ka data, account ki hifazat, bachon ki limit, refund ka asool aur storage – sab kuch asaan Roman Urdu mein.",
+  "lead": "Naya PS5 lagate hi game shuru karne ka dil karta hai, lekin pehle das minute yeh kaam kar lein. Baad mein save, paise ya account khone ka dar kam ho jayega.",
+  "sections": [
+   [
+    "1. Pehle update karein",
+    "<b>Settings > System > System Software > System Software Update and Settings</b> mein jayein aur update laga lein."
+   ],
+   [
+    "2. PS4 ka data le aayein",
+    "Dono consoles par ek hi account hona chahiye aur dono ek hi WiFi par hon. Phir PS5 par <b>Settings > System > System Software > Data Transfer</b> kholein. Yeh kaam khelna shuru karne se <b>pehle</b> karein."
+   ],
+   [
+    "3. Account mehfooz karein",
+    "<b>Settings > Users and Accounts > Security > 2-Step Verification</b> on karein aur backup codes kaghaz par likh lein. Poori tafseel: <a href=\"psn-account-security-urdu\">PSN account kaise bachayein</a>."
+   ],
+   [
+    "4. Bachon ke liye alag account",
+    "Bachay ka apna child account banayein, phir <b>Family Management</b> mein kharch aur waqt ki limit lagayein. Kharch ki limit shuru mein zero hoti hai. Apna account bachay ko na dein, warna limit kaam nahi karegi."
+   ],
+   [
+    "5. Refund ka asool",
+    "Game khareedne ke <b>14 din</b> ke andar refund mil sakta hai, lekin sirf tab jab aap ne game <b>download shuru na ki ho</b>. Shak ho to pehle gameplay video dekh lein."
+   ],
+   [
+    "6. Storage kam hai?",
+    "PS5 mein M.2 SSD lagta hai. Khareedne se pehle dekhein: PCIe Gen4 NVMe ho, SATA na ho, aur us par heatsink ho. 5,500 MB/s ya us se tez behtar hai.<p>Ab kya khelein? <a href=\"gta-6-naye-players-tips\">GTA 6 ke naye players ke liye tips</a> · <a href=\"gta-6-ps4-se-ps5-urdu\">PS4 se PS5</a> · English: <a href=\"new-ps5-first-things-to-do\">poori guide</a></p>"
+   ]
+  ],
+  "faq": [
+   [
+    "Kya PS4 ki games PS5 par aa sakti hain?",
+    "Ji haan, Data Transfer se, jab dono consoles ek hi network par hon."
+   ],
+   [
+    "Download ke baad refund milta hai?",
+    "Aam taur par nahi, siwaye us ke ke game kharab ho."
+   ]
+  ],
+  "sources": [
+   [
+    "PlayStation: transfer data from PS4 or PS5",
+    "https://www.playstation.com/en-us/support/hardware/transfer-games-saved-data-ps4-ps5/"
+   ],
+   [
+    "PlayStation: update PS5 system software",
+    "https://www.playstation.com/en-us/support/hardware/ps5/system-software/"
+   ],
+   [
+    "PlayStation: 2-step verification",
+    "https://www.playstation.com/en-us/support/account/2sv-psn-login/"
+   ],
+   [
+    "PlayStation: spending limits for children",
+    "https://www.playstation.com/en-us/support/account/ps5-parental-controls-spending-limits/"
+   ],
+   [
+    "PlayStation: refunds",
+    "https://www.playstation.com/en-us/support/store/ps-store-refund-request/"
+   ],
+   [
+    "PlayStation: M.2 SSD requirements",
+    "https://www.playstation.com/en-us/support/hardware/ps5-install-m2-ssd/"
+   ]
+  ]
+ },
+ {
+  "slug": "january-2027-bollywood-movies",
+  "date": "2026-12-24",
+  "emoji": "🪔",
+  "cat": "Movies",
+  "title": "Bollywood Movies in January 2027: Love & War, Golmaal 5 and More, With Dates and Casts",
+  "seo": "Bollywood Movies January 2027: Dates and Casts",
+  "desc": "Bollywood's January 2027 films: Golmaal 5 on 8 January, Love & War on 21 January, plus Mysaa, Mahakali and Janaadesh. Dates, casts, plots and delays.",
+  "lead": "Two big films share January: Rohit Shetty's Golmaal 5 and Sanjay Leela Bhansali's Love & War. Here is who is in them, when they open and which dates could still move.",
+  "sections": [
+   [
+    "The main dates",
+    "<table><tr><th>Date</th><th>Film</th><th>Main cast</th></tr><tr><td>1 Jan</td><td>Mysaa</td><td>Rashmika Mandanna</td></tr><tr><td>8 Jan</td><td>Golmaal 5</td><td>Ajay Devgn, Akshay Kumar, Arshad Warsi</td></tr><tr><td>8 Jan</td><td>Mahakali</td><td>Bhoomi Shetty, Akshaye Khanna</td></tr><tr><td>21 Jan</td><td>Love & War</td><td>Ranbir Kapoor, Alia Bhatt, Vicky Kaushal</td></tr><tr><td>22 Jan</td><td>Shri Ram Janmabhoomi</td><td>Anupam Kher, Ritwik Bhowmik</td></tr><tr><td>29 Jan</td><td>Janaadesh: The Broken Verdict</td><td>Ishwak Singh, Rahul Bose</td></tr></table>"
+   ],
+   [
+    "Love & War (21 January)",
+    "Bhansali's period drama is set in the 1970s and puts Ranbir Kapoor, Alia Bhatt and Vicky Kaushal in a story of love and rivalry. The two men reportedly play Air Force officers, and Bhatt a cabaret dancer.<p>The trailer came out on 10 December and is about three and a half minutes long. The film was first planned for Christmas 2025, then March 2026, so this is its third date. With the trailer already out, this one looks much safer.</p>"
+   ],
+   [
+    "Golmaal 5 (8 January)",
+    "Rohit Shetty's comedy gang is back: Ajay Devgn, Arshad Warsi, Shreyas Talpade, Tusshar Kapoor and Kunal Khemu, with Sharman Joshi also in the cast. Akshay Kumar is the big new name. Filming ended on 8 December and the title song is out.<p>You do not need to watch the older films first, because each one tells its own story.</p>"
+   ],
+   [
+    "Also worth knowing",
+    "<ul><li><b>Mysaa</b> is an action film with Rashmika Mandanna, moved from November 2026.</li><li><b>Mahakali</b> belongs to the same film universe as Hanu-Man. We found its date in only one of the lists we checked, so treat it as less certain.</li><li><b>Janaadesh</b> is a political drama from Prakash Jha.</li></ul>"
+   ],
+   [
+    "When will they be on Netflix or Prime Video?",
+    "We found no confirmed streaming date for any of these. Big Hindi films usually go online some weeks after cinemas, so be careful with sites that already show a day. One site lists a streaming date for Love & War in January, but only as expected."
+   ],
+   [
+    "Will they release in Pakistan?",
+    "Indian films do not normally get a cinema release in Pakistan. Viewers there usually wait for the legal streaming release. Avoid leaked copies: they are illegal, and the sites that host them often carry malware.<p>Now in cinemas: <a href=\"king-shah-rukh-khan-release-date\">Shah Rukh Khan's King</a> · Hollywood: <a href=\"january-2027-movies\">January 2027 movies</a> · Roman Urdu: <a href=\"january-2027-bollywood-urdu\">January ki Bollywood films</a></p>"
+   ]
+  ],
+  "faq": [
+   [
+    "When is Love & War releasing?",
+    "21 January 2027 in cinemas."
+   ],
+   [
+    "When is Golmaal 5 releasing?",
+    "8 January 2027 in cinemas."
+   ],
+   [
+    "Is Akshay Kumar in Golmaal 5?",
+    "Yes, he is in the cast next to Ajay Devgn."
+   ]
+  ],
+  "sources": [
+   [
+    "Wikipedia: Hindi films of 2027",
+    "https://en.wikipedia.org/wiki/List_of_Hindi_films_of_2027"
+   ],
+   [
+    "Wikipedia: Golmaal 5",
+    "https://en.wikipedia.org/wiki/Golmaal_5"
+   ],
+   [
+    "DPIFF: January 2027 Indian releases",
+    "https://dpiff.in/news/january-2027-indian-movie-releases/"
+   ],
+   [
+    "Filmibeat: January 2027 calendar",
+    "https://www.filmibeat.com/bollywood/movies/january-2027.html"
+   ],
+   [
+    "Bollywood Hungama: Love & War trailer launch",
+    "https://www.bollywoodhungama.com/news/bollywood/trailer-of-sanjay-leela-bhansalis-love-war-set-to-be-launched-on-december-10/"
+   ]
+  ]
+ },
+ {
+  "slug": "january-2027-bollywood-urdu",
+  "date": "2026-12-24",
+  "emoji": "🪔",
+  "cat": "Movies",
+  "lang": "ur",
+  "title": "January 2027 Ki Bollywood Films: Love & War Aur Golmaal 5 Kab Aa Rahi Hain? (Roman Urdu)",
+  "seo": "January 2027 Bollywood Films (Roman Urdu)",
+  "desc": "January 2027 ki Bollywood films Roman Urdu mein: Golmaal 5 8 January ko, Love & War 21 January ko. Cast, kahani aur online kab aayengi.",
+  "lead": "January mein do bari films hain: Rohit Shetty ki Golmaal 5 aur Sanjay Leela Bhansali ki Love & War. Tareekh, cast aur kahani yahan dekhein.",
+  "sections": [
+   [
+    "Tareekh aur cast",
+    "<table><tr><th>Tareekh</th><th>Film</th><th>Cast</th></tr><tr><td>1 Jan</td><td>Mysaa</td><td>Rashmika Mandanna</td></tr><tr><td>8 Jan</td><td>Golmaal 5</td><td>Ajay Devgn, Akshay Kumar, Arshad Warsi</td></tr><tr><td>21 Jan</td><td>Love & War</td><td>Ranbir Kapoor, Alia Bhatt, Vicky Kaushal</td></tr><tr><td>29 Jan</td><td>Janaadesh</td><td>Ishwak Singh, Rahul Bose</td></tr></table>"
+   ],
+   [
+    "Love & War ki kahani",
+    "Yeh 1970 ki dahai ki kahani hai, jis mein mohabbat aur muqabla hai. Trailer 10 December ko aa chuka hai. Film pehle Christmas 2025 aur phir March 2026 mein aani thi, is liye yeh is ki teesri tareekh hai."
+   ],
+   [
+    "Golmaal 5 mein naya kya hai?",
+    "Purani team wapas hai aur is dafa Akshay Kumar bhi shamil hain. Shooting 8 December ko khatam hui. Purani films dekhna zaroori nahi, har film ki kahani alag hoti hai."
+   ],
+   [
+    "Online kab aayengi?",
+    "Abhi kisi film ki online tareekh ka pakka elaan nahi mila. Jo websites abhi se din bata rahi hain un par bharosa na karein, aur leaked copy se door rahein: yeh ghair qanooni hai aur un sites par aksar virus hota hai.<p><a href=\"king-shah-rukh-khan-urdu\">Shah Rukh Khan ki King</a> · English: <a href=\"january-2027-bollywood-movies\">poori list</a></p>"
+   ]
+  ],
+  "faq": [
+   [
+    "Love & War kab release hogi?",
+    "21 January 2027 ko cinema mein."
+   ],
+   [
+    "Golmaal 5 kab aayegi?",
+    "8 January 2027 ko cinema mein."
+   ]
+  ],
+  "sources": [
+   [
+    "Wikipedia: Hindi films of 2027",
+    "https://en.wikipedia.org/wiki/List_of_Hindi_films_of_2027"
+   ],
+   [
+    "Wikipedia: Golmaal 5",
+    "https://en.wikipedia.org/wiki/Golmaal_5"
+   ],
+   [
+    "DPIFF: January 2027 Indian releases",
+    "https://dpiff.in/news/january-2027-indian-movie-releases/"
+   ],
+   [
+    "Bollywood Hungama: Love & War trailer launch",
+    "https://www.bollywoodhungama.com/news/bollywood/trailer-of-sanjay-leela-bhansalis-love-war-set-to-be-launched-on-december-10/"
+   ]
+  ]
+ },
+ {
+  "slug": "january-2027-tv-shows",
+  "date": "2026-12-24",
+  "emoji": "📺",
+  "cat": "Movies",
+  "title": "Best TV Shows Coming in January 2027: Netflix, HBO Max, Disney+, Prime Video and Apple TV Dates",
+  "seo": "January 2027 TV Shows: Netflix, HBO, Disney+",
+  "desc": "January 2027 TV dates: The Pitt season 3, 3 Body Problem season 2, Ahsoka season 2, Ginny & Georgia season 4, Blue Eye Samurai and more, by service.",
+  "lead": "Some very long waits end in January. 3 Body Problem, Ahsoka and Blue Eye Samurai all come back, and Fallout fans get something strange. Here are the dates by streaming service.",
+  "sections": [
+   [
+    "The big dates",
+    "<table><tr><th>Date</th><th>Show</th><th>Where</th></tr><tr><td>6 Jan</td><td>The Wanted Man (new, Hugh Laurie)</td><td>Apple TV</td></tr><tr><td>7 Jan</td><td>The Pitt, season 3</td><td>HBO Max</td></tr><tr><td>13 Jan</td><td>Criminal, part 1 (new)</td><td>Prime Video</td></tr><tr><td>13 Jan</td><td>Fallout Shelter: The Experiment (new)</td><td>Prime Video</td></tr><tr><td>14 Jan</td><td>3 Body Problem, season 2</td><td>Netflix</td></tr><tr><td>15 Jan</td><td>Mayor of Kingstown, final season</td><td>Paramount+</td></tr><tr><td>18 Jan</td><td>Sakamoto Days, season 2</td><td>Netflix</td></tr><tr><td>19 Jan</td><td>Blue Eye Samurai, season 2</td><td>Netflix</td></tr><tr><td>20 Jan</td><td>Ahsoka, season 2</td><td>Disney+</td></tr><tr><td>20 Jan</td><td>Bloodaxe (new)</td><td>Prime Video</td></tr><tr><td>21 Jan</td><td>Ginny & Georgia, season 4</td><td>Netflix</td></tr><tr><td>22 Jan</td><td>Neuromancer (new)</td><td>Apple TV</td></tr></table>"
+   ],
+   [
+    "Which ones are for gamers?",
+    "<ul><li><b>Fallout Shelter: The Experiment</b> takes its name from the mobile game and comes from the world of the Fallout series.</li><li><b>Neuromancer</b> is based on the William Gibson novel that helped create the cyberpunk style. If you liked Cyberpunk 2077, start here.</li><li><b>Blue Eye Samurai</b> has some of the best sword fights in animation. It is for adults, not children.</li></ul>"
+   ],
+   [
+    "What to rewatch first",
+    "<ul><li><b>3 Body Problem:</b> at least the last two episodes, because the story is complicated</li><li><b>Ahsoka:</b> the season 1 finale. It also helps to know Star Wars Rebels</li><li><b>The Pitt:</b> season 2, if you stopped halfway</li></ul>"
+   ],
+   [
+    "What time do they come out?",
+    "New Netflix shows normally arrive at midnight Pacific time. In January that is 1 pm in Pakistan and 1:30 pm in India on the same day. Other services use different times, and some list US evening hours, so check the app on the day."
+   ],
+   [
+    "Which service is worth paying for in January?",
+    "If you want only one, Netflix has the most on this list, with four returning shows. If you mainly want The Pitt or the new <a href=\"harry-potter-hbo-series-release-time\">Harry Potter series</a>, choose HBO Max. You can pay for one month and cancel. Not every service is available in every country.<p>Also in January: <a href=\"january-2027-movies\">movies</a> · <a href=\"january-2027-bollywood-movies\">Bollywood</a> · <a href=\"january-2027-game-releases\">games</a> · Watching now: <a href=\"netflix-christmas-week-2026\">Netflix this Christmas week</a></p>"
+   ]
+  ],
+  "faq": [
+   [
+    "When does 3 Body Problem season 2 come out?",
+    "14 January 2027 on Netflix."
+   ],
+   [
+    "When is Ahsoka season 2 coming?",
+    "20 January 2027 on Disney+."
+   ],
+   [
+    "When does The Pitt season 3 start?",
+    "7 January 2027 on HBO Max."
+   ]
+  ],
+  "sources": [
+   [
+    "CinemaBlend: 2027 TV premiere dates",
+    "https://www.cinemablend.com/television/2027-tv-premiere-date-schedule-network-streaming-series"
+   ],
+   [
+    "ReadersFusion: shows returning in January 2027",
+    "https://www.readersfusion.com/entertainment/tv-shows-returning-january-2027-premiere-return-dates-networks-streaming/"
+   ]
+  ]
+ },
+ {
+  "slug": "fable-2027-release-date",
+  "date": "2026-12-24",
+  "emoji": "🏰",
+  "cat": "Games",
+  "title": "Fable (2027): Release Date, PS5, Game Pass, Price, Story and Which Edition to Buy",
+  "seo": "Fable 2027: Release Date, PS5, Game Pass, Price",
+  "desc": "Fable arrives on 23 February 2027 on Xbox, PC and PS5. Early access, prices, Game Pass, the story so far and whether you need to play the old games.",
+  "lead": "Fable returns on 23 February 2027, and for the first time PlayStation owners get to play it at launch too. Here is what you get, what it costs and which edition to skip.",
+  "sections": [
+   [
+    "Quick facts",
+    "<ul><li><b>Release date:</b> 23 February 2027</li><li><b>Early access:</b> up to five days before, reported as 18 February, with the Premium Edition</li><li><b>Platforms:</b> Xbox Series X|S, PC and PS5</li><li><b>Game Pass:</b> yes, on day one with Ultimate or PC Game Pass</li><li><b>Studio:</b> Playground Games, the team behind Forza Horizon</li><li><b>Mode:</b> reported as single-player only</li></ul>"
+   ],
+   [
+    "What does it cost?",
+    "<table><tr><th>Edition</th><th>US price</th><th>What you get</th></tr><tr><td>Standard</td><td>$69.99</td><td>The game</td></tr><tr><td>Premium</td><td>$99.99</td><td>Early access, outfits, art book, soundtrack and a later story expansion</td></tr><tr><td>Premium Upgrade</td><td>$39.99</td><td>The Premium extras for people who already have the game or Game Pass</td></tr></table><p>A $199.99 Collector's Edition was also reported, but one site says it is sold out.</p>"
+   ],
+   [
+    "Which one should you buy?",
+    "<ul><li><b>You have Game Pass Ultimate or PC Game Pass:</b> pay nothing extra and play on 23 February.</li><li><b>You have a PS5:</b> the Standard edition is enough. The expansion comes later, and you can decide then.</li><li><b>You have both Xbox and PC:</b> one digital Xbox copy works on both.</li></ul>"
+   ],
+   [
+    "What is the story?",
+    "You play a young Hero from the village of Briar Hill. A stranger turns the villagers to stone, your grandmother included, and you set out across Albion to undo it. Hayley Atwell and Matt King are in the cast, and an old enemy, Jack of Blades, has been teased."
+   ],
+   [
+    "What makes it different?",
+    "<ul><li><b>Your choices follow you.</b> There is no simple good or evil bar. People judge you by what they saw you do.</li><li><b>More than 1,000 villagers</b> have their own homes, jobs and daily routines.</li><li><b>Three fighting styles</b> can be mixed: swords, bows and magic. Yes, you can turn enemies into chickens.</li></ul>"
+   ],
+   [
+    "Do you need to play the old games?",
+    "No. This is a new beginning, not a continuation of the first three. If you are curious, the old games show the humour, but nothing in them is needed here."
+   ],
+   [
+    "Can your PC run it?",
+    "One site lists a minimum of an RTX 2060 or RX 6600, 12 GB of memory and 135 GB of space on an SSD. We could not confirm those numbers on the official page, so check the store listing before you buy.<p>Coming sooner: <a href=\"january-2027-game-releases\">January's biggest games</a> · <a href=\"witcher-4-geralt-not-playable\">The Witcher 4</a> · <a href=\"articles#games\">All games articles</a></p>"
+   ]
+  ],
+  "faq": [
+   [
+    "When does Fable come out?",
+    "23 February 2027."
+   ],
+   [
+    "Is Fable coming to PS5?",
+    "Yes, it is reported for PS5 on the same day as Xbox and PC."
+   ],
+   [
+    "Is Fable on Game Pass?",
+    "Yes, on day one with Game Pass Ultimate or PC Game Pass."
+   ]
+  ],
+  "sources": [
+   [
+    "Xbox: official Fable page",
+    "https://www.xbox.com/en-US/games/fable"
+   ],
+   [
+    "Pouya M: Fable date, editions and prices",
+    "https://www.pouyam.com/guides/fable-release-date-february-2027-early-access-price"
+   ],
+   [
+    "GameNewsPlus: Fable launch FAQ",
+    "https://gamenewsplus.net/2026/10/05/fable-launch-faq-release-time-early-access-game-pass-editions-preload-and-pc-specs-39111/"
+   ],
+   [
+    "Wikipedia: Fable (2027)",
+    "https://en.wikipedia.org/wiki/Fable_(2027_video_game)"
+   ]
+  ]
+ },
+ {
+  "slug": "steam-next-fest-february-2027-cancelled",
+  "date": "2026-12-24",
+  "emoji": "🚫",
+  "cat": "Games",
+  "title": "Steam Next Fest February 2027 Is Cancelled: Why, and When the Next One Is",
+  "seo": "Steam Next Fest February 2027 Cancelled: Why?",
+  "desc": "Valve has cancelled the February 2027 Steam Next Fest because of a flood of new games. The reason, the next date and where to find free demos until then.",
+  "lead": "Steam's big week of free demos will not happen in February 2027. Valve says too many games are arriving for its team to check. Here is what that means for you, and where to find demos in the meantime.",
+  "sections": [
+   [
+    "Quick answer",
+    "<ul><li><b>Cancelled:</b> 22 February to 1 March 2027</li><li><b>Replacement:</b> none planned</li><li><b>Next one:</b> June 2027, listed as 14 to 21 June</li><li><b>Why:</b> a growing pile of games, demos and add-ons waiting for review</li></ul>"
+   ],
+   [
+    "Why did Valve cancel it?",
+    "Every game and demo on Steam is checked before it goes live. Valve says that queue keeps growing, and more games join each Next Fest. It is hiring staff and building tools to speed things up, but they will not be ready by February.<p>Several reports connect this with the October 2026 event, which was criticised for the number of games made with AI. That link comes from the press.</p>"
+   ],
+   [
+    "What does it mean for players?",
+    "You lose one week of demos, not the demos themselves. Developers can still put a demo on their store page on any day."
+   ],
+   [
+    "How to find free demos now",
+    "<ol><li>Open the Steam store and search for <b>demo</b></li><li>On the page of a game you want, look for a download demo button</li><li>Add the game to your wishlist, so you hear about news and its release</li><li>Follow small studios you like, because many share test versions with followers</li></ol>"
+   ],
+   [
+    "What does it mean for developers?",
+    "<ul><li>Sign-ups for February are removed automatically</li><li>A game that comes out before June cannot join the June event, because Next Fest is only for unreleased games</li><li>Some studios are already moving their dates. Sunny Grove went to 22 June 2027 for this reason</li></ul>"
+   ],
+   [
+    "What else is on in Steam?",
+    "The <a href=\"steam-winter-sale-2026\">Steam Winter Sale</a> runs until 4 January, and <a href=\"epic-games-free-mystery-games-2026\">Epic is giving away a game every day</a>.<p>More: <a href=\"january-2027-game-releases\">January's biggest games</a> · <a href=\"brotato-steam-workshop-malware-mods\">malware in Brotato mods</a> · <a href=\"articles#games\">All games articles</a></p>"
+   ]
+  ],
+  "faq": [
+   [
+    "Is Steam Next Fest February 2027 cancelled?",
+    "Yes, and Valve does not plan a replacement."
+   ],
+   [
+    "When is the next Steam Next Fest?",
+    "June 2027. Steam's developer page lists 14 to 21 June."
+   ],
+   [
+    "Can I still play demos on Steam?",
+    "Yes. Developers can offer a demo at any time."
+   ]
+  ],
+  "sources": [
+   [
+    "Video Games Chronicle: February Next Fest cancelled",
+    "https://www.videogameschronicle.com/news/valve-has-cancelled-its-february-2027-steam-next-fest-so-it-can-take-time-to-improve-how-it-works/"
+   ],
+   [
+    "VideoCardz: surge in submissions",
+    "https://videocardz.com/newz/valve-cancels-february-2027-steam-next-fest-following-surge-in-game-submissions"
+   ],
+   [
+    "Simulation Daily: Sunny Grove delayed",
+    "https://simulationdaily.com/news/today-in-gaming-news-december-23-2026"
+   ]
+  ]
+ },
+ {
+  "slug": "gta-6-gary-alligator-dolores-pets",
+  "date": "2026-12-24",
+  "emoji": "🐊",
+  "title": "GTA 6 Pets and Animals: Find Gary the Alligator, Dolores the Snake's Eggs and a Tiger",
+  "seo": "GTA 6 Pets: Gary the Alligator and Dolores",
+  "desc": "Can you own a pet in GTA 6? Where to find Gary the alligator in a hat, his angry partner Becky and Dolores the snake's nest, plus how to pet animals.",
+  "lead": "Jason already has a pet, and many players never see her again after the first chapter. She is still around, and so is an alligator in a cowboy hat a short walk away.",
+  "sections": [
+   [
+    "Can you own a pet in GTA 6?",
+    "Not a new one. You cannot buy or adopt an animal. What you can do is pet friendly ones and give them treats, which some shops sell. Hold L2 on PlayStation or LT on Xbox near an animal to see your options."
+   ],
+   [
+    "Where is Dolores the snake?",
+    "<ol><li>Finish Chapter 1</li><li>Go back to Jason's first home in Key Lento</li><li>Look under the wooden stairs on the outside of the house</li></ol><p>Dolores is curled up on a nest of eggs, and you can look at her more closely. No reward has been reported.</p>"
+   ],
+   [
+    "Where is Gary the alligator?",
+    "Gary lives at a yard sale in <b>Key Lento</b>, near Jason's home. He wears a cowboy hat and you can pet him, though he nearly bites Jason. His partner <b>Becky</b> also wears a hat. She is the dangerous one, so keep your distance.<p>Guides do not agree on the owner's name: some say Ms. Sharleen, others Shelley or Shirley.</p>"
+   ],
+   [
+    "More animal moments",
+    "<ul><li><b>A tiger in a truck:</b> help a couple with their truck and see what is in the back. The report gives no exact place.</li><li><b>The python in Gullet Marsh:</b> in the Grassrivers, look for a phone lying near a selfie stick. The video on it shows what went wrong.</li><li><b>A dog on the beach:</b> one player petted a dog and was led to a hidden watch.</li><li><b>The jet ski dog:</b> we have a <a href=\"gta-6-cool-dog-jet-ski\">full guide to him</a>.</li></ul>"
+   ],
+   [
+    "More easily missed finds",
+    "<ul><li><b>Hollow Earth Andrew:</b> visit his roadside camp west of Emerald Springs, then come back a few in-game days later. A sinkhole has swallowed it.</li><li><b>Lucia's sunglasses:</b> in the yacht mission with Mattia, talk to the couple on board to get a pair.</li><li><b>A real camera:</b> if a person with a DSLR camera drops it, you can pick it up and keep it. You can zoom with it, but it cannot take photos. Use your phone for that.</li></ul><p>More: <a href=\"gta-6-secrets\">all GTA 6 secrets</a> · <a href=\"gta-6-quiet-secrets-memorial-piano-cat\">the cat and the piano</a> · <a href=\"gta-6-simulation-house-consume-signs\">the simulation house</a></p>"
+   ]
+  ],
+  "faq": [
+   [
+    "Can you get a pet in GTA 6?",
+    "You cannot buy or adopt one. You can pet friendly animals and feed them treats."
+   ],
+   [
+    "Where is the alligator with a hat in GTA 6?",
+    "At a yard sale in Key Lento, near Jason's home. His name is Gary."
+   ],
+   [
+    "What happened to Jason's snake in GTA 6?",
+    "After Chapter 1, Dolores is under the outside stairs of his Key Lento home, on a nest of eggs."
+   ]
+  ],
+  "sources": [
+   [
+    "GAMINGbible: 12 easily missed secrets",
+    "https://www.gamingbible.com/news/gta-6-hidden-secrets-easter-eggs-missed-discoveries-936296-20261223"
+   ],
+   [
+    "Unboxed Reviews: can you buy pets?",
+    "https://unboxedreviews.com/can-you-buy-pets-in-gta-6/"
+   ],
+   [
+    "Game Rant: the DSLR camera",
+    "https://gamerant.com/gta-6-dslr-camera-equipment/"
+   ]
+  ]
+ },
+ {
   "slug": "january-2027-game-releases",
   "date": "2026-12-24",
   "emoji": "📅",

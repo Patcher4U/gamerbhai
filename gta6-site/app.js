@@ -94,7 +94,7 @@ function buildChrome(){
       <button class="iconbtn playbtn" id="playTop" data-t="gPlay"></button>
       <button class="iconbtn profbtn" id="profBtn" aria-label="Login / profile"><span>👤</span><em id="profTxt">LOGIN</em></button>
       <button class="iconbtn" id="sound" aria-label="Sound">${soundOn?"🔊":"🔈"}</button>
-      <select class="iconbtn" id="langSel" aria-label="Language" style="width:auto;padding:0 8px;border-radius:999px;font:600 13px Inter,sans-serif">
+      <select class="iconbtn" id="langSel" aria-label="Language" style="width:auto;padding:0 8px;border-radius:999px;font:600 13px Instrument Sans,sans-serif">
         ${LANGS.map(l => `<option value="${l.code}">${esc(l.name)}</option>`).join("")}
       </select>
     </div>
@@ -110,7 +110,7 @@ function buildChrome(){
     ${PAGES.filter(p=>p.id!=="home").map(p => `<button class="blip ${p.id===PAGE?"cur":(st.done["visit-"+p.id]?"done":"new")}" style="left:${p.pos[0]}%;top:${p.pos[1]}%" data-href="${p.href}" data-navlabel="${p.nav}" aria-label=""></button>`).join("")}
   </div>
   <div class="rbars" aria-hidden="true"><span class="rb spd"><i id="rSpd"></i></span><span class="rb nos"><i id="rNos"></i></span></div>
-  <button class="phonebtn" id="phoneBtn" aria-label="Menu">📱</button>
+  <button class="phonebtn" id="phoneBtn" aria-label="Menu">Menu</button>
   <div class="phone" id="phone"><div class="notch"></div><div class="ptime" id="ptime"></div><div class="apps">
     ${PAGES.map(p => `<a class="app" href="${p.href}"><span>${p.icon}</span><em data-nav="${p.nav}" style="font-style:normal"></em></a>`).join("")}
   </div></div>
@@ -181,6 +181,37 @@ function applyText(){
   if (!window.__seoTitle) window.__seoTitle = document.title;
   if (page && !document.body.dataset.seo) document.title = lang === "en" ? window.__seoTitle : (PAGE === "home" ? "GamerBhai – " + tr("hH1a") : tr(page.nav) + " | GamerBhai");
   updateHud(false);
+  type3d();
+}
+
+/* ---------- 3D headline: every word becomes a stack of outlined layers that turns with the pointer; click it to spin ---------- */
+let t3on = false;
+function type3d(){
+  const h = $(".hero h1"); if (!h) return;
+  h.classList.add("t3d");
+  [...h.children].forEach(s => {
+    const v = esc(s.textContent);
+    s.innerHTML = `<b>${v}</b>` + Array.from({length:8}, (_, i) => `<i aria-hidden="true" style="--i:${i + 1}">${v}</i>`).join("");
+  });
+  if (t3on || reduce || matchMedia("(prefers-reduced-motion:reduce)").matches) return;
+  t3on = true;
+  let mx = 0, my = 0, last = -9e9, rx = 7, ry = -17, gap = 7, kick = 0, spin = 0, spinTo = 0, seen = true;
+  addEventListener("pointermove", e => {
+    if (e.pointerType !== "mouse") return;
+    const x = e.clientX / innerWidth - .5, y = e.clientY / innerHeight - .5;
+    kick = Math.min(9, kick + Math.hypot(x - mx, y - my) * 14); mx = x; my = y; last = performance.now();
+  }, {passive:true});
+  h.addEventListener("click", () => { spinTo += 360; kick = 16; beep([392, 523, 784], .07, "triangle", .04); });
+  if ("IntersectionObserver" in window) new IntersectionObserver(es => { const was = seen; seen = es[0].isIntersecting; if (seen && !was) requestAnimationFrame(loop); }).observe(h);
+  function loop(t){
+    if (!seen) return;
+    const idle = t - last > 2500;
+    const tx = idle ? 6 + Math.sin(t / 2300) * 5 : -my * 26, ty = idle ? Math.sin(t / 1900) * 20 : mx * 46;
+    rx += (tx - rx) * .06; ry += (ty - ry) * .06; spin += (spinTo - spin) * .07; kick *= .94; gap += (7 + kick - gap) * .15;
+    h.style.setProperty("--rx", rx.toFixed(2) + "deg"); h.style.setProperty("--ry", (ry + spin % 360).toFixed(2) + "deg"); h.style.setProperty("--gap", (-gap).toFixed(2) + "px");
+    requestAnimationFrame(loop);
+  }
+  requestAnimationFrame(loop);
 }
 
 /* ---------- HUD + missions ---------- */
@@ -278,7 +309,7 @@ function bootScreen(done){
   const slides = b.querySelectorAll(".bslide"), pct = b.querySelector("#bpct"), bar = b.querySelector("#bbar"), file = b.querySelector("#bfile"), ready = b.querySelector("#bready");
   let si = 0, fi = 0, ended = false;
   let rot = 0; const rotate = () => { slides[si].classList.remove("on"); si = (si + 1) % slides.length; slides[si].classList.add("on"); };
-  let t0 = performance.now(); const MS = 3600;
+  let t0 = performance.now(); const MS = 1700;
   const end = () => {
     if (ended) return; ended = true; clearInterval(rot); cancelAnimationFrame(raf);
     removeEventListener("keydown", end); b.classList.add("out"); done && done();
@@ -290,11 +321,11 @@ function bootScreen(done){
     pct.textContent = v; bar.style.width = v + "%";
     const nf = Math.min(BOOT_FILES.length - 1, (p * BOOT_FILES.length) | 0); if (nf !== fi) { fi = nf; file.textContent = BOOT_FILES[fi]; }
     if (p < 1) raf = requestAnimationFrame(step);
-    else { ready.textContent = "PRESS ANY KEY OR TAP TO START"; b.classList.add("done"); setTimeout(end, 1400); }
+    else { ready.textContent = "PRESS ANY KEY OR TAP TO START"; b.classList.add("done"); setTimeout(end, 500); }
   };
   // wait for the first painting (max 1.2 s) so the screen is never empty, then start the bar and the slideshow clock
   let started = false; const first = b.querySelector(".bslide img");
-  const go = () => { if (started || ended) return; started = true; t0 = performance.now(); rot = setInterval(rotate, 1300); raf = requestAnimationFrame(step); };
+  const go = () => { if (started || ended) return; started = true; t0 = performance.now(); rot = setInterval(rotate, 600); raf = requestAnimationFrame(step); };
   if (first.complete) go(); else { first.addEventListener("load", go, { once: true }); first.addEventListener("error", go, { once: true }); setTimeout(go, 1200); }
   b.addEventListener("click", end); addEventListener("keydown", end);
 }
@@ -323,7 +354,7 @@ function go(href){
   beep([180, 360, 720, 1100], .07, "sawtooth", .035);
   fillLoader(pageName(href));
   L.classList.remove("out"); L.classList.add("on");
-  runPct(0, 100, 820, () => { ss.set("arrive", "1"); location.href = href; });
+  runPct(0, 100, 420, () => { ss.set("arrive", "1"); location.href = href; });
 }
 /* arriving on a page: start covered, sweep panels away, drop the location banner */
 function arriveIn(){

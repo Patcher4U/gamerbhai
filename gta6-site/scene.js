@@ -13,26 +13,25 @@
   const mobile = matchMedia("(max-width:720px)").matches;
   renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, mobile ? 1.5 : 1.75));
   const scene = new THREE.Scene();
-  scene.background = new THREE.Color(0x12061f);
-  scene.fog = new THREE.Fog(0x1a0830, 60, 260);
+  scene.background = new THREE.Color(0x150d2b);
+  scene.fog = new THREE.Fog(0x150d2b, 50, 250);
   const camera = new THREE.PerspectiveCamera(62, 1, 0.1, 500);
 
   scene.add(new THREE.HemisphereLight(0xff9ad5, 0x1a0830, 0.9));
   const sunLight = new THREE.DirectionalLight(0xffb36b, 1.1); sunLight.position.set(0, 20, -60); scene.add(sunLight);
   const rim = new THREE.DirectionalLight(0x29f0ff, 0.7); rim.position.set(-10, 6, 30); scene.add(rim);
 
-  /* sky */
-  scene.add(new THREE.Mesh(new THREE.SphereGeometry(400, 32, 16), new THREE.ShaderMaterial({
-    side:THREE.BackSide, depthWrite:false, fog:false,
-    vertexShader:"varying vec3 p; void main(){ p=normalize(position); gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.0);}",
-    fragmentShader:"varying vec3 p; void main(){ float h=clamp(p.y*1.6+0.08,0.0,1.0); vec3 c=mix(vec3(1.0,0.38,0.45),vec3(0.42,0.10,0.45),smoothstep(0.0,0.35,h)); c=mix(c,vec3(0.07,0.02,0.14),smoothstep(0.35,1.0,h)); gl_FragColor=vec4(c,1.0);}"
-  })));
+  /* line-drawing look: flat fills in the page colour, every edge a hairline */
+  const BG=0x150d2b, hair=new THREE.LineBasicMaterial({color:0xcfc2f2}), hairDark=new THREE.LineBasicMaterial({color:BG});
+  function inkUp(root, fill, line){ const ms=[]; root.traverse(o=>{ if (o.isMesh && !o.userData.keep) ms.push(o); });
+    const mat=new THREE.MeshBasicMaterial({color:fill,polygonOffset:true,polygonOffsetFactor:1,polygonOffsetUnits:1});
+    ms.forEach(o=>{ o.material=mat; o.add(new THREE.LineSegments(new THREE.EdgesGeometry(o.geometry,28),line)); }); return root; }
 
   /* sun */
   const sunMat = new THREE.ShaderMaterial({
-    transparent:true, fog:false, depthWrite:false, uniforms:{t:{value:0}},
+    transparent:true, fog:false, depthWrite:false, extensions:{derivatives:true}, uniforms:{t:{value:0}},
     vertexShader:"varying vec2 vUv; void main(){ vUv=uv; gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.0);}",
-    fragmentShader:"uniform float t; varying vec2 vUv; void main(){ float d=distance(vUv,vec2(0.5)); if(d>0.5) discard; float y=vUv.y; if(y<0.55){ float s=sin(y*70.0-t*1.5); float th=mix(1.0,-0.5,(0.55-y)/0.55); if(s>th) discard; } vec3 c=mix(vec3(1.0,0.22,0.6),vec3(1.0,0.86,0.35),smoothstep(0.1,0.95,y)); gl_FragColor=vec4(c,smoothstep(0.5,0.38,d));}"
+    fragmentShader:"uniform float t; varying vec2 vUv; void main(){ float d=distance(vUv,vec2(0.5)); if(d>0.5) discard; float w=fwidth(d); float disc=1.0-smoothstep(0.24-w,0.24,d); float v=d*30.0-t*0.25; float l=(1.0-min(abs(fract(v-0.5)-0.5)/fwidth(v),1.0))*smoothstep(0.5,0.26,d); vec3 c=vec3(1.0,0.81,0.25); gl_FragColor=vec4(c,max(disc,l));}"
   });
   const sun = new THREE.Mesh(new THREE.PlaneGeometry(110,110), sunMat); sun.position.set(0,32,-300); scene.add(sun);
 
@@ -46,23 +45,21 @@
   const gridMat = new THREE.ShaderMaterial({
     fog:false, uniforms:{t:{value:0}}, extensions:{derivatives:true},
     vertexShader:"varying vec2 vUv; void main(){ vUv=uv; gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.0);}",
-    fragmentShader:"uniform float t; varying vec2 vUv; void main(){ vec2 g=vec2(vUv.x*90.0, vUv.y*90.0+t); vec2 f=abs(fract(g-0.5)-0.5)/fwidth(g); float l=1.0-min(min(f.x,f.y),1.0); float road=1.0-smoothstep(0.03,0.04,abs(vUv.x-0.5)); float dash=step(0.5,fract(vUv.y*45.0+t*0.5))*(1.0-smoothstep(0.0012,0.0022,abs(vUv.x-0.5))); vec3 col=mix(vec3(1.0,0.25,0.65),vec3(0.16,0.94,1.0),road); float fade=smoothstep(0.0,0.75,vUv.y); vec3 base=vec3(0.06,0.01,0.10)+road*vec3(0.05,0.03,0.08); gl_FragColor=vec4(base+col*l*0.9*fade*(1.0-road*0.6)+vec3(1.0,0.85,0.4)*dash*fade, 1.0);}"
+    fragmentShader:"uniform float t; varying vec2 vUv; void main(){ vec2 g=vec2(vUv.x*90.0, vUv.y*90.0+t); vec2 f=abs(fract(g-0.5)-0.5)/fwidth(g); float l=1.0-min(min(f.x,f.y),1.0); float road=1.0-smoothstep(0.03,0.04,abs(vUv.x-0.5)); float dash=step(0.5,fract(vUv.y*45.0+t*0.5))*(1.0-smoothstep(0.0012,0.0022,abs(vUv.x-0.5))); vec3 col=vec3(0.81,0.76,0.95); float fade=smoothstep(0.0,0.75,vUv.y); vec3 base=vec3(0.082,0.051,0.169); gl_FragColor=vec4(mix(mix(base,col,l*0.42*fade*(1.0-road)),vec3(1.0,0.81,0.25),dash*fade), 1.0);}"
   });
   const floor = new THREE.Mesh(new THREE.PlaneGeometry(400,400), gridMat); floor.rotation.x=-Math.PI/2; floor.position.z=-170; scene.add(floor);
 
   /* buildings */
-  const wc = document.createElement("canvas"); wc.width=64; wc.height=128; const x = wc.getContext("2d");
-  x.fillStyle="#0b0516"; x.fillRect(0,0,64,128);
-  const lit=["#ffd27a","#ff5fb0","#5ff3ff","#b38bff"];
-  for (let r=0;r<16;r++) for (let c=0;c<6;c++) if (Math.random()<.42){ x.fillStyle=lit[(Math.random()*4)|0]; x.globalAlpha=.55+Math.random()*.45; x.fillRect(4+c*10,4+r*8,6,4); }
-  const winTex = new THREE.CanvasTexture(wc);
+  const towerMat = new THREE.ShaderMaterial({ extensions:{derivatives:true},
+    vertexShader:"varying vec2 vUv; varying float vF; varying float vD; void main(){ vUv=uv; vF=floor(length(instanceMatrix[1].xyz)/3.2); vec4 mv=modelViewMatrix*instanceMatrix*vec4(position,1.0); vD=-mv.z; gl_Position=projectionMatrix*mv;}",
+    fragmentShader:"varying vec2 vUv; varying float vF; varying float vD; void main(){ vec2 e=min(vUv,1.0-vUv)/fwidth(vUv); float l=1.0-min(min(e.x,e.y),1.0); float v=vUv.y*vF, fw=fwidth(v); float f=(1.0-min(abs(fract(v-0.5)-0.5)/fw,1.0))*0.4*(1.0-smoothstep(0.15,0.5,fw)); vec3 bg=vec3(0.082,0.051,0.169); gl_FragColor=vec4(mix(bg,vec3(0.81,0.76,0.95),max(l*0.9,f)*(1.0-smoothstep(40.0,260.0,vD))),1.0);}" });
   const N = mobile?70:130, LEN=340;
-  const buildings = new THREE.InstancedMesh(new THREE.BoxGeometry(1,1,1), new THREE.MeshBasicMaterial({map:winTex}), N);
+  const buildings = new THREE.InstancedMesh(new THREE.BoxGeometry(1,1,1), towerMat, N);
   const glows = new THREE.InstancedMesh(new THREE.BoxGeometry(1,1,1), new THREE.MeshBasicMaterial({color:0xff3fa4}), N);
   const bData=[]; const m4=new THREE.Matrix4(), q=new THREE.Quaternion(), sc=new THREE.Vector3(), ps=new THREE.Vector3();
   const tints=[0xffffff,0xffc6e6,0xc9f7ff,0xe0d0ff];
-  for (let i=0;i<N;i++){ const side=i%2?1:-1; bData.push({x:side*(32+Math.random()*38), z:-LEN+Math.random()*(LEN+40), w:4+Math.random()*8, h:6+Math.pow(Math.random(),1.6)*48, d:4+Math.random()*8}); buildings.setColorAt(i,new THREE.Color(tints[i%4])); }
-  scene.add(buildings); scene.add(glows);
+  for (let i=0;i<N;i++){ const side=i%2?1:-1; bData.push({x:side*(32+Math.random()*38), z:-LEN+Math.random()*(LEN+40), w:4+Math.random()*8, h:6+Math.pow(Math.random(),1.6)*48, d:4+Math.random()*8}); }
+  buildings.frustumCulled=false; scene.add(buildings);
 
   /* palms */
   const palms=[]; const dark=new THREE.MeshBasicMaterial({color:0x0a0312});
@@ -73,14 +70,14 @@
     const trunk=new THREE.Mesh(new THREE.CylinderGeometry(.18,.32,11,6),dark); trunk.position.y=5.5; trunk.rotation.z=(Math.random()-.5)*.25; g.add(trunk);
     const crown=new THREE.Group(); crown.position.y=11;
     for (let k=0;k<7;k++){ const leaf=new THREE.Mesh(leafGeo,dark); leaf.rotation.set(0,k/7*Math.PI*2,1.15+Math.random()*.4); leaf.scale.set(1,1,.35); crown.add(leaf); }
-    g.add(crown); g.position.set((i%2?1:-1)*9.5,0,-LEN+(i/P)*(LEN+40)); g.userData={sway:Math.random()*6,crown}; scene.add(g); palms.push(g);
+    g.add(crown); inkUp(g,BG,hair); g.position.set((i%2?1:-1)*9.5,0,-LEN+(i/P)*(LEN+40)); g.userData={sway:Math.random()*6,crown}; scene.add(g); palms.push(g);
   }
 
   /* traffic light trails */
   const TR=mobile?60:120, tg=new THREE.BufferGeometry(), tp=new Float32Array(TR*3), tc=new Float32Array(TR*3), tv=[];
   for (let i=0;i<TR;i++){ const oncoming=i%2; tp[i*3]=oncoming?-3-Math.random()*1.5:3+Math.random()*1.5; tp[i*3+1]=.4; tp[i*3+2]=-LEN+Math.random()*(LEN+40); const c=new THREE.Color(oncoming?0xfff1c9:0xff3355); tc.set([c.r,c.g,c.b],i*3); tv.push(oncoming?50+Math.random()*30:-(30+Math.random()*30)); }
   tg.setAttribute("position",new THREE.BufferAttribute(tp,3)); tg.setAttribute("color",new THREE.BufferAttribute(tc,3));
-  scene.add(new THREE.Points(tg,new THREE.PointsMaterial({size:mobile?3:4,sizeAttenuation:false,vertexColors:true,transparent:true,opacity:.95,blending:THREE.AdditiveBlending,depthWrite:false})));
+  scene.add(new THREE.Points(tg,new THREE.PointsMaterial({size:mobile?2:3,sizeAttenuation:false,vertexColors:true})));
 
   /* ---------- original low-poly sports car ---------- */
   const car = new THREE.Group();
@@ -105,7 +102,7 @@
   const wGeo=new THREE.CylinderGeometry(.42,.42,.36,18); wGeo.rotateZ(Math.PI/2);
   const rGeo=new THREE.CylinderGeometry(.22,.22,.38,10); rGeo.rotateZ(Math.PI/2);
   [[-1.08,-1.5],[1.08,-1.5],[-1.08,1.5],[1.08,1.5]].forEach(([wx,wz])=>{ const w=new THREE.Group(); w.add(new THREE.Mesh(wGeo,black)); w.add(new THREE.Mesh(rGeo,cyan)); w.position.set(wx,.42,wz); car.add(w); wheels.push(w); });
-  const under = new THREE.Mesh(new THREE.PlaneGeometry(3,5.4), new THREE.MeshBasicMaterial({color:0x29f0ff,transparent:true,opacity:.35,blending:THREE.AdditiveBlending,depthWrite:false}));
+  const under = new THREE.Mesh(new THREE.PlaneGeometry(3,5.4), new THREE.MeshBasicMaterial({color:BG,transparent:true,opacity:0,blending:THREE.AdditiveBlending,depthWrite:false}));
   under.rotation.x=-Math.PI/2; under.position.y=.04; car.add(under);
   const flame = new THREE.Mesh(new THREE.ConeGeometry(.25,1.6,8), new THREE.MeshBasicMaterial({color:0x6cf6ff,transparent:true,opacity:0,blending:THREE.AdditiveBlending,depthWrite:false}));
   flame.rotation.x=Math.PI/2; flame.position.set(0,.5,3.2); car.add(flame);
@@ -142,24 +139,23 @@
 
   /* ---------- real 3D models (Kenney, CC0) – loaded on top, boxes stay as fallback ---------- */
   const landmarks=[]; let carWheels=[];
-  function glowUp(root, k){ root.traverse(o=>{ if (o.isMesh && o.material){ const m=o.material=o.material.clone(); if (m.map){ m.emissive=new THREE.Color(0xffffff); m.emissiveMap=m.map; m.emissiveIntensity=k; } } }); }
   function fitTo(obj, len, axis){ const b=new THREE.Box3().setFromObject(obj), s=new THREE.Vector3(); b.getSize(s); const f=len/(axis==="y"?s.y:s.z); obj.scale.setScalar(f); const b2=new THREE.Box3().setFromObject(obj); obj.position.y-=b2.min.y; return obj; }
   function loadModels(){
     const L=new THREE.GLTFLoader(), get=u=>new Promise((ok,no)=>L.load(u,g=>ok(g.scene),undefined,no));
     const carNames=["sedan","taxi","police","suv-luxury","van","truck","hatchback-sports","sedan-sports"];
     Promise.all([get("models/cars/race-future.glb"), ...carNames.map(n=>get("models/cars/"+n+".glb"))]).then(([hero,...rest])=>{
       // player car
-      glowUp(hero,.45); fitTo(hero,4.8,"z"); hero.rotation.y=Math.PI;
+      inkUp(hero,0xff5fae,hairDark); fitTo(hero,4.8,"z"); hero.rotation.y=Math.PI;
       const holder=new THREE.Group(); holder.add(hero);
       car.children.slice().forEach(c=>{ if (c!==under && c!==flame && !c.userData.keep) c.visible=false; });
       car.add(holder);
       carWheels=[]; hero.traverse(o=>{ if (/^wheel/.test(o.name)) carWheels.push(o); });
       // traffic
-      traffic.forEach((g,i)=>{ const m=rest[i%rest.length].clone(true); glowUp(m,.35); fitTo(m,4.4,"z"); m.rotation.y=Math.PI; g.children.forEach(c=>{ if (!c.userData.keep) c.visible=false; }); g.add(m); g.userData.wheels=[]; m.traverse(o=>{ if(/^wheel/.test(o.name)) g.userData.wheels.push(o); }); });
+      traffic.forEach((g,i)=>{ const m=rest[i%rest.length].clone(true); inkUp(m,tColors[i%5],hairDark); fitTo(m,4.4,"z"); m.rotation.y=Math.PI; g.children.forEach(c=>{ if (!c.userData.keep) c.visible=false; }); g.add(m); g.userData.wheels=[]; m.traverse(o=>{ if(/^wheel/.test(o.name)) g.userData.wheels.push(o); }); });
     }).catch(e=>console.warn("car models",e));
     const bNames=["building-skyscraper-a","building-skyscraper-b","building-skyscraper-c","building-skyscraper-d","building-skyscraper-e","low-detail-building-a","low-detail-building-b","low-detail-building-c","low-detail-building-wide-a"];
     Promise.all(bNames.map(n=>get("models/city/"+n+".glb"))).then(list=>{
-      list.forEach(m=>glowUp(m,.3));
+      list.forEach(m=>inkUp(m,BG,hair));
       const count=mobile?10:18;
       for (let i=0;i<count;i++){
         const src=list[i%list.length], m=src.clone(true), tall=i%list.length<5;
@@ -218,31 +214,14 @@
 
   window.SCENE = { ready:true, boost(){ boostT=1.3; }, state(){ return {speed, boostT, steer, carX}; }, play:gameStart, quit:()=>gameEnd(true), game:G, onGame(f){ G.cb=f; } };
 
-  /* bloom: neon signs, headlights and tail lights glow like a real game camera (desktop only, loaded after the scene starts) */
-  let composer=null;
-  function loadBloom(){
-    if (mobile || reduce) return;
-    const base="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/", files=["shaders/CopyShader.js","shaders/LuminosityHighPassShader.js","postprocessing/EffectComposer.js","postprocessing/RenderPass.js","postprocessing/ShaderPass.js","postprocessing/UnrealBloomPass.js"];
-    const next=i=>{
-      if (i>=files.length){
-        try {
-          const c=new THREE.EffectComposer(renderer); c.addPass(new THREE.RenderPass(scene,camera));
-          c.addPass(new THREE.UnrealBloomPass(new THREE.Vector2(innerWidth,innerHeight),.55,.5,.86));
-          c.setSize(innerWidth,innerHeight); composer=c;
-        } catch(e){ console.warn("bloom off",e); }
-        return;
-      }
-      const s=document.createElement("script"); s.src=base+files[i]; s.onload=()=>next(i+1); s.onerror=()=>{}; document.head.appendChild(s);
-    };
-    next(0);
-  }
-  setTimeout(loadBloom, 1200);
+  const composer=null;
 
   function resize(){ const w=innerWidth,h=innerHeight; renderer.setSize(w,h,false); if (composer) composer.setSize(w,h); camera.aspect=w/h; camera.userData.base = w<h?74:60; camera.updateProjectionMatrix(); }
   addEventListener("resize", resize); resize();
 
   const clock=new THREE.Clock();
   function frame(){
+    if (!G.on && (scrollY>innerHeight || document.body.dataset.page!=="home") && !document.body.classList.contains("gaming")) return; // city is covered by the page: save battery
     const dt=Math.min(clock.getDelta(),.05); t+=dt;
     boostT=Math.max(0,boostT-dt);
     let target;
