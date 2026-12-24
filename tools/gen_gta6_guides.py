@@ -322,12 +322,12 @@ for key, S in SIDES:
 rows = [[f'<a href="gta-6-{k}-mission"><b>{e(v["name"])}</b></a>', e(v["who"]), v["reward"]] for k, v in SIDES]
 body = '  <div class="warnbox">🧭 Side missions unlock through texts, flyers and phone calls as the story goes on. Many stay open after the ending, and several count toward 100% and trophies.</div>\n'
 body += sec("01", f"All {len(SIDES)} GTA 6 side missions", tbl(["Side mission", "Play as", "Reward"], rows))
-body += sec("02", "Best-paying side missions", '<p>Pilot Pete\'s three package runs pay <b>$20,000</b> each, Mall Rats pays $12,000, and Hometown Heroes, Spin On This and Puff Puff Pass pay $10,000. Randy\'s Wish List can pay $30,000+ per perfect car. Full money plan: <a href="gta-6-how-to-get-2-million">how to get $2 million</a>.</p>')
+body += sec("02", "Best-paying side missions", '<p>Pilot Pete\'s three package runs pay <b>$20,000</b> each, Mall Rats pays $12,000, and Hometown Heroes, Spin On This and Puff Puff Pass pay $10,000. The best cars on <a href="gta-6-randys-wish-list-cars">Randy\'s Wish List</a> pay about $20,000 each, plus up to $10,000 if they have no damage. Full money plan: <a href="gta-6-how-to-get-2-million">how to get $2 million</a>.</p>')
 body += MORE3 + CRED("https://gtafieldguide.com/missions/side-missions/")
 write("gta-6-side-missions", f"GTA 6 Side Missions: All {len(SIDES)} With Rewards", f"All {len(SIDES)} GTA 6 side missions: how each one unlocks, who can play it and the reward – Pilot Pete, Yago, Kyle, Kenton, Bret, Billy, Andy, Moses and more.",
       "GTA 6 · SIDE MISSIONS", "GTA 6 Side Missions", f"🧭 {len(SIDES)} side missions, how they unlock and what they pay.", body,
       [("How many side missions are in GTA 6?", f"This guide covers {len(SIDES)} side missions and side strands, from Moses' car requests to Pilot Pete's deliveries."),
-       ("Which GTA 6 side mission pays the most?", "Pilot Pete's package runs pay $20,000 each, and Randy's Wish List can pay $30,000 or more for a perfect car.")])
+       ("Which GTA 6 side mission pays the most?", "Pilot Pete's package runs pay $20,000 each, and the best cars on Randy's Wish List pay about $20,000, plus up to $10,000 if they have no damage.")])
 
 sm_path = os.path.join(SITE, "sitemap.xml"); sm = open(sm_path, encoding="utf-8").read()
 for s in pages:

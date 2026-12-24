@@ -344,15 +344,16 @@
   "name": "Randy's Wish List",
   "who": "Lucia or Jason",
   "start": "Added after the Chapter 3 mission Clonin' Keys, Makin' G's, which gives you the Key Cloner. Stays available after the story.",
-  "reward": "Cash per car based on condition (often $30,000+ for a perfect one); the Supply &amp; Demand trophy for the full list.",
+  "reward": "$3,150 to $21,250 per car, plus up to $10,000 if it has no damage. Randy's last job pays $25,000 and gives the Supply &amp; Demand trophy.",
   "steps": [
-   "Open Map → Robberies → Randy's Wish List – the Zorrusso is already ticked.",
-   "Scan cars with WAiNK around the Vice Beach hotels and check Randy's fixed markers.",
-   "Steal each listed model (the Key Cloner helps).",
-   "Deliver it to the green RK icon in west Vice City.",
-   "Repeat for all 16 models."
+   "Open Map → Robberies → Randy's Wish List. The Zorrusso from the story is already ticked.",
+   "Start at Status Auto Imports in Bayside. Five of the cars are in or outside this one dealership.",
+   "Most of the expensive cars need the Key Cloner. Stand by the driver's door and copy the key.",
+   "Lose the police, then repair the car at the petrol station across from Randy's garage.",
+   "Deliver it to Leonida Auto World in Balsero (green RK icon).",
+   "Repeat for the others. The first list has 16 cars, and there are about 22 in total."
   ],
-  "tip": "Condition decides the pay – drive carefully and avoid damage for the biggest payouts. Money guide: <a href=\"gta-6-how-to-get-2-million\">how to get $2 million</a>."
+  "tip": "Every car with its location and price is in our <a href=\"gta-6-randys-wish-list-cars\">Randy's Wish List car guide</a>. For the last one, see <a href=\"gta-6-truffade-thrax-location\">where to find the Thrax</a>."
  },
  "read-the-label": {
   "name": "Read the Label",
