@@ -22,19 +22,37 @@ for fn in os.listdir(src):
         p = os.path.join(src, fn)
         s = open(p, encoding="utf-8").read()
         t = pat.sub(lambda m: f'{m.group(1)}="{m.group(2)}?v={ver}"', s)
-        # speed: Google Fonts must not block rendering (slow/blocked in some countries) -> load async, show fallback font first
-        t = re.sub(r'<link href="(https://fonts\.googleapis\.com/css2\?[^"]+)" rel="stylesheet">',
-                   lambda m: '<link rel="preload" as="style" href="' + m.group(1) + '" onload="this.onload=null;this.rel=\'stylesheet\'"><noscript><link rel="stylesheet" href="' + m.group(1) + '"></noscript>', t)
+        # speed: fonts come from our own site (style.css @font-face), preloaded; no Google Fonts request
+        t = re.sub(r'<link rel="preconnect" href="https://fonts\.(?:googleapis|gstatic)\.com"[^>]*>\n?', "", t)
+        t = re.sub(r'<link rel="preload" as="style" href="https://fonts\.googleapis[^>]*><noscript>.*?</noscript>\n?', "", t)
+        t = re.sub(r'<link href="https://fonts\.googleapis\.com[^>]*>\n?', "", t)
+        if "fonts/unbounded.woff2" not in t:
+            t = re.sub(r'(<link rel="stylesheet" href="/?style\.css)', r'<link rel="preload" as="font" type="font/woff2" href="/fonts/unbounded.woff2" crossorigin>\n<link rel="preload" as="font" type="font/woff2" href="/fonts/instrument.woff2" crossorigin>\n\1', t, count=1)
+        if 'name="robots"' not in t:   # allow large pictures in Google results and Discover
+            t = t.replace('<meta name="viewport"', '<meta name="robots" content="max-image-preview:large">\n<meta name="viewport"', 1)
+        if "feed.xml" not in t:
+            t = t.replace('<link rel="manifest"', '<link rel="alternate" type="application/rss+xml" title="GamerBhai" href="/feed.xml">\n<link rel="manifest"', 1)
         if _pages:  # (re)build the static menu every time so nav changes reach every page
             t = re.sub(r'\n?<div class="bar" id="ssrBar">.*?</nav></div></div>', "", t, count=1, flags=re.S)
             t = re.sub(r'(<body[^>]*>)', lambda m: m.group(1) + "\n" + ssr_bar(fn), t, count=1)
-        if fn == "index.html":  # speed: self-host three.js (cdnjs is slow/blocked in some countries) and let all scripts load without blocking first paint
-            t = re.sub(r'<script src="https://cdnjs\.cloudflare\.com/ajax/libs/three\.js/r128/three\.min\.js"></script>', '<script defer src="/js/three.min.js"></script>', t)
-            t = re.sub(r'<script src="((?:data|scene|app)\.js[^"]*)"></script>', lambda m: '<script defer src="' + m.group(1) + '"></script>', t)
-        if fn != "index.html":  # speed: the ~600 KB 3D library only runs on the homepage; other pages use the CSS gradient fallback (body.no-webgl)
-            t = re.sub(r'<script src="https://cdnjs\.cloudflare\.com/ajax/libs/three\.js/[^"]*"></script>\n?', "", t)
+        # speed: three.js is fetched by scene.js on the homepage only, after the page is readable; our scripts never block painting
+        t = re.sub(r'<script[^>]*src="[^"]*three(?:\.js/[^"]*|\.min\.js)"></script>\n?', "", t)
+        t = re.sub(r'<script src="(/?(?:data|scene|app)\.js[^"]*)"></script>', r'<script defer src="\1"></script>', t)
         if t != s:
             open(p, "w", encoding="utf-8").write(t); n += 1
+# search index: [title, address, icon], newest articles first
+import html, json
+_arts = json.load(open(os.path.join(root, "tools", "articles.json"), encoding="utf-8")); _arts.sort(key=lambda a: a["date"], reverse=True)
+_idx = [[a["title"], a["slug"], a["emoji"]] for a in _arts]; _seen = {a["slug"] for a in _arts}
+for fn in sorted(os.listdir(src)):
+    if not fn.endswith(".html") or fn[:-5] in _seen or fn == "404.html": continue
+    s = open(os.path.join(src, fn), encoding="utf-8").read()
+    if "noindex" in s[:4000]: continue
+    m = re.search(r"<title>(.*?)</title>", s, flags=re.S)
+    u = "" if fn == "index.html" else fn[:-5]
+    ic = "🏠" if not u else "💵" if "price" in u else "📻" if u.endswith("-radio") else "🎯" if "mission" in u else "🎮" if "cheat" in u else "🌴" if u.startswith("gta") else "📄"
+    _idx.append([re.sub(r"\s*[|–-]\s*GamerBhai$", "", html.unescape(m.group(1))).strip(), u, ic])
+json.dump(_idx, open(os.path.join(src, "search.json"), "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
 out = os.path.join(root, "gta6-site-upload.zip")
 if os.path.exists(out): os.remove(out)
 z = zipfile.ZipFile(out, "w", zipfile.ZIP_DEFLATED); count = 0

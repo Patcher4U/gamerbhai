@@ -91,6 +91,7 @@ function buildChrome(){
     <a class="brand" href="/" aria-label="GamerBhai home"><img src="img/icons/icon-192.png" alt="" width="30" height="30"><span>GAMER<b>BHAI</b></span></a>
     <nav class="links">${navLinks}</nav>
     <div class="tools">
+      <button class="iconbtn findbtn" id="findBtn" data-find aria-label="Search the site">🔍<span>Search</span></button>
       <button class="iconbtn playbtn" id="playTop" data-t="gPlay"></button>
       <button class="iconbtn profbtn" id="profBtn" aria-label="Login / profile"><span>👤</span><em id="profTxt">LOGIN</em></button>
       <button class="iconbtn" id="sound" aria-label="Sound">${soundOn?"🔊":"🔈"}</button>
@@ -114,18 +115,6 @@ function buildChrome(){
   <div class="phone" id="phone"><div class="notch"></div><div class="ptime" id="ptime"></div><div class="apps">
     ${PAGES.map(p => `<a class="app" href="${p.href}"><span>${p.icon}</span><em data-nav="${p.nav}" style="font-style:normal"></em></a>`).join("")}
   </div></div>
-  <div class="loader" id="loader">
-    <div class="wipe w1"></div><div class="wipe w2"></div><div class="wipe w3"></div>
-    <div class="speed"></div><div class="road"></div>
-    <div class="lcard">
-      <div class="lk" id="loadK"></div>
-      <div class="lt" id="loadT"></div>
-      <div class="tip"><b>💡</b><span id="loadTip"></span></div>
-      <div class="lrow"><div class="lbar"><i id="lfill"></i><span class="lcar" id="lcar"></span></div><b class="lpct" id="lpct">0%</b></div>
-    </div>
-    <div class="wheel"></div>
-  </div>
-  <div class="arrive" id="arrive"><small>📍</small><b id="arriveT"></b></div>
   <div class="toasts" id="toasts"></div>
   <div class="gfx" id="gfx"><div class="vig"></div><div class="streaks"></div><div class="flash" id="gflash"></div></div>
   <div class="ghud" id="ghud">
@@ -282,113 +271,14 @@ function toast(title, msg, cash){
 function reward(key, title, msg, cash, xp){
   if (st.done[key]) return false;
   st.done[key] = 1; st.cash += cash; st.xp += xp; save();
+  if (/^visit-/.test(key)) { updateHud(); return true; }
   toast(title, msg, cash); updateHud(); beep([523, 659, 784, 1046], .1, "triangle", .06);
   return true;
 }
 
-/* ---------- transitions ---------- */
+/* ---------- navigation ---------- */
 const ss = { get(k){ try { return sessionStorage.getItem(k); } catch(e){ return null; } }, set(k,v){ try { sessionStorage.setItem(k,v); } catch(e){} } };
-function pageName(href){
-  const k = href.replace(/^\//, "").replace(/\.html$/, "") || "index";
-  const p = PAGES.find(x => (x.href.replace(/^\//, "").replace(/\.html$/, "") || "index") === k);
-  if (p) return p.id === "home" ? "GAMERBHAI" : tr(p.nav);
-  const m = href.match(/gta-6-price-in-([a-z-]+)/);
-  return m ? m[1].replace(/-/g, " ") : "GAMERBHAI";
-}
-/* ---------- first-visit boot screen: GTA-style loading screen with original illustrated scenes (no Rockstar art) ---------- */
-const BOOT_SCENES = ["img/boot/scene1.webp", "img/boot/scene2.webp", "img/boot/scene3.webp", "img/boot/scene4.webp"]; // original AI-painted GamerBhai art (no Rockstar art)
-const BOOT_FILES = ["Streaming Vice City textures (.ytd)", "Loading Leonida map tiles (.ymap)", "Tuning radio stations (.awc)", "Spawning traffic (.ymt)", "Planting palm trees (.ydr)", "Decrypting cheat codes (.gxt2)", "Fueling the getaway car (.yft)", "Popping the popcorn (.mov)"];
-function bootScreen(done){
-  const b = document.createElement("div"); b.className = "boot"; b.id = "boot";
-  b.innerHTML = `<div class="bslides">${BOOT_SCENES.map((s, i) => `<div class="bslide${i ? "" : " on"}"><img src="${s}" alt="" decoding="async"${i ? ' loading="eager"' : ' fetchpriority="high"'}></div>`).join("")}</div><div class="btint"></div>
-    <div class="blogo"><span>GAMER</span><span>BHAI</span><em>GAMES · MOVIES</em></div>
-    <button class="bskip" type="button">Skip ›</button>
-    <div class="bload"><i class="bspin"></i><b>LOADING (<span id="bpct">0</span>%)</b><small id="bfile">${BOOT_FILES[0]}</small></div>
-    <div class="bready" id="bready">READY TO START</div><div class="bbar"><i id="bbar"></i></div>`;
-  document.body.appendChild(b);
-  const slides = b.querySelectorAll(".bslide"), pct = b.querySelector("#bpct"), bar = b.querySelector("#bbar"), file = b.querySelector("#bfile"), ready = b.querySelector("#bready");
-  let si = 0, fi = 0, ended = false;
-  let rot = 0; const rotate = () => { slides[si].classList.remove("on"); si = (si + 1) % slides.length; slides[si].classList.add("on"); };
-  let t0 = performance.now(); const MS = 1700;
-  const end = () => {
-    if (ended) return; ended = true; clearInterval(rot); cancelAnimationFrame(raf);
-    removeEventListener("keydown", end); b.classList.add("out"); done && done();
-    setTimeout(() => b.remove(), 700);
-  };
-  let raf = 0;
-  const step = now => {
-    const p = Math.min(1, (now - t0) / MS), v = Math.round(100 * (1 - Math.pow(1 - p, 2)));
-    pct.textContent = v; bar.style.width = v + "%";
-    const nf = Math.min(BOOT_FILES.length - 1, (p * BOOT_FILES.length) | 0); if (nf !== fi) { fi = nf; file.textContent = BOOT_FILES[fi]; }
-    if (p < 1) raf = requestAnimationFrame(step);
-    else { ready.textContent = "PRESS ANY KEY OR TAP TO START"; b.classList.add("done"); setTimeout(end, 500); }
-  };
-  // wait for the first painting (max 1.2 s) so the screen is never empty, then start the bar and the slideshow clock
-  let started = false; const first = b.querySelector(".bslide img");
-  const go = () => { if (started || ended) return; started = true; t0 = performance.now(); rot = setInterval(rotate, 600); raf = requestAnimationFrame(step); };
-  if (first.complete) go(); else { first.addEventListener("load", go, { once: true }); first.addEventListener("error", go, { once: true }); setTimeout(go, 1200); }
-  b.addEventListener("click", end); addEventListener("keydown", end);
-}
-function fillLoader(title, kicker){
-  const tips = tr("tips");
-  $("#loadK").textContent = kicker || tr("loading");
-  $("#loadT").textContent = title;
-  $("#loadTip").textContent = tips[(Math.random() * tips.length) | 0];
-}
-let pctRaf = 0;
-function runPct(from, to, ms, done){
-  clearInterval(pctRaf);
-  const t0 = Date.now(), f = $("#lfill"), c = $("#lcar"), n = $("#lpct");
-  let fired = false;
-  const step = () => {
-    const p = Math.min(1, (Date.now() - t0) / ms), e = 1 - Math.pow(1 - p, 3), v = from + (to - from) * e;
-    f.style.width = v + "%"; c.style.left = v + "%"; n.textContent = Math.round(v) + "%";
-    if (p >= 1) { clearInterval(pctRaf); if (done && !fired) { fired = true; done(); } }
-  };
-  step(); pctRaf = setInterval(step, 16);
-}
-function go(href){
-  if (reduce) { location.href = href; return; }
-  const L = $("#loader"); if (L.classList.contains("on")) return;
-  window.SCENE && window.SCENE.boost();
-  beep([180, 360, 720, 1100], .07, "sawtooth", .035);
-  fillLoader(pageName(href));
-  L.classList.remove("out"); L.classList.add("on");
-  runPct(0, 100, 420, () => { ss.set("arrive", "1"); location.href = href; });
-}
-/* arriving on a page: start covered, sweep panels away, drop the location banner */
-function arriveIn(){
-  if (reduce) return;
-  const L = $("#loader"), first = !ss.get("booted"), fromNav = ss.get("arrive");
-  ss.set("arrive", ""); ss.set("booted", "1");
-  const banner = () => {
-    const h = PAGES.find(p => p.id === PAGE);
-    $("#arriveT").textContent = h ? (h.id === "home" ? "GAMERBHAI" : tr(h.nav)) : (document.body.dataset.country || ($("h1") && $("h1").textContent) || "");
-    const a = $("#arrive"); a.classList.remove("show"); void a.offsetWidth; a.classList.add("show");
-    beep([392, 523], .09, "triangle", .04);
-    setTimeout(() => a.classList.remove("show"), 2200);
-  };
-  const reveal = () => { L.classList.add("out"); setTimeout(() => { L.classList.remove("on", "out"); }, 650); banner(); };
-  if (first && PAGE === "home" && !navigator.webdriver) {
-    // first visit this session, homepage only: GTA-style loading screen (~3 s, skippable); other pages show content immediately
-    bootScreen(banner);
-  } else if (fromNav) {
-    fillLoader(""); $("#lfill").style.width = "100%"; $("#lpct").textContent = "100%"; $("#lcar").style.left = "100%";
-    L.classList.add("on", "instant");
-    requestAnimationFrame(() => requestAnimationFrame(() => { L.classList.remove("instant"); reveal(); }));
-  }
-}
-document.addEventListener("click", e => {
-  const a = e.target.closest("a[href]");
-  const h = a && a.getAttribute("href");
-  if (a && !a.target && !e.ctrlKey && !e.metaKey && !e.shiftKey && (h === "/" || /^\/?[a-z0-9-]+(\.html)?$/.test(h))) {
-    const norm = x => { x = x.replace(/^\//, "").replace(/\.html$/, ""); return x === "" || x === "index" ? "index" : x; };
-    if (norm(h) === norm(location.pathname.split("/").pop())) return;
-    e.preventDefault(); go(h);
-  }
-});
-addEventListener("pageshow", e => { const l = $("#loader"); if (l && e.persisted) { clearInterval(pctRaf); l.classList.remove("on", "out", "boot"); } });
-
+const go = href => { location.href = href; };
 /* click ripple */
 document.addEventListener("pointerdown", e => {
   if (reduce) return;
@@ -411,6 +301,51 @@ function plus(x, y, text){
   if (reduce) return;
   const p = document.createElement("div"); p.className = "plus"; p.textContent = text; p.style.left = x + "px"; p.style.top = y + "px";
   document.body.appendChild(p); setTimeout(() => p.remove(), 900);
+}
+
+/* ---------- search: every page title, loaded only when search is opened ---------- */
+const VER = ((document.querySelector('script[src*="app.js"]') || {}).src || "").split("v=")[1] || "1";
+function bindFind(){
+  let idx = null, sel = 0, dlg = null, back = null;
+  const norm = s => s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^a-z0-9]+/g, " ").trim();
+  const draw = () => {
+    const box = $("#findList"), q = norm($("#findIn").value);
+    if (!idx) { box.innerHTML = `<p class="note">Loading…</p>`; return; }
+    let r = idx;
+    if (q) {
+      const ws = q.split(" ");
+      r = idx.map(p => { const w = " " + p.n; let sc = 0; for (const x of ws) { const i = w.indexOf(" " + x); if (i >= 0) sc += 3; else if (x.length > 2 && w.includes(x)) sc += 1; else return null; } return [sc + (w.includes(" " + q) ? 4 : 0), p]; })
+        .filter(Boolean).sort((a, b) => b[0] - a[0]).map(x => x[1]);
+    }
+    sel = 0;
+    $("#findN").textContent = q ? (r.length ? r.length + (r.length === 1 ? " result" : " results") : "No results") : "Newest";
+    box.innerHTML = r.length ? r.slice(0, 12).map((p, i) => `<a href="/${p.u}" class="${i ? "" : "on"}"><span>${p.i}</span><b>${esc(p.t)}</b></a>`).join("")
+      : `<p class="note">Nothing matches that. Try fewer words, for example “cheats” or “Fable”.</p>`;
+  };
+  const open = async () => {
+    back = document.activeElement;
+    if (!dlg) {
+      document.body.insertAdjacentHTML("beforeend", `<dialog class="find" id="find" aria-label="Search"><form method="dialog"><input id="findIn" type="search" placeholder="Search games, movies, missions…" aria-label="Search" autocomplete="off" enterkeyhint="go"><button class="iconbtn" value="x" aria-label="Close">✕</button></form><p class="note" id="findN" role="status"></p><div class="findlist" id="findList"></div></dialog>`);
+      dlg = $("#find");
+      $("#findIn").addEventListener("input", draw);
+      dlg.addEventListener("click", e => { if (e.target === dlg) dlg.close(); });
+      dlg.addEventListener("close", () => back && back.focus && back.focus({preventScroll:true}));
+      dlg.addEventListener("keydown", e => {
+        e.stopPropagation();
+        const l = $$("#findList a");
+        if (e.key === "ArrowDown" || e.key === "ArrowUp") { e.preventDefault(); if (!l.length) return; l[sel] && l[sel].classList.remove("on"); sel = (sel + (e.key === "ArrowDown" ? 1 : l.length - 1)) % l.length; l[sel].classList.add("on"); l[sel].scrollIntoView({block:"nearest"}); }
+        if (e.key === "Enter" && e.target.id === "findIn") { e.preventDefault(); if (l[sel]) location.href = l[sel].href; }
+      });
+    }
+    $("#phone") && $("#phone").classList.remove("open");
+    dlg.showModal(); $("#findIn").select(); draw();
+    if (!idx) try {
+      const j = await (await fetch("/search.json?v=" + VER)).json();
+      idx = j.map(([t, u, i]) => ({t, u, i, n: norm(t + " " + u)})); draw();
+    } catch(e) { $("#findList").innerHTML = `<p class="note">Search could not load. Check your connection and try again.</p>`; }
+  };
+  document.addEventListener("click", e => { if (e.target.closest("[data-find]")) open(); });
+  addEventListener("keydown", e => { if ((e.key === "/" || (e.key === "k" && (e.ctrlKey || e.metaKey))) && !/INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName) && !document.body.classList.contains("gaming")) { e.preventDefault(); open(); } });
 }
 
 /* ---------- tilt + reveal ---------- */
@@ -460,7 +395,6 @@ R.home = () => {
   $("#releaseDate").textContent = fmtDate(S.consoleRelease);
   const days = Math.max(0, Math.floor((Date.now() - new Date(S.consoleRelease + "T00:00:00")) / 864e5));
   countTo($("#daysSince"), days);
-  $("#explore").innerHTML = PAGES.filter(p => p.desc).map(p => `<a class="glass tilt area reveal" href="${p.href}"><div class="pop"><div class="ic">${p.icon}</div><h3>${esc(tr(p.nav))}</h3><p>${esc(tr(p.desc))}</p><div class="go">${esc(tr("go"))}</div></div></a>`).join("");
   $("#latest").innerHTML = S.news.slice(0, 3).map(n => `<li><span class="d">${fmtDate(n.date)}</span>${esc(newsText(n))}</li>`).join("");
 };
 
@@ -615,10 +549,8 @@ async function renderBoard(){
 }
 
 function bindGame(){
-  const SC = window.SCENE; if (!SC || !SC.play) { $("#playTop").style.display = "none"; return; }
+  const SC = window.SCENE; if (!SC || !SC.play) return;
   const panel = $("#gpanel");
-  const ctas = $(".hero .ctas");
-  if (ctas) ctas.insertAdjacentHTML("afterbegin", `<button class="btn primary glow" id="playHero" data-t="gPlay">${esc(tr("gPlay"))}</button>`);
   let pending = null, timer = null, best = store.get("best", 0), counting = false, starting = false, pbShown = false, combo = 0, comboT = 0;
   const fmt = n => Math.floor(n).toLocaleString("en");
   const rankOf = s => s >= 3000 ? "S" : s >= 1800 ? "A" : s >= 900 ? "B" : s >= 350 ? "C" : "D";
@@ -1131,9 +1063,19 @@ function bindSupport(){
 
 /* ---------- boot ---------- */
 buildChrome();
-bindGame();
+if (PAGE !== "home") $("#playTop").style.display = "none";
+else {
+  let want = false;
+  $(".hero .ctas").insertAdjacentHTML("beforeend", `<button class="btn" id="playHero" data-t="gPlay">${esc(tr("gPlay"))}</button>`);
+  const early = () => { want = true; $("#playHero").textContent = "…"; window.SCENE.load && window.SCENE.load(); };
+  $("#playHero").addEventListener("click", early);
+  addEventListener("sceneready", () => {
+    $("#playHero").removeEventListener("click", early); $("#playHero").textContent = tr("gPlay");
+    bindGame(); wrapBoost(); if (want) $("#playHero").click();
+  }, {once:true});
+}
+bindFind();
 applyText();
-arriveIn();
 hudLoop();
 bindSupport();
 bindContest();
@@ -1162,6 +1104,8 @@ const page = PAGES.find(p => p.id === PAGE);
 if (page) setTimeout(() => reward("visit-" + PAGE, tr("mArea"), tr(page.nav), 250, 50), 600);
 else if (PAGE === "country") setTimeout(() => { if (reward("visit-c-" + document.body.dataset.cur, tr("mArea"), document.body.dataset.country, 100, 30)) store.set("cur", document.body.dataset.cur); }, 600);
 
-const _boost = window.SCENE.boost;
-window.SCENE.boost = function(){ _boost && _boost(); const n = Date.now(); if (n - lastBoost > 4000) { lastBoost = n; st.cash += 5; save(); updateHud(); } };
+function wrapBoost(){
+  const boost = window.SCENE.boost;
+  window.SCENE.boost = function(){ boost && boost(); const n = Date.now(); if (n - lastBoost > 4000) { lastBoost = n; st.cash += 5; save(); updateHud(); } };
+}
 })();

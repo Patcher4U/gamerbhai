@@ -2,7 +2,19 @@
 (function(){
   const canvas = document.getElementById("bg");
   window.SCENE = { boost(){}, ready:false };
-  if (!canvas) return;
+  if (!canvas || document.body.dataset.page !== "home") return;
+  /* the 3D library (~600 KB) is fetched after the page is readable, or at once when PLAY is pressed */
+  let asked = false;
+  const load = window.SCENE.load = () => {
+    if (asked) return; asked = true;
+    const s = document.createElement("script"); s.src = "/js/three.min.js"; s.onload = init; document.head.appendChild(s);
+  };
+  const net = navigator.connection || {};
+  if (!net.saveData && !/2g/.test(net.effectiveType || "")) {
+    const later = () => setTimeout(() => (window.requestIdleCallback || setTimeout)(load, {timeout:2500}), 900);
+    document.readyState === "complete" ? later() : addEventListener("load", later);
+  }
+  function init(){
   let renderer;
   try {
     if (!window.THREE) throw new Error("no three");
@@ -274,4 +286,7 @@
   window.SCENE.tick = frame;
   if (reduce) { frame(); addEventListener("resize", frame); }
   else renderer.setAnimationLoop(frame);
+  document.body.classList.add("scene-on");
+  dispatchEvent(new Event("sceneready"));
+  }
 })();
