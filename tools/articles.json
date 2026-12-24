@@ -6261,30 +6261,34 @@
   "date": "2026-12-23",
   "emoji": "🛡️",
   "cat": "Movies",
-  "title": "Avengers: Secret Wars Release Date, Directors and Cast: What Comes After Doomsday",
+  "title": "Avengers: Secret Wars Release Date, Cast and Story: What Marvel Has Confirmed So Far",
   "seo": "Avengers: Secret Wars Release Date and Cast",
-  "desc": "Avengers: Secret Wars opens on 17 December 2027, a year after Doomsday. Who is directing, who is confirmed in the cast, and what is still only a rumour.",
-  "lead": "Avengers: Doomsday ends by pointing at the next film, so when is it out? Marvel already has a date. Here is what is confirmed about Avengers: Secret Wars, without Doomsday spoilers.",
+  "desc": "Avengers: Secret Wars opens on 17 December 2027. Directors, cast, filming and what Kevin Feige has said about the story, without Doomsday spoilers.",
+  "lead": "Avengers: Doomsday points straight at the next film, so when is it out? Marvel already has a date. Here is what is confirmed, what is only reported, and what is a rumour. No Doomsday spoilers.",
   "sections": [
    [
     "Quick facts",
-    "<ul><li><b>Release date:</b> 17 December 2027, listed on Marvel's site</li><li><b>Directors:</b> Joe and Anthony Russo</li><li><b>Confirmed actor:</b> Robert Downey Jr., the only name on Marvel's page so far</li><li><b>Trailer:</b> none yet</li></ul>"
+    "<ul><li><b>Release date:</b> 17 December 2027, listed on Marvel's site</li><li><b>Directors:</b> Joe and Anthony Russo</li><li><b>Writer:</b> Stephen McFeely, according to ComicBookMovie, with help from three others</li><li><b>Confirmed actor:</b> Robert Downey Jr., the only name on Marvel's page so far</li><li><b>Trailer:</b> none yet</li></ul>"
    ],
    [
-    "Why did the date change?",
-    "Secret Wars was first planned for 7 May 2027. In May 2025 Marvel moved it to 17 December 2027. The gap between the two Avengers films is now almost exactly one year."
+    "What is the story?",
+    "Marvel has not published a plot. In interviews from this autumn the makers gave a few hints:<ul><li>Marvel boss Kevin Feige told Empire that it is \"a whole other genre of story\" compared with Doomsday</li><li>He also said that it takes place on one planet, with different worlds inside it</li><li>And he sees it as the starting point for the Marvel films of 2028</li></ul><p>If you have seen Doomsday, you know why the planet matters.</p>"
+   ],
+   [
+    "Will the date hold?",
+    "Secret Wars was first planned for 7 May 2027. In May 2025 Marvel moved it to 17 December 2027, one day short of a year after Doomsday. SYFY wrote in November that a move to 2028 is still possible. Marvel has announced nothing like that."
    ],
    [
     "Who is in the cast?",
-    "Marvel's page lists only Robert Downey Jr. Deadline reported in September 2026 that Noah Jupe has joined in a role that has not been revealed. Many other names are going around online, but until Marvel lists them, treat them as rumours."
+    "<table><tr><th>Actor</th><th>Status</th></tr><tr><td>Robert Downey Jr.</td><td>Confirmed on Marvel's page</td></tr><tr><td>Noah Jupe</td><td>Reported by Deadline in September 2026, role unknown</td></tr><tr><td>Chris Evans, Chris Hemsworth, Pedro Pascal, Florence Pugh, Sadie Sink</td><td>Named by ComicBookMovie, which does not say who confirmed them</td></tr><tr><td>Tom Holland, Tobey Maguire, Hugh Jackman</td><td>Rumour</td></tr></table>"
    ],
    [
     "Has filming started?",
-    "Reports differ. Some say cameras were already rolling in England in December, others give January 2027 as the start. Marvel boss Kevin Feige said: \"We start full-on in the New Year.\""
+    "Reports differ. Some say cameras were already rolling in England in December. Others give January 2027 as the start. Kevin Feige himself said that full production begins in the new year."
    ],
    [
     "Before you watch it",
-    "Doomsday leads directly into Secret Wars, so see that first. Our guides: <a href=\"avengers-doomsday-post-credits-scenes\">Doomsday runtime and post-credits scenes</a> · <a href=\"avengers-doomsday-box-office\">Doomsday box office record</a>.<p><a href=\"avengers-doomsday-ending-explained\">Doomsday ending explained (spoilers)</a></p>"
+    "Doomsday leads directly into Secret Wars, so see that first. <a href=\"avengers-doomsday-post-credits-scenes\">Doomsday runtime and post-credits scene</a> · <a href=\"avengers-doomsday-box-office\">Doomsday box office</a> · <a href=\"avengers-doomsday-ending-explained\">Doomsday ending explained (spoilers)</a>"
    ]
   ],
   "faq": [
@@ -6299,6 +6303,10 @@
    [
     "Is there an Avengers: Secret Wars trailer?",
     "No. Videos claiming to be the trailer are not official."
+   ],
+   [
+    "Will Avengers: Secret Wars be delayed?",
+    "Marvel has not announced a delay. SYFY wrote in November 2026 that a move to 2028 is possible."
    ]
   ],
   "sources": [
@@ -6313,8 +6321,17 @@
    [
     "Wikipedia: production of Doomsday and Secret Wars",
     "https://en.wikipedia.org/wiki/Production_of_Avengers:_Doomsday_and_Avengers:_Secret_Wars"
+   ],
+   [
+    "SYFY: Kevin Feige on Secret Wars (24 Nov 2026)",
+    "https://www.syfy.com/syfy-wire/marvel-studios-boss-kevin-feige-teases-avengers-secret-wars"
+   ],
+   [
+    "ComicBookMovie: how Secret Wars differs (16 Nov 2026)",
+    "https://comicbookmovie.com/avengers/avengers-secret-wars/avengers-secret-wars-is-set-on-a-really-unique-world-and-differs-from-doomsday-in-this-key-way-a231026"
    ]
-  ]
+  ],
+  "updated": "2026-12-24"
  },
  {
   "slug": "gta-6-scoop-containers-free-vehicles",
@@ -10409,56 +10426,73 @@
   "slug": "gta-6-cast-voice-actors",
   "date": "2026-12-10",
   "emoji": "🎭",
-  "title": "GTA 6 Cast: Who Plays Jason and Lucia? Main Voice Actors List",
+  "title": "GTA 6 Cast: Who Plays Jason, Lucia and the Others, Plus All the Celebrities",
   "seo": "GTA 6 Cast and Voice Actors",
-  "desc": "Who plays Lucia and Jason in GTA 6? Manni L. Perez is Lucia Caminos and Dylan Rourke is Jason Duval. Plus the main supporting cast from the credits, and Perez's Game Awards nomination.",
-  "lead": "GTA 6's two leads went from unknown names to Game Awards nominees in a month. Here is who plays Jason and Lucia, the main supporting actors listed in the credits.",
+  "desc": "GTA 6 cast from the credits: Manni L. Perez is Lucia, Dylan Rourke is Jason. Every main voice actor, plus stars like Bad Bunny, Kodak Black and Denzel Curry.",
+  "lead": "Manni L. Perez plays Lucia and Dylan Rourke plays Jason. Around them is a cast of more than 200 roles, with some names you know from music and TV. This list follows the game's credits.",
   "sections": [
    [
     "The two leads",
-    "<div class=\"gtable\"><table class=\"cheats cw\"><thead><tr><th>Character</th><th>Actor</th></tr></thead><tbody><tr><td><b>Lucia Caminos</b></td><td><b>Manni L. Perez</b> – nominated for Best Performance at The Game Awards 2026</td></tr><tr><td><b>Jason Duval</b></td><td><b>Dylan Rourke</b></td></tr></tbody></table></div><p>Rockstar kept both actors secret until launch, so most players heard their names for the first time in the end credits. In December 2026 both signed with the big Hollywood talent agency UTA – a sign we will see them in more roles soon.</p>"
+    "<table><tr><th>Character</th><th>Actor</th><th>Good to know</th></tr><tr><td><b>Lucia Caminos</b></td><td><b>Manni L. Perez</b></td><td>Won Best Performance at The Game Awards 2026</td></tr><tr><td><b>Jason Duval</b></td><td><b>Dylan Rourke</b></td><td>On the BAFTA longlist, like Perez</td></tr></table><p>Rockstar kept both names secret until launch. In December they signed with the Hollywood talent agency UTA. Perez is also in <a href=\"gta-6-travis-scott-video-lucia-actress\">a new Travis Scott video</a>.</p>"
+   ],
+   [
+    "Main characters and their actors",
+    "<table><tr><th>Character</th><th>Actor</th></tr><tr><td>Cal Hampton</td><td>Bobby Moynihan</td></tr><tr><td>Brian Heder</td><td>Stephen Root</td></tr><tr><td>Lori Heder</td><td>Orlagh Cassidy</td></tr><tr><td>Raul Bautista</td><td>Manny Perez</td></tr><tr><td>Boobie Ike</td><td>Mike Forbs</td></tr><tr><td>Dre'Quan Priest</td><td>Naiqui Macabroad</td></tr><tr><td>Bae-Luxe (Real Dimez)</td><td>Hood Brat</td></tr><tr><td>Roxy (Real Dimez)</td><td>Krissy Celess</td></tr><tr><td>DWNPLY</td><td>Denzel Curry</td></tr><tr><td>Vicki</td><td>Taryn Manning</td></tr><tr><td>Yago Jiménez</td><td>Victor Almanzar</td></tr><tr><td>Mia Caminos</td><td>Roselyn Sanchez</td></tr><tr><td>Donnie</td><td>Brad Carter</td></tr><tr><td>Dunk</td><td>Brad Fleischer</td></tr><tr><td>Shirley Baker</td><td>Carolee Carmello</td></tr><tr><td>Mandy</td><td>Lexie Shoaibi</td></tr></table><p>We compared the lists of Method, Gfinity and Shacknews, and the actors match. Shirley and Mandy belong to the supporting cast, which only Gfinity lists.</p>"
+   ],
+   [
+    "Famous people in GTA 6",
+    "<ul><li><b>Bad Bunny</b> plays Mitico Mario</li><li><b>Kodak Black</b> and <b>Sexyy Red</b> play themselves</li><li><b>Denzel Curry</b> is the rapper DWNPLY</li><li><b>Machel Montano</b>, the soca singer, plays Kenton Rees</li><li><b>Freddie Gibbs</b> plays a man called Freddie</li><li><b>Bobby Lee</b>, the comedian, plays Andre Ye</li><li><b>Scott Storch</b>, the music producer, is The Pianist</li><li><b>Danny Tamberelli</b> returns as Jimmy De Santa, Michael's son from GTA 5</li></ul><p>Most of these come from the supporting credits as listed by Gfinity.</p>"
    ],
    [
     "Manni L. Perez is not Manny Perez",
-    "A common mix-up: <b>Manni L. Perez</b> plays Lucia. <b>Manny Perez</b>, a different actor, is credited for <b>Raul Bautista</b>. Search results often blend the two."
+    "Two actors with almost the same name are in this game, and search results mix them up. <b>Manni L. Perez</b> is Lucia. <b>Manny Perez</b> is Raul Bautista."
    ],
    [
-    "Supporting cast (from the credits)",
-    "<div class=\"gtable\"><table class=\"cheats cw\"><thead><tr><th>Character</th><th>Actor</th></tr></thead><tbody><tr><td>Brian Heder</td><td>Stephen Root</td></tr><tr><td>Lori Heder</td><td>Orlagh Cassidy</td></tr><tr><td>Cal</td><td>Bobby Moynihan</td></tr><tr><td>Raul Bautista</td><td>Manny Perez</td></tr><tr><td>Vicki</td><td>Taryn Manning</td></tr></tbody></table></div><p>The full credits are very long – outlets count anywhere from 57 main roles to more than 200 credited voices – so this table only lists the best-known names as reported by several outlets. Character guides: <a href=\"gta-6-lori-heder\">Lori Heder</a> and the <a href=\"story\">GTA 6 story</a>.</p>"
-   ],
-   [
-    "Game Awards nomination",
-    "Manni L. Perez is nominated for <b>Best Performance</b> at The Game Awards on 10 December 2026, one of GTA 6's eight nominations. Results: <a href=\"gta-6-game-awards-2026\">GTA 6 at The Game Awards 2026</a>."
+    "How big is the cast?",
+    "The main cast has <b>57 roles</b>. Gfinity counts roughly 190 more in smaller parts. Shacknews also points to the full credits on Rockstar's own website.<p>More: <a href=\"story\">the GTA 6 story</a> · <a href=\"gta-6-game-awards-2026\">all eight Game Awards wins</a> · <a href=\"gta-6-bafta-games-awards\">the BAFTA longlist</a></p>"
    ]
   ],
   "faq": [
    [
     "Who plays Lucia in GTA 6?",
-    "Manni L. Perez plays Lucia Caminos. She is nominated for Best Performance at The Game Awards 2026."
+    "Manni L. Perez. She won Best Performance at The Game Awards on 10 December 2026."
    ],
    [
     "Who plays Jason in GTA 6?",
-    "Dylan Rourke plays Jason Duval."
+    "Dylan Rourke."
+   ],
+   [
+    "Is Bad Bunny in GTA 6?",
+    "Yes. Gfinity's list of the credits names him as Mitico Mario."
+   ],
+   [
+    "Who plays Cal in GTA 6?",
+    "Bobby Moynihan, who many people know from Saturday Night Live."
    ],
    [
     "Is Manni L. Perez the same as Manny Perez?",
-    "No. Manni L. Perez plays Lucia; Manny Perez is a different actor, credited as Raul Bautista."
+    "No. Manni L. Perez plays Lucia. Manny Perez is a different actor and plays Raul Bautista."
    ]
   ],
   "sources": [
    [
+    "Method: main cast list",
+    "https://www.method.gg/gta-6/all-voice-actors-in-gta-6-complete-main-cast-list"
+   ],
+   [
+    "Gfinity: full voice cast from the credits",
+    "https://www.gfinityesports.com/article/gta-6-full-voice-cast-revealed"
+   ],
+   [
+    "Shacknews: GTA 6 voice cast",
+    "https://www.shacknews.com/article/151450/gta6-voice-cast"
+   ],
+   [
     "Variety: Jason and Lucia actors sign with UTA",
     "https://variety.com/2026/gaming/news/gta-6-jason-lucia-actors-uta-manni-perez-dylan-rourke-1236967857/"
-   ],
-   [
-    "Game Rant: GTA 6 cast list",
-    "https://gamerant.com/gta-6-cast-list-voice-actors-grand-theft-auto-6/"
-   ],
-   [
-    "Insider Gaming: all GTA 6 voice actors",
-    "https://insider-gaming.com/gta-6-voice-actors/"
    ]
-  ]
+  ],
+  "updated": "2026-12-24"
  },
  {
   "slug": "gta-6-christmas-event",
@@ -12672,50 +12706,69 @@
   "slug": "gta-6-missables",
   "date": "2026-11-26",
   "emoji": "📋",
-  "title": "GTA 6 Missables: Every Side Mission You Can Miss (By Chapter)",
+  "title": "GTA 6 Missables: The Point of No Return in Every Chapter and What You Can Lose",
   "seo": "GTA 6 Missables: Every Missable by Chapter",
-  "desc": "Every GTA 6 missable side mission by chapter: Shirley's jobs before Tourist Trap, Yago's race, Shayna's call, plus how to avoid losing them.",
-  "lead": "GTA 6 has a few side missions that vanish for good if the story moves on. Here's every confirmed missable, chapter by chapter, so you don't lose any. No story spoilers.",
+  "desc": "GTA 6 missables by chapter: the mission that closes each one, the side missions, guns and items you can lose, and what that means for 100%.",
+  "lead": "GTA 6 has no mission replay, so a few things are gone when a chapter ends. We compared three missables guides and marked where they disagree. Mission names only, no story spoilers.",
   "sections": [
    [
-    "Chapter 1: before Tourist Trap",
-    "<b>Get Shirley's Rum</b> and <b>Steal the Scooter</b> disappear once you leave the Leonida Keys. Tourist Trap ('Take Up Mattia's Offer') is the point of no return. Full checklist: <a href=\"gta-6-point-of-no-return-tourist-trap\">point of no return guide</a>."
+    "The point of no return in each chapter",
+    "<table><tr><th>Chapter</th><th>Mission that ends it</th><th>Do this first</th></tr><tr><td>1</td><td><b>Tourist Trap</b></td><td>Shirley's two jobs, and spend your money</td></tr><tr><td>2</td><td><b>Checking Out</b></td><td>Cards and magazines nearby</td></tr><tr><td>3</td><td><b>The Cartel Heist</b></td><td>Race Against Yago</td></tr><tr><td>4</td><td><b>Sunset</b></td><td>Bad Driver, before Power Play</td></tr><tr><td>5</td><td><b>Protective Custody</b></td><td>Nothing: you come back to this point after the credits</td></tr></table><p>All three guides name the same five missions.</p>"
    ],
    [
-    "Chapter 2: optional questlines",
-    "Not reported as missable, but easy to forget: Billy's <b>Thrillbillies</b> (starts at the Mud Club), Bret's <b>Veteran Hunted</b> (Jason only) and the <b>McKittrick Farm</b> side story. See the <a href=\"gta-6-chapter-2-walkthrough\">Chapter 2 walkthrough</a>."
+    "Chapter 1",
+    "<ul><li><b>Get Shirley's Rum</b> and <b>Steal the Scooter</b> disappear after Tourist Trap</li><li><b>Ring the Bell!</b> is best done early. XboxPlay says it closes when you meet Brian in Swamped, Patch Crazy says at Tourist Trap</li><li><b>Donnie's revolver</b> (H&amp;L .38) can only be picked up during Don Gone</li><li><b>Lucia's sunglasses</b> on the yacht can only be picked up during Day Release</li><li>Your car, your cash and the money in BuckMe do not come with you, so spend it</li></ul><p>Full list: <a href=\"gta-6-point-of-no-return-tourist-trap\">what to do before Tourist Trap</a>.</p>"
    ],
    [
-    "Chapter 3: Yago's street race",
-    "<b>Race Against Yago</b> is time-limited, and Yago's race chain ends with 'Brother to Brother'. Do it as soon as it appears so you don't risk the rest of the chain. <a href=\"gta-6-chapter-3-walkthrough\">Chapter 3 walkthrough</a>."
+    "Chapter 2",
+    "Collect the <b>Bryson Powers</b> and <b>Vicki</b> cards and the magazines <b>Help Me Help You Help Me</b> and <b>Wizard Wang</b> before Checking Out. That is the advice of GameRiv. XboxPlay says they are not lost and only move to another part of the map. Either way it costs you a minute now or a search later.<p>Help with the missions of every chapter: <a href=\"walkthrough\">GTA 6 walkthrough</a>.</p>"
    ],
    [
-    "Chapter 4: Shayna's call",
-    "<b>This Is a Free Call From...</b> is a Lucia-only, time-limited pickup. Also don't skip <b>That's Where The Money Is...</b>, which unlocks the big bank vaults (up to $205,000 each). <a href=\"gta-6-chapter-4-walkthrough\">Chapter 4 walkthrough</a>."
+    "Chapter 3",
+    "<ul><li><b>Race Against Yago</b> has an hourglass on the map. When the time is up, it is gone</li><li><b>Monty's 1992 Pistol</b>: pick it up during The Missing Link</li><li><b>Gil's Kalinga .50</b>: pick it up during Safe Word (only GameRiv lists this one)</li></ul>"
    ],
    [
-    "How to never miss anything",
-    "Keep a <b>separate manual save</b> before every chapter ends (there's no mission replay menu), answer phone-call pickups when they ring, and track progress with our free <a href=\"map\">100% tracker</a>. Urdu: <a href=\"gta-6-saare-missions-urdu\">saare missions</a>."
+    "Chapter 4",
+    "<ul><li><b>Bad Driver</b> has to be done before Power Play. All three guides agree</li><li><b>This Is a Free Call From...</b> is for Lucia only and has a time limit</li><li><b>Francisco's LMG-6</b>: take it during VCIA Takedown, before you get into the van</li></ul><p>The big bank vaults are not missable. You can still rob them after the story.</p>"
    ],
    [
-    "A note on accuracy",
-    "This list combines several player guides and is updated as more players finish the game."
+    "Do missables block 100% or the Platinum?",
+    "GameRiv and XboxPlay say <b>no</b>. Patch Crazy has one warning: skipping Yago's race could cost you the trophy for Strangers &amp; Freaks. The race takes only a few minutes, so do it and you are safe with both."
+   ],
+   [
+    "How to stay safe",
+    "<ul><li>Make a new manual save at the start of every chapter. GameRiv counts 15 slots, so you have enough</li><li>Do anything with an <b>hourglass</b> first</li><li>Pick up special guns during the mission. You cannot replay it later</li><li>Tick things off in our free <a href=\"map\">100% tracker</a></li></ul><p>Roman Urdu: <a href=\"gta-6-point-of-no-return-urdu\">Tourist Trap se pehle kya karein</a> · <a href=\"gta-6-saare-missions-urdu\">saare missions</a></p>"
    ]
   ],
   "sources": [
    [
-    "Vice",
-    "https://www.vice.com/en/article/gta-6-chapter-1-length-missions-missable-content/"
+    "GameRiv: all points of no return",
+    "https://gameriv.com/gta-6-all-points-of-no-return/"
    ],
    [
-    "TheClick",
-    "https://www.theclick.gg/gta-6-chapter-1-point-of-no-return/"
+    "XboxPlay: missables and points of no return",
+    "https://xboxplay.games/gta-6/gta-6-all-missables-points-of-no-return-full-guide-77710"
    ],
    [
-    "GamerBhai walkthrough (player guides)",
-    "https://gamerbhai.com/walkthrough"
+    "Patch Crazy: missables in GTA 6",
+    "https://patchcrazy.co.uk/all-missables-and-points-of-no-return-in-gta-6/"
    ]
-  ]
+  ],
+  "faq": [
+   [
+    "Can you replay missions in GTA 6?",
+    "No. All three guides we compared say there is no mission replay, so keep a manual save for every chapter."
+   ],
+   [
+    "What is the point of no return in GTA 6 Chapter 1?",
+    "Tourist Trap. Do Shirley's two side missions before you start it."
+   ],
+   [
+    "Can I finish side missions after the GTA 6 story?",
+    "Yes. After the credits the game puts you back just before the last mission, Protective Custody."
+   ]
+  ],
+  "updated": "2026-12-24"
  },
  {
   "slug": "gta-6-how-many-endings",
