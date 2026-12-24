@@ -7688,11 +7688,15 @@
   "slug": "gta-6-pc-port-shut-down",
   "date": "2026-11-26",
   "emoji": "🚫",
-  "title": "Unofficial GTA 6 PC Port Shut Down: 3,000+ Repos Taken Down by Take-Two",
+  "title": "Unofficial GTA 6 PC Ports Shut Down: Take-Two's DMCA Takedowns Explained",
   "seo": "Unofficial GTA 6 PC Port Shut Down",
-  "desc": "Take-Two has removed close to 14,000 GitHub repositories of unofficial GTA 6 PC ports such as 'Leonida' in several DMCA waves. There is still no official PC version. Updated 10 December.",
+  "desc": "Take-Two has sent dozens of DMCA notices against unofficial GTA 6 PC ports on GitHub, including eight more on 22 December, removing thousands of repositories. There is still no official PC version. Updated 24 December.",
   "lead": "If you saw videos of GTA 6 'running on PC' this week, that project is gone. Here's what happened and why you shouldn't download any 'GTA 6 PC' files.",
   "sections": [
+   [
+    "🆕 Update (24 December 2026)",
+    "<ul><li>Take-Two has kept going in December. By GitHub's public DMCA record, it sent <b>39 more notices</b> since 1 December: 11 published on 1 December, 10 on 3 December, a filing dated 15 December with 10 more, and one published on <b>22 December</b> with eight.</li><li>GitHub applied most notices to each project's whole network of forks – about 7,900 repositories on 1 December, about 3,000 on 3 December, and <b>2,441</b> for the 22 December filing alone.</li><li>The 22 December notices name a further PC port, a copy of it by a different developer, and multiplayer projects and launchers made for GTA 6 on PC. One earlier notice also targeted a fan remake of an arcade game that appears inside GTA 6.</li><li>Take-Two now says proprietary <b>Xbox and PlayStation 5</b> builds of the game were obtained and shared without permission from about 20 November (its November notice mentioned only an Xbox build). It still calls the 'bring your own files' instruction misleading.</li><li>The PC wording changed slightly: the newest notices speak of a PC build made 'prior to any official, authorized commercial release for the platform'. That is still not an announcement – there is no PC date, price or platform plan from Rockstar.</li><li>Nothing has changed for players: GTA 6 is only on PS5 and Xbox Series X|S, and no 'GTA 6 PC' download comes from Rockstar. Rockstar's mod guidelines ask players not to run its games on platforms where it hasn't released them.</li></ul>"
+   ],
    [
     "🆕 Update (10 December 2026)",
     "<ul><li>After the first takedown of 3,007 repositories on 24 November, Take-Two sent more DMCA waves. One on 1 December removed about <b>7,800</b> repositories, and reports put the total at close to <b>14,000</b> in under two weeks.</li><li>The notices say the builds break Rockstar's rule against decompiling or reverse engineering its games.</li><li>One notice mentions Take-Two's 'commercial release', which many outlets read as a hint that a real PC version is coming. It is an inference, not an announcement – Rockstar has still not confirmed a PC date. Latest: <a href=\"gta-6-pc-release-date-news\">GTA 6 PC release news</a>.</li><li>Every 'GTA 6 PC download' is either fake or the stolen build, and many contain password-stealing malware. Don't download them.</li></ul>"
@@ -7742,9 +7746,17 @@
    [
     "TechPowerUp: new DMCA wave, total nears 14,000",
     "https://www.techpowerup.com/355468/victory-falls-in-take-twos-latest-dmca-wave-against-gta-6-pc-ports-total-nears-14-000"
+   ],
+   [
+    "GTA 6 Times: Take-Two files 39 GTA 6 takedowns on GitHub in December",
+    "https://gta6times.com/news/take-two-dmca-gta-6-pc-port-takedowns-december"
+   ],
+   [
+    "GitHub DMCA repository (public record of notices)",
+    "https://github.com/github/dmca"
    ]
   ],
-  "updated": "2026-12-10"
+  "updated": "2026-12-24"
  },
  {
   "slug": "gta-6-pc-port-band-urdu",
@@ -7753,12 +7765,12 @@
   "emoji": "🚫",
   "title": "GTA 6 Ka Ghair-Official PC Port Band: Take-Two Ne 3,000+ Repos Hata Diye (Urdu/Hindi)",
   "seo": "GTA 6 PC Port Band Ho Gaya (Urdu)",
-  "desc": "Take-Two ne 'Leonida' naam ka ghair-official GTA 6 PC port band karwa diya aur GitHub se 3,007 repositories hata di gayin. Official PC version abhi nahi hai.",
+  "desc": "Take-Two ne ghair-official GTA 6 PC ports ke khilaf GitHub par darjanon DMCA notices bheje, 22 December ko 8 aur. Official PC version abhi nahi hai. Update: 24 December.",
   "lead": "Agar is hafte aapne GTA 6 'PC par chalte' hue videos dekhi hain, to wo project band ho chuka hai. Kya hua aur kyun koi 'GTA 6 PC' file download nahi karni chahiye.",
   "sections": [
    [
-    "🆕 Update (6 Dec 2026)",
-    "Take-Two ne 3 December ko mazeed PC projects band karwaye, aur fake \"PC download\" files phail rahi hain – mehfooz rahein: <a href=\"gta-6-pc-par-kaise-khele\">asli tarika yahan</a>."
+    "🆕 Update (24 Dec 2026)",
+    "<ul><li>December mein Take-Two ne GitHub par <b>39 aur DMCA notices</b> bheje: 1 December ko 11, 3 December ko 10, 15 December ki filing mein 10, aur <b>22 December</b> ko 8.</li><li>Har notice poore project aur uski copies (forks) par laga – 22 December wali filing akeli <b>2,441 repositories</b> par lagi.</li><li>Take-Two ab kehta hai ke game ke <b>Xbox aur PS5</b> dono builds lagbhag 20 November se bina ijazat share kiye gaye.</li><li>Naye notices mein PC ka zikr hai, lekin ye koi announcement nahi. Rockstar ne PC ki date ya qeemat nahi batayi.</li><li>Players ke liye kuch nahi badla: GTA 6 sirf PS5 aur Xbox Series X|S par hai. Koi bhi 'GTA 6 PC download' Rockstar ki taraf se nahi – door rahein.</li></ul>"
    ],
    [
     "Kya hua",
@@ -7789,8 +7801,17 @@
    [
     "Mashable (via Time News)",
     "https://time.news/unauthorized-gta-6-pc-port-shut-down-by-rockstar-games-parent-company/"
+   ],
+   [
+    "GTA 6 Times: Take-Two files 39 GTA 6 takedowns on GitHub in December",
+    "https://gta6times.com/news/take-two-dmca-gta-6-pc-port-takedowns-december"
+   ],
+   [
+    "GitHub DMCA repository (public record of notices)",
+    "https://github.com/github/dmca"
    ]
-  ]
+  ],
+  "updated": "2026-12-24"
  },
  {
   "slug": "gta-6-missables",
