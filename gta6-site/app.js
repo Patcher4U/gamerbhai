@@ -5,6 +5,7 @@ if (/(^|\.)pages\.dev$|^www\.gamerbhai\.com$|netlify\.app$/.test(location.hostna
   location.replace("https://gamerbhai.com" + location.pathname.replace(/\.html$/, "").replace(/\/index$/, "/") + location.search + location.hash);
   return;
 }
+const VER = ((document.querySelector('script[src*="app.js"]') || {}).src || "").split("v=")[1] || "1";
 const S = window.SITE, PAGES = window.PAGES, LANGS = window.LANGS, T = window.T;
 const PAGE = document.body.dataset.page || "home";
 const reduce = (()=>{try{return localStorage.getItem("motionOff")==="1"}catch(e){return false}})(); // motion is on unless the visitor turns it off with the 🎬 button
@@ -50,17 +51,23 @@ function guessCountry(){
   const known = store.get("cc", null); if (known) return known;   // remembered from Cloudflare's geo check
   try { return TZ_CC[Intl.DateTimeFormat().resolvedOptions().timeZone] || null; } catch(e){ return null; }
 }
+const KNOWN = c => LANGS.some(l => l.code === c);
 function detectLang(){
-  const saved = store.get("lang", null); if (saved && T[saved]) return saved;
-  const byRegion = CC_LANG[guessCountry()]; if (byRegion && T[byRegion]) return byRegion;
+  const saved = store.get("lang", null); if (saved && KNOWN(saved)) return saved;
+  const byRegion = CC_LANG[guessCountry()]; if (byRegion && KNOWN(byRegion)) return byRegion;
   for (const l of (navigator.languages || [navigator.language || "en"])) {
     const p = l.toLowerCase().split("-")[0];
     if (p === "ur" || p === "hi") return "hi";
-    if (T[p]) return p;
+    if (KNOWN(p)) return p;
   }
   return "en";
 }
 let lang = detectLang();
+/* only English ships with the page; another language is one small extra file */
+function useLang(code){
+  if (T[code]) { lang = code; return Promise.resolve(); }
+  return new Promise(res => { const s = document.createElement("script"); s.src = "/lang/" + code + ".js?v=" + VER; s.onload = () => { if (T[code]) lang = code; res(); }; s.onerror = () => res(); document.head.appendChild(s); });
+}
 const tr = k => (T[lang] && T[lang][k] != null) ? T[lang][k] : T.en[k];
 const newsText = n => (n.i != null && tr("newsItems")[n.i]) || (lang === "hi" && n.hi) || n.en || "";
 const locale = () => ({hi:"en-IN", zh:"zh-CN", ar:"ar", ja:"ja-JP"}[lang] || lang);
@@ -107,10 +114,6 @@ function buildChrome(){
     <div class="obj" id="obj"></div>
   </div>
   <div class="lvup" id="lvup"><small>LEVEL UP</small><b id="lvupN"></b></div>
-  <div class="radar" aria-label="Map"><div class="rmap" id="rmap"></div><div class="rring"></div><b class="rn" id="rn">N</b><div class="sweep"></div><div class="you" id="you"></div>
-    ${PAGES.filter(p=>p.id!=="home").map(p => `<button class="blip ${p.id===PAGE?"cur":(st.done["visit-"+p.id]?"done":"new")}" style="left:${p.pos[0]}%;top:${p.pos[1]}%" data-href="${p.href}" data-navlabel="${p.nav}" aria-label=""></button>`).join("")}
-  </div>
-  <div class="rbars" aria-hidden="true"><span class="rb spd"><i id="rSpd"></i></span><span class="rb nos"><i id="rNos"></i></span></div>
   <button class="phonebtn" id="phoneBtn" aria-label="Menu">Menu</button>
   <div class="phone" id="phone"><div class="notch"></div><div class="ptime" id="ptime"></div><div class="apps">
     ${PAGES.map(p => `<a class="app" href="${p.href}"><span>${p.icon}</span><em data-nav="${p.nav}" style="font-style:normal"></em></a>`).join("")}
@@ -146,12 +149,11 @@ function buildChrome(){
 
   $("#langSel").value = lang;
   $("#langSel").addEventListener("change", e => {
-    lang = e.target.value; store.set("lang", lang); applyText(); renderPage(); transBar();
+    const c = e.target.value; store.set("lang", c); useLang(c).then(() => { applyText(); renderPage(); transBar(); });
     reward("lang", tr("mLang"), LANGS.find(l=>l.code===lang).name, 20, 20);
   });
   $("#motionBtn").addEventListener("click", () => { try { localStorage.setItem("motionOff", reduce ? "0" : "1"); } catch(e){} location.reload(); });
   $("#sound").addEventListener("click", () => { soundOn = !soundOn; store.set("sound", soundOn); $("#sound").textContent = soundOn ? "🔊" : "🔈"; beep([660, 880]); });
-  $$(".blip").forEach(b => b.addEventListener("click", () => go(b.dataset.href)));
   $("#phoneBtn").addEventListener("click", e => { e.stopPropagation(); $("#phone").classList.toggle("open"); beep([520, 780], .07, "sine"); });
   document.addEventListener("click", e => { if (!e.target.closest("#phone")) $("#phone").classList.remove("open"); });
   const tick = () => { $("#ptime").textContent = new Date().toLocaleTimeString(locale(), {hour:"2-digit", minute:"2-digit"}); };
@@ -182,25 +184,17 @@ function type3d(){
     const v = esc(s.textContent);
     s.innerHTML = `<b>${v}</b>` + Array.from({length:8}, (_, i) => `<i aria-hidden="true" style="--i:${i + 1}">${v}</i>`).join("");
   });
-  if (t3on || reduce || matchMedia("(prefers-reduced-motion:reduce)").matches) return;
+  if (t3on || reduce || matchMedia("(prefers-reduced-motion:reduce)").matches || !matchMedia("(hover:hover)").matches) return;
   t3on = true;
-  let mx = 0, my = 0, last = -9e9, rx = 7, ry = -17, gap = 7, kick = 0, spin = 0, spinTo = 0, seen = true;
-  addEventListener("pointermove", e => {
-    if (e.pointerType !== "mouse") return;
-    const x = e.clientX / innerWidth - .5, y = e.clientY / innerHeight - .5;
-    kick = Math.min(9, kick + Math.hypot(x - mx, y - my) * 14); mx = x; my = y; last = performance.now();
-  }, {passive:true});
-  h.addEventListener("click", () => { spinTo += 360; kick = 16; beep([392, 523, 784], .07, "triangle", .04); });
-  if ("IntersectionObserver" in window) new IntersectionObserver(es => { const was = seen; seen = es[0].isIntersecting; if (seen && !was) requestAnimationFrame(loop); }).observe(h);
-  function loop(t){
-    if (!seen) return;
-    const idle = t - last > 2500;
-    const tx = idle ? 6 + Math.sin(t / 2300) * 5 : -my * 26, ty = idle ? Math.sin(t / 1900) * 20 : mx * 46;
-    rx += (tx - rx) * .06; ry += (ty - ry) * .06; spin += (spinTo - spin) * .07; kick *= .94; gap += (7 + kick - gap) * .15;
-    h.style.setProperty("--rx", rx.toFixed(2) + "deg"); h.style.setProperty("--ry", (ry + spin % 360).toFixed(2) + "deg"); h.style.setProperty("--gap", (-gap).toFixed(2) + "px");
-    requestAnimationFrame(loop);
-  }
-  requestAnimationFrame(loop);
+  let tx = 7, ty = -17, rx = 7, ry = -17, spin = 0, spinTo = 0, raf = 0;
+  const loop = () => {
+    rx += (tx - rx) * .1; ry += (ty - ry) * .1; spin += (spinTo - spin) * .08;
+    h.style.setProperty("--rx", rx.toFixed(2) + "deg"); h.style.setProperty("--ry", (ry + spin % 360).toFixed(2) + "deg");
+    raf = Math.abs(tx - rx) + Math.abs(ty - ry) + Math.abs(spinTo - spin) > .1 ? requestAnimationFrame(loop) : 0;
+  };
+  const wake = () => { if (!raf) raf = requestAnimationFrame(loop); };
+  $(".hero").addEventListener("pointermove", e => { tx = (.5 - e.clientY / innerHeight) * 26; ty = (e.clientX / innerWidth - .5) * 46; wake(); }, {passive:true});
+  h.addEventListener("click", () => { spinTo += 360; wake(); beep([392, 523, 784], .07, "triangle", .04); });
 }
 
 /* ---------- HUD + missions ---------- */
@@ -236,31 +230,6 @@ function levelUp(lv){
   b.classList.remove("show"); void b.offsetWidth; b.classList.add("show");
   beep([523, 659, 784, 1046, 1318], .12, "triangle", .06);
   setTimeout(() => b.classList.remove("show"), 2600);
-}
-/* live HUD clock + radar driven by the 3D car */
-function hudLoop(){
-  const days = ["SUN","MON","TUE","WED","THU","FRI","SAT"];
-  const clock = () => { const d = new Date(); $("#hclock").textContent = String(d.getHours()).padStart(2,"0") + ":" + String(d.getMinutes()).padStart(2,"0"); $("#hday").textContent = days[d.getDay()]; };
-  clock(); setInterval(clock, 15000);
-  const map = $("#rmap"), you = $("#you"), spd = $("#rSpd"), nos = $("#rNos");
-  if (!map) return;
-  let off = 0, lastY = scrollY, last = performance.now(), rot = 0;
-  const tick = now => {
-    const dt = Math.min(.1, (now - last) / 1000); last = now;
-    const s = window.SCENE && window.SCENE.state ? window.SCENE.state() : {speed:20, boostT:0, steer:0};
-    off += s.speed * dt * 1.6 + (scrollY - lastY) * .25; lastY = scrollY;
-    rot += ((-s.steer * 14) - rot) * Math.min(1, dt * 6);
-    map.style.transform = `rotate(${rot.toFixed(2)}deg)`;
-    map.style.backgroundPosition = `0 ${off.toFixed(1)}px`;
-    you.style.transform = `rotate(${(s.steer * 18).toFixed(1)}deg)`;
-    spd.style.width = Math.min(100, s.speed / 1.15) + "%";
-    spd.parentNode.classList.toggle("hot", s.speed > 60);
-    const since = Date.now() - lastBoost;
-    nos.style.width = (s.boostT > 0 ? s.boostT / 1.3 * 100 : Math.min(100, since / 40)) + "%";
-    nos.parentNode.classList.toggle("ready", s.boostT <= 0 && since >= 4000);
-    if (!reduce) requestAnimationFrame(tick);
-  };
-  requestAnimationFrame(tick);
 }
 function toast(title, msg, cash){
   const box = $("#toasts"); if (!box) return;
@@ -304,7 +273,6 @@ function plus(x, y, text){
 }
 
 /* ---------- search: every page title, loaded only when search is opened ---------- */
-const VER = ((document.querySelector('script[src*="app.js"]') || {}).src || "").split("v=")[1] || "1";
 function bindFind(){
   let idx = null, sel = 0, dlg = null, back = null;
   const norm = s => s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^a-z0-9]+/g, " ").trim();
@@ -448,7 +416,7 @@ R.trailers = () => {
 };
 
 R.faq = () => {
-  $("#faqList").innerHTML = tr("faq").map(([q, a], i) => `<details data-i="${i}"><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join("");
+  if (lang !== "en" || !$("#faqList").children.length) $("#faqList").innerHTML = tr("faq").map(([q, a], i) => `<details data-i="${i}"><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join("");
   $$("#faqList details").forEach(d => d.addEventListener("toggle", () => { if (d.open) reward("faq-" + d.dataset.i, tr("mFaq"), d.querySelector("summary").textContent, 10, 15); }));
   $("#scamList").innerHTML = tr("scams").map(s => `<li>${esc(s)}</li>`).join("");
 };
@@ -740,7 +708,7 @@ function bindProfile(){
   $("#pfPlay").addEventListener("click", () => { close(); const pt = $("#playTop"); if (pt) pt.click(); });
   $("#pfG").addEventListener("click", () => { $("#pfG").dataset.mode === "out" ? LB.logout() : LB.google(); });
   $("#profTxt").textContent = (store.get("nick", "") || "LOGIN").slice(0, 10);
-  if (LB.on) setTimeout(() => LB.init(), 2500);   // sign the visitor in quietly so the ticket exists
+  if (LB.on && /access_token|[?&]code=/.test(location.href)) LB.init();   // sign the visitor in quietly so the ticket exists
 }
 
 
@@ -754,7 +722,10 @@ function bindMoney(){
     if (!document.querySelector('script[src*="adsbygoogle.js"]')) {
     const sc = document.createElement("script"); sc.async = true; sc.crossOrigin = "anonymous";
     sc.src = "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=" + encodeURIComponent(MONEY.adsense);
-    document.head.appendChild(sc); }
+    let sent = false; const send = () => { if (!sent) { sent = true; document.head.appendChild(sc); } };
+    const wait = () => setTimeout(send, 3500);
+    document.readyState === "complete" ? wait() : addEventListener("load", wait);
+    ["scroll", "pointerdown", "keydown"].forEach(ev => addEventListener(ev, send, {once:true, passive:true})); }
     if (MONEY.adsenseSlot) slots.forEach(el => { el.className = "adslot"; el.innerHTML = `<ins class="adsbygoogle" style="display:block" data-ad-client="${esc(MONEY.adsense)}" data-ad-slot="${esc(MONEY.adsenseSlot)}" data-ad-format="auto" data-full-width-responsive="true"></ins>`; try { (window.adsbygoogle = window.adsbygoogle || []).push({}); } catch(e) {} });
     else hideSlots();   // auto ads place themselves
   }
@@ -1076,7 +1047,7 @@ else {
 }
 bindFind();
 applyText();
-hudLoop();
+if (lang !== "en" && !T[lang]) useLang(lang).then(() => { applyText(); renderPage(); transBar(); });
 bindSupport();
 bindContest();
 bindVideos();
@@ -1095,7 +1066,7 @@ if (!store.get("cc", null) && /gamerbhai\.com$/.test(location.hostname)) {
     store.set("cc", cc);
     if (store.get("lang", null)) return;                    // visitor already chose a language
     const want = CC_LANG[cc];
-    if (want && T[want] && want !== lang) { lang = want; $("#langSel").value = lang; applyText(); renderPage(); transBar(); }
+    if (want && KNOWN(want) && want !== lang) useLang(want).then(() => { $("#langSel").value = lang; applyText(); renderPage(); transBar(); });
   }).catch(() => {});
 }
 if (PAGE === "price") bindPrice();

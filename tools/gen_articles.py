@@ -185,6 +185,15 @@ if os.path.exists(ip):
         home = re.sub(r"<!--guides:start-->.*?<!--guides:end-->", lambda m: blk, home, flags=re.S)
         open(ip, "w", encoding="utf-8").write(home)
 
+# news and FAQ pages: plain HTML from our own sourced GTA 6 articles
+def fill(fn, tag, blk):
+    q = os.path.join(SITE, fn); t = open(q, encoding="utf-8").read()
+    t = re.sub(f"<!--{tag}:start-->.*?<!--{tag}:end-->", lambda m: f"<!--{tag}:start-->{blk}<!--{tag}:end-->", t, flags=re.S)
+    open(q, "w", encoding="utf-8").write(t)
+fill("news.html", "newsmore", '<section><div class="shead"><h2>Latest GTA 6 stories</h2><a href="articles">All articles →</a></div>' + rows(G6[:12]) + '</section>\n  <section><h2>Timeline</h2></section>')
+_q = [(a, a["faq"][0]) for a in G6 if a.get("faq")][:16]
+fill("faq.html", "faqmore", '<section><h2>More GTA 6 questions</h2><p class="note">Short answers from our guides. Each link has the full story and its sources.</p>' + "".join(f'<details><summary>{e(q)}</summary><p>{x}</p><p><a href="{a["slug"]}">{e(a["title"])} →</a></p></details>' for a, (q, x) in _q) + "</section>")
+
 # feed for readers and news apps
 from email.utils import format_datetime
 from datetime import datetime, timezone

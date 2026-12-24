@@ -1,7 +1,7 @@
 # Builds gta6-site-upload.zip for Cloudflare Pages.
 # Stamps a fresh version on app.js / data.js / scene.js / style.css in every HTML page
 # so browsers always load the newest code after a deploy (fixes "I still see the old site").
-import os, re, time, zipfile, sys
+import html, json, os, re, time, zipfile, sys
 root = os.path.dirname(os.path.abspath(__file__))
 src = os.path.join(root, "gta6-site")
 ver = time.strftime("%Y%m%d%H%M")
@@ -12,6 +12,17 @@ _data = open(os.path.join(src, "data.js"), encoding="utf-8").read()
 _pages = re.findall(r'\{ id:"([a-z]+)",\s*href:"([^"]+)",\s*icon:"[^"]*",\s*nav:"(\w+)"', _data)
 _label = {}
 for k, v in re.findall(r'(nav[A-Z]\w*):"([^"]*)"', _data): _label.setdefault(k, v)   # first = English
+_en = {}
+_seg = _data[_data.index("window.T = {"):]
+for k, v in re.findall(r'(\w+):"((?:[^"\\]|\\.)*)"', _seg): _en.setdefault(k, re.sub(r"\\(.)", r"\1", v))
+_list = lambda k: json.loads(re.search(r"(?m)[ ,]" + k + r":(\[.*?\])(?=,\s*\w+:|\s*\}|,?\s*$)", _seg, re.S).group(1))
+def ssr_text(s, fn):
+    esc = lambda x: html.escape(x, quote=False)
+    s = re.sub(r'(<(\w+)\b[^>]*\bdata-t="(\w+)"[^>]*>)(</\2>)', lambda m: m.group(1) + esc(_en.get(m.group(3), "")) + m.group(4), s)
+    if fn == "faq.html":
+        s = re.sub(r'(<div class="glass" id="faqList">).*?(</div></section>)', lambda m: m.group(1) + "".join(f'<details data-i="{i}"><summary>{esc(q)}</summary><p>{esc(a)}</p></details>' for i, (q, a) in enumerate(_list("faq"))) + m.group(2), s, count=1, flags=re.S)
+        s = re.sub(r'(<ul id="scamList">).*?(</ul>)', lambda m: m.group(1) + "".join(f"<li>{esc(x)}</li>" for x in _list("scams")) + m.group(2), s, count=1, flags=re.S)
+    return s
 def ssr_bar(fn):
     links = "".join(f'<a href="{h}" class="{"cur" if h == fn else ""}">{_label.get(k, "")}</a>' for i, h, k in _pages if i != "home")
     return ('<div class="bar" id="ssrBar"><div class="wrap"><a class="brand" href="index.html" aria-label="GamerBhai home">'
@@ -38,6 +49,7 @@ for fn in os.listdir(src):
         # speed: three.js is fetched by scene.js on the homepage only, after the page is readable; our scripts never block painting
         t = re.sub(r'<script[^>]*src="[^"]*three(?:\.js/[^"]*|\.min\.js)"></script>\n?', "", t)
         t = re.sub(r'<script src="(/?(?:data|scene|app)\.js[^"]*)"></script>', r'<script defer src="\1"></script>', t)
+        t = ssr_text(t, fn)
         if t != s:
             open(p, "w", encoding="utf-8").write(t); n += 1
 # search index: [title, address, icon], newest articles first
