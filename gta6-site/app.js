@@ -399,9 +399,10 @@ function bindPrice(){
 }
 
 R.pc = () => {
+  const sd = iso => new Date(iso + "T00:00:00").toLocaleDateString(locale(), {day:"numeric", month:"short", year:"numeric"});
   $("#hist").innerHTML = S.history.map(h => {
     const a = new Date(h.console), b = new Date(h.pc), m = Math.round((b - a) / (864e5 * 30.44));
-    return `<tr><td>${esc(h.game)}</td><td>${fmtDate(h.console)}</td><td>${fmtDate(h.pc)}</td><td><b>${m} ${esc(tr("months"))}</b></td></tr>`;
+    return `<tr><td>${esc(h.game)}</td><td>${sd(h.console)}</td><td>${sd(h.pc)}</td><td><b>${m} ${esc(tr("months"))}</b></td></tr>`;
   }).join("");
   $("#waitList").innerHTML = tr("wait").map(w => `<li>${esc(w)}</li>`).join("");
 };
