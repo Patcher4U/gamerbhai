@@ -5811,10 +5811,10 @@
   "slug": "how-long-to-beat-gta-6",
   "date": "2026-12-12",
   "emoji": "⏱️",
-  "title": "How Long to Beat GTA 6? Story, Side Missions and 100% Completion Time",
+  "title": "How Long to Beat GTA 6? Story Time, 100% and How Many Players Finished",
   "seo": "How Long to Beat GTA 6? (Story & 100%)",
-  "desc": "How many hours GTA 6 takes: about 45–65 hours for the story, 60–100 hours with side content and 100+ hours for 100% completion. Real playthrough times, why the numbers differ and tips to finish faster.",
-  "lead": "GTA 6 is the biggest story Rockstar has made, so the first question many players ask is how long it will take. Three weeks after launch, real playthroughs give a clear range: most people see the credits after roughly 55–65 hours, while full completion takes well over 100. Here is the breakdown.",
+  "desc": "How many hours GTA 6 takes: about 45–65 hours for the story, 60–100 with side content, 100+ for 100%. Plus trophy data: only about 11% of players had finished the story by 21 December.",
+  "lead": "GTA 6 is the biggest story Rockstar has made, so the first question many players ask is how long it will take. A month after launch, real playthroughs give a clear range: most people see the credits after roughly 55–65 hours, while full completion takes well over 100. Here is the breakdown. New trophy data also shows how few players have reached the end so far.",
   "sections": [
    [
     "Quick answer",
@@ -5823,6 +5823,14 @@
    [
     "Real playthrough times",
     "Game Rant's reviewer finished a normal run – story plus a fair amount of side activities – in about 62 hours. At that point the save showed 64% completion with around 70% of gang hideouts cleared, and the writer estimated another 40 hours to reach 100%. Game Rant puts a story-only binge at around 45 hours, and about 55 hours if you also do what is needed for the best ending. HintAtlas, a guide site that tracks the game chapter by chapter, gives 50–65 hours for the main story and 70–100 hours with side content."
+   ],
+   [
+    "How many players have finished GTA 6?",
+    "<p>Very few, so far. Trophy tracker PSNProfiles showed that only about <b>11%</b> of PlayStation players had unlocked the trophy for the final story mission as of 21 December 2026, a month after the 19 November launch. TrueAchievements showed a similar rate of around 11% for the matching Xbox achievement.</p><div class=\"gtable\"><table class=\"cheats cw\"><tbody><tr><td>Chapter 1 finished</td><td>65.7%</td></tr><tr><td>Chapter 2 finished</td><td>57.3%</td></tr><tr><td>Chapter 3 finished</td><td>28.2%</td></tr><tr><td>Chapter 4 finished</td><td>13.2%</td></tr><tr><td>Final mission (story complete)</td><td>about 11%</td></tr><tr><td>100% completion / Platinum</td><td>about 0.1%</td></tr></tbody></table></div><p>The biggest drop is between Chapter 2 and Chapter 3, where the story opens up and gets much longer. Some side trophies are rarer still: exploring all of Leonida (about 1%), trying all nine activity types (0.6%) and gold in all 42 shooting range challenges (0.8%).</p><p class=\"note\">PlayStation figures as reported by Dexerto and Game Rant on 21 December 2026. They only count players who sync their trophies with these trackers, so they are a sample, not official numbers. Rockstar has not published completion data, and the share will grow as people keep playing.</p>"
+   ],
+   [
+    "The fastest run so far",
+    "Speedrunner EBen became the first player to beat GTA 6 in under 24 hours, with a verified time of 21 hours, 38 minutes and 6 seconds, according to Dexerto. That is a speedrun with practised routes, so it says little about a normal first playthrough. Dexerto also notes that Rockstar producer Rob Nelson said before launch that the main story plus several optional objectives took him roughly 80 hours."
    ],
    [
     "Why the estimates differ",
@@ -5859,6 +5867,14 @@
     "More than 100 hours. Game Rant estimates around 100 hours, while HintAtlas suggests 200+ hours for every collectible and activity."
    ],
    [
+    "How many people have finished GTA 6?",
+    "About 11% of tracked PlayStation and Xbox players had completed the final story mission by 21 December 2026, according to PSNProfiles and TrueAchievements data."
+   ],
+   [
+    "What is the GTA 6 speedrun record?",
+    "EBen's verified run of 21 hours, 38 minutes and 6 seconds was the first under 24 hours (reported by Dexerto, 21 December 2026)."
+   ],
+   [
     "How many missions are in GTA 6?",
     "Counts differ by source: 91 main story missions according to HintAtlas, 109 story missions according to Game Rant, depending on how short and multi-part missions are counted."
    ],
@@ -5875,8 +5891,17 @@
    [
     "HintAtlas: How long to beat GTA 6 (verified 9 Dec 2026)",
     "https://hintatlas.com/gta-6/how-long-to-beat/"
+   ],
+   [
+    "Dexerto: Nearly 90% of GTA 6 players haven't finished the story (Joe Pring, 21 Dec 2026)",
+    "https://www.dexerto.com/gta/nearly-90-of-gta-6-players-still-havent-finished-the-story-a-month-after-launch-3438431/"
+   ],
+   [
+    "Game Rant: Almost 90% of players haven't completed GTA 6's story (21 Dec 2026)",
+    "https://gamerant.com/gta-6-story-completion-percentage/"
    ]
-  ]
+  ],
+  "updated": "2026-12-24"
  },
  {
   "slug": "gta-6-kitne-ghante-ka-hai",
