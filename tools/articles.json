@@ -8188,7 +8188,7 @@
   "sections": [
    [
     "The full list",
-    "<table><tr><th>Title</th><th>App</th><th>Date</th><th>In Hindi?</th></tr><tr><td>Adhure Hum Adhure Tum</td><td>Netflix</td><td>24 Dec</td><td>Yes, original</td></tr><tr><td>Pehla Pyaar Doosri Baar</td><td>Netflix</td><td>24 Dec</td><td>Yes, original</td></tr><tr><td>Haiwaan: The Exclusive Cut</td><td>Sony LIV</td><td>25 Dec</td><td>Yes, original</td></tr><tr><td>Harry Potter and the Philosopher's Stone</td><td>JioHotstar</td><td>25 Dec</td><td>Yes, dubbed</td></tr><tr><td>Vrushakarma</td><td>ZEE5</td><td>25 Dec</td><td>Yes, dubbed</td></tr><tr><td>Aakasamlo Oka Tara</td><td>Netflix</td><td>25 Dec</td><td>Yes, dubbed</td></tr><tr><td>Mission: Cross 2</td><td>Netflix</td><td>25 Dec</td><td>Not confirmed</td></tr><tr><td>Vishakha</td><td>JioHotstar</td><td>25 Dec</td><td>Listed in Telugu only</td></tr></table><p>Harry Potter starts at 1:30 pm in India. The pages we read give no hour for the others, so check the app on the day.</p>"
+    "<table><tr><th>Title</th><th>Where and when</th><th>In Hindi?</th></tr><tr><td>Adhure Hum Adhure Tum</td><td>Netflix, 24 Dec</td><td>Yes, original</td></tr><tr><td>Pehla Pyaar Doosri Baar</td><td>Netflix, 24 Dec</td><td>Yes, original</td></tr><tr><td>Haiwaan: The Exclusive Cut</td><td>Sony LIV, 25 Dec</td><td>Yes, original</td></tr><tr><td>Harry Potter and the Philosopher's Stone</td><td>JioHotstar, 25 Dec</td><td>Yes, dubbed</td></tr><tr><td>Vrushakarma</td><td>ZEE5, 25 Dec</td><td>Yes, dubbed</td></tr><tr><td>Aakasamlo Oka Tara</td><td>Netflix, 25 Dec</td><td>Yes, dubbed</td></tr><tr><td>Mission: Cross 2</td><td>Netflix, 25 Dec</td><td>Not confirmed</td></tr><tr><td>Vishakha</td><td>JioHotstar, 25 Dec</td><td>Listed in Telugu only</td></tr></table><p>Harry Potter starts at 1:30 pm in India. The pages we read give no hour for the others, so check the app on the day.</p>"
    ],
    [
     "The Hindi originals",
@@ -8270,7 +8270,7 @@
   "sections": [
    [
     "Poori list",
-    "<table><tr><th>Title</th><th>App</th><th>Date</th><th>Hindi mein?</th></tr><tr><td>Adhure Hum Adhure Tum</td><td>Netflix</td><td>24 Dec</td><td>Haan</td></tr><tr><td>Pehla Pyaar Doosri Baar</td><td>Netflix</td><td>24 Dec</td><td>Haan</td></tr><tr><td>Haiwaan: The Exclusive Cut</td><td>Sony LIV</td><td>25 Dec</td><td>Haan</td></tr><tr><td>Harry Potter (series)</td><td>JioHotstar</td><td>25 Dec</td><td>Haan, dubbed</td></tr><tr><td>Vrushakarma</td><td>ZEE5</td><td>25 Dec</td><td>Haan, dubbed</td></tr><tr><td>Aakasamlo Oka Tara</td><td>Netflix</td><td>25 Dec</td><td>Haan, dubbed</td></tr><tr><td>Mission: Cross 2</td><td>Netflix</td><td>25 Dec</td><td>Confirm nahi</td></tr><tr><td>Vishakha</td><td>JioHotstar</td><td>25 Dec</td><td>Sirf Telugu likha hai</td></tr></table>"
+    "<table><tr><th>Title</th><th>App aur date</th><th>Hindi mein?</th></tr><tr><td>Adhure Hum Adhure Tum</td><td>Netflix, 24 Dec</td><td>Haan</td></tr><tr><td>Pehla Pyaar Doosri Baar</td><td>Netflix, 24 Dec</td><td>Haan</td></tr><tr><td>Haiwaan: The Exclusive Cut</td><td>Sony LIV, 25 Dec</td><td>Haan</td></tr><tr><td>Harry Potter (series)</td><td>JioHotstar, 25 Dec</td><td>Haan, dubbed</td></tr><tr><td>Vrushakarma</td><td>ZEE5, 25 Dec</td><td>Haan, dubbed</td></tr><tr><td>Aakasamlo Oka Tara</td><td>Netflix, 25 Dec</td><td>Haan, dubbed</td></tr><tr><td>Mission: Cross 2</td><td>Netflix, 25 Dec</td><td>Confirm nahi</td></tr><tr><td>Vishakha</td><td>JioHotstar, 25 Dec</td><td>Sirf Telugu likha hai</td></tr></table>"
    ],
    [
     "Haiwaan mein kya hai?",
@@ -21561,67 +21561,85 @@
   "slug": "gta-6-play-on-pc",
   "date": "2026-11-29",
   "emoji": "🖥️",
-  "title": "How to Play GTA 6 on PC Right Now (The Only Legit Way)",
+  "title": "How to Play GTA 6 on PC Right Now: Every Way That Works and the Fakes to Avoid",
   "seo": "How to Play GTA 6 on PC Right Now",
-  "desc": "GTA 6 has no PC version yet, but you can still play it on a PC or laptop with Remote Play from your own PS5 or Xbox. Here's how it works and what you need.",
-  "lead": "There's no GTA 6 PC download, but there is one real way to play GTA 6 on a PC screen today: stream it from your own console with Remote Play.",
+  "desc": "GTA 6 has no PC version yet, but you can stream it to a PC, laptop or Mac from your own PS5 or Xbox. Steps, internet speed, fixes for lag and fakes to avoid.",
+  "lead": "There is no GTA 6 download for PC. But if you own a PS5 or an Xbox Series X|S, you can already play it on your PC, laptop or Mac. The console runs the game and your computer shows the picture.",
   "sections": [
    [
-    "Short answer",
-    "<b>You can't install GTA 6 on PC yet.</b> It launched on 19 November 2026 for PS5 and Xbox Series X|S only. What you <i>can</i> do is play your console copy on a PC or laptop using Remote Play – the game runs on your console and the PC just shows the picture and sends your button presses."
+    "Which ways work on a PC?",
+    "<table><tr><th>Way</th><th>Works on PC?</th><th>What to know</th></tr><tr><td>PS Remote Play</td><td><b>Yes</b></td><td>Free app, needs your own PS5 with the game</td></tr><tr><td>Xbox Remote Play</td><td><b>Yes</b></td><td>Free, needs your own Xbox Series X|S with the game</td></tr><tr><td>Capture card</td><td><b>Yes</b></td><td>Costs money, mostly for recording</td></tr><tr><td>Xbox Cloud Gaming</td><td>No</td><td>Only on Xbox consoles and some Samsung TVs</td></tr><tr><td>GeForce NOW</td><td>No</td><td>It needs a PC version, and there is none</td></tr><tr><td>GTA 6 PC downloads</td><td>No</td><td>All of them are fake</td></tr></table><p>Rockstar says that GTA 6 fully supports Remote Play on PlayStation and Xbox.</p>"
    ],
    [
-    "Rockstar confirmed Remote Play",
-    "On 10 November 2026 Rockstar said GTA VI will <b>fully support Remote Play on PlayStation and Xbox</b>. Rockstar hasn't listed every device, so treat PC streaming as something to test on your own setup."
+    "How do you play it from a PS5?",
+    "<ol><li>On the PS5 open <b>Settings → System → Remote Play</b> and switch on <b>Enable Remote Play</b></li><li>Go to <b>Settings → System → Power Saving → Features Available in Rest Mode</b>. Switch on <b>Stay Connected to the Internet</b> and <b>Enable Turning On PS5 from Network</b></li><li>Install Sony's free <b>PS Remote Play</b> app on the PC and sign in with the same account</li><li>Connect a DualSense or DualShock 4 controller to the PC with a <b>USB cable</b></li><li>Choose your PS5 in the app and start GTA 6</li></ol>"
    ],
    [
-    "From a PS5 (PS Remote Play)",
-    "<ol><li>On the PS5 open <b>Settings → System → Remote Play</b> and switch on <b>Enable Remote Play</b></li><li>In <b>Settings → System → Power Saving → Features Available in Rest Mode</b>, switch on <b>Stay Connected to the Internet</b> and <b>Enable Turning On PS5 from Network</b></li><li>Install Sony's free <b>PS Remote Play</b> app on your PC and sign in with the same PlayStation account</li><li>Connect the DualSense controller to the PC with a <b>USB cable</b></li><li>Pick your PS5 in the app and start GTA 6</li></ol>"
+    "How do you play it from an Xbox?",
+    "<ol><li>On the Xbox open <b>Settings → Devices &amp; connections → Remote features</b> and switch on <b>Enable remote features</b></li><li>Set the power mode to <b>Sleep</b>, or the PC cannot wake the console</li><li>Open the <b>Xbox app</b> on the PC, or <b>xbox.com/remoteplay</b> in a browser, and sign in with the same account</li><li>Choose your console under Remote Play and start GTA 6</li></ol><p>It has to be an Xbox Series X or S. An Xbox One can only stream the game from the cloud, and it cannot pass that on to a PC.</p>"
    ],
    [
-    "From an Xbox (Xbox app)",
-    "<ol><li>On the Xbox open <b>Settings → Devices &amp; connections → Remote features</b> and switch on <b>Enable remote features</b></li><li>Keep the power mode on <b>Sleep</b>, or you cannot wake the console from your PC</li><li>Open the <b>Xbox app</b> on the PC and sign in with the same Microsoft account</li><li>Go to <b>Accessories &amp; remote play → Remote play</b> and launch GTA 6</li></ol>"
+    "What do you need?",
+    "<table><tr><th>Item</th><th>For PS5</th><th>For Xbox</th></tr><tr><td>Windows</td><td>10 (64-bit) or 11</td><td>10 or 11, version 22H2 or newer</td></tr><tr><td>Internet</td><td>At least 5 Mbps, better 15</td><td>About 10 Mbps</td></tr><tr><td>Controller</td><td>DualSense or DualShock 4, by USB</td><td>Xbox controller, by USB or Bluetooth</td></tr></table><p>You do not need PS Plus or Game Pass. The PC can be old and weak, because it only shows a picture. For the PS5 app, Sony asks for a 7th-generation Intel processor and 2 GB of memory.</p>"
    ],
    [
-    "What you need",
-    "<table><tr><th>Item</th><th>For PS5</th><th>For Xbox</th></tr><tr><td>Windows</td><td>10 (64-bit) or 11</td><td>10 or 11</td></tr><tr><td>App</td><td>PS Remote Play</td><td>Xbox app</td></tr><tr><td>Internet</td><td>At least 5 Mbps, better 15</td><td>About 10 Mbps</td></tr><tr><td>Controller</td><td>DualSense by USB cable</td><td>Xbox controller</td></tr></table><p>You need your own console with GTA 6 installed, but no PS Plus or Game Pass. Sony also asks for a 7th-generation Intel processor and 2 GB of memory. Connect the console to the router with a cable if you can, or use 5 GHz Wi-Fi. Expect a small delay and a softer picture than on the TV.</p>"
+    "What can you do when it lags?",
+    "<ul><li>Connect the console to the router with a cable. This helps more than anything on the PC</li><li>Use 5 GHz Wi-Fi on the PC and sit close to the router</li><li>Stop downloads on the console, the PC and your phones</li><li>Choose a lower resolution in the settings of the Remote Play app</li></ul><p>The game runs at 30 frames per second, as it does on the console. A small delay and a softer picture are normal.</p>"
    ],
    [
-    "What doesn't work",
-    "<b>Xbox Cloud Gaming</b> carries GTA 6 only on Xbox consoles and some Samsung TVs, not on PC, browsers or phones (<a href=\"gta-6-cloud-gaming\">details</a>). There is no official PC version, no Steam or Epic page and no system requirements yet."
+    "Does it work on a Mac, a phone or a Steam Deck?",
+    "<ul><li><b>Mac:</b> yes. Sony has an app for it, and Xbox works in a browser</li><li><b>Phone and tablet:</b> yes, with the PS Remote Play app or the Xbox app</li><li><b>Steam Deck:</b> there is no official app from Sony or Microsoft</li></ul>"
    ],
    [
     "When will the real PC version come?",
-    "Not announced. A GamesBeat report (unconfirmed) points to early 2027. Rockstar's past PC ports took 7–19 months. Latest: <a href=\"gta-6-pc-release-date-news\">GTA 6 PC release date news</a>."
+    "<p>Nobody has announced it. A report by GamesBeat speaks of early 2027, but Rockstar has not confirmed that. Here is the <a href=\"gta-6-pc-release-date-news\">latest on the PC release date</a>, and here are the <a href=\"gta-6-pc-system-requirements\">expected system requirements</a>.</p>"
    ],
    [
-    "⚠️ Avoid fake downloads",
-    "Any site offering a GTA 6 PC download, crack or 'beta' is a scam or malware. One of the fan projects people were pointed to has closed as well: <a href=\"gta-6-vodka-pc-port-discontinued\">what happened to VODKA</a>."
+    "How do you spot a fake?",
+    "<p>Every site that offers GTA 6 for PC today is lying. Such files can steal your passwords. Fan-made versions are being taken down as well: <a href=\"gta-6-vodka-pc-port-discontinued\">what happened to VODKA</a>.</p><p>More: <a href=\"gta-6-cloud-gaming\">where cloud gaming works</a> · <a href=\"play-gta-online-on-pc\">GTA Online on PC</a> · Roman Urdu: <a href=\"gta-6-pc-par-kaise-khele\">GTA 6 PC par kaise khelein?</a></p>"
    ]
   ],
   "sources": [
-   [
-    "Rockstar Newswire (via Dexerto)",
-    "https://www.dexerto.com/gta/gta-6-confirms-xbox-cloud-gaming-support-but-pc-players-face-a-catch-3427015/"
-   ],
-   [
-    "Vice",
-    "https://www.vice.com/en/article/gta-6-pc-online-release-date/"
-   ],
    [
     "Sony: control your PS5 from a Windows PC",
     "https://remoteplay.dl.playstation.net/remoteplay/lang/en/1100001.html"
    ],
    [
-    "games.gg: GTA 6 on PC with Remote Play",
+    "PlayStation: Remote Play",
+    "https://www.playstation.com/en-us/remote-play/"
+   ],
+   [
+    "HeistAtlas: every way to play GTA 6 on PC and Mac",
+    "https://heistatlas.com/en/pc/cloud-and-remote-play/"
+   ],
+   [
+    "games.gg: cloud gaming, Remote Play and capture cards",
     "https://games.gg/grand-theft-auto-vi/guides/can-you-play-gta-6-on-pc-xbox-cloud-remote-play-and-capture-cards/"
    ],
    [
-    "GTA Top: GTA 6 Remote Play guide",
-    "https://gta-top.com/en/guides/gta-6-remote-play"
+    "HavocTown: Remote Play guide",
+    "https://havoctown.com/gta-6/play-on-pc-remote-play/"
    ]
   ],
-  "updated": "2026-12-25"
+  "updated": "2026-12-25",
+  "faq": [
+   [
+    "Can you play GTA 6 on PC?",
+    "Only by streaming it from your own PS5 or Xbox Series X|S with Remote Play. There is no PC version yet."
+   ],
+   [
+    "Do you need PS Plus to stream GTA 6 to a PC?",
+    "No. PS Remote Play is free. You need the console, the game and good internet."
+   ],
+   [
+    "Can you play GTA 6 on PC with a mouse and keyboard?",
+    "No support has been announced. Use a controller."
+   ],
+   [
+    "Is GTA 6 on GeForce NOW?",
+    "No. GeForce NOW runs PC games, and GTA 6 has no PC version yet."
+   ]
+  ]
  },
  {
   "slug": "gta-6-play-online",
