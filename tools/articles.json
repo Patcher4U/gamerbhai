@@ -15065,9 +15065,9 @@
   "slug": "gta-5-pc-system-requirements",
   "date": "2026-11-29",
   "emoji": "⚙️",
-  "title": "GTA 5 PC System Requirements (Enhanced & Legacy): Will It Run?",
+  "title": "GTA 5 PC System Requirements (Enhanced and Legacy): Will It Run on Your PC or Laptop?",
   "seo": "GTA 5 PC System Requirements",
-  "desc": "GTA 5 PC requirements for the Enhanced and Legacy versions: Rockstar's official minimum CPU, RAM and Windows version, the recommended specs, and which version to pick for a low-end PC.",
+  "desc": "GTA 5 PC requirements for Enhanced and Legacy in simple tables, which graphics cards can run each version, and tips for playing on an old laptop.",
   "lead": "GTA 6 isn't on PC yet, but GTA 5 and GTA Online are – here's exactly what your PC or laptop needs.",
   "sections": [
    [
@@ -15075,16 +15075,16 @@
     "Since March 2025 there are two GTA 5 versions on PC: <b>GTA V Enhanced</b> (the upgraded PS5/Xbox Series-style version) and <b>GTA V Legacy</b> (the original 2015 PC version). Owners of the original get Enhanced as a free upgrade. Full comparison: <a href=\"gta-5-enhanced-vs-legacy\">Enhanced vs Legacy</a>."
    ],
    [
-    "Enhanced – official minimum",
-    "From Rockstar's support page: <b>Windows 10</b> (build 1909 or newer), <b>Intel Core i7-4770 or AMD FX-9590</b> processor and <b>8 GB RAM</b>. Rockstar notes that updates and new content can change these over time."
+    "Enhanced: official requirements",
+    "<table><tr><th>Part</th><th>Minimum</th><th>Recommended</th></tr><tr><td>Windows</td><td>Windows 10 (1909 or newer)</td><td>Windows 11</td></tr><tr><td>Processor</td><td>Core i7-4770 / FX-9590</td><td>Core i5-9600K / Ryzen 5 3600</td></tr><tr><td>Graphics card</td><td>GTX 1630 / RX 6400 (4 GB)</td><td>RTX 3060 / RX 6600 XT (8 GB)</td></tr><tr><td>RAM</td><td>8 GB</td><td>16 GB</td></tr><tr><td>Storage</td><td>105 GB SSD</td><td>105 GB SSD</td></tr></table><p>Rockstar notes that these can change as the game gets updates.</p>"
    ],
    [
-    "Enhanced – recommended",
-    "Reported at launch: <b>Windows 11</b> with an <b>Intel Core i5-9600K or AMD Ryzen 5 3600</b>. Enhanced needs over 100 GB of free space, and an SSD gives much faster loading."
+    "Legacy: official requirements",
+    "<table><tr><th>Part</th><th>Minimum</th><th>Recommended</th></tr><tr><td>Processor</td><td>Core 2 Quad Q6600 / Phenom 9850</td><td>Core i5-3470 / FX-8350</td></tr><tr><td>Graphics card</td><td>9800 GT / HD 4870 (1 GB)</td><td>GTX 660 / HD 7870 (2 GB)</td></tr><tr><td>RAM</td><td>4 GB</td><td>8 GB</td></tr><tr><td>Storage</td><td>125 GB</td><td>125 GB</td></tr></table>"
    ],
    [
-    "Legacy – for older PCs",
-    "The original 2015 version runs on much older hardware: Rockstar's 2015 minimum was a quad-core CPU like the Intel Core 2 Quad Q6600, 4 GB RAM and a 1 GB graphics card. If your laptop can't handle Enhanced, Legacy is the one to try."
+    "Which version will my graphics card run?",
+    "<table><tr><th>Your card</th><th>Our estimate</th></tr><tr><td>Only Intel HD or UHD graphics</td><td>Legacy, on low settings at 720p</td></tr><tr><td>MX150, MX250, MX350 (2 GB)</td><td>Legacy runs fine, Enhanced does not</td></tr><tr><td>GTX 1050 Ti, GTX 1650, RX 570 (4 GB)</td><td>Both. Enhanced on low or medium</td></tr><tr><td>RTX 3060, RX 6600 XT or better</td><td>Enhanced on high settings</td></tr></table><p>These are estimates, not tests. To see what you have, press Windows + R, type <b>dxdiag</b>, press Enter and open the Display tab.</p>"
    ],
    [
     "Laptop tips",
@@ -15092,7 +15092,7 @@
    ],
    [
     "And GTA 6?",
-    "GTA 6 has no PC version or requirements yet – see <a href=\"gta-6-pc-system-requirements\">GTA 6 PC system requirements</a> and the legal way to <a href=\"gta-6-play-on-pc\">play GTA 6 on PC with Remote Play</a>."
+    "GTA 6 has no PC version or requirements yet – see <a href=\"gta-6-pc-system-requirements\">GTA 6 PC system requirements</a> and the legal way to <a href=\"gta-6-play-on-pc\">play GTA 6 on PC with Remote Play</a>. Roman Urdu: <a href=\"gta-5-pc-laptop-requirements-urdu\">GTA 5 kis PC ya laptop par chalega?</a>"
    ]
   ],
   "sources": [
@@ -15108,7 +15108,22 @@
     "PC Gamer",
     "https://pcgamer.com/games/grand-theft-auto/gta-5-enhanced-release-date-features-upgrades"
    ]
-  ]
+  ],
+  "faq": [
+   [
+    "Can GTA 5 run on 4 GB of RAM?",
+    "Legacy can, because 4 GB is its official minimum, but 8 GB is much better. Enhanced needs at least 8 GB."
+   ],
+   [
+    "Can GTA 5 run without a graphics card?",
+    "Legacy usually runs on built-in Intel graphics at low settings. Enhanced needs a graphics card with 4 GB of memory."
+   ],
+   [
+    "How big is GTA 5 on PC?",
+    "Enhanced needs 105 GB on an SSD, and Legacy needs 125 GB."
+   ]
+  ],
+  "updated": "2026-12-25"
  },
  {
   "slug": "gta-5-enhanced-vs-legacy",
@@ -15233,34 +15248,38 @@
   "lang": "ur",
   "date": "2026-11-29",
   "emoji": "💻",
-  "title": "GTA 5 Kis PC Ya Laptop Par Chalega? Requirements (Urdu/Hindi)",
-  "seo": "GTA 5 PC Requirements (Urdu)",
-  "desc": "GTA 5 PC ke liye kitni RAM aur kaun sa processor chahiye? Enhanced aur Legacy dono versions ki requirements aur purane laptop ke liye tips.",
-  "lead": "GTA 6 abhi PC par nahi, lekin GTA 5 aur GTA Online PC par khel sakte hain. Dekhein aap ka PC ya laptop chalayega ya nahi.",
+  "title": "GTA 5 Kis PC Ya Laptop Par Chalega? Requirements Aur Graphics Card Ki List (Roman Urdu)",
+  "seo": "GTA 5 PC Requirements Urdu: Laptop Par Chalega?",
+  "desc": "GTA 5 aap ke PC ya laptop par chalega? Enhanced aur Legacy dono ki official requirements, graphics card ki list aur purane laptop ke liye tips.",
+  "lead": "GTA 6 abhi PC par nahi aayi, lekin GTA 5 aur GTA Online PC par khel sakte hain, aur purane laptop par bhi. Yahan dekhein ke aap ka PC kaun sa version chala sakta hai.",
   "sections": [
    [
-    "Do versions",
-    "PC par GTA 5 ke do versions hain: <b>Enhanced</b> (naya, behtar graphics) aur <b>Legacy</b> (2015 wala purana). GTA 5 ke maalik ko Enhanced free milta hai."
+    "Aap ke liye kaun sa version?",
+    "<p>PC par GTA 5 ke do version hain. Kahani dono mein ek hi hai.</p><ul><li><b>Enhanced</b> (March 2025): behtar graphics aur tez loading. 4 GB ka graphics card, 8 GB RAM aur SSD chahiye</li><li><b>Legacy</b> (2015): purana version, jo kamzor PC aur laptop par bhi chalta hai</li></ul><p>Steam par game khareedne se dono version milte hain. Agar GTA 5 pehle se hai, to Enhanced muft hai. Poora farq: <a href=\"gta-5-enhanced-vs-legacy\">Enhanced ya Legacy (English)</a>.</p>"
    ],
    [
-    "Enhanced – kam se kam",
-    "Rockstar ke mutabiq: <b>Windows 10</b> (build 1909 ya naya), <b>Intel Core i7-4770 ya AMD FX-9590</b> aur <b>8 GB RAM</b>. 100 GB se zyada jagah chahiye; SSD ho to loading bohat tez."
+    "Enhanced ki official requirements",
+    "<table><tr><th>Cheez</th><th>Kam se kam</th><th>Behtar</th></tr><tr><td>Windows</td><td>Windows 10 (1909 ya naya)</td><td>Windows 11</td></tr><tr><td>Processor</td><td>Core i7-4770 / FX-9590</td><td>Core i5-9600K / Ryzen 5 3600</td></tr><tr><td>Graphics card</td><td>GTX 1630 / RX 6400 (4 GB)</td><td>RTX 3060 / RX 6600 XT (8 GB)</td></tr><tr><td>RAM</td><td>8 GB</td><td>16 GB</td></tr><tr><td>Storage</td><td>105 GB SSD</td><td>105 GB SSD</td></tr></table>"
    ],
    [
-    "Enhanced – behtar",
-    "Launch ke waqt bataya gaya: <b>Windows 11</b> aur <b>Intel Core i5-9600K ya AMD Ryzen 5 3600</b>."
+    "Legacy ki official requirements",
+    "<table><tr><th>Cheez</th><th>Kam se kam</th><th>Behtar</th></tr><tr><td>Processor</td><td>Core 2 Quad Q6600 / Phenom 9850</td><td>Core i5-3470 / FX-8350</td></tr><tr><td>Graphics card</td><td>9800 GT / HD 4870 (1 GB)</td><td>GTX 660 / HD 7870 (2 GB)</td></tr><tr><td>RAM</td><td>4 GB</td><td>8 GB</td></tr><tr><td>Storage</td><td>125 GB</td><td>125 GB</td></tr></table>"
    ],
    [
-    "Purana PC/laptop",
-    "Legacy version purane PC par bhi chal jata hai (2015 mein minimum: quad-core CPU jaise Core 2 Quad Q6600, 4 GB RAM, 1 GB graphics card). Charger lagayein aur low settings se shuru karein."
+    "Mera graphics card kaun sa version chalayega?",
+    "<table><tr><th>Aap ka card</th><th>Hamara andaza</th></tr><tr><td>Sirf Intel HD ya UHD graphics</td><td>Legacy, low settings aur 720p par</td></tr><tr><td>MX150, MX250, MX350 (2 GB)</td><td>Legacy theek chalegi, Enhanced nahi</td></tr><tr><td>GTX 1050 Ti, GTX 1650, RX 570 (4 GB)</td><td>Dono. Enhanced low ya medium par</td></tr><tr><td>RTX 3060, RX 6600 XT ya behtar</td><td>Enhanced high settings par</td></tr></table><p>Yeh andaza hai, test nahi. Apna card dekhne ke liye <b>Windows + R</b> dabayein, <b>dxdiag</b> likhein, Enter dabayein aur <b>Display</b> tab kholein.</p>"
    ],
    [
-    "⚠️ Free download",
-    "'GTA 5 free download' sites se bachein – virus ho sakta hai aur online nahi chalta. Steam, Epic ya Rockstar Launcher se hi lein."
+    "Laptop par behtar kaise chalayein?",
+    "<ol><li>Charger laga kar khelein. Battery par laptop slow ho jaata hai.</li><li>Windows ki power setting <b>Best performance</b> par rakhein.</li><li>Game ko laptop ke asal graphics card par chalayein, Intel graphics par nahi.</li><li>Resolution 1280×720 aur settings low se shuru karein, phir dheere dheere barhayein.</li><li>Game ko SSD mein install karein, aur browser band kar dein.</li></ol>"
    ],
    [
-    "GTA 6 PC?",
-    "Abhi nahi: <a href=\"gta-6-pc-par-kaise-khele\">GTA 6 PC par kaise khele</a>."
+    "Kya GTA Online bhi chalegi?",
+    "<p>Haan, dono version mein GTA Online shamil hai. Lekin Enhanced aur Legacy ke players ek saath nahi khel sakte, is liye pehle apne doston se poochein ke woh kis version par hain.</p>"
+   ],
+   [
+    "Free download se bachein",
+    "<p>\"GTA 5 free download\" wali files mein aksar virus hota hai, aur un par GTA Online bhi nahi chalti. Game sirf Steam, Epic Games Store ya Rockstar Games Launcher se lein. Sale ka intezar karein, kyun ke GTA 5 aksar aadhi se bhi kam qeemat par milti hai.</p><p>GTA 6 ka soch rahe hain? <a href=\"gta-6-pc-requirements-urdu\">GTA 6 ke liye kaisa PC chahiye hoga</a> · <a href=\"gta-6-pc-par-kaise-khele\">GTA 6 PC par kaise khelein</a></p>"
    ]
   ],
   "sources": [
@@ -15272,7 +15291,22 @@
     "Sportskeeda",
     "https://sportskeeda.com/gta/news-gta-5-expanded-enhanced-system-requirements-pc-revealed"
    ]
-  ]
+  ],
+  "faq": [
+   [
+    "Kya 4 GB RAM par GTA 5 chalegi?",
+    "Legacy chal sakti hai, kyun ke us ke liye kam se kam 4 GB likha hai. Lekin 8 GB behtar hai. Enhanced ke liye 8 GB zaroori hai."
+   ],
+   [
+    "Kya graphics card ke baghair GTA 5 chalegi?",
+    "Legacy aam taur par low settings par chal jaati hai. Enhanced ke liye 4 GB ka graphics card chahiye."
+   ],
+   [
+    "GTA 5 kitne GB ki hai?",
+    "Enhanced ke liye 105 GB aur Legacy ke liye 125 GB jagah chahiye."
+   ]
+  ],
+  "updated": "2026-12-25"
  },
  {
   "slug": "gta-6-how-to-get-2-million",
