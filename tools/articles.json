@@ -10277,9 +10277,9 @@
   "date": "2026-12-24",
   "emoji": "🎁",
   "cat": "Games",
-  "title": "Got a New PS5? 8 Things to Do First, From Moving Your PS4 Saves to Safe Settings",
-  "seo": "New PS5? 8 Things to Do First (Setup Guide)",
-  "desc": "New PS5 for Christmas? Update it, move your PS4 games and saves, protect your account, set spending limits for children and avoid losing your refund.",
+  "title": "Got a New PS5? 10 Things to Do First, From Moving Your PS4 Saves to Safe Settings",
+  "seo": "New PS5? 10 Things to Do First (Setup Guide)",
+  "desc": "New PS5 for Christmas? Update it, move your PS4 games and saves, choose the right account country, protect your account and avoid losing your refund.",
   "lead": "A new PS5 works out of the box, but ten minutes in the right menus can save you lost saves, a hacked account or a surprise bill. Do these in order.",
   "sections": [
    [
@@ -10288,31 +10288,39 @@
    ],
    [
     "2. Move your PS4 or old PS5 data",
-    "<ol><li>Sign in to the same account on both consoles</li><li>Update the old console and sync its trophies</li><li>Put both on the same network and leave them switched on</li><li>On the new PS5 open <b>Settings > System > System Software > Data Transfer</b></li></ol><p>Do this <b>before</b> you start playing. Only one old console can transfer to a PS5, and a child account cannot do it during the first setup.</p>"
+    "<ol><li>Sign in to the same account on both consoles</li><li>Update the old console and sync its trophies</li><li>Put both on the same network and leave them switched on</li><li>On the new PS5 open <b>Settings > System > System Software > Data Transfer</b></li></ol><p>Do this <b>before</b> you start playing. From a PS4, your user details and settings only move during the first setup. Only one old console can transfer to a PS5, and a child account cannot do it during the first setup.</p>"
    ],
    [
-    "3. Lock your account",
+    "3. Choose your account's country with care",
+    "<p>A new account asks for your country, and Sony says you <b>cannot change it later</b>. Its terms tell you to choose the country you live in. India, the UAE and Saudi Arabia are on the country list of the PlayStation website. Pakistan and Bangladesh were not when we checked on 25 December.</p><p>Gift cards only work if they come from the same country as the account.</p>"
+   ],
+   [
+    "4. Lock your account",
     "Open <b>Settings > Users and Accounts > Security > 2-Step Verification</b>. An authenticator app is a good choice. Write down the backup codes and keep them on paper, because you need them if you lose your phone. Account thefts are in the news right now, so read our <a href=\"psn-account-security-warning\">PSN security guide</a> too."
    ],
    [
-    "4. Set limits if a child will use it",
+    "5. Set limits if a child will use it",
     "Create a child account, then open <b>Settings > Family and Parental Controls > Family Management</b>. The monthly spending limit for a child starts at zero, and what they spend comes out of the family manager's wallet. You can also set playtime and age levels there. Do not let a child use your adult account, because none of these limits apply to it."
    ],
    [
-    "5. Know the refund rule before you download",
+    "6. Know the refund rule before you download",
     "PlayStation gives refunds within <b>14 days</b> of buying a game, but only if you have <b>not started downloading or streaming it</b>. If you are unsure about a game, watch some gameplay first and download later."
    ],
    [
-    "6. Check your storage",
+    "7. Check your storage",
     "Look in <b>Settings > Storage</b>. GTA 6 and other big games fill the drive quickly. You can add an M.2 SSD, but check these before you buy one:<ul><li>PCIe Gen4 x4 NVMe, not SATA</li><li>250 GB to 8 TB</li><li>5,500 MB/s or faster is recommended</li><li>It must have a heatsink</li></ul><p>A normal USB drive can store PS5 games, but they have to be moved back before you play them. PS4 games run from it directly.</p>"
    ],
    [
-    "7. Save some electricity",
+    "8. Keep offline play switched on",
+    "<p>With this setting your games start even when the PlayStation Network is down. Look in <b>Settings &gt; Users and Accounts &gt; Other &gt; Console Sharing and Offline Play</b>. On the first PS5 you signed in to, it is already on. If you had a PS5 before, turn it off there first. More: <a href=\"xbox-live-down-play-offline\">how to play offline on PS5 and Xbox</a>.</p>"
+   ],
+   [
+    "9. Save some electricity",
     "Look in <b>Settings > System > Power Saving</b>. You can choose what stays on in rest mode and turn on Power Saver for games that support it."
    ],
    [
-    "8. No internet, or the update is stuck?",
-    "On Christmas Day the network can be busy. If a download stops, press the PS button, open Downloads/Uploads, pick the update and try again. You can also update from a USB stick with the file from PlayStation's website: the folder must be called PS5, with a folder called UPDATE inside it."
+    "10. No internet, or the update is stuck?",
+    "After Christmas many new consoles go online at once, and the network can be busy. If a download stops, press the PS button, open Downloads/Uploads, pick the update and try again. You can also update from a USB stick with the file from PlayStation's website: the folder must be called PS5, with a folder called UPDATE inside it."
    ],
    [
     "What should you play first?",
@@ -10331,6 +10339,10 @@
    [
     "Which SSD works in a PS5?",
     "A PCIe Gen4 x4 M.2 NVMe drive with a heatsink, from 250 GB to 8 TB."
+   ],
+   [
+    "Can I change the country of my PlayStation account?",
+    "No. Sony says the country cannot be changed after the account has been created."
    ]
   ],
   "sources": [
@@ -10357,8 +10369,29 @@
    [
     "PlayStation: M.2 SSD requirements",
     "https://www.playstation.com/en-us/support/hardware/ps5-install-m2-ssd/"
+   ],
+   [
+    "PlayStation: check your account country",
+    "https://www.playstation.com/en-us/support/account/check-account-country-region/"
+   ],
+   [
+    "PlayStation: voucher code problems",
+    "https://www.playstation.com/en-us/support/store/ps-store-voucher-code-problems/"
+   ],
+   [
+    "PlayStation: list of countries",
+    "https://www.playstation.com/country-selector/index.html"
+   ],
+   [
+    "PlayStation: offline play",
+    "https://www.playstation.com/en-us/support/account/ps5-console-sharing-offline-play/"
+   ],
+   [
+    "Insert Future: new console setup",
+    "https://insertfuture.com/en/article/new-console-christmas-ps5-switch-2-xbox-setup"
    ]
-  ]
+  ],
+  "updated": "2026-12-25"
  },
  {
   "slug": "new-ps5-setup-urdu",
@@ -10366,44 +10399,68 @@
   "emoji": "🎁",
   "cat": "Games",
   "lang": "ur",
-  "title": "Naya PS5 Liya Hai? Sab Se Pehle Yeh 6 Kaam Karein (Roman Urdu)",
-  "seo": "Naya PS5 Setup: Pehle 6 Kaam (Roman Urdu)",
-  "desc": "Naya PS5 liya hai? Update, PS4 ka data, account ki hifazat, bachon ki limit, refund ka asool aur storage – sab kuch asaan Roman Urdu mein.",
+  "title": "Naya PS5 Liya Hai? Sab Se Pehle Yeh 9 Kaam Karein (Roman Urdu)",
+  "seo": "Naya PS5 Setup: Pehle 9 Kaam (Roman Urdu)",
+  "desc": "Naya PS5 liya hai? Update, PS4 ka data, account ka sahi mulk, bachon ki limit, refund, storage aur offline play. Sab kuch asaan Roman Urdu mein.",
   "lead": "Naya PS5 lagate hi game shuru karne ka dil karta hai, lekin pehle das minute yeh kaam kar lein. Baad mein save, paise ya account khone ka dar kam ho jayega.",
   "sections": [
    [
     "1. Pehle update karein",
-    "<b>Settings > System > System Software > System Software Update and Settings</b> mein jayein aur update laga lein."
+    "<p><b>Settings &gt; System &gt; System Software &gt; System Software Update and Settings</b> mein jayein aur update laga lein. Disc baad mein dalein, kyun ke bari games apna update alag se mangti hain.</p>"
    ],
    [
     "2. PS4 ka data le aayein",
-    "Dono consoles par ek hi account hona chahiye aur dono ek hi WiFi par hon. Phir PS5 par <b>Settings > System > System Software > Data Transfer</b> kholein. Yeh kaam khelna shuru karne se <b>pehle</b> karein."
+    "<ol><li>Dono consoles par aik hi account se sign-in karein</li><li>PS4 ko bhi update karein, aur dono ko aik hi WiFi par rakhein</li><li>PS5 par <b>Settings &gt; System &gt; System Software &gt; Data Transfer</b> kholein</li></ol><p>Yeh kaam khelna shuru karne se <b>pehle</b> karein. PS4 ki user settings sirf pehli dafa setup karte waqt aati hain.</p>"
    ],
    [
-    "3. Account mehfooz karein",
-    "<b>Settings > Users and Accounts > Security > 2-Step Verification</b> on karein aur backup codes kaghaz par likh lein. Poori tafseel: <a href=\"psn-account-security-urdu\">PSN account kaise bachayein</a>."
+    "3. Account ka mulk soch kar chunein",
+    "<p>Naya account banate waqt mulk poocha jata hai, aur Sony ke mutabiq yeh baad mein <b>badla nahi ja sakta</b>. PlayStation ki website par mulkon ki jo list hai, us mein India, UAE aur Saudi Arabia hain, lekin 25 December ko <b>Pakistan nahi tha</b>. Isi liye Pakistan mein log aksar kisi aur mulk ka account banate hain. Yaad rakhein ke Sony ki sharton mein woh mulk chunne ko kaha gaya hai jahan aap rehte hain.</p><p>Gift card hamesha usi mulk ka lein jis mulk ka account hai, warna code nahi chalega.</p>"
    ],
    [
-    "4. Bachon ke liye alag account",
-    "Bachay ka apna child account banayein, phir <b>Family Management</b> mein kharch aur waqt ki limit lagayein. Kharch ki limit shuru mein zero hoti hai. Apna account bachay ko na dein, warna limit kaam nahi karegi."
+    "4. Account mehfooz karein",
+    "<p><b>Settings &gt; Users and Accounts &gt; Security &gt; 2-Step Verification</b> on karein aur backup codes kaghaz par likh lein. Poori tafseel: <a href=\"psn-account-security-urdu\">PSN account kaise bachayein</a>.</p>"
    ],
    [
-    "5. Refund ka asool",
-    "Game khareedne ke <b>14 din</b> ke andar refund mil sakta hai, lekin sirf tab jab aap ne game <b>download shuru na ki ho</b>. Shak ho to pehle gameplay video dekh lein."
+    "5. Bachon ke liye alag account",
+    "<p>Bachay ka apna child account banayein, phir <b>Family Management</b> mein kharch aur waqt ki limit lagayein. Kharch ki limit shuru mein zero hoti hai. Apna account bachay ko na dein, warna limit kaam nahi karegi. Phone se limit lagane ka tareeqa: <a href=\"gta-6-parents-guide-urdu\">walidain ke liye guide</a>.</p>"
    ],
    [
-    "6. Storage kam hai?",
-    "PS5 mein M.2 SSD lagta hai. Khareedne se pehle dekhein: PCIe Gen4 NVMe ho, SATA na ho, aur us par heatsink ho. 5,500 MB/s ya us se tez behtar hai.<p>Ab kya khelein? <a href=\"gta-6-naye-players-tips\">GTA 6 ke naye players ke liye tips</a> · <a href=\"gta-6-ps4-se-ps5-urdu\">PS4 se PS5</a> · English: <a href=\"new-ps5-first-things-to-do\">poori guide</a></p>"
+    "6. Refund ka asool",
+    "<p>Game khareedne ke <b>14 din</b> ke andar refund mil sakta hai, lekin sirf tab jab aap ne game <b>download shuru na ki ho</b>. Shak ho to pehle gameplay video dekh lein.</p>"
+   ],
+   [
+    "7. Storage kam hai?",
+    "<p>PS5 mein M.2 SSD lagta hai. Khareedne se pehle dekhein:</p><ul><li>PCIe Gen4 NVMe ho, SATA na ho</li><li>250 GB se 8 TB tak</li><li>Raftaar 5,500 MB/s ya us se tez</li><li>Us par heatsink laga ho</li></ul><p>Aam USB drive par PS5 ki games rakh sakte hain, lekin khelne ke liye wapas console mein lani parti hain. PS4 ki games seedha USB se chalti hain.</p>"
+   ],
+   [
+    "8. Offline play on rakhein",
+    "<p>Is setting se aap ki games tab bhi chalti hain jab PlayStation Network band ho: <b>Settings &gt; Users and Accounts &gt; Other &gt; Console Sharing and Offline Play</b>. Jis PS5 par aap ne sab se pehle sign-in kiya, wahan yeh pehle se on hoti hai. Tafseel: <a href=\"xbox-live-down-urdu\">offline kaise khelein</a>.</p>"
+   ],
+   [
+    "9. Update ya download atak gaya?",
+    "<p>PS button dabayein, <b>Downloads/Uploads</b> kholein, aur update dobara chalayein. Phir bhi na ho to PlayStation ki website se update file USB mein dalein. USB mein <b>PS5</b> naam ka folder ho, aur us ke andar <b>UPDATE</b> naam ka folder.</p>"
+   ],
+   [
+    "Ab kya khelein?",
+    "<p>GTA 6 liya hai to pehle <a href=\"gta-6-naye-players-tips\">naye players ke tips</a> parh lein. PS4 se aa rahe hain to dekhein ke <a href=\"gta-6-ps4-se-ps5-urdu\">PS5 par kya badalta hai</a>. English: <a href=\"new-ps5-first-things-to-do\">poori guide</a></p>"
    ]
   ],
   "faq": [
    [
     "Kya PS4 ki games PS5 par aa sakti hain?",
-    "Ji haan, Data Transfer se, jab dono consoles ek hi network par hon."
+    "Ji haan, Data Transfer se, jab dono consoles aik hi network par hon."
+   ],
+   [
+    "Kya PSN account ka mulk badal sakta hai?",
+    "Nahi. Sony ke mutabiq account banne ke baad mulk nahi badalta."
    ],
    [
     "Download ke baad refund milta hai?",
-    "Aam taur par nahi, siwaye us ke ke game kharab ho."
+    "Aam tor par nahi, siwaye is ke ke game kharab ho."
+   ],
+   [
+    "Kya PS5 internet ke baghair chalta hai?",
+    "Haan, agar offline play on ho aur game ko internet ki zaroorat na ho."
    ]
   ],
   "sources": [
@@ -10430,8 +10487,29 @@
    [
     "PlayStation: M.2 SSD requirements",
     "https://www.playstation.com/en-us/support/hardware/ps5-install-m2-ssd/"
+   ],
+   [
+    "PlayStation: check your account country",
+    "https://www.playstation.com/en-us/support/account/check-account-country-region/"
+   ],
+   [
+    "PlayStation: voucher code problems",
+    "https://www.playstation.com/en-us/support/store/ps-store-voucher-code-problems/"
+   ],
+   [
+    "PlayStation: list of countries",
+    "https://www.playstation.com/country-selector/index.html"
+   ],
+   [
+    "PlayStation: offline play",
+    "https://www.playstation.com/en-us/support/account/ps5-console-sharing-offline-play/"
+   ],
+   [
+    "Insert Future: new console setup",
+    "https://insertfuture.com/en/article/new-console-christmas-ps5-switch-2-xbox-setup"
    ]
-  ]
+  ],
+  "updated": "2026-12-25"
  },
  {
   "slug": "january-2027-bollywood-movies",
