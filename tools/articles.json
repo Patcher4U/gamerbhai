@@ -14566,39 +14566,78 @@
   "slug": "gta-6-update-1-003-urdu",
   "date": "2026-12-06",
   "emoji": "🛠️",
-  "title": "GTA 6 Naya Update 1.003: Kya Kya Theek Hua? (Urdu)",
-  "seo": "GTA 6 Update 1.003 Urdu",
-  "desc": "GTA 6 ka naya update 1.003.000 Roman Urdu mein: 117 fixes, atke hue missions, ruka hua time aur mausam, crash aur Xbox frame rate ka masla theek.",
-  "lead": "Mission nahi aa raha tha ya character switch nahi ho raha tha? Naya update aa gaya hai – yahan aasaan zubaan mein sab kuch.",
+  "title": "GTA 6 Update 1.003 Mein Kya Theek Hua? 117 Fixes Aasaan Zubaan Mein (Roman Urdu)",
+  "seo": "GTA 6 Update 1.003 Roman Urdu: 117 Fixes",
+  "desc": "GTA 6 update 1.003.000 Roman Urdu mein: 117 fixes mein se sab se zaroori, update install karne ka tareeqa, aur agla update 1.004 aaya hai ya nahi.",
+  "lead": "30 November ka update ab tak GTA 6 ka sab se bara update hai: 117 fixes. Yahan sirf woh cheezein hain jo aap ko khelte hue mehsoos hongi.",
   "sections": [
    [
-    "Update kab aaya",
-    "<b>30 November 2026</b> ko PS5 aur Xbox par update 1.003.000 aaya. PS5 par takreeban 1.18 GB aur Xbox par 2.34 GB ka hai. Is mein <b>117 fixes</b> hain."
+    "Aik nazar mein",
+    "<table><tr><th></th><th>PS5</th><th>Xbox</th></tr><tr><td>Version</td><td>1.003.000</td><td>1.0.3.0</td></tr><tr><td>Size</td><td>taqreeban 1.18 GB</td><td>taqreeban 2.34 GB</td></tr><tr><td>Tareekh</td><td>30 November 2026</td><td>30 November 2026</td></tr></table><p>Is mein koi naya mission ya gaari nahi hai, sirf fixes hain.</p>"
    ],
    [
-    "Kya theek hua",
-    "Har chapter ke woh masle jin ki wajah se story aage nahi barhti thi, aur woh missions jo nazar nahi aate the. Chapter 2 mein ruka hua time, atka hua mausam, Chapter 3 mein Missing Tourists ke baad character switch na hona – sab theek. Crash kam hue aur galat \"unable to autosave\" message bhi theek hua."
+    "Story aur missions",
+    "<ul><li>Kai missions map par nazar hi nahi aate the, ab aate hain</li><li>Chapter 2 mein waqt ruk jata tha. Mausam ya to atak jata tha ya bohat tezi se badalta tha</li><li>Chapter 3 mein <b>Missing Tourists</b> ke baad Jason aur Lucia ke darmiyan switch nahi hota tha</li></ul>"
    ],
    [
-    "Chhupi tabdeeliyan",
-    "Dukaan loot'te waqt <b>Threaten</b> button ka intezar khatam, aur Photo Mode mein zyada qareeb zoom ho sakta hai."
+    "Police aur gaariyan",
+    "<ul><li>Kisi gawah ke baghair bhi police peeche lag jati thi, aur stars ghalat tareeqe se barhte ya kam hote the</li><li>Kuch gaariyan zameen ke andar gir jati thin ya gayab ho jati thin</li><li>Sarak par traffic ki raftaar ghalat hoti thi</li></ul>"
    ],
    [
-    "Phir bhi atke hain?",
-    "Hamare <a href=\"walkthrough\">mission guides</a> aur <a href=\"gta-6-naye-players-tips\">naye players ke tips</a> dekhein. English: <a href=\"gta-6-update-1-003-000-patch-notes\">full patch notes</a>."
+    "Dukanein aur phone",
+    "<ul><li>Kuch dukanon mein dukandar hi nahi hota tha, aur robbery ke baad dukan bohat der tak band rehti thi</li><li>Pay 'n' Spray kabhi kabhi istemal nahi hota tha, aur kuch hathiyar khareede nahi ja sakte the</li><li>Phone istemal karne ke baad camera first person mein atak jata tha</li></ul>"
+   ],
+   [
+    "Crash, saving aur Xbox",
+    "<ul><li>Crash aur kaali screen ke bohat se masle khatam hue</li><li>\"Unable to autosave\" ka ghalat message ab nahi aata</li><li>Xbox Series X|S par game resume karne ke baad frame rate kharab ho jata tha</li><li>Aur haan, character hamesha ke liye paseene mein bheega reh jata tha. Woh bhi theek ho gaya</li></ul>"
+   ],
+   [
+    "Do tabdeeliyan jo Rockstar ne nahi batayin",
+    "Players ne khud dhoondi hain. Dukaan loot'te waqt <b>Threaten</b> button ka intezar khatam ho gaya hai, aur <b>Photo Mode</b> mein ab zyada qareeb zoom ho sakta hai."
+   ],
+   [
+    "Update kaise karein?",
+    "<ul><li><b>PS5:</b> game par Options dabayein, phir Check for Update. Version dekhne ke liye Options, phir Information</li><li><b>Xbox:</b> My games &amp; apps kholein, phir Manage, phir Updates</li></ul><p>Agar wahan <b>1.003.001</b> (Xbox par 1.0.3.1) likha hai to yeh saari fixes aap ke paas pehle se hain.</p>"
+   ],
+   [
+    "Is ke baad kaunsa update aaya?",
+    "<table><tr><th>Tareekh</th><th>Version</th><th>Kya hua</th></tr><tr><td>23 November</td><td>1.002.002</td><td>Pehla update: crash, mausam, phone calls</td></tr><tr><td>30 November</td><td>1.003.000</td><td>117 fixes, yehi wala</td></tr><tr><td>8 December</td><td><a href=\"gta-6-update-1-003-001-urdu\">1.003.001</a></td><td>Teen missions, autosave aur wanted level</td></tr></table><p><b>1.004 abhi nahi aaya.</b> Hum ne 25 December ko check kiya, aur Rockstar ne koi tareekh bhi nahi di. Internet par jo \"1.004 patch notes\" ghoom rahe hain woh asli nahi: <a href=\"gta-6-next-update\">poori tafseel (English)</a>.</p><p>Mission phir bhi atka hai? <a href=\"walkthrough\">Mission guides</a> aur <a href=\"gta-6-naye-players-tips\">naye players ke tips</a> dekhein. English mein: <a href=\"gta-6-update-1-003-000-patch-notes\">update 1.003.000 patch notes</a>.</p>"
    ]
   ],
   "sources": [
    [
-    "Make Tech Easier",
+    "GTA Playbook: every GTA 6 patch",
+    "https://gtaplaybook.com/gta6/answers/patch-notes/"
+   ],
+   [
+    "tbreak: GTA 6 update list",
+    "https://tbreak.com/gta-6-update/"
+   ],
+   [
+    "Make Tech Easier: 117 fixes",
     "https://maketecheasier.com/gta-6-update-117-fixes/"
    ],
    [
-    "RockstarINTEL",
+    "RockstarINTEL: two hidden changes",
     "https://rockstarintel.com/gta-vis-latest-update-includes-2-secret-gameplay-improvements/"
    ]
   ],
-  "lang": "ur"
+  "lang": "ur",
+  "faq": [
+   [
+    "GTA 6 update 1.003 kitne GB ka hai?",
+    "PS5 par taqreeban 1.18 GB aur Xbox par taqreeban 2.34 GB."
+   ],
+   [
+    "GTA 6 ka sab se naya update kaunsa hai?",
+    "1.003.001, jo 8 December 2026 ko aaya. Xbox par is ka number 1.0.3.1 hai."
+   ],
+   [
+    "Kya kisi update mein naya content aaya hai?",
+    "Nahi. Ab tak teeno updates mein sirf fixes hain."
+   ]
+  ],
+  "updated": "2026-12-25"
  },
  {
   "slug": "gta-6-pc-requirements-urdu",
