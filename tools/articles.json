@@ -17200,11 +17200,11 @@
    ],
    [
     "Every GTA 6 update so far",
-    "<div class=\"gtable\"><table class=\"cheats cw\"><thead><tr><th>Date</th><th>Version</th><th>What it did</th></tr></thead><tbody><tr><td>23 Nov 2026</td><td><a href=\"gta-6-first-patch-1-002-002\">1.002.002</a></td><td>First patch: crashes, stuck weather, autosaves, phone calls</td></tr><tr><td>30 Nov 2026</td><td><a href=\"gta-6-update-1-003-000-patch-notes\">1.003.000</a></td><td>117 fixes: blocked missions, frozen clock, Xbox frame rate</td></tr><tr><td>8 Dec 2026</td><td><a href=\"gta-6-update-1-003-001-patch-notes\">1.003.001</a></td><td>Fully Catered crash, Power Play, The Cartel Heist, autosaves</td></tr></tbody></table></div>"
+    "<table><tr><th>Date</th><th>Version</th><th>What it did</th></tr><tr><td>23 Nov 2026</td><td><a href=\"gta-6-first-patch-1-002-002\">1.002.002</a></td><td>First patch: crashes, stuck weather, autosaves, phone calls</td></tr><tr><td>30 Nov 2026</td><td><a href=\"gta-6-update-1-003-000-patch-notes\">1.003.000</a></td><td>117 fixes: blocked missions, frozen clock, Xbox frame rate</td></tr><tr><td>8 Dec 2026</td><td><a href=\"gta-6-update-1-003-001-patch-notes\">1.003.001</a></td><td>Fully Catered crash, Power Play, The Cartel Heist, autosaves</td></tr></table>"
    ],
    [
     "When will the next one come?",
-    "Rockstar has not announced a date. The first two patches came on a <b>Monday</b> and the third on Tuesday 8 December, each about a week after the last. Then it stopped: Game Rant noted on 18 December that no update had arrived for ten days, and PlayFront reported on 21 December that the studio was still silent.<p>Nothing had been released by 24 December either. Rockstar has not spoken of a holiday break, but many sites now expect the next patch in January 2027. That is a guess, not a date.</p>"
+    "Rockstar has not announced a date. The first two patches came on a <b>Monday</b> and the third on Tuesday 8 December, each about a week after the last. Then it stopped: Game Rant noted on 18 December that no update had arrived for ten days, and PlayFront reported on 21 December that the studio was still silent.<p>Nothing had been released by 25 December either. Rockstar has not spoken of a holiday break, but many sites now expect the next patch in January 2027. That is a guess, not a date.</p>"
    ],
    [
     "What players want 1.004 to fix",
@@ -17226,7 +17226,7 @@
   "faq": [
    [
     "When is the next GTA 6 update?",
-    "Rockstar hasn't announced it. Patches came on 23 Nov, 30 Nov and 8 Dec 2026; none had followed by 24 December, so the next one may slip into January 2027."
+    "Rockstar hasn't announced it. Patches came on 23 Nov, 30 Nov and 8 Dec 2026; none had followed by 25 December, so the next one may slip into January 2027."
    ],
    [
     "What is the latest GTA 6 update?",
@@ -17271,7 +17271,7 @@
     "https://gamerheadlines.com/gta-6-update-1-004/"
    ]
   ],
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "slug": "gta-6-game-awards-urdu",
@@ -17358,54 +17358,86 @@
   "slug": "gta-6-update-1-003-001-urdu",
   "date": "2026-12-10",
   "emoji": "🩹",
-  "title": "GTA 6 Update 1.003.001 Roman Urdu Mein: Kya Theek Hua?",
-  "seo": "GTA 6 Naya Update Urdu",
-  "desc": "GTA 6 ka 8 December wala update 1.003.001 Roman Urdu mein: Fully Catered crash, Power Play photo, Cartel Heist ke bags, autosave aur wanted level ke masle theek.",
-  "lead": "8 December ko GTA 6 ka teesra update aaya. Chhota hai lekin zaroori: teen missions jo story rok dete the ab theek hain. Yahan aasaan zubaan mein sab kuch.",
+  "title": "GTA 6 Update 1.003.001: Kya Theek Hua Aur Kaunse Masle Ab Bhi Baqi Hain? (Roman Urdu)",
+  "seo": "GTA 6 Update 1.003.001: Kya Theek Hua? (Urdu)",
+  "desc": "GTA 6 ka sab se naya update 1.003.001 hai. Dekhein kaunse missions theek hue, kaunse masle ab bhi baqi hain, un ka hal kya hai, aur version kaise dekhein.",
+  "lead": "GTA 6 ka sab se naya update ab bhi 8 December wala 1.003.001 hai. Is ne teen atke hue missions theek kiye. Yahan poori list hai, aur woh masle bhi jo ab tak baqi hain.",
   "sections": [
    [
-    "Update kab aaya",
-    "<b>8 December 2026</b> ko PS5 par 1.003.001 aur Xbox par 1.0.3.1. Size PS5 par takreeban 600–650 MB aur Xbox par 1.5–1.8 GB. Is mein koi naya content nahi, sirf fixes hain."
+    "Aik nazar mein",
+    "<table><tr><th></th><th>PS5</th><th>Xbox</th></tr><tr><td>Version</td><td>1.003.001</td><td>1.0.3.1</td></tr><tr><td>Size</td><td>taqreeban 600 MB</td><td>taqreeban 1.8 GB</td></tr><tr><td>Tareekh</td><td>8 December 2026</td><td>8 December 2026</td></tr></table><p>Is mein koi naya mission ya gaari nahi hai, sirf fixes hain.</p>"
    ],
    [
-    "Kya theek hua",
-    "<ul><li><b>Fully Catered</b> (Chapter 4): mission ab map par do baar nahi aata aur khatam karne par game crash nahi hoti.</li><li><b>Power Play</b>: ab cheezon ki photo le sakte hain aur whiteboard palat sakte hain.</li><li><b>The Cartel Heist</b>: marne ke baad van se bags gayab nahi hote.</li><li>Autosave, wanted level, Joey's Mod Shop mein phansna, gayab characters aur kuch graphics ke masle.</li></ul>"
+    "Kaunse missions theek hue?",
+    "<ul><li><b>Fully Catered (Chapter 4):</b> list mein do baar nazar aata tha, aur khatam karte hi game crash ho jati thi</li><li><b>Power Play:</b> cheezon ki photo nahi li ja sakti thi aur whiteboard nahi palatta tha, is liye mission wahin ruk jata tha</li><li><b>The Cartel Heist:</b> marne ke baad van se baarood wale bags ghayab ho jate the</li></ul>"
    ],
    [
-    "Phir bhi atke hain?",
-    "<ol><li>Check karein update install hua hai.</li><li>Game poori tarah band kar ke dobara chalayein.</li><li>Apni aakhri manual save load karein.</li><li>Mission kahan se shuru hota hai, yeh hamari <a href=\"walkthrough\">walkthrough</a> mein dekhein.</li></ol>Poori English tafseel: <a href=\"gta-6-update-1-003-001-patch-notes\">update 1.003.001 patch notes</a>. Pichla update: <a href=\"gta-6-update-1-003-urdu\">1.003.000 Urdu mein</a>."
+    "Aur kya theek hua?",
+    "<ul><li>Autosave ab pehle se behtar kaam karta hai</li><li>Wanted level ab sahi lagta hai</li><li>Characters ab ghayab nahi hote aur na aik doosre mein ghus jate hain</li><li>Joey's Mod Shop mein phansna khatam, aur phone istemal karte waqt zameen ke neeche girna bhi</li><li>Kuch graphics, store ke links aur mukhtalif zubanon ke text ki ghaltiyan</li></ul>"
    ],
    [
-    "Agla update kab?",
-    "<b>Update 1.004 abhi nahi aaya</b> (24 December 2026 tak). Pehle teen updates taqreeban ek ek hafte baad aaye, lekin 8 December ke baad kuch nahi. Rockstar ne na date batayi hai na patch notes. Internet par jo \"1.004 patch notes\" hain woh players ki khwahishein hain ya bilkul nakli. Tafseel: <a href=\"gta-6-next-update\">next GTA 6 update</a>."
+    "Kya money glitch band ho gaya?",
+    "<p>Rockstar ne is ka zikr nahi kiya. Insider Gaming, Vice aur Space4Games ke mutabiq stash bag wali trick is update ke baad kaam nahi karti. GameRant ne 12 December ko likha ke ab bhi chalti hai. Tafseel: <a href=\"gta-6-money-glitch-patch-urdu\">money glitch band ho gaya?</a></p>"
+   ],
+   [
+    "Kaunse masle ab bhi baqi hain?",
+    "<p>Players ab bhi in maslon ki shikayat karte hain. Hal GTA Playbook ki 25 December wali list se liye gaye hain, hum ne khud test nahi kiye.</p><table><tr><th>Masla</th><th>Kya karein</th></tr><tr><td>Baarish kabhi nahi hoti, hamesha dhoop rehti hai</td><td>Console ka cache saaf karein, phir aik ilaqe se doosre ilaqe tak gaari chalayein</td></tr><tr><td>Ultimate Edition ke kapre ghayab ho jate hain</td><td>Abhi hal nahi. Dobara na khareedein, woh bhi ghayab ho jate hain</td></tr><tr><td>Tuned gaari apni upgrades ke baghair wapas aati hai</td><td>Gaari mangwane ke bajaye khud garage se le kar aayein</td></tr><tr><td>Chapter 4 mein Raul ki call nahi aati</td><td>Yasmani wali jewellery ki sale us character se poori karein jis ne kaam kiya tha, phir Lucia ban kar intezar karein</td></tr><tr><td>That's Where the Money Is mein van nahi rukti</td><td>Game poori band karein aur mission se pehle wala save load karein</td></tr><tr><td>PS5 par CE-108255-1 crash</td><td>Pakka hal nahi. Update karein, game poori band karein, aur manual save rakhein</td></tr></table>"
+   ],
+   [
+    "Apna version kaise dekhein?",
+    "<ul><li><b>PS5:</b> game par Options dabayein, phir Information</li><li><b>Xbox:</b> game par Menu dabayein, phir Manage game</li></ul><p>Update ke baad game ko poori tarah band kar ke dobara chalayein. Mission phir bhi atka hai? Hamari <a href=\"walkthrough\">walkthrough</a> mein dekhein ke woh kahan se shuru hota hai.</p>"
+   ],
+   [
+    "Agla update kab aayega?",
+    "<p><b>1.004 abhi nahi aaya.</b> Hum ne 25 December ko check kiya, aur Rockstar ne koi tareekh bhi nahi di. Pehle taqreeban har hafte update aata tha, is liye yeh launch ke baad sab se lamba intezar hai. Internet par ghoomne wale \"1.004 patch notes\" asli nahi hain.</p><p>Aur parhein: <a href=\"gta-6-update-1-003-urdu\">update 1.003.000 ki 117 fixes</a> · <a href=\"gta-6-naye-players-tips\">naye players ke tips</a> · English: <a href=\"gta-6-update-1-003-001-patch-notes\">patch notes</a></p>"
    ]
   ],
   "faq": [
    [
-    "GTA 6 ka naya update kab aaya?",
-    "8 December 2026 ko (PS5 1.003.001, Xbox 1.0.3.1)."
+    "GTA 6 ka sab se naya update kaunsa hai?",
+    "1.003.001, jo 8 December 2026 ko aaya. Xbox par is ka number 1.0.3.1 hai."
    ],
    [
     "Kya Fully Catered ka masla theek ho gaya?",
-    "Haan, ab mission do baar nahi aata aur crash nahi hota."
+    "Haan. Mission ab do baar nahi aata, aur khatam karne par game crash nahi hoti."
    ],
    [
-    "Kya update mein naya content hai?",
-    "Nahi, sirf fixes hain."
+    "Update kitne GB ka hai?",
+    "PS5 par taqreeban 600 MB aur Xbox par taqreeban 1.8 GB."
+   ],
+   [
+    "Kya mausam ka masla theek hua?",
+    "Patch notes mein is ka zikr nahi, aur kuch players ko ab bhi baarish nazar nahi aati."
    ]
   ],
   "sources": [
    [
-    "Push Square: patch 1.003.001",
-    "https://www.pushsquare.com/news/2026/12/gta-6-ps5-patch-1-003-001-out-now-get-all-the-details-here"
+    "Game Rant: patch notes of 8 December",
+    "https://gamerant.com/gta-6-update-patch-notes-december-8-2026/"
    ],
    [
-    "Kotaku: latest patch fixes",
-    "https://kotaku.com/stuck-in-a-broken-gta-6-mission-latest-patch-fix-rockstar-grand-theft-auto-2001006155"
+    "GTA Playbook: every GTA 6 patch",
+    "https://gtaplaybook.com/gta6/answers/patch-notes/"
+   ],
+   [
+    "GTA Playbook: known bugs and what helps",
+    "https://gtaplaybook.com/gta6/answers/known-bugs/"
+   ],
+   [
+    "GTArocks: patch notes and open problems",
+    "https://gtarocks.com/en/patches"
+   ],
+   [
+    "tbreak: every update, and the money glitch reports",
+    "https://tbreak.com/gta-6-update/"
+   ],
+   [
+    "Space4Games: update history and retest",
+    "https://space4games.com/en/games-en/gta-6-patch-notes-updates/"
    ]
   ],
   "lang": "ur",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "slug": "gta-6-game-awards-2026",
@@ -17511,64 +17543,85 @@
   "slug": "gta-6-update-1-003-001-patch-notes",
   "date": "2026-12-10",
   "emoji": "🩹",
-  "title": "GTA 6 Update 1.003.001 Patch Notes (8 December): Fully Catered Fix and More",
-  "seo": "GTA 6 Update 1.003.001 Patch Notes",
-  "desc": "GTA 6 update 1.003.001 (Xbox 1.0.3.1) came out on 8 December 2026. It fixes the Fully Catered crash, Power Play photos, missing bags in The Cartel Heist, autosaves and wanted level bugs.",
-  "lead": "Rockstar's third GTA 6 patch is small but important: it fixes three missions that could block your story, plus autosaves and the wanted level. Here is what changed and what to do if a mission is still stuck.",
+  "title": "GTA 6 Update 1.003.001 Patch Notes: Every Fix, and the Bugs That Are Still There",
+  "seo": "GTA 6 Update 1.003.001: Fixes and Open Bugs",
+  "desc": "GTA 6 update 1.003.001 is still the newest patch. All fixes from 8 December, the bugs that are still there, what helps, and how to check your version.",
+  "lead": "Update 1.003.001 came out on 8 December and is still the newest version of GTA 6. It repairs three missions that could block your story. Here is the full list, and what to do about the bugs it left behind.",
   "sections": [
    [
-    "Update at a glance",
-    "<div class=\"gtable\"><table class=\"cheats cw\"><tbody><tr><td>Version</td><td>1.003.001 (PS5) · 1.0.3.1 (Xbox Series X|S)</td></tr><tr><td>Release</td><td>8 December 2026</td></tr><tr><td>Download</td><td>about 600–650 MB on PS5, about 1.5–1.8 GB on Xbox (outlets report different sizes)</td></tr><tr><td>New content</td><td>None – fixes only</td></tr><tr><td>Previous patch</td><td><a href=\"gta-6-update-1-003-000-patch-notes\">1.003.000 (30 November, 117 fixes)</a></td></tr></tbody></table></div>"
+    "At a glance",
+    "<table><tr><th></th><th>PS5</th><th>Xbox</th></tr><tr><td>Version</td><td>1.003.001</td><td>1.0.3.1</td></tr><tr><td>Download</td><td>about 600 MB</td><td>about 1.8 GB</td></tr><tr><td>Released</td><td>8 December 2026</td><td>8 December 2026</td></tr></table><p>There is no new content in it, only fixes.</p>"
    ],
    [
-    "Mission fixes",
-    "<ul><li><b>Fully Catered (Chapter 4)</b> – the mission no longer shows twice on the map, and finishing it no longer crashes the game. The old workaround (restart the game) is not needed any more.</li><li><b>Power Play</b> – you can now photograph the objective items and flip the whiteboard, which some players could not do before.</li><li><b>The Cartel Heist</b> – the explosive bags no longer vanish from the van if you die and restart. Guide: <a href=\"gta-6-the-cartel-heist-mission\">The Cartel Heist walkthrough</a>.</li></ul>"
+    "Which missions were fixed?",
+    "<ul><li><b>Fully Catered (Chapter 4):</b> it showed up twice in the mission list, and the game crashed when you finished it</li><li><b>Power Play:</b> you could not photograph the items or flip the whiteboard, so the mission stopped there</li><li><b><a href=\"gta-6-the-cartel-heist-mission\">The Cartel Heist</a>:</b> the explosive bags were missing from the van after you died</li></ul>"
    ],
    [
-    "Other fixes",
-    "<ul><li>Autosave works more reliably.</li><li>Wanted level behaviour is fixed in some situations – see our <a href=\"gta-6-wanted-level\">wanted level guide</a> for how heat works.</li><li>Players getting stuck inside Joey's Mod Shop.</li><li>Characters that appeared merged together or invisible.</li><li>A heat haze graphics glitch and the phone clipping into the map view.</li><li>Some translation (localisation) fixes.</li></ul>"
+    "What else was fixed?",
+    "<ul><li>Autosave works more reliably</li><li>The <a href=\"gta-6-wanted-level\">wanted level</a> is applied correctly again</li><li>Characters no longer turn invisible or merge into each other</li><li>You no longer get stuck in Joey's Mod Shop, or fall through the map while using the phone</li><li>Objects pop in less, and the heat haze effect, store links and text errors in several languages were repaired</li></ul>"
    ],
    [
-    "Still stuck after the update?",
-    "<ol><li>Check the update installed: on PS5 press Options on the game tile and choose <i>Check for update</i>; on Xbox open <i>Manage game</i>.</li><li>Fully quit the game and start it again so the fix loads.</li><li>Load your last manual save, not only the autosave.</li><li>Follow the exact start point in our <a href=\"walkthrough\">GTA 6 walkthrough</a> – some missions only appear at a certain time of day or after a phone call.</li></ol>"
+    "Is the money glitch gone?",
+    "<p>Rockstar's notes do not mention it. Insider Gaming, Vice and Space4Games report that the stash bag trick stopped working after this patch, while GameRant wrote on 12 December that it still works. More: <a href=\"gta-6-money-glitch-patched\">is the money glitch patched?</a></p>"
    ],
    [
-    "Is there a PC version in this patch?",
-    "No. GTA 6 is still only on PS5 and Xbox Series X|S. Take-Two has had leaked fake 'PC ports' removed from GitHub, which most people read as a sign a real PC version is coming later – but there is no date. Never download a 'GTA 6 PC' file: they carry malware. Latest status: <a href=\"gta-6-pc-release-date-news\">GTA 6 PC release news</a>."
+    "Which bugs are still there?",
+    "<p>Players still report these problems. The tips come from the bug list GTA Playbook updated on 25 December. We have not tested them ourselves.</p><table><tr><th>Bug</th><th>What helps</th></tr><tr><td>The weather stays sunny and it never rains</td><td>Clear the console cache, then drive from one region to another</td></tr><tr><td>Ultimate Edition outfits disappear</td><td>No fix yet. Do not buy them again, because they vanish too</td></tr><tr><td>A tuned car comes back without its upgrades</td><td>Collect it from the garage yourself instead of having it delivered</td></tr><tr><td>Raul never calls in Chapter 4</td><td>Finish the open jewellery sale with Yasmani, using the character who did the job. Then wait as Lucia</td></tr><tr><td>The security van does not stop in That's Where the Money Is</td><td>Close the game completely and load a save from before the mission</td></tr><tr><td>PS5 crash with error CE-108255-1</td><td>No confirmed fix. Update, close the game completely and keep a manual save</td></tr></table>"
+   ],
+   [
+    "How do you check your version?",
+    "<ul><li><b>PS5:</b> press Options on the game tile and choose Information</li><li><b>Xbox:</b> press Menu on the game and open Manage game</li></ul><p>After an update, close the game completely and start it again. If a mission is still stuck, look up its start point in our <a href=\"walkthrough\">walkthrough</a>, because some only appear at a certain time or after a phone call.</p>"
+   ],
+   [
+    "Is there a newer update?",
+    "<p><b>No.</b> When we checked on 25 December, 1.003.001 was still the latest, and Rockstar had not given a date for the next one. Until now a patch came about once a week, so this is the longest wait since launch. More: <a href=\"gta-6-next-update\">is update 1.004 out?</a></p><p>None of the patches brings a PC version. A \"GTA 6 PC\" download is fake and can carry malware. See the <a href=\"gta-6-pc-release-date-news\">PC release news</a>.</p><p>Older patches: <a href=\"gta-6-update-1-003-000-patch-notes\">1.003.000 with 117 fixes</a> · <a href=\"gta-6-first-patch-1-002-002\">1.002.002</a> · Roman Urdu: <a href=\"gta-6-update-1-003-001-urdu\">update 1.003.001</a></p>"
    ]
   ],
   "faq": [
    [
-    "When did GTA 6 update 1.003.001 come out?",
-    "On 8 December 2026 for PS5 (1.003.001) and Xbox Series X|S (1.0.3.1)."
+    "What is the latest GTA 6 update?",
+    "1.003.001, released on 8 December 2026. On Xbox it is called 1.0.3.1."
    ],
    [
     "Does update 1.003.001 fix Fully Catered?",
-    "Yes. The mission no longer appears twice and no longer crashes the game when you complete it."
+    "Yes. The mission no longer appears twice, and the game no longer crashes when you finish it."
    ],
    [
-    "How big is the 8 December GTA 6 update?",
-    "Around 600–650 MB on PS5 and roughly 1.5–1.8 GB on Xbox; different outlets report slightly different sizes."
+    "How big is the update?",
+    "About 600 MB on PS5 and about 1.8 GB on Xbox Series X|S."
    ],
    [
-    "Does the update add new content?",
-    "No, it only contains fixes."
+    "Does it fix the weather?",
+    "The notes do not list a weather fix, and some players still never see rain."
    ]
   ],
   "sources": [
    [
-    "Kotaku: the latest patch could fix broken missions",
-    "https://kotaku.com/stuck-in-a-broken-gta-6-mission-latest-patch-fix-rockstar-grand-theft-auto-2001006155"
+    "Game Rant: patch notes of 8 December",
+    "https://gamerant.com/gta-6-update-patch-notes-december-8-2026/"
    ],
    [
-    "Push Square: GTA 6 PS5 patch 1.003.001",
-    "https://www.pushsquare.com/news/2026/12/gta-6-ps5-patch-1-003-001-out-now-get-all-the-details-here"
+    "GTA Playbook: every GTA 6 patch",
+    "https://gtaplaybook.com/gta6/answers/patch-notes/"
    ],
    [
-    "RockstarINTEL: update 1.0.3.1 rollout",
-    "https://rockstarintel.com/new-gta-vi-update-released-1-0-3-1-rollout-details/"
+    "GTA Playbook: known bugs and what helps",
+    "https://gtaplaybook.com/gta6/answers/known-bugs/"
+   ],
+   [
+    "GTArocks: patch notes and open problems",
+    "https://gtarocks.com/en/patches"
+   ],
+   [
+    "tbreak: every update, and the money glitch reports",
+    "https://tbreak.com/gta-6-update/"
+   ],
+   [
+    "Space4Games: update history and retest",
+    "https://space4games.com/en/games-en/gta-6-patch-notes-updates/"
    ]
-  ]
+  ],
+  "updated": "2026-12-25"
  },
  {
   "slug": "gta-6-banned-countries",
@@ -20803,12 +20856,12 @@
   "emoji": "🛠️",
   "title": "GTA 6 Update 1.003.000 Patch Notes: 117 Fixes Explained",
   "seo": "GTA 6 Update 1.003.000 Patch Notes",
-  "desc": "GTA 6 update 1.003.000 (title update 930.087.001) is out on PS5 and Xbox with 117 fixes: blocked story missions, stuck weather and time, crashes, Xbox frame rate and the sweaty-player bug.",
+  "desc": "All the important fixes in GTA 6 update 1.003.000: blocked story missions, stuck weather and time, crashes, the Xbox frame rate and the sweaty-player bug.",
   "lead": "Rockstar's second GTA 6 patch fixes stuck missions, frozen clocks and a famous sweaty bug. Here's everything that changed – including two things the notes don't mention.",
   "sections": [
    [
     "Update at a glance",
-    "<div class=\"gtable\"><table class=\"cheats cw\"><thead><tr><th></th><th></th></tr></thead><tbody><tr><td>Version</td><td>1.003.000 (PS5) · 1.0.3.0 (Xbox) · title update 930.087.001</td></tr><tr><td>Release</td><td>30 November 2026</td></tr><tr><td>Download</td><td>about 1.18 GB on PS5, 2.34 GB on Xbox Series X|S (reported)</td></tr><tr><td>Fixes listed</td><td>117, in ten sections</td></tr></tbody></table></div><p>On PS5 it rolled out in waves, so some players got it a few hours later than others.</p>"
+    "<table><tr><th></th><th>PS5</th><th>Xbox</th></tr><tr><td>Version</td><td>1.003.000</td><td>1.0.3.0</td></tr><tr><td>Download</td><td>about 1.18 GB</td><td>about 2.34 GB</td></tr><tr><td>Released</td><td>30 November 2026</td><td>30 November 2026</td></tr></table><p>Rockstar calls it title update 930.087.001 and lists 117 fixes in ten sections. The next patch, <a href=\"gta-6-update-1-003-001-patch-notes\">1.003.001</a>, came on 8 December and is the newest one.</p>"
    ],
    [
     "Story and progress fixes",
@@ -20833,8 +20886,8 @@
   ],
   "faq": [
    [
-    "What is the latest GTA 6 update?",
-    "Update 1.003.000 (title update 930.087.001), released 30 November 2026 for PS5 and Xbox Series X|S with 117 listed fixes."
+    "Is 1.003.000 the latest GTA 6 update?",
+    "No. It came out on 30 November 2026 with 117 listed fixes. Version 1.003.001 followed on 8 December and is still the newest."
    ],
    [
     "How big is GTA 6 update 1.003.000?",
@@ -20854,7 +20907,8 @@
     "RockstarINTEL",
     "https://rockstarintel.com/gta-vis-latest-update-includes-2-secret-gameplay-improvements/"
    ]
-  ]
+  ],
+  "updated": "2026-12-25"
  },
  {
   "slug": "gta-6-update-1-003-urdu",
