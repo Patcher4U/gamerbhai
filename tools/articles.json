@@ -15923,15 +15923,15 @@
    ],
    [
     "From a PS5 (PS Remote Play)",
-    "1. On the PS5, turn on Remote Play in Settings → System → Remote Play.<br>2. Install Sony's free <b>PS Remote Play</b> app on your Windows PC or Mac.<br>3. Sign in with the same PlayStation account, connect a DualSense controller by USB or Bluetooth and pick your PS5.<br>4. Start GTA 6 on the stream."
+    "<ol><li>On the PS5 open <b>Settings → System → Remote Play</b> and switch on <b>Enable Remote Play</b></li><li>In <b>Settings → System → Power Saving → Features Available in Rest Mode</b>, switch on <b>Stay Connected to the Internet</b> and <b>Enable Turning On PS5 from Network</b></li><li>Install Sony's free <b>PS Remote Play</b> app on your PC and sign in with the same PlayStation account</li><li>Connect the DualSense controller to the PC with a <b>USB cable</b></li><li>Pick your PS5 in the app and start GTA 6</li></ol>"
    ],
    [
     "From an Xbox (Xbox app)",
-    "1. On the Xbox, turn on remote features under Settings → Devices &amp; connections → Remote features.<br>2. Open the <b>Xbox app</b> on your Windows PC and sign in with the same Microsoft account.<br>3. Choose your console, select Remote play and launch GTA 6."
+    "<ol><li>On the Xbox open <b>Settings → Devices &amp; connections → Remote features</b> and switch on <b>Enable remote features</b></li><li>Keep the power mode on <b>Sleep</b>, or you cannot wake the console from your PC</li><li>Open the <b>Xbox app</b> on the PC and sign in with the same Microsoft account</li><li>Go to <b>Accessories &amp; remote play → Remote play</b> and launch GTA 6</li></ol>"
    ],
    [
     "What you need",
-    "Your own PS5 or Xbox Series X|S with GTA 6 installed, a controller, and a fast, stable connection – a wired (LAN) cable on the console is best. Sony recommends at least 15 Mbps for Remote Play. Expect some input lag and lower picture quality than on the TV."
+    "<table><tr><th>Item</th><th>For PS5</th><th>For Xbox</th></tr><tr><td>Windows</td><td>10 (64-bit) or 11</td><td>10 or 11</td></tr><tr><td>App</td><td>PS Remote Play</td><td>Xbox app</td></tr><tr><td>Internet</td><td>At least 5 Mbps, better 15</td><td>About 10 Mbps</td></tr><tr><td>Controller</td><td>DualSense by USB cable</td><td>Xbox controller</td></tr></table><p>You need your own console with GTA 6 installed, but no PS Plus or Game Pass. Sony also asks for a 7th-generation Intel processor and 2 GB of memory. Connect the console to the router with a cable if you can, or use 5 GHz Wi-Fi. Expect a small delay and a softer picture than on the TV.</p>"
    ],
    [
     "What doesn't work",
@@ -15954,9 +15954,21 @@
    [
     "Vice",
     "https://www.vice.com/en/article/gta-6-pc-online-release-date/"
+   ],
+   [
+    "Sony: control your PS5 from a Windows PC",
+    "https://remoteplay.dl.playstation.net/remoteplay/lang/en/1100001.html"
+   ],
+   [
+    "games.gg: GTA 6 on PC with Remote Play",
+    "https://games.gg/grand-theft-auto-vi/guides/can-you-play-gta-6-on-pc-xbox-cloud-remote-play-and-capture-cards/"
+   ],
+   [
+    "GTA Top: GTA 6 Remote Play guide",
+    "https://gta-top.com/en/guides/gta-6-remote-play"
    ]
   ],
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "slug": "gta-6-play-online",
@@ -16175,43 +16187,69 @@
   "lang": "ur",
   "date": "2026-11-29",
   "emoji": "🖥️",
-  "title": "GTA 6 PC Par Kaise Khele? Asli Tarika (Urdu/Hindi)",
-  "seo": "GTA 6 PC Par Kaise Khele (Urdu)",
-  "desc": "GTA 6 ka PC version abhi nahi aaya, lekin apne PS5 ya Xbox se Remote Play ke zariye PC ya laptop par khel sakte hain. Download wali sites scam hain.",
-  "lead": "GTA 6 PC par download nahi hota, lekin ek asli tarika hai: apne console se Remote Play.",
+  "title": "GTA 6 PC Par Kaise Khele? PS5 Aur Xbox Se Asli Tarika, Step by Step (Roman Urdu)",
+  "seo": "GTA 6 PC Par Kaise Khele? (Roman Urdu)",
+  "desc": "GTA 6 PC par install nahi hoti, lekin apne PS5 ya Xbox se Remote Play par muft khel sakte hain. Settings, internet speed aur PC ki zaroorat, step by step.",
+  "lead": "GTA 6 ka PC version abhi nahi aaya. Lekin agar aap ke paas PS5 ya Xbox Series X|S hai, to wohi game aap apne PC ya laptop ki screen par khel sakte hain. Is ke alag paise bhi nahi lagte.",
   "sections": [
    [
-    "Seedha jawab",
-    "<b>GTA 6 PC par install nahi ho sakta.</b> Game 19 November 2026 ko sirf PS5 aur Xbox Series X|S par aaya. Lekin Remote Play se aap apne console wala game PC ya laptop ki screen par khel sakte hain."
+    "Yeh kaise kaam karta hai?",
+    "<p>Game aap ke console par hi chalti hai. PC sirf tasveer dikhata hai aur aap ke button console tak pohanchata hai. Isay <b>Remote Play</b> kehte hain, aur Rockstar keh chuka hai ke GTA 6 is par chalti hai.</p><p>Is liye mehnga graphics card nahi chahiye. PS Plus ya Game Pass ki bhi zaroorat nahi. Bas console aur game aap ki apni honi chahiye.</p>"
    ],
    [
-    "PS5 se",
-    "PS5 Settings → System → Remote Play on karein. PC par Sony ki free <b>PS Remote Play</b> app install karein, wohi PlayStation account se sign in karein, controller lagayein aur GTA 6 chalayein."
+    "Kya kya chahiye?",
+    "<table><tr><th>Cheez</th><th>PS5 ke liye</th><th>Xbox ke liye</th></tr><tr><td>Windows</td><td>10 (64-bit) ya 11</td><td>10 ya 11</td></tr><tr><td>App</td><td>PS Remote Play</td><td>Xbox app</td></tr><tr><td>Internet</td><td>Kam az kam 5 Mbps, behtar 15</td><td>Taqreeban 10 Mbps</td></tr><tr><td>Controller</td><td>DualSense, USB cable se</td><td>Xbox controller</td></tr></table><p>PS5 wali app ke liye Sony kam az kam Intel 7th generation processor aur 2 GB RAM maangta hai.</p>"
    ],
    [
-    "Xbox se",
-    "Xbox par Settings → Devices &amp; connections → Remote features on karein. PC par <b>Xbox app</b> kholein, wohi Microsoft account se sign in karein aur Remote play chunein."
+    "PS5 se kaise chalayein?",
+    "<ol><li>PS5 par <b>Settings → System → Remote Play</b> mein <b>Enable Remote Play</b> on karein</li><li><b>Settings → System → Power Saving → Features Available in Rest Mode</b> mein <b>Stay Connected to the Internet</b> aur <b>Enable Turning On PS5 from Network</b> dono on karein</li><li>PC par Sony ki <b>PS Remote Play</b> app install karein aur usi PlayStation account se sign in karein</li><li>DualSense controller ko <b>USB cable</b> se PC mein lagayein</li><li>App mein apna PS5 chunein aur GTA 6 chala dein</li></ol>"
    ],
    [
-    "Kya chahiye",
-    "Apna PS5 ya Xbox Series X|S jis mein GTA 6 ho, controller aur tez internet (console par LAN cable behtar hai). Sony kam az kam 15 Mbps recommend karta hai."
+    "Xbox se kaise chalayein?",
+    "<ol><li>Xbox par <b>Settings → Devices &amp; connections → Remote features</b> mein <b>Enable remote features</b> on karein</li><li>Power mode <b>Sleep</b> par rakhein, warna console PC se on nahi hoga</li><li>PC par <b>Xbox app</b> kholein aur usi Microsoft account se sign in karein</li><li><b>Accessories &amp; remote play → Remote play</b> mein jayein aur GTA 6 chala dein</li></ol>"
    ],
    [
-    "Kya kaam nahi karta",
-    "Xbox Cloud Gaming sirf Xbox console aur kuch naye Samsung TVs par chalta hai, PC ya mobile par nahi. Koi 'GTA 6 PC download' ya 'APK' asli nahi. Fan project VODKA bhi ab <a href=\"gta-6-vodka-band-urdu\">band ho chuka hai</a>."
+    "Game atak rahi hai?",
+    "<ul><li>Console ko router se <b>LAN cable</b> ke zariye jorein. Wi-Fi ho to 2.4 GHz ke bajaye 5 GHz chunein</li><li>App ki settings mein resolution aur frame rate kam kar dein</li><li>Ghar se bahar hain to ghar ke internet ki <b>upload speed</b> dekhein, kyun ke tasveer wahin se aati hai</li></ul>"
    ],
    [
-    "Asli PC version kab?",
-    "Announce nahi hua. 2027 wali khabar rumor hai: <a href=\"gta-6-pc-par-kab-aayega\">GTA 6 PC par kab aayega</a>."
+    "Console nahi hai to kya karein?",
+    "<p>Phir abhi koi asli tarika nahi. Xbox Cloud Gaming par bhi GTA 6 sirf Xbox consoles aur kuch Samsung TVs par chalti hai, PC ya mobile par nahi. \"GTA 6 PC download\" ya APK wali sites nakli hain aur aksar virus deti hain.</p><p>Aur parhein: <a href=\"gta-6-pc-par-kab-aayega\">GTA 6 PC par kab aayegi?</a> · <a href=\"gta-6-pc-requirements-urdu\">kya aap ka PC chalayega?</a> · <a href=\"gta-5-pc-laptop-requirements-urdu\">tab tak GTA 5 kis laptop par chalegi</a> · English: <a href=\"gta-6-play-on-pc\">GTA 6 on PC with Remote Play</a></p>"
    ]
   ],
   "sources": [
    [
-    "Rockstar Newswire (via Dexerto)",
+    "Sony: control your PS5 from a Windows PC",
+    "https://remoteplay.dl.playstation.net/remoteplay/lang/en/1100001.html"
+   ],
+   [
+    "games.gg: GTA 6 on PC with Remote Play",
+    "https://games.gg/grand-theft-auto-vi/guides/can-you-play-gta-6-on-pc-xbox-cloud-remote-play-and-capture-cards/"
+   ],
+   [
+    "GTA Top: GTA 6 Remote Play guide",
+    "https://gta-top.com/en/guides/gta-6-remote-play"
+   ],
+   [
+    "Dexerto: Rockstar on Remote Play and Xbox Cloud Gaming",
     "https://www.dexerto.com/gta/gta-6-confirms-xbox-cloud-gaming-support-but-pc-players-face-a-catch-3427015/"
    ]
   ],
-  "updated": "2026-12-24"
+  "updated": "2026-12-25",
+  "faq": [
+   [
+    "Kya GTA 6 PC par download ho sakti hai?",
+    "Nahi. Abhi sirf PS5 aur Xbox Series X|S ka version hai. PC download wali sites nakli hain."
+   ],
+   [
+    "Kya Remote Play ke paise lagte hain?",
+    "Nahi. App muft hai, aur PS Plus ya Game Pass bhi nahi chahiye."
+   ],
+   [
+    "Kya bina console ke GTA 6 PC par khel sakte hain?",
+    "Nahi. Apna console aur apni game zaroori hai."
+   ]
+  ]
  },
  {
   "slug": "gta-6-online-dosto-ke-saath",
