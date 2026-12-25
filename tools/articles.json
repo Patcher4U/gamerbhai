@@ -14913,8 +14913,8 @@
     "<b>Get Shirley's Rum</b> and <b>Steal the Scooter</b> disappear for good once Tourist Trap starts. Do them first."
    ],
    [
-    "Protect your money (reported)",
-    "Guides report that Jason's <b>checking balance is emptied</b> when the chapter ends. Some say money moved into <b>Family Savings</b> is kept, so move or spend your cash before you go. This comes from early player guides, so treat it as reported."
+    "What happens to your money?",
+    "<table><tr><th>What you have</th><th>In Chapter 2</th></tr><tr><td>Cash in your pocket</td><td>Gone</td></tr><tr><td>BuckMe checking balance</td><td>Gone</td></tr><tr><td>Family Savings</td><td>Kept, up to about $5,000</td></tr><tr><td>Cars and their upgrades</td><td>Gone</td></tr><tr><td>Guns, attachments and clothes</td><td>Kept</td></tr></table><p>You cannot take money out of Family Savings again. So put $5,000 there and spend the rest on guns or clothes, never on a car. KeenGamer and GuruGamer both describe it this way.</p>"
    ],
    [
     "Your car and upgrades (reported)",
@@ -14941,54 +14941,86 @@
    [
     "OutputLag",
     "https://outputlag.com/guides/gta-6-missables/"
+   ],
+   [
+    "KeenGamer: what carries over to Chapter 2",
+    "https://www.keengamer.com/articles/guides/gta-6-chapter-2-lost-money-what-carries-over-and-how-to-get-it-back/"
+   ],
+   [
+    "GuruGamer: how to keep your money when Chapter 1 ends",
+    "https://gurugamer.com/pc-console/how-to-keep-your-money-when-chapter-1-ends-in-gta-6-27606"
    ]
-  ]
+  ],
+  "updated": "2026-12-25"
  },
  {
   "slug": "gta-6-point-of-no-return-urdu",
   "lang": "ur",
   "date": "2026-11-26",
   "emoji": "⚠️",
-  "title": "GTA 6 Point of No Return: Tourist Trap Se Pehle Ye Zaroor Karein (Urdu/Hindi)",
-  "seo": "GTA 6 Point of No Return (Urdu Guide)",
-  "desc": "GTA 6 Chapter 1 ka point of no return Tourist Trap mission hai. Shirley ke jobs khatam karein, paisa bachaayein aur alag manual save zaroor banayein.",
-  "lead": "Chapter 1 ke aakhir mein ek mission aapko Leonida Keys se lambe arse ke liye door kar deta hai. Bohat se players side jobs, paisa aur gaariyan kho rahe hain. Pehle ye kaam kar lein. Koi spoiler nahi.",
+  "title": "GTA 6 Point of No Return: Har Chapter Mein Kaunsa Mission Wapsi Band Karta Hai? (Roman Urdu)",
+  "seo": "GTA 6 Point of No Return (Roman Urdu)",
+  "desc": "GTA 6 ke har chapter mein aik mission ke baad wapsi band ho jati hai. Paanchon missions, un se pehle kya karna hai, aur apna paisa kaise bachayein.",
+  "lead": "GTA 6 mein mission dobara khelne ka option nahi hai. Is liye har chapter ke aakhir mein kuch cheezein hamesha ke liye chali jati hain. Yahan sirf missions ke naam hain, kahani ka koi raaz nahi.",
   "sections": [
    [
-    "Kaunsa mission?",
-    "<b>Tourist Trap</b>. Map par ye <b>'Take Up Mattia's Offer'</b> naam se dikhta hai aur Recalibration mission ke baad khulta hai. Shuru karne se pehle tak free roam hai, wahi aakhri mauqa hai."
+    "Har chapter ka aakhri mission",
+    "<table><tr><th>Chapter</th><th>Mission</th><th>Us se pehle kya karein</th></tr><tr><td>1</td><td><b>Tourist Trap</b></td><td>Shirley ke dono kaam, paisa kharch karein</td></tr><tr><td>2</td><td><b>Checking Out</b></td><td>Aas paas ke cards aur magazines utha lein</td></tr><tr><td>3</td><td><b>The Cartel Heist</b></td><td>Race Against Yago</td></tr><tr><td>4</td><td><b>Sunset</b></td><td>Bad Driver, Power Play se pehle</td></tr><tr><td>5</td><td><b>Protective Custody</b></td><td>Kuch nahi jata, credits ke baad game yahin wapas laati hai</td></tr></table>"
    ],
    [
-    "Shirley ke jobs khatam karein",
-    "<b>Get Shirley's Rum</b> aur <b>Steal the Scooter</b> Tourist Trap shuru hote hi hamesha ke liye khatam ho jaate hain."
+    "Tourist Trap kab aata hai?",
+    "<p>Yeh mission Recalibration ke baad khulta hai aur map par \"Take Up Mattia's Offer\" ke naam se dikhta hai. Isay shuru karte hi teen missions lagatar chalte hain, aur Chapter 2 tak aap khul kar ghoom nahi sakte.</p><p>Is se pehle yeh kaam kar lein:</p><ul><li><b>Get Shirley's Rum</b> aur <b>Steal the Scooter</b>. Baad mein yeh dono nahi milte</li><li><b>Ring the Bell!</b> bhi jaldi kar lein</li><li>Donnie ka revolver mission <b>Don Gone</b> ke dauran hi uthaya ja sakta hai</li></ul>"
    ],
    [
-    "Paisa bachaayein (reported)",
-    "Guides ke mutabiq chapter khatam hone par Jason ka <b>checking balance khaali</b> ho jata hai. Kuch kehte hain <b>Family Savings</b> mein rakha paisa bach jata hai. Ye early player guides ki maloomat hai."
+    "Mera paisa aur guns bachenge?",
+    "<table><tr><th>Cheez</th><th>Chapter 2 mein</th></tr><tr><td>Jeb ka cash</td><td>Chala jata hai</td></tr><tr><td>BuckMe ka checking balance</td><td>Chala jata hai</td></tr><tr><td>Family Savings</td><td>Bach jati hai, taqreeban $5,000 tak</td></tr><tr><td>Gaariyan aur un ke upgrades</td><td>Chale jate hain</td></tr><tr><td>Guns, attachments aur kapre</td><td>Bach jate hain</td></tr></table><p>Family Savings mein dala hua paisa wapas nahi nikalta. Is liye $5,000 wahan dalein aur baqi paisa guns ya kapron par kharch karein. Gaari par bilkul nahi.</p>"
    ],
    [
-    "Gaari aur upgrades (reported)",
-    "Kai guides kehti hain ke personal gaariyan aur unke upgrades (Ultimate Edition wali bhi) is mission ke baad chali jaati hain. Is se pehle mehenge upgrades na karein."
+    "Chapter 3 aur 4 mein kya dhyan rakhein?",
+    "<ul><li><b>Race Against Yago</b> (Chapter 3) par map mein hourglass ka nishan hota hai. Waqt khatam to race bhi khatam</li><li><b>Bad Driver</b> (Chapter 4) ko mission Power Play se pehle karein</li><li><b>This Is a Free Call From...</b> (Chapter 4) sirf Lucia ke liye hai aur is ka bhi waqt muqarrar hai</li></ul>"
    ],
    [
-    "Alag manual save banayein",
-    "GTA 6 mein mission replay menu nahi hai. Mission shuru karne se pehle <b>alag slot</b> mein save karein, wahi Chapter 1 mein wapas jaane ka rasta hai. English: <a href=\"gta-6-point-of-no-return-tourist-trap\">point of no return</a>."
+    "Kahani khatam hone ke baad kya hota hai?",
+    "<p>Credits ke baad game aap ko Protective Custody se pehle wapas le aati hai. Wahan se baqi side missions aur bank robberies araam se ho sakti hain.</p>"
+   ],
+   [
+    "Save kaise karein?",
+    "<p>Har chapter ke shuru mein <b>alag slot</b> mein manual save banayein, aur Tourist Trap se pehle aik zaroor. Wapas jane ka yahi aik rasta hai.</p><p>Aur parhein: <a href=\"gta-6-saare-missions-urdu\">saare missions ki list</a> · <a href=\"gta-6-guns-ghayab-kaise-store-karein-urdu\">guns kaise store karein</a> · <a href=\"gta-6-kitne-ghante-ka-hai\">GTA 6 kitne ghante ka hai?</a> · English: <a href=\"gta-6-missables\">all missables by chapter</a></p>"
    ]
   ],
   "sources": [
    [
-    "Vice",
-    "https://www.vice.com/en/article/gta-6-chapter-1-length-missions-missable-content/"
+    "GameRiv: all points of no return",
+    "https://gameriv.com/gta-6-all-points-of-no-return/"
    ],
    [
-    "TheClick",
-    "https://www.theclick.gg/gta-6-chapter-1-point-of-no-return/"
+    "XboxPlay: missables and points of no return",
+    "https://xboxplay.games/gta-6/gta-6-all-missables-points-of-no-return-full-guide-77710"
    ],
    [
-    "OutputLag",
-    "https://outputlag.com/guides/gta-6-missables/"
+    "KeenGamer: what carries over to Chapter 2",
+    "https://www.keengamer.com/articles/guides/gta-6-chapter-2-lost-money-what-carries-over-and-how-to-get-it-back/"
+   ],
+   [
+    "GuruGamer: how to keep your money when Chapter 1 ends",
+    "https://gurugamer.com/pc-console/how-to-keep-your-money-when-chapter-1-ends-in-gta-6-27606"
    ]
-  ]
+  ],
+  "faq": [
+   [
+    "GTA 6 mein Chapter 1 ka point of no return kaunsa hai?",
+    "Tourist Trap. Is se pehle Shirley ke dono side missions kar lein."
+   ],
+   [
+    "Chapter 2 mein mera paisa kahan gaya?",
+    "Cash aur checking balance Chapter 1 ke saath chale jate hain. Sirf Family Savings bachti hai, taqreeban $5,000 tak."
+   ],
+   [
+    "Kya GTA 6 mein mission dobara khel sakte hain?",
+    "Nahi. Wapas jane ke liye purana manual save chahiye."
+   ]
+  ],
+  "updated": "2026-12-25"
  },
  {
   "slug": "gta-6-pc-port-shut-down",
@@ -15134,7 +15166,7 @@
    ],
    [
     "Chapter 1",
-    "<ul><li><b>Get Shirley's Rum</b> and <b>Steal the Scooter</b> disappear after Tourist Trap</li><li><b>Ring the Bell!</b> is best done early. XboxPlay says it closes when you meet Brian in Swamped, Patch Crazy says at Tourist Trap</li><li><b>Donnie's revolver</b> (H&amp;L .38) can only be picked up during Don Gone</li><li><b>Lucia's sunglasses</b> on the yacht can only be picked up during Day Release</li><li>Your car, your cash and the money in BuckMe do not come with you, so spend it</li></ul><p>Full list: <a href=\"gta-6-point-of-no-return-tourist-trap\">what to do before Tourist Trap</a>.</p>"
+    "<ul><li><b>Get Shirley's Rum</b> and <b>Steal the Scooter</b> disappear after Tourist Trap</li><li><b>Ring the Bell!</b> is best done early. XboxPlay says it closes when you meet Brian in Swamped, Patch Crazy says at Tourist Trap</li><li><b>Donnie's revolver</b> (H&amp;L .38) can only be picked up during Don Gone</li><li><b>Lucia's sunglasses</b> on the yacht can only be picked up during Day Release</li><li>Your car, your cash and your BuckMe checking balance do not come with you. Money in <b>Family Savings</b> does, up to about $5,000, but you cannot take it out again</li><li>Guns, attachments and clothes do come with you, so spend the rest on those</li></ul><p>Full list: <a href=\"gta-6-point-of-no-return-tourist-trap\">what to do before Tourist Trap</a>.</p>"
    ],
    [
     "Chapter 2",
@@ -15169,6 +15201,10 @@
    [
     "Patch Crazy: missables in GTA 6",
     "https://patchcrazy.co.uk/all-missables-and-points-of-no-return-in-gta-6/"
+   ],
+   [
+    "KeenGamer: what carries over to Chapter 2",
+    "https://www.keengamer.com/articles/guides/gta-6-chapter-2-lost-money-what-carries-over-and-how-to-get-it-back/"
    ]
   ],
   "faq": [
@@ -15185,7 +15221,7 @@
     "Yes. After the credits the game puts you back just before the last mission, Protective Custody."
    ]
   ],
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "slug": "gta-6-how-many-endings",
