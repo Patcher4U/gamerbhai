@@ -5241,12 +5241,12 @@
   "cat": "Movies",
   "title": "Bollywood Movies in January 2027: Love & War, Golmaal 5 and More, With Dates and Casts",
   "seo": "Bollywood Movies January 2027: Dates and Casts",
-  "desc": "Bollywood's January 2027 films: Golmaal 5 on 8 January, Love & War on 21 January, plus Mysaa, Mahakali and Janaadesh. Dates, casts, plots and delays.",
+  "desc": "Bollywood's January 2027 films: Golmaal 5 on 8 January, Love & War on 21 January, plus Mysaa, Janaadesh and more. Dates, casts, plots and delays.",
   "lead": "Two big films share January: Rohit Shetty's Golmaal 5 and Sanjay Leela Bhansali's Love & War. Here is who is in them, when they open and which dates could still move.",
   "sections": [
    [
     "The main dates",
-    "<table><tr><th>Date</th><th>Film</th><th>Main cast</th></tr><tr><td>1 Jan</td><td>Mysaa</td><td>Rashmika Mandanna</td></tr><tr><td>8 Jan</td><td>Golmaal 5</td><td>Ajay Devgn, Akshay Kumar, Arshad Warsi</td></tr><tr><td>8 Jan</td><td>Mahakali</td><td>Bhoomi Shetty, Akshaye Khanna</td></tr><tr><td>21 Jan</td><td>Love & War</td><td>Ranbir Kapoor, Alia Bhatt, Vicky Kaushal</td></tr><tr><td>22 Jan</td><td>Shri Ram Janmabhoomi</td><td>Anupam Kher, Ritwik Bhowmik</td></tr><tr><td>29 Jan</td><td>Janaadesh: The Broken Verdict</td><td>Ishwak Singh, Rahul Bose</td></tr></table>"
+    "<table><tr><th>Date</th><th>Film</th><th>Main cast</th></tr><tr><td>1 Jan</td><td>Mysaa</td><td>Rashmika Mandanna</td></tr><tr><td>8 Jan</td><td>Golmaal 5</td><td>Ajay Devgn, Akshay Kumar, Arshad Warsi</td></tr><tr><td>15 Jan</td><td>Kandpur</td><td>Manish Goel, Chandan Roy</td></tr><tr><td>21 Jan</td><td>Love &amp; War</td><td>Ranbir Kapoor, Alia Bhatt, Vicky Kaushal</td></tr><tr><td>22 Jan</td><td>Shri Ram Janmabhoomi</td><td>Anupam Kher, Ritwik Bhowmik</td></tr><tr><td>29 Jan</td><td>Janaadesh: The Broken Verdict</td><td>Ishwak Singh, Rahul Bose, Tusshar Kapoor</td></tr></table><p>Dates checked on 25 December 2026.</p>"
    ],
    [
     "Love & War (21 January)",
@@ -5258,7 +5258,11 @@
    ],
    [
     "Also worth knowing",
-    "<ul><li><b>Mysaa</b> is an action film with Rashmika Mandanna, moved from November 2026.</li><li><b>Mahakali</b> belongs to the same film universe as Hanu-Man. We found its date in only one of the lists we checked, so treat it as less certain.</li><li><b>Janaadesh</b> is a political drama from Prakash Jha.</li></ul>"
+    "<ul><li><b>Mysaa</b> is an action film with Rashmika Mandanna, moved from November 2026.</li><li><b>Janaadesh</b> is a political drama from Prakash Jha.</li><li><b>Kandpur</b> is a smaller film directed by Manish Vatssalya.</li></ul>"
+   ],
+   [
+    "Which films are no longer expected in January?",
+    "<ul><li><b>Naagzilla</b> with Kartik Aaryan is now dated 12 February 2027.</li><li><b>Hero Ki Horrorine</b> is listed for 5 February by Bollywood Hungama and Wikipedia. One site still says 7 January.</li><li><b>Mahakali</b> was reported for 8 January, but Bollywood Hungama now expects it in May 2027.</li></ul>"
    ],
    [
     "When will they be on Netflix or Prime Video?",
@@ -5285,26 +5289,27 @@
   ],
   "sources": [
    [
+    "Bollywood Hungama: release dates",
+    "https://www.bollywoodhungama.com/movie-release-dates/"
+   ],
+   [
     "Wikipedia: Hindi films of 2027",
     "https://en.wikipedia.org/wiki/List_of_Hindi_films_of_2027"
+   ],
+   [
+    "EkSukoon: January 2027 list",
+    "https://eksukoon.com/bollywood-movies-releasing-january-2027-list/"
    ],
    [
     "Wikipedia: Golmaal 5",
     "https://en.wikipedia.org/wiki/Golmaal_5"
    ],
    [
-    "DPIFF: January 2027 Indian releases",
-    "https://dpiff.in/news/january-2027-indian-movie-releases/"
-   ],
-   [
-    "Filmibeat: January 2027 calendar",
-    "https://www.filmibeat.com/bollywood/movies/january-2027.html"
-   ],
-   [
     "Bollywood Hungama: Love & War trailer launch",
     "https://www.bollywoodhungama.com/news/bollywood/trailer-of-sanjay-leela-bhansalis-love-war-set-to-be-launched-on-december-10/"
    ]
-  ]
+  ],
+  "updated": "2026-12-25"
  },
  {
   "slug": "january-2027-bollywood-urdu",
@@ -5314,54 +5319,75 @@
   "lang": "ur",
   "title": "January 2027 Ki Bollywood Films: Love & War Aur Golmaal 5 Kab Aa Rahi Hain? (Roman Urdu)",
   "seo": "January 2027 Bollywood Films (Roman Urdu)",
-  "desc": "January 2027 ki Bollywood films Roman Urdu mein: Golmaal 5 8 January ko, Love & War 21 January ko. Cast, kahani aur online kab aayengi.",
-  "lead": "January mein do bari films hain: Rohit Shetty ki Golmaal 5 aur Sanjay Leela Bhansali ki Love & War. Tareekh, cast aur kahani yahan dekhein.",
+  "desc": "January 2027 ki Bollywood films: Golmaal 5 8 January ko, Love & War 21 January ko. Tamam tareekhein, cast, kahani aur kaun si films aage chali gayin.",
+  "lead": "January mein do bari films hain: Rohit Shetty ki Golmaal 5 aur Sanjay Leela Bhansali ki Love & War. Un ke saath chaar aur films bhi hain, aur teen films January se nikal gayi hain.",
   "sections": [
    [
-    "Tareekh aur cast",
-    "<table><tr><th>Tareekh</th><th>Film</th><th>Cast</th></tr><tr><td>1 Jan</td><td>Mysaa</td><td>Rashmika Mandanna</td></tr><tr><td>8 Jan</td><td>Golmaal 5</td><td>Ajay Devgn, Akshay Kumar, Arshad Warsi</td></tr><tr><td>21 Jan</td><td>Love & War</td><td>Ranbir Kapoor, Alia Bhatt, Vicky Kaushal</td></tr><tr><td>29 Jan</td><td>Janaadesh</td><td>Ishwak Singh, Rahul Bose</td></tr></table>"
+    "Kaun si film kab aa rahi hai?",
+    "<table><tr><th>Tareekh</th><th>Film</th><th>Cast</th></tr><tr><td>Juma 1 Jan</td><td>Mysaa</td><td>Rashmika Mandanna</td></tr><tr><td>Juma 8 Jan</td><td>Golmaal 5</td><td>Ajay Devgn, Akshay Kumar, Arshad Warsi</td></tr><tr><td>Juma 15 Jan</td><td>Kandpur</td><td>Manish Goel, Chandan Roy</td></tr><tr><td>Jumerat 21 Jan</td><td>Love &amp; War</td><td>Ranbir Kapoor, Alia Bhatt, Vicky Kaushal</td></tr><tr><td>Juma 22 Jan</td><td>Shri Ram Janmabhoomi</td><td>Anupam Kher, Ritwik Bhowmik</td></tr><tr><td>Juma 29 Jan</td><td>Janaadesh</td><td>Ishwak Singh, Rahul Bose, Tusshar Kapoor</td></tr></table><p>Yeh tareekhein 25 December 2026 ko check ki gayi hain. Films ki tareekh aakhri dinon mein bhi badal sakti hai.</p>"
    ],
    [
-    "Love & War ki kahani",
-    "Yeh 1970 ki dahai ki kahani hai, jis mein mohabbat aur muqabla hai. Trailer 10 December ko aa chuka hai. Film pehle Christmas 2025 aur phir March 2026 mein aani thi, is liye yeh is ki teesri tareekh hai."
+    "Love & War (21 January)",
+    "<p>Yeh 1970 ki dahai ki kahani hai, jis mein mohabbat bhi hai aur muqabla bhi. Reports ke mutabiq Ranbir Kapoor aur Vicky Kaushal Air Force officer bane hain, aur Alia Bhatt cabaret dancer.</p><p>Trailer 10 December ko aaya aur takreeban saarhe teen minute ka hai. Film pehle Christmas 2025 aur phir March 2026 mein aani thi, is liye yeh is ki teesri tareekh hai. Trailer aa chuka hai, is liye ab dobara der hone ka khatra kam lagta hai.</p>"
    ],
    [
-    "Golmaal 5 mein naya kya hai?",
-    "Purani team wapas hai aur is dafa Akshay Kumar bhi shamil hain. Shooting 8 December ko khatam hui. Purani films dekhna zaroori nahi, har film ki kahani alag hoti hai."
+    "Golmaal 5 (8 January)",
+    "<p>Purani team wapas hai: Ajay Devgn, Arshad Warsi, Shreyas Talpade, Tusshar Kapoor aur Kunal Khemu. Sharman Joshi bhi cast mein hain, aur is dafa <b>Akshay Kumar</b> bhi shamil hue hain.</p><p>Shooting 8 December ko khatam hui. Purani films dekhna zaroori nahi, kyun ke har film ki kahani alag hoti hai.</p>"
    ],
    [
-    "Online kab aayengi?",
-    "Abhi kisi film ki online tareekh ka pakka elaan nahi mila. Jo websites abhi se din bata rahi hain un par bharosa na karein, aur leaked copy se door rahein: yeh ghair qanooni hai aur un sites par aksar virus hota hai.<p><a href=\"king-shah-rukh-khan-urdu\">Shah Rukh Khan ki King</a> · English: <a href=\"january-2027-bollywood-movies\">poori list</a></p>"
+    "Baqi films kaisi hain?",
+    "<ul><li><b>Mysaa:</b> Rashmika Mandanna ki action film. Pehle November 2026 mein aani thi</li><li><b>Janaadesh:</b> Prakash Jha ki siyasi drama film</li><li><b>Kandpur:</b> choti film, jis ke director Manish Vatssalya hain</li></ul>"
+   ],
+   [
+    "Kaun si films January se nikal gayin?",
+    "<ul><li><b>Naagzilla</b> (Kartik Aaryan): ab 12 February 2027 ko</li><li><b>Hero Ki Horrorine:</b> do lists 5 February kehti hain, sirf ek site ab bhi 7 January likhti hai</li><li><b>Mahakali:</b> kuch sites 8 January kehti hain, lekin Bollywood Hungama par ab May 2027 hai</li></ul>"
+   ],
+   [
+    "Kya yeh films Pakistan mein lagengi?",
+    "<p>Indian films aam taur par Pakistan ke cinemas mein nahi lagtin. Wahan log aksar legal streaming ka intezar karte hain.</p><p>Abhi kisi film ki online tareekh ka pakka elaan nahi mila. Leaked copy se door rahein: yeh ghair qanooni hai, aur un sites par aksar virus hota hai.</p><p><a href=\"king-shah-rukh-khan-urdu\">Shah Rukh Khan ki King</a> · <a href=\"king-box-office-urdu\">King ki kamai</a> · <a href=\"netflix-january-2027-urdu\">Netflix par January mein kya aa raha hai</a> · English: <a href=\"january-2027-bollywood-movies\">poori list</a></p>"
    ]
   ],
   "faq": [
    [
     "Love & War kab release hogi?",
-    "21 January 2027 ko cinema mein."
+    "Jumerat 21 January 2027 ko cinema mein."
    ],
    [
     "Golmaal 5 kab aayegi?",
-    "8 January 2027 ko cinema mein."
+    "Juma 8 January 2027 ko cinema mein."
+   ],
+   [
+    "Kya Akshay Kumar Golmaal 5 mein hain?",
+    "Haan, woh is dafa Ajay Devgn ki team ke saath hain."
+   ],
+   [
+    "Republic Day par kaun si film hai?",
+    "Love & War 21 January ko aur Shri Ram Janmabhoomi 22 January ko. Us ke baad 26 January tak hamein koi aur film listed nahi mili."
    ]
   ],
   "sources": [
    [
+    "Bollywood Hungama: release dates",
+    "https://www.bollywoodhungama.com/movie-release-dates/"
+   ],
+   [
     "Wikipedia: Hindi films of 2027",
     "https://en.wikipedia.org/wiki/List_of_Hindi_films_of_2027"
+   ],
+   [
+    "EkSukoon: January 2027 list",
+    "https://eksukoon.com/bollywood-movies-releasing-january-2027-list/"
    ],
    [
     "Wikipedia: Golmaal 5",
     "https://en.wikipedia.org/wiki/Golmaal_5"
    ],
    [
-    "DPIFF: January 2027 Indian releases",
-    "https://dpiff.in/news/january-2027-indian-movie-releases/"
-   ],
-   [
     "Bollywood Hungama: Love & War trailer launch",
     "https://www.bollywoodhungama.com/news/bollywood/trailer-of-sanjay-leela-bhansalis-love-war-set-to-be-launched-on-december-10/"
    ]
-  ]
+  ],
+  "updated": "2026-12-25"
  },
  {
   "slug": "january-2027-tv-shows",
@@ -5620,7 +5646,7 @@
   "emoji": "📅",
   "cat": "Games",
   "title": "Biggest Games Coming in January 2027: Release Dates for PS5, Xbox, Switch 2 and PC",
-  "seo": "January 2027 Game Releases: PS5, Xbox, Switch, PC",
+  "seo": "January 2027 Game Releases: PS5, Xbox and PC",
   "desc": "The biggest games of January 2027 with dates and platforms: Until Dawn 2, Metroid Ravenous, Forza Horizon 6 on PS5, Titan Quest 2, Ananta and Witchbrook.",
   "lead": "January is usually quiet for games, but not this time. 28 January alone has at least six notable releases. These are the dates worth saving, and who each game is for.",
   "sections": [
@@ -5642,7 +5668,7 @@
    ],
    [
     "What if you are saving money?",
-    "You do not need any of these on day one. The <a href=\"steam-winter-sale-2026\">Steam Winter Sale</a> runs until 4 January, <a href=\"epic-games-free-mystery-games-2026\">Epic is giving away a game every day</a>, and new <a href=\"ps-plus-january-2027-games\">PS Plus games</a> arrive in early January.<p>Also in January: <a href=\"january-2027-movies\">the biggest movies</a> · Roman Urdu: <a href=\"january-2027-games-urdu\">January ki nayi games</a> · <a href=\"xbox-game-pass-january-2027\">Game Pass in January 2027</a></p>"
+    "You do not need any of these on day one. The <a href=\"steam-winter-sale-2026\">Steam Winter Sale</a> runs until 4 January, <a href=\"epic-games-free-mystery-games-2026\">Epic is giving away a game every day</a>, and new <a href=\"ps-plus-january-2027-games\">PS Plus games</a> arrive in early January.<p>Also in January: <a href=\"january-2027-movies\">the biggest movies</a> · Roman Urdu: <a href=\"january-2027-games-urdu\">January ki nayi games</a> · <a href=\"xbox-game-pass-january-2027\">Game Pass in January 2027</a></p><p>Coming in February: <a href=\"tomb-raider-legacy-of-atlantis-release-date\">Tomb Raider: Legacy of Atlantis</a>.</p>"
    ]
   ],
   "faq": [
@@ -5668,7 +5694,8 @@
     "Wikipedia: video games released in 2027",
     "https://en.wikipedia.org/wiki/List_of_video_games_released_in_2027"
    ]
-  ]
+  ],
+  "updated": "2026-12-25"
  },
  {
   "slug": "january-2027-games-urdu",
