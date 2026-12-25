@@ -171,7 +171,7 @@ if os.path.exists(ip):
         lead_, latest = en[0], en[1:7]; seen = {a["slug"] for a in [lead_] + latest}
         rest = lambda L, n: [a for a in L if a["slug"] not in seen][:n]
         sc = scene_of(lead_)
-        hubs = [("📖", "Walkthrough: all 118 missions", "walkthrough"), ("🎮", "All cheat codes", "guides#cheats"), ("💰", "Money guide", "guides#money"), ("📍", "100% map tracker", "map"),
+        hubs = [("📖", "Walkthrough: all 91 missions", "walkthrough"), ("🎮", "All cheat codes", "guides#cheats"), ("💰", "Money guide", "guides#money"), ("📍", "100% map tracker", "map"),
                 ("📋", "Missables", "gta-6-missables"), ("💵", "Price in your country", "countries"), ("🖥️", "PC version status", "pc"), ("🌐", "GTA Online", "gta-online")]
         def band(name, href, all_, scene, items, flip=False):
             return (f'  <section class="band{" flip" if flip else ""}"><a class="cover" href="{href}" tabindex="-1" aria-hidden="true"><img src="/img/s/{scene}.webp" width="900" height="506" alt="" loading="lazy" decoding="async"></a>'
