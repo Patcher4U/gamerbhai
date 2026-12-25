@@ -9364,12 +9364,16 @@
     "<ul><li><b>You like story horror:</b> Until Dawn 2. The first game was about choices that decide who survives.</li><li><b>You have a Switch 2:</b> Metroid Ravenous. Nintendo shows more in a <a href=\"metroid-ravenous-direct\">Direct on 7 January</a>, so wait for that before you pre-order.</li><li><b>You have a PS5 and like cars:</b> Forza Horizon 6 finally comes to PlayStation.</li><li><b>You want something calm:</b> Witchbrook, a game about life at a school of magic.</li><li><b>You have Game Pass:</b> Stranger Than Heaven is included on day one.</li></ul>"
    ],
    [
-    "Dates that sources disagree on",
-    "Most lists give 26 January for Forza Horizon 6 on PS5, but one says 21 January. Platforms for smaller games also differ between lists. Check the store page on your own console before you pay, because dates can still move."
+    "Forza Horizon 6 on PS5: 21 or 26 January?",
+    "<p>Both dates are right. The game comes out on <b>26 January</b> for everybody. Buyers of the Premium Edition for $119.99 can start on 21 January. The normal edition costs $69.99.</p><p>Steam shows 14 January for Stranger Than Heaven and Ananta, one day earlier than most lists. The reason is probably US time.</p>"
+   ],
+   [
+    "What do they cost on Steam?",
+    "<table><tr><th>Game</th><th>US</th><th>Pakistan / India</th></tr><tr><td>Ananta</td><td>Free</td><td>Free</td></tr><tr><td>Titan Quest 2</td><td>$26.39</td><td>$15.83 / ₹1,320</td></tr><tr><td>Tropico 7</td><td>$49.49</td><td>$33.29 / ₹2,969</td></tr><tr><td>Danganronpa 2×2</td><td>$59.99</td><td>$34.99 / ₹3,499</td></tr><tr><td>Stranger Than Heaven</td><td>$69.99</td><td>$69.99 / ₹4,399</td></tr></table><p>Prices from 25 December 2026. Titan Quest 2 and Tropico 7 have a discount right now. You can already play an early version of Titan Quest 2; the finished game follows on 19 January.</p>"
    ],
    [
     "Can your PC run them?",
-    "Compare the system requirements on each game's Steam page with your graphics card and memory. If you are not sure, buying on Steam is the safer choice: you can normally get a refund within 14 days if you have played less than two hours."
+    "<table><tr><th>Game</th><th>Memory</th><th>Graphics card</th></tr><tr><td>Witchbrook</td><td>8 GB</td><td>Any card with 4 GB</td></tr><tr><td>Warhammer 40,000: Dark Heresy</td><td>8 GB</td><td>GTX 1060</td></tr><tr><td>Danganronpa 2×2</td><td>8 GB</td><td>GTX 1660</td></tr><tr><td>Stranger Than Heaven</td><td>10 GB</td><td>RTX 2060</td></tr><tr><td>Armatus</td><td>16 GB</td><td>GTX 1070</td></tr><tr><td>Tropico 7</td><td>16 GB</td><td>RTX 2060</td></tr></table><p>This is the minimum from the Steam pages. If a game does not run, Steam normally gives your money back within 14 days, as long as you played less than two hours.</p>"
    ],
    [
     "What if you are saving money?",
@@ -9383,11 +9387,15 @@
    ],
    [
     "When is Forza Horizon 6 coming to PS5?",
-    "Most release lists say 26 January 2027."
+    "On 26 January 2027. With the Premium Edition you can start on 21 January."
    ],
    [
     "Is Stranger Than Heaven on Game Pass?",
     "Yes, it is listed for Game Pass on its release day, 15 January 2027."
+   ],
+   [
+    "Which new game in January 2027 is free?",
+    "Ananta. It comes to PS5, PC and mobile on 15 January."
    ]
   ],
   "sources": [
@@ -9398,6 +9406,14 @@
    [
     "Wikipedia: video games released in 2027",
     "https://en.wikipedia.org/wiki/List_of_video_games_released_in_2027"
+   ],
+   [
+    "Steam: prices and system requirements, for example Stranger Than Heaven",
+    "https://store.steampowered.com/app/4260840/"
+   ],
+   [
+    "Forbes: Forza Horizon 6 on PS5, date and early access",
+    "https://www.forbes.com/sites/brianmazique/2026/10/10/forza-horizon-6-finally-has-a-ps5-date-and-playstation-players-get-something-xbox-didnt-on-day-one/"
    ]
   ],
   "updated": "2026-12-25"
@@ -9408,32 +9424,44 @@
   "emoji": "📅",
   "cat": "Games",
   "lang": "ur",
-  "title": "January 2027 Mein Kaun Si Nayi Games Aa Rahi Hain? PS5, Xbox, PC Aur Switch 2 (Roman Urdu)",
-  "seo": "January 2027 Ki Nayi Games (Roman Urdu)",
-  "desc": "January 2027 ki bari games ki tareekh: Until Dawn 2, Metroid Ravenous, Forza Horizon 6 PS5 par, Titan Quest 2 aur Ananta – asaan Roman Urdu mein.",
-  "lead": "Naya saal shuru hote hi kai bari games aa rahi hain, aur sirf 28 January ko hi kam az kam chhe. Yeh hain woh tareekhein jo yaad rakhni chahiye.",
+  "title": "January 2027 Ki Nayi Games: Tareekh, Pakistan Mein Qeemat Aur Kaunsi Aap Ke PC Par Chalegi (Roman Urdu)",
+  "seo": "January 2027 Ki Nayi Games Aur Qeemat (Urdu)",
+  "desc": "January 2027 mein kaunsi nayi games aa rahi hain? Tareekhein, Steam par Pakistan aur India ki qeemat, aur kamzor PC par kaunsi game chalegi.",
+  "lead": "Naye saal ke pehle mahine mein hi kai bari games aa rahi hain, aur sirf 28 January ko kam az kam chhe. Yahan tareekh bhi hai, qeemat bhi, aur yeh bhi ke kamzor PC par kya chalega.",
   "sections": [
    [
     "Bari games ki tareekh",
-    "<table><tr><th>Tareekh</th><th>Game</th><th>Kis par</th></tr><tr><td>15 Jan</td><td>Stranger Than Heaven</td><td>PS5, Xbox Series, PC, Game Pass</td></tr><tr><td>15 Jan</td><td>Ananta</td><td>PS5, PC, mobile</td></tr><tr><td>19 Jan</td><td>Titan Quest 2</td><td>PS5, Xbox Series, PC</td></tr><tr><td>26 Jan</td><td>Forza Horizon 6</td><td>PS5</td></tr><tr><td>28 Jan</td><td>Until Dawn 2</td><td>PS5</td></tr><tr><td>28 Jan</td><td>Metroid Ravenous</td><td>Switch 2</td></tr><tr><td>28 Jan</td><td>Witchbrook</td><td>PS5, Xbox Series, Switch, PC</td></tr><tr><td>28 Jan</td><td>Tropico 7</td><td>PS5, Xbox Series, PC</td></tr></table>"
+    "<table><tr><th>Tareekh</th><th>Game</th><th>Kis par</th></tr><tr><td>7 Jan</td><td>Armatus</td><td>PS5, Xbox Series, Switch 2, PC</td></tr><tr><td>15 Jan</td><td>Stranger Than Heaven</td><td>PS5, Xbox Series, PC, Game Pass</td></tr><tr><td>15 Jan</td><td>Ananta</td><td>PS5, PC, mobile</td></tr><tr><td>19 Jan</td><td>Titan Quest 2</td><td>PS5, Xbox Series, PC</td></tr><tr><td>26 Jan</td><td>Forza Horizon 6</td><td>PS5</td></tr><tr><td>28 Jan</td><td>Until Dawn 2</td><td>PS5</td></tr><tr><td>28 Jan</td><td>Metroid Ravenous</td><td>Switch 2</td></tr><tr><td>28 Jan</td><td>Witchbrook</td><td>PS5, Xbox Series, Switch, PC</td></tr><tr><td>28 Jan</td><td>Tropico 7</td><td>PS5, Xbox Series, PC</td></tr></table>"
+   ],
+   [
+    "Steam par kitne ki hain?",
+    "<table><tr><th>Game</th><th>Pakistan</th><th>India</th></tr><tr><td>Ananta</td><td>Muft</td><td>Muft</td></tr><tr><td>Titan Quest 2</td><td>$15.83</td><td>₹1,320</td></tr><tr><td>Tropico 7</td><td>$33.29</td><td>₹2,969</td></tr><tr><td>Stranger Than Heaven</td><td>$69.99</td><td>₹4,399</td></tr></table><p>Qeematein 25 December 2026 ko dekhi gayin. Titan Quest 2 aur Tropico 7 par abhi discount hai. Titan Quest 2 abhi bhi khel sakte hain, 19 January ko sirf poora version aata hai. Witchbrook aur Armatus ki qeemat abhi nahi aayi.</p>"
+   ],
+   [
+    "Forza Horizon 6 PS5 par kab?",
+    "<p><b>26 January ko</b>, sab ke liye. Jo $119.99 wali Premium Edition lenge, woh 21 January se khel sakte hain. Aam edition $69.99 ki hai.</p>"
+   ],
+   [
+    "Kamzor PC par kya chalega?",
+    "<table><tr><th>Game</th><th>RAM</th><th>Graphics card</th></tr><tr><td>Witchbrook</td><td>8 GB</td><td>Koi bhi 4 GB wala</td></tr><tr><td>Stranger Than Heaven</td><td>10 GB</td><td>RTX 2060</td></tr><tr><td>Armatus</td><td>16 GB</td><td>GTX 1070</td></tr><tr><td>Tropico 7</td><td>16 GB</td><td>RTX 2060</td></tr></table><p>Yeh Steam par likhi hui kam se kam zaroorat hai. Agar game aap ke PC par na chale to Steam aam tor par 14 din ke andar paise wapas karta hai, bas 2 ghante se zyada na kheli ho.</p>"
    ],
    [
     "Aap ke liye kaun si theek hai?",
-    "<ul><li><b>Horror pasand hai:</b> Until Dawn 2</li><li><b>Gariyan pasand hain aur PS5 hai:</b> Forza Horizon 6</li><li><b>Pursukoon game chahiye:</b> Witchbrook</li><li><b>Game Pass hai:</b> Stranger Than Heaven pehle din se shamil hai</li></ul>"
+    "<ul><li><b>Horror pasand hai:</b> Until Dawn 2</li><li><b>Gariyan pasand hain aur PS5 hai:</b> Forza Horizon 6</li><li><b>Pursukoon game chahiye:</b> Witchbrook</li><li><b>Paise nahi lagane:</b> Ananta</li><li><b>Game Pass hai:</b> Stranger Than Heaven pehle din se shamil hai</li></ul>"
    ],
    [
     "Paise bachane hain?",
-    "Pehle din khareedna zaroori nahi. <a href=\"epic-free-games-urdu\">Epic har roz ek game muft de raha hai</a>, aur Steam ki sale 4 January tak hai. Steam par agar game pasand na aaye to aam taur par 14 din ke andar refund mil jata hai, bas do ghante se zyada na kheli ho."
-   ],
-   [
-    "Khareedne se pehle",
-    "Apne console ke store par tareekh khud dekh lein. Mukhtalif websites par choti games ki tareekh mein farq hota hai, aur tareekh aage bhi ja sakti hai.<p>English: <a href=\"january-2027-game-releases\">January 2027 ki poori list</a> · <a href=\"articles#games\">aur games articles</a> · <a href=\"xbox-game-pass-january-2027-urdu\">Game Pass par January mein kya aa raha hai?</a> · <a href=\"marathon-free-edition-urdu\">Marathon ka muft edition</a></p><p>February mein: <a href=\"tomb-raider-legacy-of-atlantis-urdu\">Tomb Raider: Legacy of Atlantis</a>.</p>"
+    "<p>Pehle din khareedna zaroori nahi. <a href=\"epic-free-games-urdu\">Epic har roz aik game muft de raha hai</a>, aur Steam ki sale 4 January tak hai.</p><p>Aur parhein: <a href=\"xbox-game-pass-january-2027-urdu\">Game Pass par January mein kya aa raha hai?</a> · <a href=\"marathon-free-edition-urdu\">Marathon ka muft edition</a> · <a href=\"tomb-raider-legacy-of-atlantis-urdu\">February mein: Tomb Raider</a> · English: <a href=\"january-2027-game-releases\">January ki poori list</a></p>"
    ]
   ],
   "faq": [
    [
     "Forza Horizon 6 PS5 par kab aa rahi hai?",
-    "Zyada tar lists ke mutabiq 26 January 2027."
+    "26 January 2027 ko. Premium Edition walay 21 January se khel sakte hain."
+   ],
+   [
+    "January 2027 mein kaunsi nayi game muft hai?",
+    "Ananta. Yeh 15 January ko PS5, PC aur mobile par aa rahi hai."
    ],
    [
     "Until Dawn 2 kis console par hai?",
@@ -9448,6 +9476,14 @@
    [
     "Wikipedia: video games released in 2027",
     "https://en.wikipedia.org/wiki/List_of_video_games_released_in_2027"
+   ],
+   [
+    "Steam: prices and system requirements, for example Stranger Than Heaven",
+    "https://store.steampowered.com/app/4260840/"
+   ],
+   [
+    "Forbes: Forza Horizon 6 on PS5, date and early access",
+    "https://www.forbes.com/sites/brianmazique/2026/10/10/forza-horizon-6-finally-has-a-ps5-date-and-playstation-players-get-something-xbox-didnt-on-day-one/"
    ]
   ],
   "updated": "2026-12-25"
