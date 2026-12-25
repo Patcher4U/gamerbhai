@@ -1,5 +1,81 @@
 [
  {
+  "slug": "artificial-movie-true-story",
+  "emoji": "🤖",
+  "cat": "Movies",
+  "title": "Artificial (2026): The True Story Behind the Sam Altman Film, Who Plays Whom, and Release Dates",
+  "seo": "Artificial Movie: True Story, Cast, Release Date",
+  "desc": "Artificial tells how Sam Altman lost his job at OpenAI and got it back within days. What really happened in 2023, who plays whom and when the film opens.",
+  "lead": "It is one of the best-reviewed films of this Christmas, and almost everybody in it is a real person. Here is what happened in real life, who plays whom, and when you can see it.",
+  "sections": [
+   [
+    "Quick facts",
+    "<ul><li><b>US:</b> 25 December 2026 in a few cinemas, everywhere from 8 January 2027</li><li><b>Italy:</b> 20 January 2027 · <b>UK:</b> 22 January 2027</li><li><b>Pakistan and India:</b> we have not found a date yet</li><li><b>Length:</b> 2 hours 20 minutes · <b>Rating:</b> PG-13</li><li><b>Director:</b> Luca Guadagnino (Challengers) · <b>Writer:</b> Simon Rich</li><li><b>Streaming:</b> no date announced</li></ul>"
+   ],
+   [
+    "What is the film about?",
+    "Ilya Sutskever, a young researcher, makes a big discovery in artificial intelligence with his teacher Geoffrey Hinton. Then he meets Sam Altman. With Elon Musk's support and Mira Murati's help, they build OpenAI, the company behind ChatGPT. When it becomes worth a fortune, Sutskever has to decide whom he can trust.<p>Rotten Tomatoes sums up the reviews with the word satire: it is funny, and not very kind to the people in it.</p>"
+   ],
+   [
+    "Who plays whom?",
+    "<table><tr><th>Actor</th><th>Real person</th><th>Who is that?</th></tr><tr><td>Andrew Garfield</td><td>Sam Altman</td><td>Head of OpenAI</td></tr><tr><td>Yura Borisov</td><td>Ilya Sutskever</td><td>Co-founder, chief scientist at the time</td></tr><tr><td>Monica Barbaro</td><td>Mira Murati</td><td>Head of technology at the time</td></tr><tr><td>Cooper Hoffman</td><td>Greg Brockman</td><td>Co-founder</td></tr><tr><td>Ike Barinholtz</td><td>Elon Musk</td><td>Early backer</td></tr><tr><td>Mark Rylance</td><td>Geoffrey Hinton</td><td>AI pioneer, Sutskever's teacher</td></tr><tr><td>Billie Lourd</td><td>Helen Toner</td><td>Board member at the time</td></tr></table>"
+   ],
+   [
+    "What really happened in November 2023?",
+    "<table><tr><th>Date</th><th>What happened</th></tr><tr><td>17 November</td><td>The board removes Altman and says he was not always open with it. Mira Murati takes over for now. Greg Brockman quits the same day</td></tr><tr><td>19 November</td><td>Emmett Shear is named as the next head of the company</td></tr><tr><td>20 November</td><td>745 of 770 employees sign a letter: the board should resign, or they may leave. Sutskever, who had taken part in the decision, signs too and apologises</td></tr><tr><td>22 November</td><td>Altman is back in charge, with a new board</td></tr><tr><td>March 2024</td><td>An outside investigation finds that his behaviour did not make it necessary to remove him. He gets his board seat back</td></tr></table><p>So the whole thing took only five days.</p>"
+   ],
+   [
+    "How much of the film is true?",
+    "The main people and the big events are real. Former OpenAI employees advised the team during filming, and lawyers checked the dialogue. But it is still a film: scenes and conversations are written, and some characters are invented, such as Zeke, played by Jason Schwartzman. Enjoy it as a story based on real events, not as a record of them."
+   ],
+   [
+    "Why did the studio change?",
+    "Amazon MGM made the film but let it go when it was nearly finished. Neon then took it over for the US. Altman has denied that he had anything to do with Amazon's decision."
+   ],
+   [
+    "Is it worth watching?",
+    "On 25 December it had <b>89% on Rotten Tomatoes</b> from 92 reviews. It also has three Golden Globe nominations: for Garfield, for Borisov and for Damon Albarn's music.<p>A fun detail: Garfield has been in a film about a real tech company before. In The Social Network (2010) he played Eduardo Saverin, one of the founders of Facebook.</p><p>More: <a href=\"christmas-2026-movies-in-cinemas\">all the Christmas films compared</a> · <a href=\"mr-irrelevant-true-story\">the true story of Mr. Irrelevant</a> · <a href=\"january-2027-movies\">films coming in January</a></p>"
+   ]
+  ],
+  "faq": [
+   [
+    "Is Artificial based on a true story?",
+    "Yes. It is about the real founders of OpenAI and the five days in November 2023 when Sam Altman was removed and brought back. Some characters and conversations are invented."
+   ],
+   [
+    "When does Artificial come out?",
+    "It opened in a few US cinemas on 25 December 2026 and goes wide on 8 January 2027. Italy follows on 20 January and the UK on 22 January."
+   ],
+   [
+    "Who plays Sam Altman in Artificial?",
+    "Andrew Garfield. Yura Borisov plays Ilya Sutskever, who is the main character."
+   ],
+   [
+    "Is Artificial on Netflix or Prime Video?",
+    "No. It is only in cinemas, and no streaming date has been announced."
+   ]
+  ],
+  "sources": [
+   [
+    "Wikipedia: Artificial (2026 film)",
+    "https://en.wikipedia.org/wiki/Artificial_(2026_film)"
+   ],
+   [
+    "Wikipedia: Removal of Sam Altman from OpenAI",
+    "https://en.wikipedia.org/wiki/Removal_of_Sam_Altman_from_OpenAI"
+   ],
+   [
+    "Rotten Tomatoes: Artificial",
+    "https://www.rottentomatoes.com/m/artificial_2026"
+   ],
+   [
+    "Screen Daily: Neon sets the US release",
+    "https://www.screendaily.com/news/neon-sets-us-release-for-luca-guadagninos-openai-film-artificial/5220191.article"
+   ]
+  ],
+  "date": "2026-12-25"
+ },
+ {
   "slug": "free-fire-january-2027-update-weapon-changes",
   "emoji": "🔫",
   "cat": "Games",
@@ -1303,7 +1379,7 @@
   "sections": [
    [
     "Length and critic scores",
-    "<table><tr><th>Film</th><th>Length</th><th>Critics</th></tr><tr><td><b>Artificial</b></td><td>2 h 20 min</td><td>over 90%</td></tr><tr><td><b>Mr. Irrelevant</b></td><td>2 h 5 min</td><td>88%</td></tr><tr><td><b>Werwulf</b></td><td>2 h</td><td>78%</td></tr><tr><td><b>Dune: Part Three</b></td><td>2 h 30 min</td><td>77%</td></tr><tr><td><b>Jumanji: Open World</b></td><td>2 h 1 min</td><td>43%</td></tr><tr><td><b>Avengers: Doomsday</b></td><td>2 h 31 min</td><td>39%</td></tr><tr><td><b>The Angry Birds Movie 3</b></td><td>1 h 38 min</td><td>26%</td></tr></table><p>These are Rotten Tomatoes scores around 24 December. The films that open on Christmas Day still have few reviews, so their numbers can move. The Hindi film <a href=\"king-shah-rukh-khan-release-date\">King</a> is not in the table, because we did not find a score we trust. It runs about 3 h 17 min.</p>"
+    "<table><tr><th>Film</th><th>Length</th><th>Critics</th></tr><tr><td><b><a href=\"artificial-movie-true-story\">Artificial</a></b></td><td>2 h 20 min</td><td>89%</td></tr><tr><td><b>Mr. Irrelevant</b></td><td>2 h 5 min</td><td>88%</td></tr><tr><td><b>Werwulf</b></td><td>2 h</td><td>78%</td></tr><tr><td><b>Dune: Part Three</b></td><td>2 h 30 min</td><td>77%</td></tr><tr><td><b>Jumanji: Open World</b></td><td>2 h 1 min</td><td>46%</td></tr><tr><td><b>Avengers: Doomsday</b></td><td>2 h 31 min</td><td>39%</td></tr><tr><td><b>The Angry Birds Movie 3</b></td><td>1 h 38 min</td><td>26%</td></tr></table><p>These are Rotten Tomatoes scores around 24 December. The films that open on Christmas Day still have few reviews, so their numbers can move. The Hindi film <a href=\"king-shah-rukh-khan-release-date\">King</a> is not in the table, because we did not find a score we trust. It runs about 3 h 17 min.</p>"
    ],
    [
     "Which one is for you?",
@@ -1377,7 +1453,7 @@
   "sections": [
    [
     "Length aur critics ki rating",
-    "<table><tr><th>Film</th><th>Length</th><th>Critics</th></tr><tr><td><b>Artificial</b></td><td>2 h 20 min</td><td>90% se zyada</td></tr><tr><td><b>Mr. Irrelevant</b></td><td>2 h 5 min</td><td>88%</td></tr><tr><td><b>Werwulf</b></td><td>2 h</td><td>78%</td></tr><tr><td><b>Dune: Part Three</b></td><td>2 h 30 min</td><td>77%</td></tr><tr><td><b>Jumanji: Open World</b></td><td>2 h 1 min</td><td>43%</td></tr><tr><td><b>Avengers: Doomsday</b></td><td>2 h 31 min</td><td>39%</td></tr><tr><td><b>Angry Birds Movie 3</b></td><td>1 h 38 min</td><td>26%</td></tr></table><p>Yeh Rotten Tomatoes ke number hain, 24 December ke aas paas. Shah Rukh Khan ki <a href=\"king-shah-rukh-khan-urdu\">King</a> taqreeban 3 ghante 17 minute ki hai. Us ka pakka score humein nahi mila, is liye table mein nahi.</p>"
+    "<table><tr><th>Film</th><th>Length</th><th>Critics</th></tr><tr><td><b><a href=\"artificial-movie-true-story\">Artificial</a></b></td><td>2 h 20 min</td><td>89%</td></tr><tr><td><b>Mr. Irrelevant</b></td><td>2 h 5 min</td><td>88%</td></tr><tr><td><b>Werwulf</b></td><td>2 h</td><td>78%</td></tr><tr><td><b>Dune: Part Three</b></td><td>2 h 30 min</td><td>77%</td></tr><tr><td><b>Jumanji: Open World</b></td><td>2 h 1 min</td><td>46%</td></tr><tr><td><b>Avengers: Doomsday</b></td><td>2 h 31 min</td><td>39%</td></tr><tr><td><b>Angry Birds Movie 3</b></td><td>1 h 38 min</td><td>26%</td></tr></table><p>Yeh Rotten Tomatoes ke number hain, 24 December ke aas paas. Shah Rukh Khan ki <a href=\"king-shah-rukh-khan-urdu\">King</a> taqreeban 3 ghante 17 minute ki hai. Us ka pakka score humein nahi mila, is liye table mein nahi.</p>"
    ],
    [
     "Aap ke liye kaunsi hai?",
@@ -1415,7 +1491,8 @@
     "Wikipedia: Jumanji: Open World",
     "https://en.wikipedia.org/wiki/Jumanji:_Open_World"
    ]
-  ]
+  ],
+  "updated": "2026-12-25"
  },
  {
   "slug": "gta-6-fortune-teller-rita",
