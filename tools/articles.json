@@ -1,5 +1,69 @@
 [
  {
+  "slug": "gta-6-dark-screen-edges-urdu",
+  "emoji": "🌑",
+  "lang": "ur",
+  "title": "GTA 6 Mein Screen Ke Kinare Kaale Kyun Hain? Kam Karne Ka Tareeqa (Roman Urdu)",
+  "seo": "GTA 6 Screen Ke Kinare Kaale (Roman Urdu)",
+  "desc": "GTA 6 mein screen ke upar aur kinaron par kaala saya kyun aata hai, kya yeh band ho sakta hai, aur kaun si settings se tasveer behtar lagti hai.",
+  "lead": "GTA 6 khelte waqt screen ke upar aur kinaron par kaala saya aata hai? Aap ka TV kharab nahi hai. Is effect ko vignette kehte hain aur Rockstar ne ise khud game mein dala hai.",
+  "sections": [
+   [
+    "Kya yeh band ho sakta hai?",
+    "<p><b>Nahi.</b> Rockstar ne Wccftech ko bataya ke yeh artistic faisla hai aur abhi is ka koi on/off button nahi. Studio ne sirf woh kharabi theek ki hai jis se saya zaroorat se zyada gehra ho jata tha. Is liye pehle game ko update zaroor karein.</p>"
+   ],
+   [
+    "Yeh kab zyada nazar aata hai?",
+    "<ul><li>Tez dhoop mein, khaas kar jab aap building se bahar nikalte hain</li><li>Tez gaari ya jahaz mein</li><li>Raat ko aur building ke andar yeh kam ho jata hai</li></ul><p>Yeh khilarion aur websites ke tests hain, Rockstar ne in ki tasdeeq nahi ki.</p>"
+   ],
+   [
+    "Kaun si settings madad karti hain?",
+    "<p>Yeh settings asal saye ko khatam nahi kartin, lekin tasveer saaf lagti hai:</p><ol><li><b>Settings &gt; Display</b> kholein</li><li><b>Player Status Effects Intensity</b> aur <b>Hit Effects Intensity</b> kam karein. Kam health ya chot lagne par jo alag se kaala ya laal effect aata hai, woh halka ho jayega</li><li><b>Motion Blur Strength</b> 3 se 0, 1 ya 2 par le aayein</li><li><b>Brightness Calibration</b> ya <b>HDR Calibration</b> dobara karein. Kuch khilarion ka saya brightness barhane se kam hua</li></ol><p>TV par energy saving mode band kar ke <b>Game Mode</b> lagayein.</p>"
+   ],
+   [
+    "Kya is ka matlab hai ke Jason ya Lucia thake hue hain?",
+    "<p>Dhoop wala saya thakan ki nishani nahi. Lekin kam health par screen ke kinaron par aik alag effect aata hai. Agar saya andheri jagah mein bhi rahe to health check karein aur kuch kha lein.</p><p>Aur parhein: <a href=\"gta-6-chupe-hue-controls\">GTA 6 ke chupe hue controls</a> · <a href=\"gta-6-graphics-downgrade-urdu\">kya update ke baad graphics kharab hue?</a> · <a href=\"gta-6-naye-players-tips\">naye players ke tips</a> · English: <a href=\"gta-6-vignette-effect-fix\">vignette guide</a></p>"
+   ]
+  ],
+  "faq": [
+   [
+    "GTA 6 mein vignette kaise band karein?",
+    "Abhi band nahi ho sakta. Rockstar ne koi button nahi diya."
+   ],
+   [
+    "Kya mera TV kharab hai?",
+    "Nahi, yeh effect game ka hissa hai. Dusri game chala kar dekh lein, wahan nazar nahi aayega."
+   ],
+   [
+    "Kya HDR band karne se farq parta hai?",
+    "Kuch khilarion ko farq laga, kuch ko nahi. Pehle HDR Calibration dobara karein."
+   ]
+  ],
+  "sources": [
+   [
+    "Wccftech: Rockstar interview",
+    "https://wccftech.com/grand-theft-auto-vi-amd-fsr-4-xbox-series-s-ray-tracing/"
+   ],
+   [
+    "GameBrief: vignette tips checked",
+    "https://www.gamebrief.net/gta-6/gta-6-best-settings-vignette-radio-aim"
+   ],
+   [
+    "iGeeksBlog: what causes the vignette",
+    "https://www.igeeksblog.com/gta-6-vignette-effect/"
+   ],
+   [
+    "GTA6BUGS: what worked for players",
+    "https://gta6bugs.com/bugs/gta-6-dark-vignette-top-of-screen"
+   ],
+   [
+    "Zero1Gaming: display settings",
+    "https://zero1gaming.io/guides/gta-6-best-graphics-display-settings"
+   ]
+  ],
+  "date": "2026-12-25"
+ },
+ {
   "slug": "cyberpunk-night-city-stories-release-date",
   "emoji": "🌃",
   "cat": "Movies",
@@ -16238,7 +16302,7 @@
   "emoji": "🖥️",
   "title": "Did a GTA 6 Update Downgrade the Graphics? What Players Noticed",
   "seo": "GTA 6 Graphics Downgrade",
-  "desc": "After GTA 6's big 1.003.000 update on 30 November, players on Reddit and X posted comparisons claiming softer textures, more pop-in and lower traffic density. What is reported, what is confirmed and what you can do.",
+  "desc": "Did the GTA 6 update of 30 November make the game look worse? What players say about textures, pop-in and traffic, what is proven and what you can do.",
   "lead": "Some GTA 6 players think Leonida looked better at launch. Here is what the side-by-side comparisons claim – and what is still unproven.",
   "sections": [
    [
@@ -16259,7 +16323,7 @@
    ],
    [
     "What you can do",
-    "You can't roll back a console update, and staying offline to avoid patches means missing story fixes. Simple checks that do help: make sure your console is set to the right resolution and HDR for your TV, check the in-game brightness and HDR calibration, and turn off vehicle motion blur in the display settings if you find the image too soft (there is no Quality/Performance mode choice on consoles). If you have a clear before/after comparison, posting it on Rockstar's support site is the best way to get it noticed. See also <a href=\"gta-6-ps5-vs-ps5-pro-vs-xbox-performance\">PS5 vs PS5 Pro vs Xbox performance</a>."
+    "You can't roll back a console update, and staying offline to avoid patches means missing story fixes. Simple checks that do help: make sure your console is set to the right resolution and HDR for your TV, check the in-game brightness and HDR calibration, and lower Motion Blur Strength in the display settings if you find the image too soft (there is no Quality/Performance mode choice on consoles). If you have a clear before/after comparison, posting it on Rockstar's support site is the best way to get it noticed. See also <a href=\"gta-6-ps5-vs-ps5-pro-vs-xbox-performance\">PS5 vs PS5 Pro vs Xbox performance</a>."
    ]
   ],
   "faq": [
@@ -16285,7 +16349,8 @@
     "Game Rant",
     "https://gamerant.com/gta-6-update-patch-notes-december-8-2026/"
    ]
-  ]
+  ],
+  "updated": "2026-12-25"
  },
  {
   "slug": "gta-6-graphics-downgrade-urdu",
@@ -16294,7 +16359,7 @@
   "lang": "ur",
   "title": "GTA 6 Update Ke Baad Graphics Kharab Hue? Poori Baat (Urdu)",
   "seo": "GTA 6 Graphics Downgrade Urdu",
-  "desc": "30 November ke GTA 6 update (1.003.000) ke baad players keh rahe hain ke textures dhundle aur sarkon par gaariyan kam ho gayi hain. Kya sach hai, kya sirf andaza – Roman Urdu mein.",
+  "desc": "30 November ke GTA 6 update ke baad players keh rahe hain ke textures dhundle aur gaariyan kam ho gayi hain. Kya sach hai aur kya sirf andaza hai?",
   "lead": "Kuch players ko lagta hai ke launch par GTA 6 zyada khoobsurat thi. Yahan dekhein log kya keh rahe hain aur kya ab tak sabit nahi hua.",
   "sections": [
    [
@@ -16311,7 +16376,7 @@
    ],
    [
     "Aap kya kar sakte hain",
-    "Console par update wapas nahi ho sakta, aur update se bachne ke liye offline rehna theek nahi kyun ke story ke fixes reh jate hain. TV ke hisaab se resolution aur HDR sahi rakhein, game ki brightness aur HDR calibration check karein, aur agar tasveer dhundli lage to display settings mein vehicle motion blur band karke dekhein (console par Quality/Performance mode ka option nahi hai). Mazeed: <a href=\"gta-6-update-1-003-001-urdu\">1.003.001 update Urdu mein</a>."
+    "Console par update wapas nahi ho sakta, aur update se bachne ke liye offline rehna theek nahi kyun ke story ke fixes reh jate hain. TV ke hisaab se resolution aur HDR sahi rakhein, game ki brightness aur HDR calibration check karein, aur agar tasveer dhundli lage to display settings mein Motion Blur Strength kam karke dekhein (console par Quality/Performance mode ka option nahi hai). Mazeed: <a href=\"gta-6-update-1-003-001-urdu\">1.003.001 update Urdu mein</a>."
    ]
   ],
   "faq": [
@@ -16333,7 +16398,8 @@
     "Game Rant",
     "https://gamerant.com/gta-6-update-patch-notes-december-8-2026/"
    ]
-  ]
+  ],
+  "updated": "2026-12-25"
  },
  {
   "slug": "gta-6-first-person-mode",
@@ -16612,44 +16678,73 @@
   "slug": "gta-6-vignette-effect-fix",
   "date": "2026-12-12",
   "emoji": "🕶️",
-  "title": "GTA 6 Dark Screen Edges (Vignette): What It Is and How to Reduce It",
-  "seo": "GTA 6 Vignette Effect: How to Reduce It",
-  "desc": "Why GTA 6 has dark edges around the screen, whether it means your character is tired, and the settings that make the vignette effect weaker on PS5 and Xbox.",
-  "lead": "Many GTA 6 players have noticed dark, shadowy corners around the screen, especially in bright sunshine. Some think it means Jason or Lucia is tired or hurt. It doesn't – here is what it is and what you can change.",
+  "title": "GTA 6 Dark Screen Edges (Vignette): Can You Turn It Off, and What Helps",
+  "seo": "GTA 6 Vignette: Can You Turn It Off?",
+  "desc": "GTA 6 has dark edges around the screen. Rockstar says there is no off switch. What causes the vignette, which settings help and what only players report.",
+  "lead": "Does a dark shadow creep in from the top and the sides of your GTA 6 screen? Your TV is fine. The effect is called a vignette, and Rockstar put it there on purpose. You cannot switch it off, but a few settings make the picture clearer.",
   "sections": [
    [
-    "Quick answer",
-    "<ul><li><b>What it is:</b> a visual filter (vignette) that cuts down sun glare.</li><li><b>Linked to tiredness or health?</b> No.</li><li><b>Can you turn it off?</b> Not fully – there is no on/off switch yet.</li><li><b>Can you reduce it?</b> Yes, a little, with two settings below.</li></ul>"
+    "Can you turn off the vignette?",
+    "<p><b>No.</b> Rockstar told Wccftech that it is an artistic choice and that there is no switch for it right now. The studio has only fixed a bug that made it darker than planned in some places.</p><p>Rockstar did not say which update has that fix. Some players noticed lighter edges after the update of 23 November, so install the <a href=\"gta-6-update-1-003-001-patch-notes\">latest update</a> first.</p>"
    ],
    [
-    "Settings that help",
-    "<ol><li>Open <b>Settings → Display</b> and lower <b>Player Status Effects</b> intensity. Several players say the dark edges become weaker.</li><li>Turn off <b>vehicle motion blur</b>. It does not remove the vignette, but the picture looks much clearer while driving.</li><li>If your TV has a strong contrast or \"dynamic\" mode, switch to a game or standard picture mode – it can make the dark corners look worse.</li></ol>"
+    "When is it strongest?",
+    "<p>Rockstar has not explained it. Tests by players and websites point to these moments:</p><ul><li>In bright sunshine, above all when you walk out of a building</li><li>When you drive fast or fly</li><li>Much less at night, and hardly at all inside buildings</li></ul>"
    ],
    [
-    "Will Rockstar add an off switch?",
-    "Rockstar has not said. Players have asked for a toggle since launch, and the patches so far (23 Nov, 30 Nov and 8 Dec) fixed bugs rather than adding new options. See <a href=\"gta-6-next-update\">when the next update is due</a>."
+    "Which settings help?",
+    "<p>None of these removes the vignette itself. They take away other effects that sit on top of it.</p><table><tr><th>Setting</th><th>Change</th><th>What it does</th></tr><tr><td>Player Status Effects Intensity</td><td>From 5 to 0 or 1</td><td>Weaker dark edges when health is low</td></tr><tr><td>Hit Effects Intensity</td><td>From 5 to 0 or 1</td><td>Less flashing when you are hit</td></tr><tr><td>Motion Blur Strength</td><td>From 3 to 0, 1 or 2</td><td>Sharper picture in fast turns</td></tr><tr><td>Camera Shake</td><td>Off</td><td>Calmer picture when shooting</td></tr></table><p>The first three are in <b>Settings &gt; Display</b>. Camera Shake is in the Camera settings, under Comfort.</p>"
    ],
    [
-    "Other settings worth changing",
-    "Our <a href=\"gta-6-hidden-controls\">GTA 6 hidden controls</a> guide covers useful buttons the game never explains, and <a href=\"gta-6-ps5-vs-ps5-pro-vs-xbox-performance\">PS5 vs PS5 Pro vs Xbox performance</a> explains the graphics modes."
+    "What do players say about brightness and HDR?",
+    "<p>These tips worked for some players and not for others:</p><ul><li><b>Without HDR:</b> raise the value in Brightness Calibration from 15 to about 20</li><li><b>With HDR:</b> open HDR Calibration in the game and raise Paper White and Black Levels</li><li><b>On the TV:</b> turn off energy saving and use Game Mode</li><li><b>Last try:</b> turn HDR off on the console and restart the game</li></ul>"
+   ],
+   [
+    "Does it mean Jason or Lucia is tired?",
+    "<p>The shadow you see in bright sunshine is not a sign of tiredness. But low health adds its own dark edges, and that is a separate effect. If the edges stay dark indoors, check your health and eat something.</p><p>More: <a href=\"gta-6-hidden-controls\">hidden controls</a> · <a href=\"gta-6-ps5-vs-ps5-pro-vs-xbox-performance\">PS5, PS5 Pro and Xbox compared</a> · <a href=\"gta-6-graphics-downgrade\">did an update downgrade the graphics?</a> · Roman Urdu: <a href=\"gta-6-dark-screen-edges-urdu\">screen ke kinare kaale kyun hain?</a></p>"
    ]
   ],
   "faq": [
    [
     "Why is my GTA 6 screen dark around the edges?",
-    "It is a vignette filter that reduces sun glare. It is not a sign that your character is tired or injured."
+    "It is a vignette, an effect that Rockstar added on purpose. Your TV and console are fine."
    ],
    [
     "How do I remove the vignette in GTA 6?",
-    "There is no off switch yet. Lowering Player Status Effects in the Display settings makes it weaker for many players."
+    "You cannot. Rockstar says there is no switch for it at the moment."
+   ],
+   [
+    "Will Rockstar add an off switch?",
+    "Rockstar has not promised one. Many players have asked for it."
+   ],
+   [
+    "Does turning off HDR remove the dark edges?",
+    "Not for everyone. Some players saw weaker edges, others saw no change."
    ]
   ],
   "sources": [
    [
-    "GamingBible: GTA 6 vignette effect explained",
-    "https://www.gamingbible.com/news/gta-6-vignette-effect-explained-734915-20261207"
+    "Wccftech: Rockstar interview",
+    "https://wccftech.com/grand-theft-auto-vi-amd-fsr-4-xbox-series-s-ray-tracing/"
+   ],
+   [
+    "GameBrief: vignette tips checked",
+    "https://www.gamebrief.net/gta-6/gta-6-best-settings-vignette-radio-aim"
+   ],
+   [
+    "iGeeksBlog: what causes the vignette",
+    "https://www.igeeksblog.com/gta-6-vignette-effect/"
+   ],
+   [
+    "GTA6BUGS: what worked for players",
+    "https://gta6bugs.com/bugs/gta-6-dark-vignette-top-of-screen"
+   ],
+   [
+    "Zero1Gaming: display settings",
+    "https://zero1gaming.io/guides/gta-6-best-graphics-display-settings"
    ]
-  ]
+  ],
+  "updated": "2026-12-25"
  },
  {
   "slug": "gta-6-focus-kaise-barhaye-urdu",
@@ -18799,7 +18894,7 @@
    ],
    [
     "More",
-    "<a href=\"gta-6-graphics-downgrade\">Was GTA 6 downgraded from its trailers?</a> · <a href=\"gta-6-vignette-effect-fix\">How to remove the dark edges</a> · <a href=\"gta-6-ps4-to-ps5-upgrades\">Moving from PS4 to PS5</a>"
+    "<a href=\"gta-6-graphics-downgrade\">Did an update downgrade the graphics?</a> · <a href=\"gta-6-vignette-effect-fix\">How to remove the dark edges</a> · <a href=\"gta-6-ps4-to-ps5-upgrades\">Moving from PS4 to PS5</a>"
    ]
   ],
   "sources": [
@@ -18821,7 +18916,7 @@
    ]
   ],
   "seo": "GTA 6 PS5 vs PS5 Pro vs Xbox: FPS & Resolution",
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "faq": [
    [
     "Does GTA 6 run at 60 FPS on PS5 Pro?",
@@ -19900,7 +19995,7 @@
    ],
    [
     "Is ke baad kya parhein?",
-    "<ul><li><a href=\"gta-6-me-paise-kaise-kamaye\">Har chapter mein paise kaise kamayein</a></li><li><a href=\"gta-6-atm-chori-urdu\">ATM kaise churayein</a></li><li><a href=\"gta-6-kitne-ghante-ka-hai\">Game kitne ghante ka hai?</a></li><li><a href=\"gta-6-update-1-003-urdu\">Naye updates mein kya theek hua</a></li><li>English: <a href=\"gta-6-beginner-tips\">beginner tips</a> aur <a href=\"walkthrough\">har mission ki guide</a></li></ul>"
+    "<ul><li><a href=\"gta-6-me-paise-kaise-kamaye\">Har chapter mein paise kaise kamayein</a></li><li><a href=\"gta-6-atm-chori-urdu\">ATM kaise churayein</a></li><li><a href=\"gta-6-kitne-ghante-ka-hai\">Game kitne ghante ka hai?</a></li><li><a href=\"gta-6-update-1-003-urdu\">Naye updates mein kya theek hua</a></li><li><a href=\"gta-6-dark-screen-edges-urdu\">Screen ke kinare kaale kyun hain?</a></li><li>English: <a href=\"gta-6-beginner-tips\">beginner tips</a> aur <a href=\"walkthrough\">har mission ki guide</a></li></ul>"
    ]
   ],
   "sources": [
@@ -20111,7 +20206,7 @@
    ],
    [
     "Mazay ke controls",
-    "Bhaagte hue <b>X / A</b> se gaari ke hood par slide. <b>R1 / RB</b> se ishaara, <b>right stick dabaa kar</b> logon par chillana, <b>L2 / LT</b> se seeti. Settings mein <b>Classic</b> layout purane GTA wale controls deta hai. English guide: <a href=\"gta-6-hidden-controls\">hidden controls</a>."
+    "Bhaagte hue <b>X / A</b> se gaari ke hood par slide. <b>R1 / RB</b> se ishaara, <b>right stick dabaa kar</b> logon par chillana, <b>L2 / LT</b> se seeti. Settings mein <b>Classic</b> layout purane GTA wale controls deta hai. English guide: <a href=\"gta-6-hidden-controls\">hidden controls</a>. Yeh bhi parhein: <a href=\"gta-6-dark-screen-edges-urdu\">screen ke kinare kaale kyun hain?</a>"
    ]
   ],
   "sources": [
@@ -20128,7 +20223,7 @@
     "https://gamerant.com/gta-6-one-handed-aiming-shooting-how/"
    ]
   ],
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "slug": "gta-6-map-kitna-bara-hai",
