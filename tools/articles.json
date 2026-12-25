@@ -17788,43 +17788,81 @@
   "slug": "play-gta-online-on-pc",
   "date": "2026-11-29",
   "emoji": "🌐",
-  "title": "How to Play GTA Online on PC (2026 Guide for Beginners)",
+  "title": "How to Play GTA Online on PC (2026 Beginner Guide, Requirements and Setup)",
   "seo": "How to Play GTA Online on PC",
-  "desc": "GTA 6 has no online mode yet, but GTA Online is on PC. How to get it, which version to pick, what to do in your first hours and how to earn money.",
-  "lead": "Searching 'play GTA online on PC'? Right now that means GTA Online – and it's bigger than ever. Here's how to start.",
+  "desc": "GTA 6 has no online mode or PC version yet, but GTA Online runs on PC today. Which store and version to pick, the real system requirements, moving your old profile, Steam Deck limits and your first hours.",
+  "lead": "Searching 'play GTA online on PC'? Right now that means GTA Online, the online mode that comes with GTA 5. Here is how to get it legally, which version to install, whether your PC can run it and what to do first.",
   "sections": [
    [
     "GTA 6 or GTA 5?",
-    "GTA 6 has no online mode and no PC version yet (<a href=\"gta-6-play-online\">details</a>). The online GTA you can play on PC today is <b>GTA Online</b>, which comes with GTA 5."
+    "GTA 6 came out on PS5 and Xbox Series X|S only. It has no PC version and no online mode yet (<a href=\"gta-6-play-online\">details</a>). The online GTA you can play on a computer today is <b>GTA Online</b>, which is included with Grand Theft Auto V. Anything that promises 'GTA 6 Online for PC' right now is fake."
    ],
    [
     "How to get it",
-    "Buy <b>Grand Theft Auto V</b> from an official store – Steam, the Epic Games Store or the Rockstar Games Launcher – and sign in with a Rockstar Games account. GTA Online is included. Avoid 'free download' sites: they are pirated or malware, and pirated copies can't play online."
+    "Buy <b>Grand Theft Auto V</b> from an official store: Steam, the Epic Games Store or the Rockstar Games Launcher. Installing it needs a Rockstar Games account, and an internet connection is needed for activation, online play and regular licence checks. GTA Online is part of the game, there is no separate purchase. Stay away from 'free download' and 'repack' sites: those copies are pirated, often carry malware, and can never connect to GTA Online."
    ],
    [
     "Enhanced or Legacy?",
-    "Choose <b>GTA V Enhanced</b> if your PC can run it – you can only play online with people on the same version. Compare them: <a href=\"gta-5-enhanced-vs-legacy\">Enhanced vs Legacy</a>."
+    "Since March 2025 there are two PC versions. <b>GTA V Enhanced</b> is the newer one, with ray tracing, faster loading and the vehicles and features of the console versions; owners of the old version got it free. <b>GTA V Legacy</b> is the original 2015 PC version for weaker computers. You can only play online with people on the same version, so pick Enhanced if your PC can run it. Full comparison: <a href=\"gta-5-enhanced-vs-legacy\">Enhanced vs Legacy</a>."
+   ],
+   [
+    "Can your PC run it?",
+    "Rockstar's support page lists these needs for the Enhanced version:<br><b>Minimum:</b> Windows 10 (version 1909 or newer), Intel Core i7-4770 or AMD FX-9590, 8 GB RAM, GTX 1630 or RX 6400 with 4 GB of video memory, 105 GB of free space on an SSD.<br><b>Recommended:</b> Windows 11, Intel Core i5-9600K or AMD Ryzen 5 3600, 16 GB dual-channel RAM, RTX 3060 or RX 6600 XT with 8 GB of video memory.<br>An SSD is required, not just helpful. If your computer is older, Legacy is the safer choice. See our <a href=\"gta-5-pc-system-requirements\">GTA 5 PC requirements</a> page."
+   ],
+   [
+    "Moving your old character",
+    "If you played GTA Online on the Legacy version, you can move your character, money and properties to Enhanced. When you first start GTA Online on Enhanced, the game offers to migrate your profile. Rockstar's support page explains the steps and limits, so read it before you choose which character to move."
+   ],
+   [
+    "Steam Deck and Linux",
+    "Story Mode works on Steam Deck, but GTA Online does not. In September 2024 Rockstar added BattlEye anti-cheat to the PC version without turning on its Linux support, and Rockstar's own FAQ says GTA Online cannot be played on Steam Deck. A gaming laptop or desktop with Windows is needed for online play."
    ],
    [
     "Your first hours",
-    "Finish the tutorial, then do <a href=\"gta-online-contact-missions\">contact missions</a> for quick money and RP. Check our <a href=\"gta-online-ranks\">rank chart</a> to see what unlocks next."
+    "Finish the tutorial, then do <a href=\"gta-online-contact-missions\">contact missions</a> for quick money and RP. Play with friends or a crew if you can, because many jobs need two or more players. Check our <a href=\"gta-online-ranks\">rank chart</a> to see what unlocks next. Do not buy expensive cars early; save for a business first."
    ],
    [
     "Making real money",
-    "The best-known job for solo players is the Cayo Perico Heist. Businesses such as the Nightclub, the Acid Lab and the Bunker earn money while you do other things. Start with the <a href=\"gta-online\">GTA Online hub</a>, which has all our guides."
+    "The best-known job for solo players is the Cayo Perico Heist. Businesses such as the Nightclub, the Acid Lab and the Bunker earn money while you do other things, and weekly events give double money on chosen jobs. Never use money 'generators' or mod menus: they are scams, and Rockstar bans accounts that use cheats. Start with the <a href=\"gta-online\">GTA Online hub</a>, which has all our guides."
    ]
   ],
   "sources": [
+   [
+    "Rockstar Support: GTA V PC system requirements",
+    "https://support.rockstargames.com/en-US/articles/lMQXeP2Z1mN3g9oZiBZFR/grand-theft-auto-v-pc-system-requirements"
+   ],
    [
     "Rockstar Support: migrating your Online profile",
     "https://support.rockstargames.com/en-US/articles/259ZyI1It8EACcCuOk5u4z/migrating-your-online-profile-from-gtav-legacy-to-gtav-enhanced-on-pc"
    ],
    [
-    "PC Gamer",
+    "PC Gamer: GTA Online no longer works on Steam Deck",
+    "https://pcgamer.com/games/grand-theft-auto/gta-online-is-no-longer-compatible-with-steam-deck-thanks-to-its-new-anti-cheat-software-despite-battleye-having-an-opt-in-system-for-this-sort-of-thing"
+   ],
+   [
+    "PC Gamer: GTA 5 Enhanced",
     "https://pcgamer.com/games/grand-theft-auto/gta-5-enhanced-release-date-features-upgrades"
    ]
   ],
-  "updated": "2026-12-25"
+  "updated": "2026-12-26",
+  "faq": [
+   [
+    "Is GTA Online free on PC?",
+    "No. You need to own Grand Theft Auto V on PC. GTA Online is included with it, with no extra fee."
+   ],
+   [
+    "Can I play GTA 6 online on PC?",
+    "No. GTA 6 has no PC version and no online mode yet. GTA Online with GTA 5 is the only official online GTA on PC."
+   ],
+   [
+    "Does GTA Online need an SSD?",
+    "For the Enhanced version, yes: Rockstar lists 105 GB on an SSD even at minimum settings. The older Legacy version also runs from a hard drive, but loads slowly."
+   ],
+   [
+    "Can I play GTA Online with console friends?",
+    "No. PC players only play with other PC players on the same version (Enhanced or Legacy)."
+   ]
+  ]
  },
  {
   "slug": "gta-5-pc-laptop-requirements-urdu",
