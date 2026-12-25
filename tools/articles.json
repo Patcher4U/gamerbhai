@@ -12816,38 +12816,73 @@
   "lang": "ur",
   "date": "2026-11-25",
   "emoji": "🏷️",
-  "title": "GTA 6 Pakistan aur India Mein Kitne ka Hai? (PKR aur INR Price)",
+  "title": "GTA 6 Pakistan aur India Mein Kitne ka Hai? Dukan aur Store ke Asal Prices (PKR aur INR)",
   "seo": "GTA 6 Price Pakistan aur India (PKR / INR)",
-  "desc": "GTA 6 ki qeemat Pakistan aur India mein: Standard takreeban PKR 22,125 / INR 7,430, Ultimate PKR 27,657 / INR 9,288 (22 Nov 2026 ke exchange rate par).",
-  "lead": "Sab se zyada poocha jaane wala sawal: GTA 6 kitne ka hai? Yahan dollar price ko rupees mein badal kar bataya gaya hai. Store ki asal qeemat thori alag ho sakti hai.",
+  "desc": "GTA 6 Pakistan mein kitne ka hai? Online store aur dukan ke asal prices, India ka official price ₹5,999, aur dhoke se bachne ka tareeqa, Roman Urdu mein.",
+  "lead": "Pakistan mein GTA 6 ki koi official qeemat nahi, kyun ke PlayStation aur Xbox ka yahan apna store hi nahi hai. India mein hai: ₹5,999. Yeh hain asal prices, aur khareedne ka mehfooz tareeqa.",
   "sections": [
    [
-    "Dollar mein price",
-    "Standard Edition <b>$79.99</b> aur Ultimate Edition <b>$99.99</b> (US price). Game sirf <b>PS5 aur Xbox Series X|S</b> par hai, PC version abhi announce nahi hua."
+    "Pakistan mein qeemat",
+    "<table><tr><th>Kahan se</th><th>Standard</th><th>Ultimate</th></tr><tr><td>US store</td><td>$79.99, yani Rs 22,100</td><td>$99.99, yani Rs 27,700</td></tr><tr><td>UAE store</td><td>AED 299, yani Rs 22,500</td><td>AED 374, yani Rs 28,200</td></tr><tr><td>Game Store Islamabad (PS5)</td><td>Rs 23,500</td><td>–</td></tr></table><p>Hisaab 21 December ke rate se hai, 1 dollar = Rs 276.70. Foreign payment par bank alag se tax bhi kaat sakta hai. Mega Games par Rs 22,800 likha tha, lekin NeemoPani ne November mein check kiya to wahan khatam ho chuka tha.</p>"
    ],
    [
-    "Pakistan (PKR)",
-    "Standard takreeban <b>PKR 22,125</b>, Ultimate takreeban <b>PKR 27,657</b> (22 November 2026 ke exchange rate par). Poori detail: <a href=\"gta-6-price-in-pakistan\">GTA 6 price in Pakistan</a>."
+    "India mein qeemat",
+    "<table><tr><th>Edition</th><th>PlayStation aur Xbox store</th></tr><tr><td>Standard</td><td><b>₹5,999</b></td></tr><tr><td>Ultimate</td><td><b>₹7,499</b></td></tr></table><p>Amazon India par dabbe wala version bhi 25 December ko ₹5,999 ka tha. Dollar ko seedha rupees mein badlein to ₹7,400 banta hai, yani India mein game asal mein sasta hai.</p>"
    ],
    [
-    "India (INR)",
-    "Standard takreeban <b>INR 7,430</b>, Ultimate takreeban <b>INR 9,288</b> (22 November 2026 ke rate par). Detail: <a href=\"gta-6-price-in-india\">GTA 6 price in India</a>."
+    "Dabbe mein disc nahi hoti",
+    "GTA 6 ke box mein sirf <b>download code</b> hota hai. Code aik dafa use ho gaya to khatam. Is liye agar koi aap ko \"used GTA 6 disc\" bech raha hai to woh dhoka hai."
    ],
    [
-    "Sasta kaise khareedein",
-    "PlayStation Store / Microsoft Store ki sales dekhein, aur sirf bharosemand stores se gift cards ya keys lein. 'Free GTA 6' ya 'GTA 6 PC download' wali sites scam hain."
+    "Pakistan se kaise khareedein?",
+    "<ol><li>Pehle dekhein ke aap ka PlayStation ya Xbox account kis mulk ka hai. PlayStation par yeh baad mein badla nahi ja sakta</li><li>Usi mulk ka <b>gift card</b> lein. US account ke liye US card, UAE account ke liye UAE card</li><li>Ya bank se kahein ke aap ke card par international payment khol de</li><li>Dukan se code le rahe hain to pehle poochein ke woh kis region ka hai</li></ol>"
    ],
    [
-    "Doosre mulk",
-    "Bangladesh, UAE, Saudi Arabia aur 20+ mulkon ki qeemat: <a href=\"countries\">countries page</a>."
+    "In cheezon se bachein",
+    "<ul><li><b>Shared account ya \"GTA 6 ID\".</b> NeemoPani ke mutabiq aise account aksar ban ho jate hain ya chalna band ho jate hain</li><li><b>PC ya mobile version.</b> Abhi hai hi nahi, sirf PS5 aur Xbox Series X|S par hai</li><li><b>Aadhi qeemat ka code</b> WhatsApp ya Facebook par. Paise gaye to wapas nahi aate</li></ul>"
+   ],
+   [
+    "Kya aur sasta hoga?",
+    "America mein kuch waqt ke liye $69.99 ka ho chuka hai: <a href=\"gta-6-price-cut-urdu\">pehli price cut ki haqeeqat</a>.<p>Aur dekhein: <a href=\"gta-6-price-in-pakistan\">Pakistan ka aaj ka rate (English)</a> · <a href=\"countries\">har mulk ki qeemat</a> · <a href=\"new-ps5-setup-urdu\">naya PS5 kaise set karein</a></p>"
    ]
   ],
   "sources": [
    [
-    "GamerBhai price pages (exchange rate 22 Nov 2026)",
-    "https://gamerbhai.com/countries"
+    "NeemoPani: GTA 6 price in Pakistan",
+    "https://neemopani.com/gta-6-price-in-pakistan/"
+   ],
+   [
+    "Game Store Islamabad: GTA 6 PS5",
+    "https://gamestoreisb.com/product-details/grand-theft-auto-vi-gta-6-ps5"
+   ],
+   [
+    "TechPrice.pk: boxed version has a code",
+    "https://techprice.pk/gta-6-price-in-pakistan/"
+   ],
+   [
+    "Money Saving Deals: GTA 6 price in India",
+    "https://moneysavingdeals.in/guides/gta-6-price-in-india/"
+   ],
+   [
+    "Munder Difflin: editions and store prices",
+    "https://munderdiffl.in/blog/gta-6-editions-price/"
    ]
-  ]
+  ],
+  "faq": [
+   [
+    "GTA 6 Pakistan mein kitne ka hai?",
+    "Standard Edition taqreeban Rs 22,100 se Rs 23,500 tak, is hisaab se ke aap kahan se lete hain."
+   ],
+   [
+    "GTA 6 India mein kitne ka hai?",
+    "PlayStation aur Xbox store par Standard ₹5,999 aur Ultimate ₹7,499."
+   ],
+   [
+    "Kya GTA 6 ki disc milti hai?",
+    "Nahi. Dabbe mein sirf download code hota hai."
+   ]
+  ],
+  "updated": "2026-12-25"
  },
  {
   "slug": "gta-6-pc-par-kab-aayega",
