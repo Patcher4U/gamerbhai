@@ -6563,14 +6563,22 @@
   "date": "2026-12-25",
   "emoji": "👑",
   "cat": "Movies",
-  "title": "King Box Office Collection: Day 1 Worldwide Total, Compared With Jawan and Pathaan",
-  "seo": "King Box Office Collection: Day 1 Worldwide",
-  "desc": "King earned ₹49.25 crore net in India and ₹99.05 crore worldwide on day one. How that compares with Jawan, Pathaan and the biggest openings of 2026.",
-  "lead": "Shah Rukh Khan's King almost reached ₹100 crore around the world on its first day. Here are the numbers, what they mean, and how they compare with his other films.",
+  "title": "King Box Office Collection: Day 2, Worldwide Total and the Comparison With Jawan",
+  "seo": "King Box Office Collection: Day 2 Worldwide",
+  "desc": "King made ₹45.25 crore net in India on day 2 and ₹188.30 crore worldwide in two days. How that compares with Jawan, and why a shorter cut is coming.",
+  "lead": "Shah Rukh Khan's King has made ₹188.30 crore around the world in two days. Christmas Day brought in a little less than the opening day. Here are the numbers and what they mean.",
   "sections": [
    [
-    "King on its first day",
-    "<table><tr><th>What</th><th>Thursday 24 December</th></tr><tr><td><b>India, net</b></td><td><b>₹49.25 crore</b></td></tr><tr><td>India, gross</td><td>₹59.05 crore</td></tr><tr><td>Other countries</td><td>₹40 crore</td></tr><tr><td><b>Worldwide, gross</b></td><td><b>₹99.05 crore</b></td></tr><tr><td>Tickets sold in India</td><td>about 19.68 lakh</td></tr><tr><td>Shows in India</td><td>18,232</td></tr></table><p>Net means without tax, gross means with tax. The numbers come from the tracker Sacnilk. The studio can publish its own figure, which may be different.</p>"
+    "How much has King earned?",
+    "<table><tr><th>Day</th><th>India, net</th><th>Worldwide, gross</th></tr><tr><td>Thursday 24 December</td><td>₹49.25 crore</td><td>₹99.05 crore</td></tr><tr><td>Friday 25 December</td><td>₹45.25 crore</td><td>₹89.25 crore</td></tr><tr><td><b>Total</b></td><td><b>₹94.50 crore</b></td><td><b>₹188.30 crore</b></td></tr></table><p>Net means without tax, gross means with tax. The total is made up of ₹113.30 crore gross in India and ₹75 crore in other countries. About 37.4 lakh tickets have been sold in India.</p><p>The numbers come from the tracker Sacnilk and can still change a little. The studio can publish its own figure, which may be different.</p>"
+   ],
+   [
+    "Is the second day good or bad?",
+    "<p>King earned about 8% less than on Thursday, although 25 December was a holiday. The morning was the weak part: only 24% of the seats for the Hindi version were taken. In the evening it was 64%.</p><p>Jawan lost more on its second day, but from a much higher level:</p><table><tr><th>Film</th><th>Day 1, net</th><th>Day 2, net</th></tr><tr><td>Jawan (2023)</td><td>₹75 crore</td><td>₹53.23 crore</td></tr><tr><td>King (2026)</td><td>₹49.25 crore</td><td>₹45.25 crore</td></tr></table><p>After two days, Jawan had ₹128.23 crore net in India. King has ₹94.50 crore.</p>"
+   ],
+   [
+    "Is a shorter version of King coming?",
+    "<p>It looks like it, but the studio has not confirmed it. Bollywood Hungama reports that director Siddharth Anand is cutting 15 to 17 minutes, because many viewers found the film too long. It runs for about 3 hours and 17 minutes now.</p><p>The new version should also have some better effects. It is expected in cinemas from <b>Sunday 27 December</b>. The Indian film board has to approve it first, so the day can change.</p>"
    ],
    [
     "Shah Rukh Khan's biggest first days",
@@ -6581,12 +6589,12 @@
     "In Hindi alone, King made ₹48.25 crore. That is less than Dhurandhar 2 (₹99.10 crore) and Drishyam 3 (₹62 crore), and slightly more than Ramayana (₹47.50 crore).<p>If you count every language, Ramayana is ahead too, with about ₹65 crore on its first day. King was shown in Tamil and Telugu as well, but those two versions brought in only ₹1 crore together.</p>"
    ],
    [
-    "How full were the cinemas?",
-    "Outlook India reports that 51% of the seats for the Hindi version were taken on average. Kolkata reached 73% and Hyderabad 68.5%."
+    "Where are the cinemas full?",
+    "<p>On the second day, 52% of the seats for the Hindi version were taken on average. Chennai was the fullest with 75%, then Kolkata with 72% and Hyderabad with 64%. Surat was the emptiest big city with 23%.</p>"
    ],
    [
     "Is King a hit?",
-    "It is too early to say. The start is strong, but NewsX describes the reactions of critics and viewers as mixed. The makers have not said what the film cost. Some reports speak of ₹400 to 450 crore, which is not confirmed.<p>King opened on a Thursday, so its first weekend is four days long. The total after Sunday 27 December will tell us much more.</p>"
+    "<p>It is too early to say. The start is strong, but NewsX describes the reactions of critics and viewers as mixed. The makers have not said what the film cost. Some reports speak of ₹400 to 450 crore, which is not confirmed.</p><p>King opened on a Thursday, so its first weekend is four days long. The total after Sunday 27 December will tell us much more.</p>"
    ],
    [
     "More about King",
@@ -6595,19 +6603,35 @@
   ],
   "faq": [
    [
-    "How much did King earn on day 1?",
-    "₹49.25 crore net in India and ₹99.05 crore gross worldwide, according to Sacnilk."
+    "How much did King earn in two days?",
+    "₹94.50 crore net in India and ₹188.30 crore gross worldwide, according to Sacnilk."
+   ],
+   [
+    "How much did King earn on day 2?",
+    "₹45.25 crore net in India on Christmas Day. That is about 8% less than on the first day."
    ],
    [
     "Did King beat Pathaan on the first day?",
     "No. Pathaan opened with ₹57 crore net in India, King with ₹49.25 crore."
    ],
    [
-    "When does the day 2 number come out?",
-    "Day 2 is Christmas Day. The more exact figure for a day usually appears the next morning, so on Saturday 26 December."
+    "Is there a shorter version of King?",
+    "Reports say that a version 15 to 17 minutes shorter comes on 27 December. The studio has not confirmed it."
    ]
   ],
   "sources": [
+   [
+    "Sacnilk: King, day 2",
+    "https://www.sacnilk.com/quicknews/King_2026_Box_Office_Collection_Day_2"
+   ],
+   [
+    "Sacnilk: Jawan, day 2 (for comparison)",
+    "https://www.sacnilk.com/quicknews/Jawan_2023_Box_Office_Collection_Day_2"
+   ],
+   [
+    "Gulf News: a shorter version of King",
+    "https://gulfnews.com/entertainment/shah-rukh-khans-king-to-be-trimmed-by-15-17-minutes-vfx-shots-to-be-improved-1.500795855"
+   ],
    [
     "Outlook India: King, day one",
     "https://www.outlookindia.com/art-entertainment/king-box-office-collection-day-1-shah-rukh-khan-opens-at-4925-crore-beats-happy-new-year"
@@ -6615,12 +6639,9 @@
    [
     "NewsX: King, day one worldwide",
     "https://www.newsx.com/entertainment/king-box-office-collection-day-1-shah-rukh-khans-film-nears-rs-100-crore-worldwide-but-falls-short-of-pathaan-and-jawan-301069/"
-   ],
-   [
-    "Sacnilk: King box office, day by day",
-    "https://www.sacnilk.com/big-release/King_2026"
    ]
-  ]
+  ],
+  "updated": "2026-12-25"
  },
  {
   "slug": "king-box-office-urdu",
@@ -6628,14 +6649,22 @@
   "emoji": "💰",
   "cat": "Movies",
   "lang": "ur",
-  "title": "King Movie Ki Kamai: Pehle Din Kitne Crore? Jawan Aur Pathaan Se Muqabla (Roman Urdu)",
-  "seo": "King Movie Box Office Day 1 (Roman Urdu)",
-  "desc": "Shah Rukh Khan ki King ne pehle din India mein ₹49.25 crore aur puri duniya mein ₹99.05 crore kamaye. Jawan aur Pathaan se muqabla, Roman Urdu mein.",
-  "lead": "Shah Rukh Khan ki King pehle hi din puri duniya mein ₹100 crore ke qareeb pahunch gayi. Yeh hain asli numbers, aur yeh ke Jawan aur Pathaan ke muqable mein film kahan khari hai.",
+  "title": "King Movie Ki Kamai: Do Din Mein Kitne Crore? Jawan Se Muqabla (Roman Urdu)",
+  "seo": "King Movie Box Office Day 2 (Roman Urdu)",
+  "desc": "Shah Rukh Khan ki King ne do din mein India mein ₹94.50 crore aur puri duniya mein ₹188.30 crore kamaye. Jawan se muqabla aur choti version ki khabar.",
+  "lead": "Shah Rukh Khan ki King ne do din mein puri duniya mein ₹188.30 crore kama liye hain. Christmas ke din kamai pehle din se thori kam rahi. Yeh hain asli numbers.",
   "sections": [
    [
-    "Pehle din ki kamai",
-    "<table><tr><th>Kahan</th><th>Jumeraat 24 December</th></tr><tr><td><b>India (net)</b></td><td><b>₹49.25 crore</b></td></tr><tr><td>India (gross)</td><td>₹59.05 crore</td></tr><tr><td>Baqi mulk</td><td>₹40 crore</td></tr><tr><td><b>Puri duniya</b></td><td><b>₹99.05 crore</b></td></tr></table><p>Net ka matlab tax ke baghair, gross ka matlab tax ke saath. Yeh numbers Sacnilk ke hain. India mein taqreeban 19.68 lakh ticket bike.</p>"
+    "Do din ki kamai",
+    "<table><tr><th>Din</th><th>India (net)</th><th>Puri duniya (gross)</th></tr><tr><td>Jumeraat 24 December</td><td>₹49.25 crore</td><td>₹99.05 crore</td></tr><tr><td>Juma 25 December</td><td>₹45.25 crore</td><td>₹89.25 crore</td></tr><tr><td><b>Total</b></td><td><b>₹94.50 crore</b></td><td><b>₹188.30 crore</b></td></tr></table><p>Net ka matlab tax ke baghair, gross ka matlab tax ke saath. Yeh numbers Sacnilk ke hain aur thore bohat badal sakte hain. India mein ab tak taqreeban 37.4 lakh ticket bike hain.</p>"
+   ],
+   [
+    "Doosra din acha tha ya bura?",
+    "<p>Chutti ke bawajood kamai taqreeban 8% kam hui. Subah ke shows khali rahe: Hindi version ki sirf 24% seats bhari thin. Shaam ko yeh 64% tak pahunch gayi.</p><p>Jawan ne do din mein India mein ₹128.23 crore net kamaye thay, King ne ₹94.50 crore.</p>"
+   ],
+   [
+    "Kya King ki choti version aa rahi hai?",
+    "<p>Bollywood Hungama ke mutabiq director Siddharth Anand film se 15 se 17 minute kaat rahe hain, kyun ke bohat logon ko film lambi lagi. Abhi yeh taqreeban 3 ghante 17 minute ki hai. Nayi version <b>Itwar 27 December</b> se cinemas mein aa sakti hai. Studio ne abhi tasdeeq nahi ki.</p>"
    ],
    [
     "Shah Rukh Khan ki sab se bari opening",
@@ -6656,8 +6685,12 @@
   ],
   "faq": [
    [
-    "King ne pehle din kitna kamaya?",
-    "India mein ₹49.25 crore net aur puri duniya mein ₹99.05 crore, Sacnilk ke mutabiq."
+    "King ne do din mein kitna kamaya?",
+    "India mein ₹94.50 crore net aur puri duniya mein ₹188.30 crore gross, Sacnilk ke mutabiq."
+   ],
+   [
+    "Doosre din King ne kitna kamaya?",
+    "India mein ₹45.25 crore net. Yeh pehle din se taqreeban 8% kam hai."
    ],
    [
     "Kya King ne Pathaan ka record tora?",
@@ -6666,18 +6699,27 @@
   ],
   "sources": [
    [
+    "Sacnilk: King, day 2",
+    "https://www.sacnilk.com/quicknews/King_2026_Box_Office_Collection_Day_2"
+   ],
+   [
+    "Sacnilk: Jawan, day 2 (for comparison)",
+    "https://www.sacnilk.com/quicknews/Jawan_2023_Box_Office_Collection_Day_2"
+   ],
+   [
+    "Gulf News: a shorter version of King",
+    "https://gulfnews.com/entertainment/shah-rukh-khans-king-to-be-trimmed-by-15-17-minutes-vfx-shots-to-be-improved-1.500795855"
+   ],
+   [
     "Outlook India: King, day one",
     "https://www.outlookindia.com/art-entertainment/king-box-office-collection-day-1-shah-rukh-khan-opens-at-4925-crore-beats-happy-new-year"
    ],
    [
     "NewsX: King, day one worldwide",
     "https://www.newsx.com/entertainment/king-box-office-collection-day-1-shah-rukh-khans-film-nears-rs-100-crore-worldwide-but-falls-short-of-pathaan-and-jawan-301069/"
-   ],
-   [
-    "Sacnilk: King box office, day by day",
-    "https://www.sacnilk.com/big-release/King_2026"
    ]
-  ]
+  ],
+  "updated": "2026-12-25"
  },
  {
   "slug": "gta-6-best-ending-guide",
@@ -12736,7 +12778,7 @@
   "sections": [
    [
     "Quick facts",
-    "<ul><li><b>Release date:</b> Thursday 24 December 2026</li><li><b>Director:</b> Siddharth Anand, who also made Pathaan</li><li><b>Runtime:</b> about 3 hours 17 minutes</li><li><b>Indian certificate:</b> U/A 16+, so under-16s need a parent's guidance</li><li><b>Languages:</b> Hindi, with Tamil and Telugu versions</li><li><b>Music:</b> Sachin-Jigar</li></ul>"
+    "<ul><li><b>Release date:</b> Thursday 24 December 2026</li><li><b>Director:</b> Siddharth Anand, who also made Pathaan</li><li><b>Runtime:</b> about 3 hours 17 minutes. A <a href=\"king-box-office-collection\">shorter version</a> is reported for 27 December</li><li><b>Indian certificate:</b> U/A 16+, so under-16s need a parent's guidance</li><li><b>Languages:</b> Hindi, with Tamil and Telugu versions</li><li><b>Music:</b> Sachin-Jigar</li></ul>"
    ],
    [
     "What is King about?",
@@ -12838,7 +12880,7 @@
   "sections": [
    [
     "Mukhtasar jawab",
-    "<ul><li><b>Release:</b> jumeraat, 24 December 2026</li><li><b>Director:</b> Siddharth Anand (Pathaan wale)</li><li><b>Runtime:</b> taqreeban 3 ghante 17 minute</li><li><b>Certificate (India):</b> U/A 16+</li><li><b>Zubaan:</b> Hindi, Tamil aur Telugu</li></ul>"
+    "<ul><li><b>Release:</b> jumeraat, 24 December 2026</li><li><b>Director:</b> Siddharth Anand (Pathaan wale)</li><li><b>Runtime:</b> taqreeban 3 ghante 17 minute. 27 December se <a href=\"king-box-office-urdu\">choti version</a> ki khabar hai</li><li><b>Certificate (India):</b> U/A 16+</li><li><b>Zubaan:</b> Hindi, Tamil aur Telugu</li></ul>"
    ],
    [
     "Kahani kya hai?",
