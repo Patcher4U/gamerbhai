@@ -8385,11 +8385,15 @@
   "sections": [
    [
     "What is happening?",
-    "On 22 December 2026 Sony reportedly emailed players, asking them to turn on a passkey and to watch for fake messages and suspicious QR codes. It follows reports of <b>social engineering</b>. That means the thief does not guess your password. They contact support, pretend to be you, and use details such as an old transaction number as proof."
+    "On 22 December 2026 Sony reportedly emailed players, asking them to turn on a passkey and to watch for fake messages and suspicious QR codes. It follows reports of <b>social engineering</b>. That means the thief does not guess your password. They contact support, pretend to be you, and use details such as an old transaction number as proof.<p>One case shows why this matters. YouTuber SpawnPoiint said on 17 December that he lost his account although he had both 2-step verification and a passkey. Sony has not confirmed how it was done.</p>"
    ],
    [
     "Do this first",
     "<ul><li>Turn on a passkey or 2-step verification</li><li>Never post screenshots of receipts, order numbers or your console's serial number</li><li>Remove saved cards you do not need, so a thief cannot spend your money</li><li>Use a different password for your email, because whoever controls your email can reset your PSN password</li><li>Write down your console's serial number and keep it private, in case you must prove the account is yours</li></ul>"
+   ],
+   [
+    "How to turn on a passkey",
+    "<ol><li>On your PS5, open <b>Settings &gt; Users and Accounts &gt; Account &gt; Security &gt; Sign in with Passkey</b></li><li>Scan the QR code with the camera of your phone</li><li>Choose <b>Create a Passkey</b> and confirm with your fingerprint, face or screen lock</li></ol><p>Your phone needs iOS 16, Android 9 or newer. You can also do it in a browser, on the Security page of your account. If you lose the phone, another device that shares your passkeys, such as an iPad with the same Apple account, can still sign you in.</p>"
    ],
    [
     "How to turn on 2-step verification on PS5",
@@ -8397,7 +8401,7 @@
    ],
    [
     "Passkey or 2-step verification?",
-    "You use one or the other. A passkey replaces your password with your phone's fingerprint, face or PIN, so there is no password to steal through a fake website. Sony recommends it. One thing to know is that its extra password check at checkout does not work with passkeys."
+    "Sony presents them as alternatives. A passkey replaces your password with your phone's fingerprint, face or PIN, so there is no password to steal through a fake website. Sony recommends it. One thing to know is that its extra password check at checkout does not work with passkeys."
    ],
    [
     "Does a passkey stop every attack?",
@@ -8419,7 +8423,7 @@
    ],
    [
     "Can I use a passkey and 2-step verification together?",
-    "Sony describes passkeys as an alternative to 2-step verification, so you use one of them."
+    "Sony describes passkeys as an alternative to 2-step verification. One YouTuber who lost his account says he had both switched on."
    ]
   ],
   "sources": [
@@ -8438,8 +8442,17 @@
    [
     "Pasquale Pillitteri: support desk and passkeys",
     "https://pasqualepillitteri.it/en/news/45079/playstation-account-hacked-support-passkey"
+   ],
+   [
+    "PlayStation: sign in with a passkey",
+    "https://www.playstation.com/en-us/support/account/set-up-passkey/"
+   ],
+   [
+    "The Escapist: account stolen with a transaction number",
+    "https://www.escapistmagazine.com/news-playstation-hack-transaction-id/"
    ]
-  ]
+  ],
+  "updated": "2026-12-25"
  },
  {
   "slug": "psn-account-security-urdu",
@@ -8447,36 +8460,48 @@
   "emoji": "🔐",
   "cat": "Games",
   "lang": "ur",
-  "title": "PSN Account Hack Hone Se Kaise Bachayein? Sony Ki Warning Aur Asaan Setting (Roman Urdu)",
+  "title": "PSN Account Hack Hone Se Kaise Bachayein? Passkey, 2-Step Aur Backup Codes (Roman Urdu)",
   "seo": "PSN Account Kaise Bachayein? (Roman Urdu)",
-  "desc": "Sony PS5 players ko security ki email bhej raha hai. PSN account chori hone se bachane ke liye 2-step verification ki setting – asaan Roman Urdu mein.",
-  "lead": "Kai players ke PSN account chori hone ki khabrein hain, aur Sony ab players ko email bhej kar khabardar kar raha hai. Apna account mehfooz karne ka tareeqa yeh hai.",
+  "desc": "PSN account ko chori se kaise bachayein? Passkey aur 2-step verification ki setting, backup codes, aur account haath se nikal jaye to kya karein.",
+  "lead": "December mein kai PSN accounts chori hone ki khabrein aayin, aur 22 December ko Sony ne khud players ko khabardar kiya. Das minute nikal kar yeh settings kar lein.",
   "sections": [
    [
-    "Masla kya hai?",
-    "Chor aap ka password nahi torta. Woh support walon se aap ban kar baat karta hai, aur saboot ke taur par purani receipt ya transaction number deta hai. Is liye receipt ka screenshot kabhi share na karein."
+    "Account chori kaise hota hai?",
+    "<p>Aksar chor password nahi torta. Woh PlayStation support se aap ban kar baat karta hai, aur kisi purani khareedari ka transaction number saboot ke taur par deta hai. YouTuber SpawnPoiint ne 17 December ko bataya ke un ka account 2-step verification aur passkey dono ke bawajood chala gaya. Sony ne is tareeqe ki tasdeeq nahi ki.</p><p><b>Is liye sab se zaroori baat:</b> receipt, order number ya console ka serial number kisi ko na dikhayein, screenshot mein bhi nahi.</p>"
    ],
    [
-    "PS5 par 2-step verification kaise lagayein?",
-    "<ol><li><b>Settings &gt; Users and Accounts &gt; Security</b> kholein</li><li><b>2-Step Verification</b> chunein</li><li>Authenticator app ya SMS chunein</li><li>Jo code aaye woh likhein</li><li><b>Backup codes</b> kaghaz par likh kar mehfooz rakhein</li></ol>"
+    "Passkey kaise lagayein?",
+    "<p>Passkey mein password ki jagah aap ka fingerprint, chehra ya phone ka lock kaam karta hai. Is liye nakli website par likhne ke liye koi password hi nahi hota.</p><ol><li>PS5 par <b>Settings &gt; Users and Accounts &gt; Account &gt; Security &gt; Sign in with Passkey</b> kholein</li><li>Screen par aane wala QR code apne phone ke camera se scan karein</li><li><b>Create a Passkey</b> dabayein aur phone par tasdeeq karein</li></ol><p>Phone mein iOS 16, Android 9 ya is se naya version hona chahiye.</p>"
    ],
    [
-    "Yeh bhi karein",
-    "<ul><li>Jo card istemal nahi karte, usay account se hata dein</li><li>Email ka password PSN se alag rakhein</li><li>Verification code kisi ko na dein, chahe woh khud ko Sony ka kahe</li><li>Message mein aaye QR code ya login link ko na kholein</li></ul>"
+    "Passkey nahi chahiye? To 2-step verification",
+    "<ol><li><b>Settings &gt; Users and Accounts &gt; Security &gt; 2-Step Verification</b> kholein</li><li>Authenticator App chunein, ya phir Text Message</li><li>Phone par aaya code likhein aur <b>Activate</b> dabayein. Code 10 minute tak chalta hai</li><li>Sab <b>backup codes</b> kaghaz par likh lein. 10 codes milte hain aur har aik sirf aik dafa chalta hai</li></ol>"
    ],
    [
-    "Passkey kya hai?",
-    "Passkey mein password ki jagah phone ka fingerprint, face ya PIN chalta hai. Sony isi ka mashwara deta hai. Yeh nakli website se bachata hai, lekin support wale fraud se poori tarah nahi, is liye receipts phir bhi chhupa kar rakhein.<p>English: <a href=\"psn-account-security-warning\">PSN security guide</a> · <a href=\"articles#games\">aur games articles</a></p>"
+    "Yeh ghaltiyan na karein",
+    "<ul><li>Kisi ka bheja hua QR code scan na karein, chahe muft voucher ka wada ho</li><li>Email ka password PSN se alag rakhein. Email chali gayi to chor PSN ka password bhi badal sakta hai</li><li>Internet cafe ya kisi aur ke console par login kiya ho to khelne ke baad sign out karein</li><li>Account kisi ke saath share na karein. Yeh Sony ke qawaneen ke khilaf hai</li><li>Muft wallet balance dene wali websites par apni details na likhein</li></ul>"
+   ],
+   [
+    "Account haath se nikal gaya?",
+    "<ol><li>Fauran PlayStation ki official website se Support ko batayein</li><li>Apni email ka password badlein</li><li>Card save tha to bank ko phone karein</li><li>Console ka serial number paas rakhein. Support aap se malik hone ka saboot maang sakta hai</li></ol><p><b>Phone gum ho gaya?</b> Website par login karte waqt <b>Trouble Receiving Code?</b> dabayein aur backup code likhein. Phir 2-step verification band kar ke naye phone par dobara lagayein.</p>"
+   ],
+   [
+    "Yeh bhi parhein",
+    "<p><a href=\"new-ps5-setup-urdu\">Naya PS5 kaise set karein</a> · <a href=\"gta-6-kitne-ka-hai-pakistan-india\">GTA 6 kahan se khareedein</a> · English: <a href=\"psn-account-security-warning\">PSN security guide</a></p>"
    ]
   ],
   "faq": [
    [
     "PSN account hack ho jaye to kya karein?",
-    "Fauran PlayStation ki official website se support se raabta karein, email ka password badlein, aur card save tha to bank ko batayein."
+    "Fauran official website se PlayStation Support se raabta karein, email ka password badlein aur bank ko batayein."
    ],
    [
-    "Kya Sony code maangta hai?",
-    "Apna password ya verification code kisi ko na dein, chahe message Sony ke naam se ho."
+    "Passkey behtar hai ya 2-step verification?",
+    "Sony passkey ko tez aur mehfooz tareeqa kehta hai. Dono mein se aik zaroor lagayein."
+   ],
+   [
+    "Phone gum ho jaye to PSN mein login kaise karein?",
+    "Backup code se. Woh bhi na ho to PlayStation Support se raabta karna parega."
    ]
   ],
   "sources": [
@@ -8485,14 +8510,23 @@
     "https://www.playstation.com/en-us/support/account/2sv-psn-login/"
    ],
    [
+    "PlayStation: sign in with a passkey",
+    "https://www.playstation.com/en-us/support/account/set-up-passkey/"
+   ],
+   [
     "PlayStation: security best practices",
     "https://www.playstation.com/en-us/support/account/security-best-practice/"
    ],
    [
-    "GamerPapers: Sony's security warning",
-    "https://en.gamerpapers.com/ps5-account-hijacks-sony-security-warning-players/"
+    "PlayStation: help with 2-step verification",
+    "https://www.playstation.com/en-us/support/account/2sv-issues-psn/"
+   ],
+   [
+    "The Escapist: account stolen with a transaction number",
+    "https://www.escapistmagazine.com/news-playstation-hack-transaction-id/"
    ]
-  ]
+  ],
+  "updated": "2026-12-25"
  },
  {
   "slug": "roblox-ftc-lawsuit-explained",
