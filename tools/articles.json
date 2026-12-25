@@ -14134,46 +14134,77 @@
   "slug": "gta-5-enhanced-vs-legacy",
   "date": "2026-11-29",
   "emoji": "🆚",
-  "title": "GTA 5 Enhanced vs Legacy on PC: Which One Should You Play?",
-  "seo": "GTA 5 Enhanced vs Legacy",
-  "desc": "GTA 5 Enhanced vs Legacy on PC: what's different, whether the upgrade is free, how GTA Online character migration works (one time only) and which version to choose.",
-  "lead": "Two GTA 5 icons in your library? Here's what each one is and which you should launch.",
+  "title": "GTA 5 Enhanced vs Legacy on PC: Differences, Requirements and Which One to Play",
+  "seo": "GTA 5 Enhanced vs Legacy: Which One to Play?",
+  "desc": "GTA 5 has two PC versions. What Enhanced adds, the PC you need for each, how to move your save and Online character, and which one is better for mods.",
+  "lead": "Two GTA 5 icons in your library? Start Enhanced if your PC has an SSD and a graphics card with at least 4 GB. Stay on Legacy if it does not, or if you use a lot of mods. Here is why.",
   "sections": [
    [
-    "What's the difference?",
-    "<b>Enhanced</b> is the upgraded version with the next-gen features from PS5 and Xbox Series X|S, newer graphics options and faster loading. <b>Legacy</b> is the original 2015 PC version. Both stay in your library side by side."
+    "Which one is right for you?",
+    "<table><tr><th>Your situation</th><th>Play this</th></tr><tr><td>4 GB graphics card, 8 GB RAM and an SSD</td><td><b>Enhanced</b></td></tr><tr><td>An older PC, or no SSD</td><td><b>Legacy</b></td></tr><tr><td>Many story mods</td><td><b>Legacy</b></td></tr><tr><td>A FiveM roleplay server</td><td>The version your server uses. Many are still on Legacy</td></tr><tr><td>Steam Deck</td><td>Legacy, and only the story. GTA Online does not run there</td></tr></table>"
    ],
    [
-    "Is the upgrade free?",
-    "Yes, for people who own GTA 5 on PC – the Enhanced version is added for free."
+    "What is the difference?",
+    "<table><tr><th></th><th>Enhanced</th><th>Legacy</th></tr><tr><td>Released on PC</td><td>4 March 2025</td><td>2015</td></tr><tr><td>Ray tracing, DLSS, FSR</td><td>Yes</td><td>No</td></tr><tr><td>Loading</td><td>Much faster with an SSD</td><td>Slower</td></tr><tr><td>Hao's Special Works cars</td><td>Yes</td><td>No</td></tr><tr><td>GTA+ membership</td><td>Yes</td><td>No</td></tr></table><p>The story is the same in both.</p>"
    ],
    [
-    "GTA Online character migration",
-    "You can move your GTA Online character and progress from Legacy to Enhanced, but <b>only once and it can't be undone</b>. After migrating, Legacy and Enhanced progress are separate."
+    "What PC do you need?",
+    "<table><tr><th>Minimum</th><th>Enhanced</th><th>Legacy</th></tr><tr><td>Processor</td><td>Core i7-4770 or FX-9590</td><td>Core 2 Quad Q6600 or Phenom 9850</td></tr><tr><td>Graphics</td><td>GTX 1630 or RX 6400, 4 GB</td><td>9800 GT or HD 4870, 1 GB</td></tr><tr><td>RAM</td><td>8 GB</td><td>4 GB</td></tr><tr><td>Storage</td><td>105 GB on an SSD</td><td>125 GB</td></tr></table><p>To keep both installed you need about 230 GB. For high settings, Enhanced recommends 16 GB of RAM and an RTX 3060 or RX 6600 XT. More: <a href=\"gta-5-pc-system-requirements\">GTA 5 system requirements</a>.</p>"
    ],
    [
-    "Can Legacy and Enhanced players play together?",
-    "No. They use separate GTA Online sessions, so you and your friends should all pick the same version."
+    "Is Enhanced free?",
+    "Yes, for everyone who already owns GTA 5 on PC, whether on Steam, Epic or the Rockstar launcher. We found no deadline. If you buy the game on Steam today, you get both versions."
    ],
    [
-    "GTA+",
-    "GTA+ membership benefits are not available in GTA Online Legacy on PC."
+    "How to move your story save",
+    "<ol><li>Start <b>Legacy</b>, open the pause menu, choose Game and then <b>Upload Save Game</b></li><li>Start <b>Enhanced</b>, open the same menu and choose <b>Download Save Game</b></li><li>Confirm. The story save you already have in Enhanced is replaced</li></ol><p>You can move one save. GTA Playbook says the upload is kept for 90 days.</p>"
    ],
    [
-    "Which should I choose?",
-    "Pick <b>Enhanced</b> if your PC meets its requirements – it looks and loads better and gets GTA+. Pick <b>Legacy</b> only if your PC or laptop is too old. Specs: <a href=\"gta-5-pc-system-requirements\">GTA 5 PC system requirements</a>."
+    "How to move your GTA Online character",
+    "Enhanced asks you the first time you go online. You can also find <b>Migrate Profile</b> in the pause menu under Online. Read this before you press it:<ul><li>It works <b>only once</b> and cannot be undone</li><li>Anything you already have online in Enhanced is overwritten</li><li>Your Legacy character stays, but the two no longer share progress</li><li>Characters from PlayStation or Xbox cannot be moved to PC</li></ul>"
+   ],
+   [
+    "Can you play with friends on the other version?",
+    "No. Enhanced and Legacy use separate sessions. Agree with your friends on one version before you move your character."
+   ],
+   [
+    "Do mods work on Enhanced?",
+    "Some do. GTA Playbook says that Script Hook V supports it, but many mods still make it crash. FiveM for Enhanced has been in early access since 21 July 2026 and is a separate download. Use mods only in the story or on FiveM: in the normal GTA Online they can get you banned.<p>More: <a href=\"play-gta-online-on-pc\">How to start with GTA Online on PC</a> · <a href=\"gta-online\">GTA Online guides</a> · <a href=\"gta-6-pc-release-date-news\">When does GTA 6 come to PC?</a></p>"
    ]
   ],
   "sources": [
    [
-    "Rockstar Support: migrating your Online profile",
-    "https://support.rockstargames.com/en-US/articles/259ZyI1It8EACcCuOk5u4z/migrating-your-online-profile-from-gtav-legacy-to-gtav-enhanced-on-pc"
+    "GTA Playbook: Enhanced vs Legacy (24 Dec)",
+    "https://gtaplaybook.com/gta5/enhanced-vs-legacy/"
    ],
    [
-    "PC Gamer",
-    "https://pcgamer.com/games/grand-theft-auto/gta-5-enhanced-release-date-features-upgrades"
+    "NextPlayIntel: which version to install",
+    "https://nextplayintel.com/articles/gta-v-enhanced-or-legacy-pc/"
+   ],
+   [
+    "DOR: Enhanced vs Legacy on PC",
+    "https://clip.dor.gg/en/blog/gta-5-enhanced-vs-legacy-pc"
+   ],
+   [
+    "Rockstar Support: migrating your Online profile",
+    "https://support.rockstargames.com/en-US/articles/259ZyI1It8EACcCuOk5u4z/migrating-your-online-profile-from-gtav-legacy-to-gtav-enhanced-on-pc"
    ]
-  ]
+  ],
+  "faq": [
+   [
+    "Can I delete GTA 5 Legacy?",
+    "Yes, but first check that Enhanced runs well on your PC and that your progress has been moved."
+   ],
+   [
+    "Do I need Windows 11 for GTA 5 Enhanced?",
+    "No. Windows 10 is enough. Windows 11 is only recommended."
+   ],
+   [
+    "Do Enhanced and Legacy have different stories?",
+    "No. The missions and the characters are the same."
+   ]
+  ],
+  "updated": "2026-12-25"
  },
  {
   "slug": "play-gta-online-on-pc",
@@ -14181,7 +14212,7 @@
   "emoji": "🌐",
   "title": "How to Play GTA Online on PC (2026 Guide for Beginners)",
   "seo": "How to Play GTA Online on PC",
-  "desc": "Want to play GTA online on PC? GTA 6 has no online mode yet, but GTA Online (GTA 5) is live on PC. Here's how to get it, which version to pick and how to start making money.",
+  "desc": "GTA 6 has no online mode yet, but GTA Online is on PC. How to get it, which version to pick, what to do in your first hours and how to earn money.",
   "lead": "Searching 'play GTA online on PC'? Right now that means GTA Online – and it's bigger than ever. Here's how to start.",
   "sections": [
    [
@@ -14202,7 +14233,7 @@
    ],
    [
     "Making real money",
-    "The best solo earner is the <a href=\"gta-online-cayo-perico-heist\">Cayo Perico Heist</a>. Businesses like the <a href=\"gta-online-nightclubs\">Nightclub</a>, <a href=\"gta-online-acid-lab\">Acid Lab</a> and <a href=\"gta-online-bunkers\">Bunker</a> earn while you play. All guides: <a href=\"gta-online\">GTA Online hub</a>."
+    "The best-known job for solo players is the Cayo Perico Heist. Businesses such as the Nightclub, the Acid Lab and the Bunker earn money while you do other things. Start with the <a href=\"gta-online\">GTA Online hub</a>, which has all our guides."
    ]
   ],
   "sources": [
@@ -14214,7 +14245,8 @@
     "PC Gamer",
     "https://pcgamer.com/games/grand-theft-auto/gta-5-enhanced-release-date-features-upgrades"
    ]
-  ]
+  ],
+  "updated": "2026-12-25"
  },
  {
   "slug": "gta-5-pc-laptop-requirements-urdu",
