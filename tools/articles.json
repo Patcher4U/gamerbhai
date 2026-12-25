@@ -1,5 +1,69 @@
 [
  {
+  "slug": "gta-online-pc-par-kaise-khelein-urdu",
+  "emoji": "🌐",
+  "lang": "ur",
+  "title": "GTA Online PC Par Kaise Khelein? Qeemat, Requirements Aur Pehla Din (Roman Urdu)",
+  "seo": "GTA Online PC Par Kaise Khelein? (Roman Urdu)",
+  "desc": "GTA Online PC par khelne ka tareeqa: Pakistan, India aur UAE mein GTA 5 ki qeemat, kaunsa version lein, kaisa PC chahiye aur pehle din kya karein.",
+  "lead": "GTA 6 PC par nahi aayi, aur us mein abhi online mode bhi nahi. Is liye PC par online GTA ka matlab GTA Online hai, jo GTA 5 ke saath milta hai. Yahan shuru se poora tareeqa hai.",
+  "sections": [
+   [
+    "Kitne ki milti hai?",
+    "<table><tr><th>Mulk</th><th>Sale mein</th><th>Aam qeemat</th></tr><tr><td>Pakistan</td><td>$14.99</td><td>$29.99</td></tr><tr><td>India</td><td>₹1,249</td><td>₹2,499</td></tr><tr><td>UAE</td><td>56.50 AED</td><td>113 AED</td></tr></table><p>Yeh Steam ki qeemat hai, humne 25 December ko dekhi. Steam ki Winter Sale 4 January tak hai. GTA Online ke alag paise nahi lagte, aur GTA+ ki mahana subscription lena bhi zaroori nahi.</p>"
+   ],
+   [
+    "Aap ka PC kaunsa version chala lega?",
+    "<table><tr><th>Kam se kam</th><th>Legacy (purana)</th><th>Enhanced (naya)</th></tr><tr><td>Processor</td><td>Core 2 Quad Q6600</td><td>Core i7-4770</td></tr><tr><td>RAM</td><td>4 GB</td><td>8 GB</td></tr><tr><td>Graphics card</td><td>Nvidia 9800 GT (1 GB)</td><td>GTX 1630 (4 GB)</td></tr><tr><td>Khali jagah</td><td>125 GB</td><td>105 GB, sirf SSD</td></tr></table><p>Steam par khareedne se dono version mil jate hain. Enhanced zyada khoobsurat hai, lekin purane PC ke liye Legacy theek hai. <b>Doston se pehle pooch lein:</b> online sirf wohi log saath khel sakte hain jo aik hi version par hon.</p>"
+   ],
+   [
+    "Shuru kaise karein?",
+    "<ol><li>Steam, Epic Games Store ya Rockstar Games Launcher se <b>Grand Theft Auto V</b> lein</li><li>Rockstar Games ka account banayein ya purane se login karein</li><li>Game kholein aur menu mein <b>GTA Online</b> chunein</li><li>Apna character banayein aur tutorial poora karein</li></ol><p>\"Free download\" wali websites se door rahein. Un copies par GTA Online nahi chalta, aur aksar virus saath aata hai.</p>"
+   ],
+   [
+    "Pehle din kya karein?",
+    "<ul><li>6 January tak login karne walon ko muft gari mil rahi hai: <a href=\"gta-online-christmas-urdu\">kaise lein</a></li><li>Contact missions khelein, in se paisa aur RP dono milte hain. Madad ke liye English guide: <a href=\"gta-online-contact-missions\">contact missions</a></li><li>Mehngi gari baad mein lein, pehle business ke liye paise jama karein</li><li>Paise dene wale \"generator\" aur mod menu dhoka hain. Account hamesha ke liye band ho sakta hai</li></ul>"
+   ],
+   [
+    "Laptop ya Steam Deck par chalega?",
+    "<p>Steam Deck par sirf story chalti hai, GTA Online nahi. Laptop ke liye graphics card ki list yahan hai: <a href=\"gta-5-pc-laptop-requirements-urdu\">GTA 5 kis laptop par chalega</a>.</p><p>English: <a href=\"play-gta-online-on-pc\">How to play GTA Online on PC</a> · <a href=\"gta-online\">GTA Online ke saare guides</a></p>"
+   ]
+  ],
+  "faq": [
+   [
+    "Kya GTA Online PC par free hai?",
+    "Nahi, pehle GTA 5 khareedni parti hai. GTA Online us ke saath hi milta hai."
+   ],
+   [
+    "Kya GTA 6 online PC par khel sakte hain?",
+    "Nahi. GTA 6 PC par nahi aayi, aur us mein abhi online mode bhi nahi."
+   ],
+   [
+    "Kya PC aur PS5 wale saath khel sakte hain?",
+    "Nahi. PC wale sirf PC walon ke saath khelte hain, aur woh bhi aik hi version par."
+   ]
+  ],
+  "sources": [
+   [
+    "Steam: Grand Theft Auto V Enhanced, price and requirements",
+    "https://store.steampowered.com/app/3240220/Grand_Theft_Auto_V_Enhanced/"
+   ],
+   [
+    "Rockstar Support: GTA V PC system requirements",
+    "https://support.rockstargames.com/en-US/articles/lMQXeP2Z1mN3g9oZiBZFR/grand-theft-auto-v-pc-system-requirements"
+   ],
+   [
+    "Rockstar Support: migrating your Online profile",
+    "https://support.rockstargames.com/en-US/articles/259ZyI1It8EACcCuOk5u4z/migrating-your-online-profile-from-gtav-legacy-to-gtav-enhanced-on-pc"
+   ],
+   [
+    "PC Gamer: GTA Online no longer works on Steam Deck",
+    "https://pcgamer.com/games/grand-theft-auto/gta-online-is-no-longer-compatible-with-steam-deck-thanks-to-its-new-anti-cheat-software-despite-battleye-having-an-opt-in-system-for-this-sort-of-thing"
+   ]
+  ],
+  "date": "2026-12-25"
+ },
+ {
   "slug": "ahsoka-season-2-release-date-recap",
   "emoji": "⚔️",
   "cat": "Movies",
@@ -17790,7 +17854,7 @@
   "emoji": "🌐",
   "title": "How to Play GTA Online on PC (2026 Beginner Guide, Requirements and Setup)",
   "seo": "How to Play GTA Online on PC",
-  "desc": "GTA 6 has no online mode or PC version yet, but GTA Online runs on PC today. Which store and version to pick, the real system requirements, moving your old profile, Steam Deck limits and your first hours.",
+  "desc": "How to play GTA Online on PC: what it costs today, which version to install, the PC you need, moving an old character and what to do in your first hours.",
   "lead": "Searching 'play GTA online on PC'? Right now that means GTA Online, the online mode that comes with GTA 5. Here is how to get it legally, which version to install, whether your PC can run it and what to do first.",
   "sections": [
    [
@@ -17800,6 +17864,10 @@
    [
     "How to get it",
     "Buy <b>Grand Theft Auto V</b> from an official store: Steam, the Epic Games Store or the Rockstar Games Launcher. Installing it needs a Rockstar Games account, and an internet connection is needed for activation, online play and regular licence checks. GTA Online is part of the game, there is no separate purchase. Stay away from 'free download' and 'repack' sites: those copies are pirated, often carry malware, and can never connect to GTA Online."
+   ],
+   [
+    "What does it cost right now?",
+    "<table><tr><th>Country</th><th>In the sale</th><th>Normal price</th></tr><tr><td>United States</td><td>$14.99</td><td>$29.99</td></tr><tr><td>Pakistan</td><td>$14.99</td><td>$29.99</td></tr><tr><td>India</td><td>₹1,249</td><td>₹2,499</td></tr><tr><td>UAE</td><td>56.50 AED</td><td>113 AED</td></tr></table><p>These are Steam prices for GTA V Enhanced, checked on 25 December 2026. The <a href=\"steam-winter-sale-2026\">Steam Winter Sale</a> ends on 4 January. One purchase gives you Enhanced and Legacy. The monthly GTA+ subscription is optional.</p>"
    ],
    [
     "Enhanced or Legacy?",
@@ -17823,10 +17891,14 @@
    ],
    [
     "Making real money",
-    "The best-known job for solo players is the Cayo Perico Heist. Businesses such as the Nightclub, the Acid Lab and the Bunker earn money while you do other things, and weekly events give double money on chosen jobs. Never use money 'generators' or mod menus: they are scams, and Rockstar bans accounts that use cheats. Start with the <a href=\"gta-online\">GTA Online hub</a>, which has all our guides."
+    "The best-known job for solo players is the Cayo Perico Heist. Businesses such as the Nightclub, the Acid Lab and the Bunker earn money while you do other things, and weekly events give double money on chosen jobs. Never use money 'generators' or mod menus: they are scams, and Rockstar bans accounts that use cheats. Start with the <a href=\"gta-online\">GTA Online hub</a>, which has all our guides. Roman Urdu: <a href=\"gta-online-pc-par-kaise-khelein-urdu\">GTA Online PC par kaise khelein</a>."
    ]
   ],
   "sources": [
+   [
+    "Steam: Grand Theft Auto V Enhanced, price and requirements",
+    "https://store.steampowered.com/app/3240220/Grand_Theft_Auto_V_Enhanced/"
+   ],
    [
     "Rockstar Support: GTA V PC system requirements",
     "https://support.rockstargames.com/en-US/articles/lMQXeP2Z1mN3g9oZiBZFR/grand-theft-auto-v-pc-system-requirements"
