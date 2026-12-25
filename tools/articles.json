@@ -15665,8 +15665,8 @@
   "slug": "gta-6-criminal-profile-explained",
   "date": "2026-11-24",
   "emoji": "🚨",
-  "title": "GTA 6 Criminal Profile Explained: Professional to Irredeemable",
-  "desc": "How GTA 6's Criminal Profile works: the five states, what pushes you toward Psycho, how to stay Professional, the cracked icon warning and the permanent.",
+  "title": "GTA 6 Criminal Profile Explained: All Five Levels, How to Check Yours and How to Fix It",
+  "desc": "How the GTA 6 Criminal Profile works: the five levels, where to see yours, what makes it worse, how to repair it and what it means for the ending.",
   "lead": "GTA 6 quietly watches how Jason and Lucia commit crimes, not just whether they do. The Criminal Profile grades your style, gives Focus bonuses to match it, and can lock you into a permanent state if you go too far. Here's how it works.",
   "sections": [
    [
@@ -15674,12 +15674,16 @@
     "Guides based on the released game list five states: <b>Professional</b> (clean, quiet, non-lethal), <b>Hardened</b> (uses force when spotted), <b>Violent</b> (attacks cops and civilians), <b>Psycho</b> (extreme, pointless violence) and <b>Irredeemable</b> (a permanent lock). Some sites call the second state \"Aggressive\", so you may see both names."
    ],
    [
+    "Where do I see my level?",
+    "<p>Hold <b>right on the D-pad</b>. The small devil icon shows the level of the character you are playing. You can also open the map and go to the <b>Jason &amp; Lucia</b> tab.</p><p>For a message each time it changes, switch on Criminal Profile under <b>Settings &gt; UI &gt; HUD Notifications</b>.</p>"
+   ],
+   [
     "What pushes you toward Psycho",
     "Killing cops, hurting civilians (especially ones running away or defenceless), killing pets or vulnerable animals and causing unnecessary destruction all move the profile up. Threats, like holding up a store clerk, and self-defence don't count against you, and a clean robbery isn't punished by itself."
    ],
    [
     "How to stay Professional",
-    "Avoid violence unless you're threatened, stay undetected, use non-lethal takedowns and only do what the job needs. The good news: Hardened, Violent and even Psycho can be walked back by playing cleaner for a while."
+    "Avoid violence unless you're threatened, stay undetected, use non-lethal takedowns and only do what the job needs. The good news: Hardened, Violent and even Psycho can be walked back by playing cleaner for a while. One guide says the way back from Psycho takes a few hours of clean play. Changing clothes or paying does nothing."
    ],
    [
     "The cracked icon: your last warning",
@@ -15687,11 +15691,11 @@
    ],
    [
     "Irredeemable is permanent",
-    "Once the profile hits Irredeemable it doesn't come back in normal play, and it affects both characters. One guide says the only fix is loading a save from before it happened, so <b>keep a manual save</b> before you go on a rampage."
+    "Once the profile hits Irredeemable it doesn't come back in normal play. One guide says the only fix is loading a save from before it happened, so <b>keep a manual save</b> before you go on a rampage."
    ],
    [
     "What it changes",
-    "Each style earns <b>Focus</b> differently: quiet players get it for non-lethal takedowns, violent players for headshots. Psycho players reportedly can't surrender to police. GTABase says the profile plays a part in which ending you get, but exact story effects aren't fully confirmed yet. Jason and Lucia have separate profiles, but their actions affect each other when they're together."
+    "<table><tr><th>Level</th><th>Focus fills from</th><th>Police</th></tr><tr><td>Professional</td><td>Non-lethal takedowns</td><td>Calmer</td></tr><tr><td>Hardened</td><td>Non-lethal takedowns</td><td>Calmer</td></tr><tr><td>Violent</td><td>Headshots</td><td>More aggressive</td></tr><tr><td>Psycho</td><td>Headshots</td><td>Shoot on sight, no surrender</td></tr><tr><td>Irredeemable</td><td>Guides disagree</td><td>Shoot on sight, no surrender</td></tr></table><p>It also matters for the ending. For the best one, keep <b>both</b> characters at Professional. Some guides say Hardened is enough, others do not: <a href=\"gta-6-best-ending-guide\">how to get the best ending</a>.</p><p>Jason and Lucia each have their own profile. Guides disagree on whether a rampage with one also hurts the other.</p>"
    ],
    [
     "More help",
@@ -15710,9 +15714,40 @@
    [
     "PC Gamer",
     "https://www.pcgamer.com/games/grand-theft-auto/gta-6s-criminal-profile-system-sounds-pretty-interesting-isnt-a-direct-copy-of-red-deads-honor-system/"
+   ],
+   [
+    "GTABoom: Criminal Profiles in GTA 6",
+    "https://www.gtaboom.com/gta-6-criminal-profiles-ad52"
+   ],
+   [
+    "GameBrief: how to check it and lower it",
+    "https://www.gamebrief.net/gta-6/gta-6-criminal-profile-explained"
+   ],
+   [
+    "OutputLag: all five tiers",
+    "https://outputlag.com/guides/gta-6-criminal-profile-stats/"
    ]
   ],
-  "seo": "GTA 6 Criminal Profile Explained (All States)"
+  "seo": "GTA 6 Criminal Profile Explained (All States)",
+  "faq": [
+   [
+    "How do I check my Criminal Profile in GTA 6?",
+    "Hold right on the D-pad, or open the map and go to the Jason & Lucia tab."
+   ],
+   [
+    "Can you lower your Criminal Profile in GTA 6?",
+    "Yes, from every level except Irredeemable. Play without needless killing for a while."
+   ],
+   [
+    "Does the Criminal Profile change the ending?",
+    "Yes. The best ending asks for a clean profile with both Jason and Lucia."
+   ],
+   [
+    "Does dying or getting arrested reset it?",
+    "No. Changing outfits does not reset it either."
+   ]
+  ],
+  "updated": "2026-12-25"
  },
  {
   "slug": "gta-6-hidden-controls",
@@ -16359,30 +16394,34 @@
   "lang": "ur",
   "date": "2026-11-26",
   "emoji": "🚨",
-  "title": "GTA 6 Criminal Profile Kya Hai? Professional se Irredeemable Tak (Urdu/Hindi)",
-  "seo": "GTA 6 Criminal Profile Kya Hai? (Urdu)",
-  "desc": "GTA 6 Criminal Profile aapka crime style dekhta hai: 5 levels, Psycho kaise bante hain, Professional kaise rahein, Irredeemable permanent kyun.",
-  "lead": "GTA 6 chupke se dekhta hai ke Jason aur Lucia crime kaise karte hain. Is ko Criminal Profile kehte hain. Ye Focus bonus deta hai aur zyada had se guzre to hamesha ke liye lock ho sakta hai.",
+  "title": "GTA 6 Criminal Profile Kya Hai? 5 Levels, Kahan Dekhein Aur Theek Kaise Karein (Roman Urdu)",
+  "seo": "GTA 6 Criminal Profile Kya Hai? (Roman Urdu)",
+  "desc": "GTA 6 Criminal Profile ke 5 levels, apna level kahan dekhein, kis kaam se kharab hota hai, wapas kaise layein aur ending par kya asar parta hai.",
+  "lead": "GTA 6 yaad rakhta hai ke aap jurm kis andaz se karte hain. Bila wajah logon ko marenge to police sakht ho jayegi, aur achhi ending haath se nikal sakti hai.",
   "sections": [
    [
-    "5 levels",
-    "<b>Professional</b> (khamosh, bina maare), <b>Hardened</b> (pakde jaane par taaqat), <b>Violent</b> (police aur aam logon par hamla), <b>Psycho</b> (bila wajah tashaddud) aur <b>Irredeemable</b> (permanent lock). Kuch sites doosre level ko 'Aggressive' kehti hain."
+    "Apna level kahan dekhein?",
+    "<p>Khelte waqt D-pad ka <b>right</b> button daba kar rakhein. Wahan shaitan wala chhota icon aap ka level batata hai. Ya map khol kar <b>Jason &amp; Lucia</b> tab mein jayein.</p><p>Level badalne par message chahiye? <b>Settings &gt; UI &gt; HUD Notifications</b> mein Criminal Profile on kar dein.</p>"
    ],
    [
-    "Psycho ki taraf kya le jata hai",
-    "Police ko maarna, aam logon ko nuqsaan pohanchana (khaas kar bhaagte ya bebas logon ko), paaltu ya kamzor janwaron ko maarna aur bila wajah tabahi. Dhamki dena (jaise store clerk) aur self-defence shumar nahi hote."
+    "Paanch levels aur un ka asar",
+    "<table><tr><th>Level</th><th>Focus kaise bharta hai?</th><th>Police</th></tr><tr><td>Professional</td><td>Dushman ko behosh karne se</td><td>Naram</td></tr><tr><td>Hardened</td><td>Dushman ko behosh karne se</td><td>Naram</td></tr><tr><td>Violent</td><td>Headshots se</td><td>Sakht</td></tr><tr><td>Psycho</td><td>Headshots se</td><td>Dekhte hi goli, surrender nahi</td></tr><tr><td>Irredeemable</td><td>Guides ka ikhtilaf hai</td><td>Dekhte hi goli, surrender nahi</td></tr></table><p>Jason aur Lucia ka level alag alag hota hai, is liye dono ka khayal rakhein.</p>"
    ],
    [
-    "Professional kaise rahein",
-    "Zaroorat na ho to violence na karein, nazar mein na aayein, non-lethal takedown istemal karein. Achhi khabar: Hardened, Violent aur Psycho se wapas aaya ja sakta hai."
+    "Level kis kaam se kharab hota hai?",
+    "<ul><li>Zameen par gire hue dushman ko maarna</li><li>Rah chalte logon ko goli ya gari se maarna, khaas kar jo bhaag rahe hon</li><li>Paaltu ya kamzor janwaron ko maarna</li><li>Bila wajah tabahi machana</li></ul><p>Dukaandar ko sirf darana, apna bachao aur mission ki zaroori larai <b>shumar nahi hoti</b>. Wanted stars se bhi level nahi badalta.</p>"
    ],
    [
-    "Toota hua icon = aakhri warning",
-    "Agar Psycho icon mein <b>crack</b> aa jaye to ruk jayein. Iske baad Irredeemable hai, jo normal game mein wapas nahi aata aur dono characters par asar karta hai. Rampage se pehle <b>manual save</b> zaroor karein."
+    "Level wapas kaise layein?",
+    "<p>Irredeemable ke ilawa har level se wapas aa sakte hain. Kuch der saaf khelein: chhup kar jayein, dushman ko behosh karein aur aam logon ko na chherein. Aik guide ke mutabiq Psycho se wapas aane mein kuch ghante lagte hain.</p><p>Kapre badalne ya paise dene se level theek nahi hota.</p>"
    ],
    [
-    "Iska faida",
-    "Har style alag tareeqe se <b>Focus</b> deta hai: khamosh players ko non-lethal takedowns par, violent players ko headshots par. English mein poori detail: <a href=\"gta-6-criminal-profile-explained\">Criminal Profile explained</a>."
+    "Toota hua icon: aakhri warning",
+    "<p>Psycho ke icon mein <b>crack</b> aa jaye to fauran ruk jayein. Is ke baad <b>Irredeemable</b> hai, jo hamesha ke liye hota hai. Phir sirf purana save kaam aata hai. Is liye hangama karne se pehle manual save zaroor banayein.</p>"
+   ],
+   [
+    "Ending par kya asar hai?",
+    "<p>Sab se achhi ending ke liye Jason aur Lucia dono ko Professional rakhein. Kuch guides Hardened ko bhi kaafi kehti hain, kuch nahi. Baqi shartein English mein hain: <a href=\"gta-6-best-ending-guide\">best ending guide</a>.</p><p>Yeh bhi parhein: <a href=\"gta-6-focus-kaise-barhaye-urdu\">Focus kaise barhayein</a> · <a href=\"gta-6-fortune-teller-rita-urdu\">Rita, jo aap ka level dekh kar baat karti hai</a> · English: <a href=\"gta-6-criminal-profile-explained\">Criminal Profile explained</a></p>"
    ]
   ],
   "sources": [
@@ -16393,8 +16432,35 @@
    [
     "Beebom",
     "https://beebom.com/gta-6-criminal-profile-explained/"
+   ],
+   [
+    "GTABoom: Criminal Profiles in GTA 6",
+    "https://www.gtaboom.com/gta-6-criminal-profiles-ad52"
+   ],
+   [
+    "GameBrief: how to check it and lower it",
+    "https://www.gamebrief.net/gta-6/gta-6-criminal-profile-explained"
+   ],
+   [
+    "OutputLag: all five tiers",
+    "https://outputlag.com/guides/gta-6-criminal-profile-stats/"
    ]
-  ]
+  ],
+  "faq": [
+   [
+    "GTA 6 mein Criminal Profile kahan dekhein?",
+    "D-pad ka right button daba kar rakhein, ya map mein Jason & Lucia tab kholein."
+   ],
+   [
+    "Kya kharab Criminal Profile theek ho sakta hai?",
+    "Haan, Irredeemable ke ilawa har level se. Kuch der bila wajah kisi ko maare baghair khelein."
+   ],
+   [
+    "Kya marne ya giraftar hone se level reset hota hai?",
+    "Nahi. Kapre badalne se bhi nahi hota."
+   ]
+  ],
+  "updated": "2026-12-25"
  },
  {
   "slug": "gta-6-chupe-hue-controls",
