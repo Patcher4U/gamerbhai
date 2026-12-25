@@ -10212,7 +10212,7 @@
   "emoji": "🔫",
   "title": "GTA 6 Secret Weapons Warehouse: Location, How to Get In and What's Inside",
   "seo": "GTA 6 Secret Weapons Warehouse Location",
-  "desc": "A hidden GTA 6 warehouse in Bluegrass is packed with free rifles, SMGs, pistols, grenades and Black Body Armor that restock daily. Where it is and how to break in.",
+  "desc": "Where to find the secret weapons warehouse in GTA 6, how to open the locked door, which 11 guns are inside and whether you can keep them.",
   "lead": "No mission sends you there and no marker points to it, but a locked warehouse in South Vice-Dale County is full of free, pre-modded weapons and body armour – and it restocks every in-game day.",
   "sections": [
    [
@@ -10220,12 +10220,20 @@
     "<ul><li><b>Where:</b> Bluegrass, on the north-west side of South Vice-Dale County, down a side road by the railway tracks.</li><li><b>Door:</b> locked – you have to force it.</li><li><b>Inside:</b> rifles, SMGs, a shotgun, pistols, knives, grenades and Black Body Armor.</li><li><b>Restock:</b> every in-game day.</li><li><b>Mission needed?</b> No.</li></ul>"
    ],
    [
+    "How to recognise the place",
+    "<ul><li>A construction site under a railway bridge</li><li>A building like a hangar, with large <b>blue sliding doors</b></li><li>A building with a <b>FOR SALE</b> sign right beside it</li><li>Vice City International Airport lies to the north-east</li></ul>"
+   ],
+   [
     "How to get in",
-    "<ol><li>Drive to the warehouse in Bluegrass beside the railway line.</li><li>Steal the <b>excavator</b> parked nearby.</li><li>Ram the side of the building with the excavator arm a couple of times until the door pops open.</li><li>Walk in and collect everything.</li></ol>Some players report a character-switch trick at the door as well, but it has not been confirmed."
+    "<ol><li>Drive to the warehouse in Bluegrass beside the railway line.</li><li>Steal the <b>excavator</b> parked nearby.</li><li>Ram the side of the building with the excavator arm a couple of times until the door pops open.</li><li>Walk in and collect everything.</li></ol>Several sites also describe a character-switch glitch at the door. It is a bug, so an update could remove it at any time. games.gg says the door stays open once you have opened it."
    ],
    [
     "What's inside",
     "<table><tr><th>Type</th><th>Weapons</th></tr><tr><td>Rifles</td><td>KZ-59, Duke 556, VF-G1, M306 TMR</td></tr><tr><td>SMGs</td><td>VF5, PD-90, Schlamm DW-9</td></tr><tr><td>Shotgun</td><td>Girardi Super 400</td></tr><tr><td>Pistols</td><td>Schlamm DRX, Duke 1922, Kalinga .50</td></tr><tr><td>Other</td><td>Knives, grenades, Black Body Armor</td></tr></table><p>Many of the guns already have attachments, which saves a lot of money early in the story.</p>"
+   ],
+   [
+    "Do you get to keep the guns?",
+    "<p><b>Not for good.</b> Guns you pick up are lost when you die, get arrested or drop them. Only weapons you have bought stay yours and come back from an Ammu-Nation locker. If you like one of these guns, buy the same model.</p><p>You can also carry only two handguns and two long guns at a time, so plan on more than one trip.</p>"
    ],
    [
     "Why is it there?",
@@ -10254,8 +10262,21 @@
    [
     "Screen Rant: GTA 6 secret warehouse filled with weapons",
     "https://screenrant.com/gta-6-hidden-warehouse-secret-weapons/"
+   ],
+   [
+    "games.gg: secret warehouse location in Bluegrass",
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-secret-warehouse-location-free-weapons-bluegrass/"
+   ],
+   [
+    "Power Up Gaming: warehouse full of weapons",
+    "https://powerupgaming.co.uk/2026/12/19/gta-6-glitch-enter-warehouse-full-of-weapons/"
+   ],
+   [
+    "Space4Games: weapon locker and trunk guide",
+    "https://space4games.com/en/games-en/gta-6-weapons-missing-weapon-locker-trunk-guide/"
    ]
-  ]
+  ],
+  "updated": "2026-12-25"
  },
  {
   "slug": "gta-6-delorean-fake-blista",
@@ -10356,44 +10377,69 @@
   "date": "2026-12-16",
   "emoji": "🔫",
   "lang": "ur",
-  "title": "GTA 6 Ka Khufia Hathiyar Godam: Kahan Hai Aur Kaise Khulta Hai? (Roman Urdu)",
-  "seo": "GTA 6 Secret Weapons Warehouse Roman Urdu",
-  "desc": "GTA 6 mein Bluegrass ke ek band godam mein muft rifles, SMGs, pistols, grenades aur Black Body Armor hain jo roz dobara aate hain. Jagah aur andar jaane ka tareeqa.",
-  "lead": "Koi mission wahan nahi le jata aur map par koi nishan nahi, lekin South Vice-Dale County ka ek band godam muft hathiyaron aur armour se bhara hai – aur har game din dobara bhar jata hai.",
+  "title": "GTA 6 Ka Khufia Hathiyar Godam: Kahan Hai, Kaise Khulta Hai Aur Andar Kya Hai? (Roman Urdu)",
+  "seo": "GTA 6 Khufia Hathiyar Godam (Roman Urdu)",
+  "desc": "GTA 6 ke Bluegrass mein aik band godam 11 muft guns, grenades aur armour se bhara hai. Nishaniyan, darwaza kholne ka tareeqa aur guns apni kaise banayein.",
+  "lead": "Na koi mission wahan le jata hai, na map par koi nishan hai. Phir bhi Vice City airport ke south-west mein aik band godam hai jis mein 11 muft guns, grenades aur armour pare hain.",
   "sections": [
    [
-    "Khaas baatein",
-    "<ul><li><b>Jagah:</b> Bluegrass, South Vice-Dale County ki north-west taraf, railway line ke paas side road par.</li><li><b>Darwaza:</b> band hai – zabardasti kholna padta hai.</li><li><b>Andar:</b> rifles, SMGs, shotgun, pistols, chhuriyan, grenades aur Black Body Armor.</li><li><b>Dobara:</b> har game din restock.</li></ul>"
+    "Godam kahan hai?",
+    "<p>Godam <b>Bluegrass</b> mein hai, jo South Vice-Dale County ka hissa hai. Yeh nishaniyan dekhein:</p><ul><li>Railway ke pul ke neeche aik construction site</li><li>Hangar jaisi building jis ke bare sliding darwaze <b>neele</b> hain</li><li>Saath wali building par <b>FOR SALE</b> ka board</li><li>Vice City International Airport wahan se north-east ki taraf hai</li></ul>"
    ],
    [
-    "Andar kaise jayein",
-    "<ol><li>Railway line ke paas Bluegrass ke godam tak jayein.</li><li>Paas khara <b>excavator</b> utha lein.</li><li>Excavator ke baazu se building ki side par do teen dafa maarein, darwaza khul jayega.</li><li>Andar ja kar sab utha lein.</li></ol>"
+    "Andar kaise jayein?",
+    "<ol><li>Godam tak jayein. Darwaza band milega.</li><li>Qareeb khara <b>excavator</b> (khudai wali machine) chalayein.</li><li>Us ka baazu building ki side par do teen dafa maarein, jab tak darwaza na khul jaye.</li><li>Andar ja kar guns, grenades aur armour utha lein.</li></ol><p>Kuch sites kirdar badalne wale aik glitch ka zikr bhi karti hain. Yeh game ki ghalti hai, is liye koi bhi update ise band kar sakti hai. games.gg ke mutabiq darwaza aik dafa khul jaye to phir khula hi rehta hai.</p>"
    ],
    [
-    "Kaunse hathiyar milte hain",
-    "KZ-59, Duke 556, VF-G1 aur M306 TMR rifles; VF5, PD-90, Schlamm DW-9 SMGs; Girardi Super 400 shotgun; Schlamm DRX, Duke 1922, Kalinga .50 pistols. Kayi guns par pehle se attachments lage hote hain – shuru ki game mein bohat paisa bachta hai."
+    "Andar kya milta hai?",
+    "<table><tr><th>Qism</th><th>Naam</th></tr><tr><td>Rifles</td><td>KZ-59, Duke 556, VF-G1, M306 TMR</td></tr><tr><td>SMGs</td><td>VF5, PD-90, Schlamm DW-9</td></tr><tr><td>Shotgun</td><td>Girardi Super 400</td></tr><tr><td>Pistols</td><td>Schlamm DRX, Duke 1922, Kalinga .50</td></tr><tr><td>Aur</td><td>Chhuriyan, grenades, Black Body Armor</td></tr></table><p>Kai guns par pehle se attachments lage hote hain, is liye shuru mein kafi paisa bachta hai.</p>"
    ],
    [
-    "Mazeed parhein",
-    "<a href=\"gta-6-focus-kaise-barhaye-urdu\">Focus full karne ki $5 trick</a> · <a href=\"gta-6-trading-cards-urdu\">mehngay trading cards</a> · <a href=\"gta-6-naye-players-tips\">naye players ke liye tips</a> · English: <a href=\"gta-6-secret-weapons-warehouse\">GTA 6 secret weapons warehouse</a>"
+    "Kya yeh guns hamesha ke liye meri ho jati hain?",
+    "<p><b>Nahi.</b> GTA 6 mein khareedi hui gun pakki aap ki hoti hai. Uthai hui gun marne, giraftar hone ya phenkne par chali jati hai.</p><ul><li><b>Aik waqt mein kitni?</b> Do pistol aur do bari guns. Sab kuch aik chakkar mein nahi uthaya ja sakta.</li><li><b>Locker:</b> Ammu-Nation ka locker kholne se pehle uthai hui guns chhorni parti hain.</li><li><b>Koi gun pasand aa gayi?</b> Wohi gun Ammu-Nation se khareed lein. Phir woh locker se dobara mil jati hai.</li></ul>"
+   ],
+   [
+    "Saman dobara kab aata hai?",
+    "<p>Screen Rant aur Power Up Gaming ke mutabiq har game din. Yaani agle game din phir chakkar lagayein, armour bhi naya milega.</p>"
+   ],
+   [
+    "Yeh godam kyun bana hai?",
+    "<p>Kisi ko nahi pata. Andar ke computers mein koi ishara nahi hai aur koi mission yahan nahi aata. Players ne ise December ke beech mein dhoonda.</p><p>Aur parhein: <a href=\"gta-6-focus-kaise-barhaye-urdu\">Focus kaise barhayein</a> · <a href=\"gta-6-trading-cards-urdu\">mehnge trading cards</a> · <a href=\"gta-6-naye-players-tips\">naye players ke liye tips</a> · English: <a href=\"gta-6-secret-weapons-warehouse\">GTA 6 secret weapons warehouse</a></p>"
    ]
   ],
   "faq": [
    [
     "GTA 6 mein hathiyar godam kahan hai?",
-    "Bluegrass mein, South Vice-Dale County ki north-west taraf, railway line ke paas."
+    "Bluegrass mein, railway ke pul ke neeche. Building ke darwaze neele hain."
    ],
    [
-    "Darwaza kaise khulta hai?",
-    "Paas wala excavator le kar building ki side par maarein jab tak darwaza na khul jaye."
+    "Kya is ke liye koi mission karna parta hai?",
+    "Nahi, yeh kisi mission ka hissa nahi hai."
+   ],
+   [
+    "Kya uthai hui guns marne ke baad rehti hain?",
+    "Nahi. Khareedi hui guns hi Ammu-Nation ke locker se wapas milti hain."
    ]
   ],
   "sources": [
    [
     "Screen Rant: GTA 6 secret warehouse filled with weapons",
     "https://screenrant.com/gta-6-hidden-warehouse-secret-weapons/"
+   ],
+   [
+    "games.gg: secret warehouse location in Bluegrass",
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-secret-warehouse-location-free-weapons-bluegrass/"
+   ],
+   [
+    "Power Up Gaming: warehouse full of weapons",
+    "https://powerupgaming.co.uk/2026/12/19/gta-6-glitch-enter-warehouse-full-of-weapons/"
+   ],
+   [
+    "Space4Games: weapon locker and trunk guide",
+    "https://space4games.com/en/games-en/gta-6-weapons-missing-weapon-locker-trunk-guide/"
    ]
-  ]
+  ],
+  "updated": "2026-12-25"
  },
  {
   "slug": "gta-6-xbox-achievement-ban",
