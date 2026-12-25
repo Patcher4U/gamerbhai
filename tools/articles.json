@@ -14422,7 +14422,7 @@
   "emoji": "⚙️",
   "title": "GTA 6 PC System Requirements: Expected Minimum & Recommended Specs",
   "seo": "GTA 6 PC System Requirements",
-  "desc": "GTA 6 PC requirements aren't official yet. Expected minimum and recommended specs based on PS5/Xbox hardware, the 210 GB console size and Rockstar's past PC ports.",
+  "desc": "GTA 6 PC requirements are not official yet. Our estimate of minimum and recommended specs, which graphics cards should run it, and the 210 GB size.",
   "lead": "Will your PC run GTA 6? Rockstar hasn't said – but the console hardware and Rockstar's history give a solid idea. Every number below is an estimate.",
   "sections": [
    [
@@ -14436,6 +14436,10 @@
    [
     "Our expected PC specs (estimate)",
     "<div class=\"gtable\"><table class=\"cheats cw\"><thead><tr><th></th><th>Expected minimum (1080p, low–medium, 30 fps)</th><th>Expected recommended (1440p, high, 60 fps)</th></tr></thead><tbody><tr><td>CPU</td><td>6-core, e.g. Ryzen 5 3600 / Core i5-10400</td><td>8-core, e.g. Ryzen 7 7700 / Core i7-12700</td></tr><tr><td>GPU</td><td>RTX 2070 Super / RTX 3060 / RX 6700 XT class</td><td>RTX 4070 / RTX 5070 / RX 7800 XT class</td></tr><tr><td>RAM</td><td>16 GB</td><td>32 GB</td></tr><tr><td>Storage</td><td>~210 GB SSD</td><td>~210 GB NVMe SSD</td></tr></tbody></table></div><p>Why these numbers: the minimum roughly matches PS5-level graphics power. For the high end, tech channel Geekerwan estimated from console testing that a <b>Ryzen 7 9700X + RTX 5070</b> could reach 1440p at 60 fps – an estimate, not a test on PC.</p>"
+   ],
+   [
+    "Will my graphics card run it?",
+    "<table><tr><th>Your card</th><th>Our estimate</th></tr><tr><td>GTX 1050 Ti, GTX 1650, RX 580</td><td>Very unlikely to run it well</td></tr><tr><td>GTX 1660 Super, RTX 2060, RTX 3050</td><td>Maybe, on low settings</td></tr><tr><td>RTX 2070 Super, RTX 3060, RX 6700 XT</td><td>Should manage 1080p</td></tr><tr><td>RTX 4070, RTX 5070, RX 7800 XT</td><td>Should do well at 1440p</td></tr></table><p>These are estimates, not tests. A laptop card is usually weaker than the desktop card with the same name.</p><p><b>Not sure what you have?</b> Press Windows + R, type <b>dxdiag</b> and press Enter. The System tab shows your processor and memory, and the Display tab shows your graphics card.</p>"
    ],
    [
     "Rockstar's past PC ports",
@@ -14468,7 +14472,7 @@
     "https://support.rockstargames.com/"
    ]
   ],
-  "updated": "2026-12-06",
+  "updated": "2026-12-25",
   "faq": [
    [
     "What are the GTA 6 PC system requirements?",
@@ -15060,49 +15064,74 @@
   "slug": "gta-6-pc-requirements-urdu",
   "date": "2026-12-06",
   "emoji": "💻",
-  "title": "GTA 6 PC Requirements Urdu Mein: Kaun Sa PC Chahiye?",
-  "seo": "GTA 6 PC Requirements Urdu",
-  "desc": "GTA 6 PC ke liye kaun sa processor, graphics card aur kitni RAM chahiye? Roman Urdu mein andaza (official nahi), 210 GB storage aur upgrade ka mashwara.",
-  "lead": "PC upgrade karne ka soch rahe hain? Pehle yeh parhein – official specs abhi nahi aaye, lekin andaza lagaya ja sakta hai.",
+  "title": "GTA 6 PC Requirements Urdu Mein: Kya Aap Ka PC Chalayega?",
+  "seo": "GTA 6 PC Requirements Urdu: Kaun Sa PC Chahiye?",
+  "desc": "GTA 6 PC ke liye kaun sa processor, graphics card aur kitni RAM chahiye? Official list nahi aayi. Dekhein andaza, card ki list aur upgrade ka mashwara.",
+  "lead": "GTA 6 abhi PC par nahi aaya, aur Rockstar ne requirements bhi nahi batayin. Phir bhi console ke hardware se achha andaza lagaya ja sakta hai. Yahan dekhein ke aap ka PC kahan khara hai.",
   "sections": [
    [
-    "Official specs?",
-    "<b>Abhi nahi.</b> GTA 6 sirf PS5 aur Xbox par hai. Rockstar ne PC version ya uski requirements ka elaan nahi kiya. Neeche diye number sirf andaza hain."
+    "Kya official requirements aa gayi hain?",
+    "<p><b>Nahi.</b> 25 December 2026 tak GTA 6 sirf PS5 aur Xbox Series X|S par hai. Rockstar ne na PC version ka elaan kiya hai, na us ki requirements ka. Is page ke tamam number <b>hamara andaza</b> hain.</p>"
    ],
    [
-    "Andazan minimum PC",
-    "<div class=\"gtable\"><table class=\"cheats cw\"><thead><tr><th>Cheez</th><th>Minimum (1080p, 30 fps)</th><th>Achha (1440p, 60 fps)</th></tr></thead><tbody><tr><td>Processor</td><td>6-core (Ryzen 5 3600 / i5-10400)</td><td>8-core (Ryzen 7 7700 / i7-12700)</td></tr><tr><td>Graphics card</td><td>RTX 2070 Super / RTX 3060 / RX 6700 XT</td><td>RTX 4070 / RTX 5070</td></tr><tr><td>RAM</td><td>16 GB</td><td>32 GB</td></tr><tr><td>Storage</td><td>~210 GB SSD</td><td>~210 GB NVMe SSD</td></tr></tbody></table></div>"
+    "Andazan kaisa PC chahiye hoga?",
+    "<table><tr><th>Cheez</th><th>Kam se kam (1080p, 30 fps)</th><th>Achha (1440p, 60 fps)</th></tr><tr><td>Processor</td><td>6-core (Ryzen 5 3600 / i5-10400)</td><td>8-core (Ryzen 7 7700 / i7-12700)</td></tr><tr><td>Graphics card</td><td>RTX 2070 Super / RTX 3060 / RX 6700 XT</td><td>RTX 4070 / RTX 5070 / RX 7800 XT</td></tr><tr><td>RAM</td><td>16 GB</td><td>32 GB</td></tr><tr><td>Storage</td><td>SSD, takreeban 210 GB</td><td>NVMe SSD, takreeban 210 GB</td></tr></table>"
    ],
    [
-    "Laptop ya purana PC?",
-    "GTX 1650 ya purane laptop par GTA 6 theek se chalna mushkil lagta hai. Abhi paise kharch na karein – official list aane tak intezar behtar hai, tab tak qeematein bhi gir sakti hain."
+    "Kya mera graphics card chalayega?",
+    "<table><tr><th>Aap ka card</th><th>Hamara andaza</th></tr><tr><td>GTX 1050 Ti, GTX 1650, RX 580</td><td>Bohat mushkil</td></tr><tr><td>GTX 1660 Super, RTX 2060, RTX 3050</td><td>Shayad, sirf low settings par</td></tr><tr><td>RTX 2070 Super, RTX 3060, RX 6700 XT</td><td>1080p par theek chalna chahiye</td></tr><tr><td>RTX 4070, RTX 5070, RX 7800 XT</td><td>1440p par achha chalna chahiye</td></tr></table><p>Yeh andaza hai, test nahi. Laptop ka card aam taur par usi naam ke desktop card se kamzor hota hai.</p>"
    ],
    [
-    "Fake downloads se bachein",
-    "Koi bhi \"GTA 6 PC download\" ya crack is waqt fake hai aur password chura sakta hai: <a href=\"gta-6-pc-par-kaise-khele\">asli tarika</a>. PC par kab aayega: <a href=\"gta-6-pc-par-kab-aayega\">yahan parhein</a>. English: <a href=\"gta-6-pc-system-requirements\">expected PC specs</a>."
+    "Apne PC ke parts kaise dekhein?",
+    "<ol><li>Keyboard par <b>Windows + R</b> dabayein.</li><li><b>dxdiag</b> likhein aur Enter dabayein.</li><li><b>System</b> tab mein processor aur RAM likhi hogi.</li><li><b>Display</b> tab mein graphics card ka naam hoga.</li></ol>"
+   ],
+   [
+    "Yeh number kahan se aaye?",
+    "<p>PS5 aur Xbox Series X mein 8-core processor, 16 GB memory aur tez SSD hai, aur game un par 30 fps ke liye bani hai. Is liye PC ka hardware bhi kam se kam itna taqatwar hona chahiye.</p><p>Tech channel Geekerwan ne console par test karke hisaab lagaya ke <b>Ryzen 7 9700X aur RTX 5070</b> wala PC 1440p par 60 fps de sakta hai. Yeh bhi andaza hai.</p><p>Achhi baat yeh hai ke Rockstar ki purani games ki official list naram thi. Red Dead Redemption 2 ke liye sirf GTX 770 kaafi tha.</p>"
+   ],
+   [
+    "Kya abhi PC upgrade karun?",
+    "<p><b>Sirf GTA 6 ke liye nahi.</b> Official list ka intezar karein. Lekin agar aap ne waise bhi upgrade karna hai, to yeh cheezein har nayi game mein kaam aayengi:</p><ul><li>NVMe SSD jis mein 250 GB khali ho</li><li>16 GB RAM</li><li>Graphics card jis mein kam se kam 8 GB video memory ho</li></ul>"
+   ],
+   [
+    "PC par abhi kaise khelein?",
+    "<p>Agar aap ke paas PS5 ya Xbox par game hai, to <a href=\"gta-6-pc-par-kaise-khele\">Remote Play se usay PC ya laptop par chala sakte hain</a>. Is ke liye taqatwar PC nahi chahiye, sirf achha internet.</p><p>Koi bhi \"GTA 6 PC download\" ya crack nakli hai aur password chura sakta hai.</p><p>PC version ki khabar: <a href=\"gta-6-pc-par-kab-aayega\">GTA 6 PC par kab aayega?</a> · Purana PC hai? <a href=\"gta-5-pc-laptop-requirements-urdu\">GTA 5 kis PC par chalega</a> · English: <a href=\"gta-6-pc-system-requirements\">expected PC specs</a></p>"
    ]
   ],
   "faq": [
    [
     "GTA 6 PC ke liye kitni RAM chahiye?",
-    "Andaza hai ke kam se kam 16 GB RAM chahiye hogi. Official requirements abhi nahi aayin."
+    "Andaza hai ke kam se kam 16 GB. Official requirements abhi nahi aayin."
    ],
    [
-    "GTA 6 kitne GB ka hai?",
-    "PS5 par takreeban 210 GB. PC version bhi itni hi jagah le sakta hai."
+    "Kya GTX 1650 par GTA 6 chalegi?",
+    "Bohat mushkil lagta hai. PS5 ka graphics hardware GTX 1650 se kaafi taqatwar hai. Pakka jawab official list aane par milega."
+   ],
+   [
+    "GTA 6 kitne GB ki hai?",
+    "PS5 par takreeban 210 GB, aur PlayStation 212 GB khali rakhne ko kehta hai. PC version bhi itni jagah le sakta hai."
+   ],
+   [
+    "Kuch websites par \"official\" requirements likhi hain, kya woh sach hain?",
+    "Nahi. Jab tak Rockstar khud list nahi deta, har website ka number andaza hai."
    ]
   ],
   "sources": [
    [
-    "TweakTown",
+    "TweakTown (file size)",
     "https://www.tweaktown.com/news/114341/grand-theft-auto-6-download-size-revealed-and-yes-its-over-200-gb/index.html"
    ],
    [
-    "HotHardware",
-    "https://hothardware.com/news/can-my-pc-run-gta-6-min-rec-specs"
+    "TweakTown (Geekerwan ka andaza)",
+    "https://www.tweaktown.com/news/114837/a-2-000-pc-with-a-ryzen-7-9700x-and-rtx-5070-could-run-gta-6-at-1440p-and-60-fps/index.html"
+   ],
+   [
+    "Rockstar Support (purani games ki requirements)",
+    "https://support.rockstargames.com/"
    ]
   ],
-  "lang": "ur"
+  "lang": "ur",
+  "updated": "2026-12-25"
  },
  {
   "slug": "gta-6-christmas-house-key-lento",
