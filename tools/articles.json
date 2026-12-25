@@ -21024,6 +21024,10 @@
     "<b>No.</b> GTA 6 is a single-player game. There is no co-op in the story, and Rockstar has not announced an online mode, a name for it or a date."
    ],
    [
+    "Can a friend take over your game?",
+    "<p>On PS5, yes, with <b>Share Play</b>. Your friend sees your game on their own PS5, and you can hand over the controls. It is not co-op, because only one person plays at a time.</p><ol><li>Press the PS button and open the party voice chat card</li><li>Choose <b>Start Share Play</b> and invite your friend</li><li>Pick <b>Visitor plays as you</b></li></ol><p>You need PS Plus, but in this mode your friend does not, and they do not need to own the game. They must be old enough for its age rating. A session ends after one hour. Sony says some games hide certain scenes. We found nothing official about GTA 6, so try it first.</p><p>There is no split screen either. A second controller does not add a second player.</p>"
+   ],
+   [
     "When will GTA 6 Online come out?",
     "<table><tr><th>What you may have read</th><th>What is behind it</th></tr><tr><td>Summer 2027 or later</td><td>A Kotaku report from December, based on several sources. Rockstar has not confirmed it</td></tr><tr><td>Late December 2026</td><td>Wrong, according to the same report</td></tr><tr><td>March 2027</td><td>The press release behind this date was fake</td></tr></table><p>Kotaku's sources say Rockstar was aiming for about six months after launch, perhaps with a beta first, as it did with Red Dead Online. Some of them think it could be later than summer.</p><p>We keep the latest here: <a href=\"gta-6-online-release-date\">GTA 6 Online release date</a>.</p>"
    ],
@@ -21056,6 +21060,14 @@
    [
     "Forbes: further away than you think (10 Dec)",
     "https://www.forbes.com/sites/paultassi/2026/12/10/the-gta-6-online-release-date-is-further-than-you-think-says-report/"
+   ],
+   [
+    "PlayStation: Share Play on PS5",
+    "https://www.playstation.com/en-us/support/games/ps5-share-play/"
+   ],
+   [
+    "Gizmo Times: split screen and co-op explained",
+    "https://www.gizmotimes.com/gaming/gta-6-split-screen-local-co-op/56173"
    ]
   ],
   "faq": [
@@ -21070,9 +21082,13 @@
    [
     "Can I join the GTA 6 Online beta?",
     "No. There is no public beta. Every invite or code you see is fake."
+   ],
+   [
+    "Does GTA 6 have split screen?",
+    "No. On one console you can only take turns."
    ]
   ],
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "slug": "gta-6-cloud-gaming",
@@ -21298,16 +21314,20 @@
   "emoji": "🌐",
   "title": "GTA 6 Dosto Ke Saath Khel Sakte Hain? Abhi Kya Chalta Hai Aur Kya Nahi",
   "seo": "GTA 6 Online Dosto Ke Saath (Urdu)",
-  "desc": "GTA 6 mein abhi na online mode hai na co-op. Dosto ke saath aaj kya khel sakte hain, kaunsa console lena chahiye aur kin scams se bachna hai.",
-  "lead": "Aap ne GTA 6 le liya aur ab dost ke saath khelna hai? Yeh abhi mumkin nahi. Lekin aaj raat ke liye ek acha raasta hai.",
+  "desc": "GTA 6 mein abhi na online mode hai na co-op. PS5 par Share Play se dost ko controller kaise dein, GTA Online mein kya chahiye, aur kin scams se bachein.",
+  "lead": "Aap ne GTA 6 le liya aur ab dost ke saath khelna hai? Dono ka aik saath khelna abhi mumkin nahi. Lekin aaj ke liye do raaste hain: PS5 par Share Play, aur GTA Online.",
   "sections": [
    [
     "Seedha jawab",
-    "<b>Abhi nahi.</b> GTA 6 mein na online mode hai aur na story mein co-op. Kahani mein Jason aur Lucia do log hain, lekin dono ko ek hi player chalata hai."
+    "<p><b>Abhi nahi.</b> GTA 6 mein na online mode hai, na co-op, na split screen. Kahani mein Jason aur Lucia do log hain, lekin dono ko aik hi player chalata hai. Doosra controller lagane se bhi doosra player nahi banta.</p>"
    ],
    [
-    "Dosto ke saath aaj kya khelein?",
-    "<b>GTA Online</b>, yaani GTA 5 ka multiplayer. Yeh ab bhi chal raha hai, aur 6 January 2027 tak wahan barf, snowballs aur <a href=\"gta-online-christmas-urdu\">ek muft gari</a> hai.<ul><li>Sab ka <b>platform ek hona chahiye</b>. PC, PlayStation aur Xbox wale ek doosre se nahi mil sakte</li><li>PlayStation par PS Plus chahiye, Xbox par Game Pass. PC par alag se kuch nahi dena</li><li>Do se chaar dost hon to heists sab se maze ki cheez hain</li></ul>"
+    "Raasta 1: PS5 par Share Play",
+    "<p>Share Play se dost apne PS5 par aap ki game dekh sakta hai, aur aap control us ke hawale kar sakte hain. Phir woh aap ki jagah khelta hai. Yeh co-op nahi, bas baari baari khelna hai.</p><ol><li>PS button dabayein aur party voice chat ka card kholein</li><li><b>Start Share Play</b> chunein aur dost ko bulayein</li><li><b>Visitor plays as you</b> chunein</li></ol><p>Sony ki sharten yeh hain:</p><ul><li>Aap ke paas PS Plus ho. Is mode mein dost ko PS Plus ki zaroorat nahi</li><li>Dost ki umar game ki age rating ke mutabiq ho</li><li>Aik ghante baad session khud band ho jata hai</li><li>Kuch games mein kuch scenes dost ko nazar nahi aate</li></ul><p>Sony ya Rockstar ne GTA 6 ke baare mein alag se kuch nahi bataya, is liye pehle chala kar dekh lein.</p>"
+   ],
+   [
+    "Raasta 2: GTA Online",
+    "<p>Yeh GTA 5 ka multiplayer hai aur ab bhi chal raha hai. 6 January 2027 tak wahan barf, snowballs aur <a href=\"gta-online-christmas-urdu\">ek muft gari</a> hai.</p><ul><li>Sab ka <b>platform aik hona chahiye</b>. PC, PlayStation aur Xbox wale aik doosre se nahi mil sakte</li><li>PlayStation par PS Plus chahiye, Xbox par Game Pass. PC par alag se kuch nahi dena</li><li>Do se chaar dost hon to heists sab se maze ki cheez hain</li></ul><p>PC par khelna hai to dekhein: <a href=\"gta-online-pc-par-kaise-khelein-urdu\">GTA Online PC par kaise khelein</a>.</p>"
    ],
    [
     "Naya console lena hai? Pehle yeh sochein",
@@ -21315,7 +21335,7 @@
    ],
    [
     "GTA 6 Online kab tak?",
-    "Kotaku ki report ke mutabiq summer 2027 se pehle umeed kam hai, aur Rockstar ne kuch confirm nahi kiya. Poori baat: <a href=\"gta-6-online-kab-aayega\">GTA 6 Online kab aayega?</a>"
+    "<p>Kotaku ki report ke mutabiq summer 2027 se pehle umeed kam hai. Rockstar ne na tareekh batayi hai, na yeh ke is mode ka naam kya hoga. Poori baat: <a href=\"gta-6-online-kab-aayega\">GTA 6 Online kab aayega?</a></p>"
    ],
    [
     "Scam se bachein",
@@ -21323,6 +21343,14 @@
    ]
   ],
   "sources": [
+   [
+    "PlayStation: Share Play on PS5",
+    "https://www.playstation.com/en-us/support/games/ps5-share-play/"
+   ],
+   [
+    "Gizmo Times: split screen and co-op explained",
+    "https://www.gizmotimes.com/gaming/gta-6-split-screen-local-co-op/56173"
+   ],
    [
     "NME: not before summer 2027, says report",
     "https://www.nme.com/news/gaming-news/grand-theft-auto-6-online-release-date-2027-report-summer-3979088"
@@ -21338,11 +21366,19 @@
     "Nahi, abhi yeh sirf single-player game hai."
    ],
    [
+    "Kya GTA 6 mein split screen hai?",
+    "Nahi. Aik console par sirf baari baari khel sakte hain."
+   ],
+   [
+    "Kya Share Play ke liye dost ke paas GTA 6 honi chahiye?",
+    "Nahi. Dost ko game khareedne ki zaroorat nahi, lekin aap ke paas PS Plus hona chahiye."
+   ],
+   [
     "GTA Online ke liye PS Plus zaroori hai?",
     "PlayStation par haan. PC par kisi subscription ki zaroorat nahi."
    ]
   ],
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "slug": "gta-5-pc-system-requirements",
