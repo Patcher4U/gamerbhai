@@ -10856,44 +10856,48 @@
   "slug": "gta-6-xbox-achievement-ban",
   "date": "2026-12-15",
   "emoji": "🚫",
-  "title": "GTA 6 Xbox Ban for the Chapter 2 Achievement: Xbox Confirms a Fix",
-  "seo": "GTA 6 Xbox Achievement Ban: Fix & Appeal",
-  "desc": "Xbox players were suspended for unlocking a GTA 6 Chapter 2 achievement. Xbox says the bans were a mistake and are being removed. How to get your account back and avoid it.",
-  "lead": "Over the weekend of 13–14 December, some Xbox players were suspended right after unlocking the GTA 6 achievement for finishing Chapter 2. Xbox has now said the suspensions were wrong and is reversing them. Here is what happened and what to do.",
+  "title": "GTA 6 Xbox Ban for the Chapter 2 Achievement: What Happened and What to Check Now",
+  "seo": "GTA 6 Xbox Achievement Ban: What to Check",
+  "desc": "Some Xbox players were banned for two days after a GTA 6 Chapter 2 achievement. Xbox says it was a mistake. Check your account and stop it happening again.",
+  "lead": "On 13 and 14 December some Xbox players were suspended right after finishing Chapter 2 of GTA 6. Xbox has admitted that its own system got it wrong. The bans are over, but two things are still worth doing: check your account and switch off one setting.",
   "sections": [
    [
     "Quick facts",
-    "<ul><li><b>Who:</b> some GTA 6 players on Xbox Series X|S.</li><li><b>Trigger:</b> unlocking the Chapter 2 completion achievement, whose name contains a swear word.</li><li><b>Why:</b> the achievement was shared to their public activity feed automatically and got reported/flagged as offensive.</li><li><b>Xbox's answer:</b> the accounts were suspended \"incorrectly\", a fix has been issued, and these suspensions are being removed.</li><li><b>PlayStation:</b> not affected.</li></ul>"
+    "<table><tr><th>Question</th><th>Answer</th></tr><tr><td>Who was hit?</td><td>Some GTA 6 players on Xbox Series X|S</td></tr><tr><td>How long?</td><td>Two days</td></tr><tr><td>Why?</td><td>The Chapter 2 achievement has a swear word in its name</td></tr><tr><td>What does Xbox say?</td><td>The bans were wrong, the problem is fixed and they are being removed</td></tr><tr><td>PlayStation?</td><td>Not affected</td></tr></table>"
    ],
    [
-    "What Xbox said",
-    "In a post on X, Xbox said some accounts were wrongly suspended by its systems after achievements containing profanity were shared automatically and reported. It said the problem has been fixed and suspensions given for this reason are being lifted. Xbox did not say how many players were hit."
+    "What happened?",
+    "<p>Xbox posts your achievements to your public activity feed by itself. Other players saw this one, reported it for bad language, and Xbox's system suspended people who had only played the game.</p><p>On 14 December Xbox said the accounts had been suspended by mistake. It did not say how many there were.</p><p>Reports differ on what was blocked. Gadget Hacks says chat, multiplayer and uploads stopped working for 48 hours. GamerFuzion describes a ban from the activity feed only.</p>"
    ],
    [
-    "How to get your account back",
-    "<ol><li>Wait a little – most suspensions should be removed automatically.</li><li>If you are still blocked, go to <b>support.xbox.com</b> → <b>Friends &amp; social activity</b> → <b>Enforcement</b> → <b>How to submit a case review</b>.</li><li>Say the suspension came from the automatically shared GTA 6 Chapter 2 achievement, which Xbox has confirmed was a mistake.</li></ol>Never give your password to anyone offering to \"unban\" you – only use Xbox's own site."
+    "Is your account fine now?",
+    "<p>The bans lasted two days, so any from that weekend should be over. We found no reports of new ones after 15 December.</p><p>One thing is still unclear. Xbox has not said whether it also removed the <b>strike</b>, the mark that stays on an account after a punishment. According to GTA Boom a strike lasts six months, and eight of them can block an account for a year. So take a look:</p><ol><li>Sign in at <b>support.xbox.com</b></li><li>Open <b>Friends &amp; social activity</b>, then <b>Enforcement</b></li><li>If you see a strike from GTA 6, send a <b>case review</b> and say that Xbox has called these bans a mistake</li></ol><p>Never give your password to anyone who offers to \"unban\" you.</p>"
    ],
    [
     "How to stop it happening",
-    "On your console go to <b>Settings → Preferences → Activity feed</b> and untick <b>Share achievements automatically</b>. You can also set your profile activity to Friends instead of Everyone in privacy settings. Your achievements still unlock – they just are not posted publicly."
+    "<p>It is safest to do this before you finish Chapter 2:</p><ol><li>Press the <b>Xbox button</b> on the controller</li><li>Open <b>Profile &amp; system</b>, then <b>Settings</b></li><li>Go to <b>Preferences</b>, then <b>Activity feed</b></li><li>Untick <b>Share achievements automatically</b></li></ol><p>You still get the achievement and the Gamerscore. It just isn't posted for everyone to see. To stop screenshots uploading by themselves, go to <b>Preferences → Capture &amp; share → Automatically upload → Don't upload</b>.</p>"
    ],
    [
-    "More GTA 6 news",
-    "<a href=\"gta-6-next-update\">When is the next GTA 6 update?</a> · <a href=\"gta-6-update-1-003-001-patch-notes\">latest patch notes</a> · <a href=\"gta-6-missables\">missable trophies and achievements</a> · <a href=\"gta-6-xbox-ban-urdu\">Roman Urdu mein</a>"
+    "More GTA 6 help",
+    "<p><a href=\"gta-6-missables\">Missable jobs in every chapter</a> · <a href=\"gta-6-next-update\">When is the next GTA 6 update?</a> · <a href=\"xbox-live-down-play-offline\">Xbox network down: how to keep playing</a> · Roman Urdu: <a href=\"gta-6-xbox-ban-urdu\">GTA 6 achievement par Xbox ban kyun laga?</a></p>"
    ]
   ],
   "faq": [
    [
     "Why was I banned on Xbox for a GTA 6 achievement?",
-    "The Chapter 2 achievement name contains a swear word. When it was shared to public activity feeds automatically, Xbox's systems wrongly treated it as offensive content."
+    "The Chapter 2 achievement has a swear word in its name. Xbox shared it automatically, other players reported it, and the system suspended you by mistake."
    ],
    [
-    "Will my Xbox account be restored?",
-    "Xbox says these suspensions were incorrect and are being removed. If yours is not, submit a case review on support.xbox.com."
+    "How long was the GTA 6 Xbox ban?",
+    "Two days."
+   ],
+   [
+    "Is it safe to unlock the Chapter 2 achievement now?",
+    "Xbox says the problem is fixed. Switching off automatic sharing first is still a good idea."
    ],
    [
     "How do I stop Xbox sharing my achievements?",
-    "Settings → Preferences → Activity feed, then untick Share achievements automatically."
+    "Go to Settings, Preferences, Activity feed, and untick Share achievements automatically."
    ]
   ],
   "sources": [
@@ -10902,14 +10906,27 @@
     "https://www.gamingbible.com/news/platform/xbox/gta-6-xbox-players-banned-get-account-back-560719-20261214"
    ],
    [
-    "Screen Rant: Xbox players suspended over a GTA 6 achievement",
-    "https://screenrant.com/gta-6-chapter-2-achievement-xbox-suspensions/"
+    "GTA Boom: Xbox fixes the GTA 6 suspension bug",
+    "https://www.gtaboom.com/xbox-is-lifting-gta-6-suspensions-caused-by-unlocking-an-achievement-8b39"
+   ],
+   [
+    "Gadget Hacks: what to check now",
+    "https://windows.gadgethacks.com/news/xbox-lifts-gta-vi-achievement-bans-what-to-check-now/"
+   ],
+   [
+    "GamerFuzion: how to turn off auto-share",
+    "https://www.gamerfuzion.com/gta-6-xbox-suspensions-chapter-2-achievement-reversed-turn-off-auto-share/"
    ],
    [
     "Xbox Support",
     "https://support.xbox.com/"
+   ],
+   [
+    "Screen Rant: Xbox players suspended over a GTA 6 achievement",
+    "https://screenrant.com/gta-6-chapter-2-achievement-xbox-suspensions/"
    ]
-  ]
+  ],
+  "updated": "2026-12-25"
  },
  {
   "slug": "gta-6-underwater-secret-burg-industries",
@@ -11022,36 +11039,44 @@
   "date": "2026-12-15",
   "emoji": "🚫",
   "lang": "ur",
-  "title": "GTA 6 Achievement Par Xbox Ban? Xbox Ne Ghalti Maan Li (Roman Urdu)",
-  "seo": "GTA 6 Xbox Ban Kyun Hua? Roman Urdu",
-  "desc": "GTA 6 ka Chapter 2 achievement unlock karne par kuch Xbox accounts suspend ho gaye. Xbox ne kaha yeh ghalti thi aur ban hataye ja rahe hain. Account wapas kaise lein aur aage kaise bachein.",
-  "lead": "13–14 December ko kuch Xbox players ke accounts GTA 6 ka Chapter 2 wala achievement milte hi suspend ho gaye. Ab Xbox ne maan liya hai ke yeh ghalti thi. Poori baat aasaan zubaan mein.",
+  "title": "GTA 6 Achievement Par Xbox Ban Kyun Laga? Account Check Karein Aur Aage Bachein (Roman Urdu)",
+  "seo": "GTA 6 Xbox Ban Kyun Laga? (Roman Urdu)",
+  "desc": "GTA 6 ka Chapter 2 achievement milte hi kuch Xbox accounts 2 din ke liye band hue. Xbox ne ghalti maan li. Strike kaise check karein aur aage kaise bachein.",
+  "lead": "13 aur 14 December ko kuch Xbox players ke accounts GTA 6 ka Chapter 2 khatam karte hi band ho gaye. Xbox ne maan liya ke ghalti us ke system ki thi. Ab do kaam kar lein: apna account check karein aur aik setting band kar dein.",
   "sections": [
    [
-    "Mukhtasar jawab",
-    "<ul><li><b>Kis ko:</b> Xbox Series X|S par kuch GTA 6 players.</li><li><b>Wajah:</b> Chapter 2 achievement ke naam mein gaali hai; woh khud-ba-khud public feed par share hua aur report ho gaya.</li><li><b>Xbox ka jawab:</b> accounts ghalat suspend hue, masla theek kar diya gaya, ban hataye ja rahe hain.</li><li><b>PlayStation:</b> koi asar nahi.</li></ul>"
+    "Khaas baatein",
+    "<table><tr><th>Sawal</th><th>Jawab</th></tr><tr><td>Kis ka account band hua?</td><td>Xbox Series X|S par kuch GTA 6 players ka</td></tr><tr><td>Kitne din ke liye?</td><td>2 din</td></tr><tr><td>Wajah?</td><td>Chapter 2 wale achievement ke naam mein gaali hai</td></tr><tr><td>Xbox ne kya kaha?</td><td>Ban ghalat thay, masla theek kar diya hai aur ban hata rahe hain</td></tr><tr><td>PlayStation par?</td><td>Koi asar nahi</td></tr></table>"
    ],
    [
-    "Account wapas kaise lein",
-    "<ol><li>Thora intezar karein – zyada tar ban khud hat jayenge.</li><li>Phir bhi band ho to <b>support.xbox.com</b> → Friends &amp; social activity → Enforcement → <b>case review</b> submit karein.</li><li>Likhein ke ban GTA 6 Chapter 2 achievement ki wajah se hua jise Xbox ghalti maan chuka hai.</li></ol>Kisi \"unban service\" ko apna password kabhi na dein."
+    "Yeh hua kaise?",
+    "<p>Xbox aap ka har achievement khud hi public activity feed par daal deta hai. Is achievement ke naam mein gaali hai, to doosre players ne woh post report kar di. Phir Xbox ke system ne un logon ko saza de di jinhon ne sirf game kheli thi.</p><p>Kya kya band hua, is par reports alag hain. Gadget Hacks ke mutabiq chat, multiplayer aur uploads 48 ghante band rahe. GamerFuzion ke mutabiq pabandi sirf activity feed par thi.</p>"
    ],
    [
-    "Aage kaise bachein",
-    "Console par <b>Settings → Preferences → Activity feed</b> mein jayein aur <b>Share achievements automatically</b> band kar dein. Achievements milte rahenge, bas public post nahi honge."
+    "Kya mera account ab theek hai?",
+    "<p>Ban 2 din ka tha, is liye us waqt wala ban ab khatam ho jana chahiye. 15 December ke baad hamein naye ban ki koi report nahi mili.</p><p>Aik baat Xbox ne saaf nahi ki: account par lagi <b>strike</b> bhi hatai gayi ya nahi. GTA Boom ke mutabiq aik strike 6 maheene rehti hai, aur 8 strikes par account aik saal ke liye band ho sakta hai. Is liye khud dekh lein:</p><ol><li><b>support.xbox.com</b> par apne account se sign in karein</li><li><b>Friends &amp; social activity</b> aur phir <b>Enforcement</b> kholein</li><li>GTA 6 wali strike nazar aaye to <b>case review</b> bhejein, aur likhein ke Xbox isay khud ghalti maan chuka hai</li></ol><p>Paise le kar \"unban\" karne walon ko apna password kabhi na dein.</p>"
    ],
    [
-    "Mazeed parhein",
-    "<a href=\"gta-6-update-1-003-001-urdu\">update 1.003.001 Roman Urdu mein</a> · <a href=\"gta-6-online-kab-aayega\">GTA 6 Online kab aayega</a> · English: <a href=\"gta-6-xbox-achievement-ban\">GTA 6 Xbox achievement ban</a>"
+    "Aage kaise bachein?",
+    "<p>Behtar hai ke Chapter 2 khatam karne se pehle yeh setting band kar dein:</p><ol><li>Controller par <b>Xbox button</b> dabayein</li><li><b>Profile &amp; system</b> aur phir <b>Settings</b> kholein</li><li><b>Preferences</b> aur phir <b>Activity feed</b> mein jayein</li><li><b>Share achievements automatically</b> se tick hata dein</li></ol><p>Achievement aur Gamerscore phir bhi milenge, bas public post nahi banegi. Screenshots ka khud upload hona rokne ke liye: <b>Preferences → Capture &amp; share → Automatically upload → Don't upload</b>.</p>"
+   ],
+   [
+    "Aur parhein",
+    "<p><a href=\"gta-6-point-of-no-return-urdu\">Har chapter mein kaunsa mission wapsi band karta hai?</a> · <a href=\"xbox-live-down-urdu\">Xbox network band ho to kya karein</a> · <a href=\"gta-6-update-1-003-001-urdu\">GTA 6 update 1.003.001</a> · English: <a href=\"gta-6-xbox-achievement-ban\">GTA 6 Xbox achievement ban</a></p>"
    ]
   ],
   "faq": [
    [
-    "GTA 6 achievement par Xbox ban kyun hua?",
-    "Chapter 2 achievement ke naam mein gaali hai. Public feed par share hone par Xbox ke system ne ise ghalat tor par offensive samjha."
+    "GTA 6 achievement par Xbox ban kyun laga?",
+    "Chapter 2 wale achievement ke naam mein gaali hai. Xbox ne use khud public feed par daala, logon ne report kiya aur system ne ghalti se account band kar diya."
    ],
    [
-    "Kya account wapas milega?",
-    "Haan, Xbox ke mutabiq yeh ban ghalat thay aur hataye ja rahe hain. Na hatay to support.xbox.com par case review karein."
+    "GTA 6 wala Xbox ban kitne din ka tha?",
+    "2 din ka."
+   ],
+   [
+    "Kya ab yeh achievement lena safe hai?",
+    "Xbox kehta hai ke masla theek ho chuka hai. Phir bhi pehle automatic sharing band kar dein."
    ]
   ],
   "sources": [
@@ -11060,10 +11085,23 @@
     "https://www.gamingbible.com/news/platform/xbox/gta-6-xbox-players-banned-get-account-back-560719-20261214"
    ],
    [
+    "GTA Boom: Xbox fixes the GTA 6 suspension bug",
+    "https://www.gtaboom.com/xbox-is-lifting-gta-6-suspensions-caused-by-unlocking-an-achievement-8b39"
+   ],
+   [
+    "Gadget Hacks: what to check now",
+    "https://windows.gadgethacks.com/news/xbox-lifts-gta-vi-achievement-bans-what-to-check-now/"
+   ],
+   [
+    "GamerFuzion: how to turn off auto-share",
+    "https://www.gamerfuzion.com/gta-6-xbox-suspensions-chapter-2-achievement-reversed-turn-off-auto-share/"
+   ],
+   [
     "Xbox Support",
     "https://support.xbox.com/"
    ]
-  ]
+  ],
+  "updated": "2026-12-25"
  },
  {
   "slug": "gta-6-china-release",
