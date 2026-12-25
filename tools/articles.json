@@ -7606,7 +7606,7 @@
   "sections": [
    [
     "Quick facts",
-    "<ul><li><b>Release:</b> 30 April 2027 in US cinemas</li><li><b>Director:</b> Wes Ball</li><li><b>Link:</b> Benjamin Evan Ainsworth</li><li><b>Zelda:</b> Bo Bragason</li><li><b>Ganondorf:</b> Uli Latukefu (newly announced)</li></ul>"
+    "<ul><li><b>Release:</b> 30 April 2027 in the US, the UK, India and Pakistan</li><li><b>Director:</b> Wes Ball</li><li><b>Link:</b> Benjamin Evan Ainsworth</li><li><b>Zelda:</b> Bo Bragason</li><li><b>Ganondorf:</b> Uli Latukefu (newly announced)</li></ul>"
    ],
    [
     "Full cast so far",
@@ -7614,7 +7614,11 @@
    ],
    [
     "What the trailer shows",
-    "Nobody speaks in the trailer, so the story is still a secret. What you can see:<ul><li>Hyrule Castle, the Master Sword and the Triforce</li><li>Gorons, Zora, Rito and Koroks</li><li>A Blood Moon and Sky Islands, which players will know from Breath of the Wild and Tears of the Kingdom</li></ul>"
+    "Link does not say a word in the trailer, and most of the story is still a secret. What you can see:<ul><li>Hyrule Castle, the Master Sword and the Triforce</li><li>Gorons, Zora, Rito and Koroks</li><li>A Blood Moon and Sky Islands, which players will know from Breath of the Wild and Tears of the Kingdom</li></ul>"
+   ],
+   [
+    "What is the story about?",
+    "<p>Shigeru Miyamoto, who created Zelda, gave the outline. The film follows three people who each awaken to one part of the Triforce: Zelda to wisdom, Link to courage and Ganondorf to power.</p><p>Filming took place in New Zealand from November 2025 to April 2026, and the film is now in the last stage of editing. Nintendo has not announced a running time, so treat the \"3 hours 52 minutes\" figure you may see online as unconfirmed.</p>"
    ],
    [
     "Which game is it based on?",
@@ -7622,7 +7626,7 @@
    ],
    [
     "Release date: why it keeps changing",
-    "The film was first planned for 26 March 2027, then delayed to 7 May, then moved forward to 30 April. Most countries get it between 28 and 30 April, and some in May. We have not found a confirmed date for Pakistan or India yet, so check your local cinema closer to release. Roman Urdu: <a href=\"zelda-movie-urdu\">Zelda movie kab aayegi?</a>"
+    "The film was first planned for 26 March 2027, then delayed to 7 May, then moved forward to 30 April. Most countries get it between 28 and 30 April, and some in May. Nintendo's release list gives 30 April for India and Pakistan too. In India, Sony Pictures has announced English, Hindi, Tamil and Telugu versions. Roman Urdu: <a href=\"zelda-movie-urdu\">Zelda movie kab aayegi?</a>"
    ]
   ],
   "faq": [
@@ -7637,6 +7641,10 @@
    [
     "Is the Zelda movie live action or animated?",
     "Live action, directed by Wes Ball."
+   ],
+   [
+    "Will the Zelda movie be in Hindi?",
+    "Yes. Sony Pictures has announced Hindi, English, Tamil and Telugu versions for India."
    ]
   ],
   "sources": [
@@ -7655,8 +7663,17 @@
    [
     "Gematsu: release date moved up to April 30, 2027",
     "https://www.gematsu.com/2026/05/the-legend-of-zelda-live-action-film-release-date-moved-up-to-april-30-2027"
+   ],
+   [
+    "Outlook Respawn: trailer, cast and India release",
+    "https://respawn.outlookindia.com/gaming/gaming-news/the-legend-of-zelda-movie-trailer-cast-release-date-more"
+   ],
+   [
+    "ZeldaSpeedRuns: trailer, cast and release dates by country",
+    "https://www.zeldaspeedruns.com/articles/zelda-movie"
    ]
-  ]
+  ],
+  "updated": "2026-12-25"
  },
  {
   "slug": "zelda-movie-urdu",
@@ -7664,36 +7681,52 @@
   "emoji": "🗡️",
   "cat": "Movies",
   "lang": "ur",
-  "title": "Zelda Movie Kab Aayegi? Pehla Trailer, Cast Aur Release Date (Roman Urdu)",
-  "seo": "Zelda Movie Roman Urdu: Trailer, Release Date",
-  "desc": "The Legend of Zelda movie ka pehla trailer aa gaya. Release 30 April 2027. Link, Zelda aur Ganondorf kaun hain, aur trailer mein kya dikha – Roman Urdu mein.",
-  "lead": "Nintendo ne 22 December ko The Legend of Zelda ki live-action movie ka pehla trailer dikhaya. Yeh film kab aa rahi hai, kaun kaun is mein hai aur trailer mein kya nazar aaya?",
+  "title": "Zelda Movie Kab Aayegi? Pakistan Aur India Ki Date, Cast Aur Trailer (Roman Urdu)",
+  "seo": "Zelda Movie Kab Aayegi? Pakistan, India Date",
+  "desc": "The Legend of Zelda movie 30 April 2027 ko Pakistan aur India mein bhi aa rahi hai, India mein Hindi mein bhi. Cast, kahani aur trailer mein kya dikha.",
+  "lead": "Nintendo ne 22 December ko The Legend of Zelda ki live-action film ka pehla trailer dikhaya. Ab yeh bhi saaf hai ke film Pakistan aur India mein kab aayegi.",
   "sections": [
    [
-    "Mukhtasar jawab",
-    "<ul><li><b>Release:</b> 30 April 2027 (America). Zyada tar mulkon mein 28 se 30 April ke darmiyan, kuch mein May.</li><li><b>Pakistan aur India:</b> hamein abhi confirmed date nahi mili.</li><li><b>Director:</b> Wes Ball</li><li><b>Link:</b> Benjamin Evan Ainsworth · <b>Zelda:</b> Bo Bragason · <b>Ganondorf:</b> Uli Latukefu</li></ul>"
+    "Film kab aa rahi hai?",
+    "<table><tr><th>Mulk</th><th>Tareekh</th><th>Zubaan</th></tr><tr><td>Pakistan</td><td>Juma 30 April 2027</td><td>Abhi confirm nahi</td></tr><tr><td>India</td><td>Juma 30 April 2027</td><td>Hindi, English, Tamil, Telugu</td></tr><tr><td>America aur UK</td><td>Juma 30 April 2027</td><td>English</td></tr><tr><td>UAE</td><td>Jumerat 29 April 2027</td><td>Abhi confirm nahi</td></tr></table><p>Pakistan ki tareekh Nintendo ki release list se hai. Tickets aur shows ka elaan abhi nahi hua, is liye April mein apne cinema se zaroor poochein.</p>"
    ],
    [
-    "Trailer mein kya hai?",
-    "Trailer mein koi dialogue nahi, is liye kahani abhi raaz hai. Hyrule Castle, Master Sword aur Triforce saaf nazar aate hain, aur Goron, Zora, Rito aur Korok bhi. Blood Moon aur Sky Islands dekh kar Breath of the Wild aur Tears of the Kingdom khelne walon ko maza aayega."
+    "Kahani kya hai?",
+    "<p>Zelda games ke khaliq Shigeru Miyamoto ke mutabiq film teen logon ki kahani hai. Triforce naam ki ek muqaddas cheez ke teen hisse hain, aur har ek ko ek hissa milta hai:</p><ul><li><b>Zelda:</b> aqalmandi (wisdom)</li><li><b>Link:</b> himmat (courage)</li><li><b>Ganondorf:</b> taqat (power)</li></ul><p>Nintendo ne yeh nahi bataya ke film kis game par bani hai.</p>"
    ],
    [
-    "Baqi cast",
-    "Dichen Lachman Impa hain, Simon Helberg Beedle, aur Sam Neill King Rhoam (Zelda ke walid). Sam Neill ka filming mukammal hone ke baad inteqal ho gaya tha."
+    "Cast mein kaun hai?",
+    "<table><tr><th>Kirdar</th><th>Actor</th><th>Kaun hai</th></tr><tr><td>Link</td><td>Benjamin Evan Ainsworth</td><td>Hero</td></tr><tr><td>Zelda</td><td>Bo Bragason</td><td>Hyrule ki shehzadi</td></tr><tr><td>Ganondorf</td><td>Uli Latukefu</td><td>Sab se bara dushman</td></tr><tr><td>Impa</td><td>Dichen Lachman</td><td>Zelda ki muhafiz</td></tr><tr><td>Beedle</td><td>Simon Helberg</td><td>Safar karne wala dukaandar</td></tr><tr><td>King Rhoam</td><td>Sam Neill</td><td>Zelda ke walid</td></tr></table><p>Sam Neill ka inteqal filming mukammal hone ke baad July 2026 mein hua. Film ke director Wes Ball hain.</p>"
    ],
    [
-    "Mazeed parhein",
-    "English: <a href=\"zelda-movie-trailer-release-date\">Zelda movie: trailer, cast aur release date</a> · <a href=\"articles#movies\">aur movie articles</a>"
+    "Trailer mein kya nazar aaya?",
+    "<ul><li>Hyrule Castle, Master Sword aur Triforce</li><li>Deku Tree aur chhote chhote Korok</li><li>Goron, Zora aur Rito qaumein</li><li>Blood Moon aur aasmaan mein tairte jazeere</li></ul><p>Link poore trailer mein ek lafz bhi nahi bolta. Games mein bhi woh khamosh hi rehta hai.</p>"
+   ],
+   [
+    "Kya pehle games khelna zaroori hai?",
+    "<p>Nahi lagta, kyun ke Nintendo ne film ko kisi ek game se nahi jora. Agar aap phir bhi khelna chahein to Breath of the Wild achhi shuruat hai. Trailer ki kai cheezein usi jaisi hain.</p>"
+   ],
+   [
+    "Film kitni taiyaar hai?",
+    "<p>Filming New Zealand mein November 2025 se April 2026 tak hui, aur ab editing aakhri marhale mein hai. Film kitni lambi hogi, yeh nahi bataya gaya. \"3 ghante 52 minute\" wali baat confirm nahi hai.</p><p>English: <a href=\"zelda-movie-trailer-release-date\">Zelda movie: trailer aur cast</a> · <a href=\"2027-ki-bari-movies-urdu\">2027 ki sab se bari movies</a> · <a href=\"urdu\">aur Roman Urdu articles</a></p>"
    ]
   ],
   "faq": [
    [
-    "Zelda movie kab release hogi?",
-    "America mein 30 April 2027. Pakistan aur India ki confirmed date hamein abhi nahi mili."
+    "Zelda movie Pakistan mein kab aayegi?",
+    "Nintendo ki list ke mutabiq 30 April 2027 ko. Cinemas ne abhi shows ka elaan nahi kiya."
    ],
    [
-    "Kya Zelda movie animated hai?",
-    "Nahi, yeh live-action film hai, yani asli actors ke saath."
+    "Kya Zelda movie Hindi mein aayegi?",
+    "Haan, India mein Sony Pictures ne Hindi, English, Tamil aur Telugu ka elaan kiya hai."
+   ],
+   [
+    "Kya Urdu dubbing hogi?",
+    "Abhi aisa koi elaan nahi mila."
+   ],
+   [
+    "Kya yeh cartoon hai?",
+    "Nahi, yeh live-action film hai, yaani asli actors ke saath."
    ]
   ],
   "sources": [
@@ -7706,10 +7739,19 @@
     "https://www.gematsu.com/2026/12/the-legend-of-zelda-live-action-movie-debut-trailer"
    ],
    [
-    "Gematsu: release date moved up to April 30, 2027",
-    "https://www.gematsu.com/2026/05/the-legend-of-zelda-live-action-film-release-date-moved-up-to-april-30-2027"
+    "Outlook Respawn: trailer, cast and India release",
+    "https://respawn.outlookindia.com/gaming/gaming-news/the-legend-of-zelda-movie-trailer-cast-release-date-more"
+   ],
+   [
+    "ZeldaSpeedRuns: trailer, cast and release dates by country",
+    "https://www.zeldaspeedruns.com/articles/zelda-movie"
+   ],
+   [
+    "The Urdu Club: release in Pakistan and India",
+    "https://www.theurduclub.com/2026/12/the-legend-of-zelda-movie-pakistan-india.html"
    ]
-  ]
+  ],
+  "updated": "2026-12-25"
  },
  {
   "slug": "xbox-live-down-play-offline",
