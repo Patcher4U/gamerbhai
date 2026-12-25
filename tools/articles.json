@@ -1,5 +1,65 @@
 [
  {
+  "slug": "gta-6-atm-robbery-urdu",
+  "date": "2026-12-25",
+  "emoji": "🏧",
+  "lang": "ur",
+  "title": "GTA 6 Mein ATM Kaise Ukharein? Truck, Winch Aur Kitne Paise Milte Hain (Roman Urdu)",
+  "seo": "GTA 6 ATM Robbery Guide (Roman Urdu)",
+  "desc": "GTA 6 mein ATM ko truck se kaise ukharte hain, winch kahan se milti hai, map par sahi ATM kaise dhoondein aur har ATM se kitne paise milte hain.",
+  "lead": "GTA 6 mein aap ATM ko truck se bandh kar deewar se nikaal sakte hain. Police foran aati hai, magar ek machine se taqreeban $7,000 milte hain. Poora tareeqa yeh hai.",
+  "sections": [
+   [
+    "Kya chahiye?",
+    "Aisa truck jis mein <b>winch</b> lagi ho, ya tow truck.<table><tr><th>Truck</th><th>Kahan se milega</th></tr><tr><td>Apna pickup</td><td>Mod shop mein Bodywork, phir Towing, phir Winch. Qeemat taqreeban $1,800</td></tr><tr><td>Karin Contender</td><td>Forbes aur VICE ke mutabiq sab se acha. Kingfishers gang ke addon par khara hota hai</td></tr><tr><td>Declasse Rancher</td><td>Muft, winch ke saath. Little Cuba mein Yasmani ki dukan ke peeche, jab us ki ATM jobs khul jayein</td></tr><tr><td>Tow truck</td><td>Key Lento aur Port Gellhorn ke police impound mein</td></tr></table>"
+   ],
+   [
+    "Kab shuru karein?",
+    "Winch Chapter 2 se mil jati hai. Behtar hai ke Chapter 3 ka mission <b>Credit Check</b> pehle poora karein, kyun ke us se <b>Dye Pack Jammer</b> milta hai. Is ke baghair rang wala bomb phat sakta hai aur paise kharab ho jate hain."
+   ],
+   [
+    "Sahi ATM kahan hain?",
+    "Map kholein, <b>Robberies</b>, phir <b>Targets</b>, phir <b>Towable ATMs</b>. Winch wale truck mein baithein to sabz nishan bhi nazar aate hain. Sirf woh ATM nikalte hain jo building ke bahar lage hon."
+   ],
+   [
+    "Step by step",
+    "<ol><li>Pehle cash bank mein rakhein aur game save karein</li><li>L2 ya LT se aahista aahista ATM ki taraf peeche jayein. Winch khud lag jati hai. Na lage to left stick se hook neeche karein</li><li>Jab neeche dayein taraf <b>Unhook</b> likha aaye to R2 ya RT daba kar gari bhagayein</li><li>Police foran aayegi. Pehle un se peecha chhurayein</li><li>ATM ko kisi khali jagah ghaseetein, jab tak cash ke dabbe na gir jayein</li><li>Dabbe haath ya laat se torein: PS5 par Square, Xbox par X</li></ol>"
+   ],
+   [
+    "Kitne paise milte hain?",
+    "Duuro ke mutabiq aam tor par <b>$7,200</b> ek ATM se. Jo ATM Yasmani batata hai, un se PC Gamer ke mutabiq taqreeban $11,000. Yeh <b>marked bills</b> hote hain, inhein pehle bechna parta hai. Yasmani sab se acha rate deta hai.<p>Bag mein sirf $20,000 aate hain, is liye do ATM ke baad paise bech dein. Raste mein mar gaye to bag ke paise gaye.</p>"
+   ],
+   [
+    "Mazeed parhein",
+    "<ul><li><a href=\"gta-6-me-paise-kaise-kamaye\">GTA 6 mein paise kaise kamayein</a></li><li><a href=\"gta-6-atm-steal-best-car\">English mein ATM guide</a></li><li><a href=\"urdu\">Roman Urdu ke tamam articles</a></li></ul>"
+   ]
+  ],
+  "faq": [
+   [
+    "Kya dukan ke andar wala ATM bhi nikal sakta hai?",
+    "Nahi. GTA Scoop aur Duuro dono ke mutabiq sirf bahar wale ATM nikalte hain."
+   ],
+   [
+    "Kya tow truck zaroori hai?",
+    "Nahi. Winch wala pickup bhi kaafi hai."
+   ]
+  ],
+  "sources": [
+   [
+    "VICE: how to tow an ATM (16 Dec)",
+    "https://www.vice.com/en/article/gta-6-how-to-tow-atm-get-winch/"
+   ],
+   [
+    "GTA Scoop: ATM robbery guide",
+    "https://gtascoop.com/guides/gta-6-atm-robbery/"
+   ],
+   [
+    "Duuro: steal an ATM with a tow truck",
+    "https://duuro.net/blog/gta-6-steal-atm-tow-truck"
+   ]
+  ]
+ },
+ {
   "slug": "king-box-office-collection",
   "date": "2026-12-25",
   "emoji": "👑",
@@ -10884,15 +10944,15 @@
   "title": "Is There Snow or a Christmas Event in GTA 6? Christmas Day Check",
   "seo": "GTA 6 Snow & Christmas Event: Real or Fake?",
   "desc": "Is it snowing in GTA 6? The viral Vice City snow clips come from modified copies. What Rockstar has announced, and where the real festive event is.",
-  "lead": "Clips of snow falling on Vice City went viral this month, but you cannot get it in the normal game. When Christmas Day began, there was still no GTA 6 holiday update. The real festive event is in GTA Online.",
+  "lead": "Clips of snow falling on Vice City went viral this month, but you cannot get it in the normal game. On Christmas Day itself we found no GTA 6 holiday update either. The real festive event is in GTA Online.",
   "sections": [
    [
     "Short answer",
-    "<b>No GTA 6 Christmas event or snow update has been announced</b> as of the first hours of 25 December 2026 in Pakistan. The snow clips come from modified copies of the game. If you play normally on PS5 or Xbox, there is no setting, mission or code that turns snow on."
+    "<b>No GTA 6 Christmas event or snow update has been announced</b> as of 1 pm on 25 December 2026 in Pakistan. The snow clips come from modified copies of the game. If you play normally on PS5 or Xbox, there is no setting, mission or code that turns snow on."
    ],
    [
     "What you can do in GTA 6 this Christmas",
-    "No patch had arrived by the first hours of 25 December. The last update is still the one from 8 December. The festive things already in the game are the ones to visit:<ul><li>The decorated <a href=\"gta-6-christmas-house-key-lento\">Christmas House in Key Lento</a>, with lights and decorations that players report stay up all year</li><li>A Thanksgiving advert on a talk radio station. With the house, that is all the holiday content players have reported</li><li>Story missions and free roam as normal, since snow stays off in the real game</li></ul>Roman Urdu: <a href=\"gta-6-christmas-house-urdu\">Christmas House guide</a>. For the next patch, see <a href=\"gta-6-next-update\">GTA 6 next update</a>."
+    "We found no new patch when we checked on 25 December at 1 pm Pakistan time. The last update is still the one from 8 December. The festive things already in the game are the ones to visit:<ul><li>The decorated <a href=\"gta-6-christmas-house-key-lento\">Christmas House in Key Lento</a>, with lights and decorations that players report stay up all year</li><li>A Thanksgiving advert on a talk radio station. With the house, that is all the holiday content players have reported</li><li>Story missions and free roam as normal, since snow stays off in the real game</li></ul>Roman Urdu: <a href=\"gta-6-christmas-house-urdu\">Christmas House guide</a>. For the next patch, see <a href=\"gta-6-next-update\">GTA 6 next update</a>."
    ],
    [
     "Where the real Christmas event is",
@@ -10918,7 +10978,7 @@
   "faq": [
    [
     "Is there a GTA 6 Christmas event?",
-    "No. Rockstar had not announced one when Christmas Day began."
+    "No. Rockstar has not announced one."
    ],
    [
     "How do I get snow in GTA 6?",
@@ -10930,7 +10990,7 @@
    ],
    [
     "Did GTA 6 get an update on 25 December?",
-    "Nothing had come by the first hours of 25 December in Pakistan. The latest update is from 8 December."
+    "We found none when we checked at 1 pm Pakistan time. The latest update is from 8 December."
    ]
   ],
   "sources": [
@@ -11934,42 +11994,57 @@
   "slug": "gta-6-first-patch-1-002-002",
   "date": "2026-11-24",
   "emoji": "🛠️",
-  "title": "GTA 6 Update 1.002.002: Patch Notes, Crash Fixes and What's Still Broken",
-  "desc": "GTA 6's first patch (01.002.002 on PS5, 1.0.2.2 on Xbox) fixes crashes, stuck weather, autosaves, story phone calls and a Wanted Level bug. Here's the full.",
-  "lead": "Four days after launch, Rockstar pushed GTA 6's first update. It's small, but it fixes some of the most annoying launch bugs.",
+  "title": "GTA 6 Update 1.002.002 Patch Notes: All Seven Fixes and Every Update Since",
+  "desc": "GTA 6's first patch came on 23 November 2026 with seven fixes: crashes, stuck weather, autosave, missing phone calls, the wanted level and more.",
+  "lead": "Four days after launch, Rockstar released the first update for GTA 6. It is small, but it solved some of the worst launch problems. Here are all seven fixes, and what the later updates added.",
   "sections": [
    [
-    "Version and size",
-    "<b>01.002.002</b> on PS5 (about 604 MB) and <b>1.0.2.2</b> on Xbox Series X|S (about 1.6 GB), released 23 November 2026."
+    "At a glance",
+    "<table><tr><th></th><th>PS5</th><th>Xbox</th></tr><tr><td>Version</td><td>1.002.002</td><td>1.0.2.2</td></tr><tr><td>Download</td><td>about 604 MB</td><td>about 1.6 GB</td></tr><tr><td>Released</td><td>23 November 2026</td><td>23 November 2026</td></tr></table>"
    ],
    [
-    "What's fixed",
-    "Several crashes (Rockstar didn't say which), <b>story phone calls that didn't trigger</b> and could block progress, <b>autosave</b> problems, <b>weather getting stuck</b> for long periods, and a <b>Wanted Level you couldn't lose</b>. Some outlets also list a gym deadlift fix and a partner loot-bag fix."
+    "All seven fixes",
+    "<ol><li><b>Crashes.</b> Several were fixed, but Rockstar did not say which ones</li><li><b>Weather</b> that did not change for a very long time</li><li><b>Autosave</b> that did not work properly</li><li><b>Phone calls</b> that never came. Some of them start missions, so players could not go on with the story</li><li><b>Wanted level</b> that you could not lose</li><li><b>The gym:</b> the deadlift bar could not be used</li><li><b>Loot bags</b> that your partner did not hand over, so you could not sell them</li></ol>"
    ],
    [
-    "Not fixed yet",
-    "Rockstar's notes don't mention the Xbox bug that makes the game run at double speed, and there's no performance change (still 30 FPS). Rockstar also hasn't said whether progress lost before the patch can be recovered."
+    "Do you still need this patch?",
+    "Not on its own. If your console shows a newer version, these fixes are already in it. These are all the updates so far:<table><tr><th>Date</th><th>Version</th><th>What it did</th></tr><tr><td>23 Nov</td><td>1.002.002</td><td>The seven fixes above</td></tr><tr><td>30 Nov</td><td><a href=\"gta-6-update-1-003-000-patch-notes\">1.003.000</a></td><td>117 fixes: blocked missions, frozen clock</td></tr><tr><td>8 Dec</td><td><a href=\"gta-6-update-1-003-001-patch-notes\">1.003.001</a></td><td>Three missions, autosave, wanted level</td></tr></table><p>Nothing newer had come out when we checked on 25 December. More: <a href=\"gta-6-next-update\">is update 1.004 out?</a></p>"
    ],
    [
-    "Crashing on PS5?",
-    "If you see error <b>CE-108255-1</b>, install the update, keep your console's system software updated, and rebuild the database from Safe Mode if it continues. Always save manually before big missions."
+    "How to check your version",
+    "<ul><li><b>PS5:</b> press Options on the game tile and choose Information</li><li><b>Xbox:</b> press Menu on the game and open Manage game</li></ul>"
+   ],
+   [
+    "Still crashing on PS5?",
+    "The error <b>CE-108255-1</b> was still being reported after the second update, says Mobsters Daily, and no patch notes mention it. Try these steps in order:<ol><li>Install the newest version of the game and of the PS5 software</li><li>Restart the console completely, not from rest mode</li><li>Rebuild the database in Safe Mode</li><li>Make a manual save before every long mission</li></ol>"
    ]
   ],
   "sources": [
    [
-    "Shacknews",
+    "Shacknews: patch notes",
     "https://www.shacknews.com/article/151462/gta-6-launch-update-patch-notes"
    ],
    [
-    "TechPowerUp",
+    "TechPowerUp: first patch",
     "https://www.techpowerup.com/355132/gta-6s-first-post-launch-patch-fixes-crashes-stuck-weather-and-autosaves"
    ],
    [
-    "esports.gg",
-    "https://esports.gg/guides/grand-theft-auto-6/gta-6-patch-notes-now-live-update-01-002-002-fixes-weather-crashes-and-more/"
+    "Mobsters Daily: next patch",
+    "https://mobstersdaily.com/blogs/articles/gta-6-next-patch-when-december-2026"
    ]
   ],
-  "seo": "GTA 6 Update 1.002.002 Patch Notes"
+  "seo": "GTA 6 Update 1.002.002 Patch Notes",
+  "faq": [
+   [
+    "When did the first GTA 6 update come out?",
+    "On 23 November 2026, four days after the game."
+   ],
+   [
+    "Does update 1.002.002 improve the frame rate?",
+    "No. The notes say nothing about performance, and the game still runs at 30 frames per second."
+   ]
+  ],
+  "updated": "2026-12-25"
  },
  {
   "slug": "gta-6-map-size",
@@ -12511,7 +12586,7 @@
    ],
    [
     "Paisa bachaayein",
-    "Cash ATM ya BuckMe app mein jama karein, warna wasted/busted hone par kho sakta hai. Poori table aur image: <a href=\"guides#money\">money guide</a>. Naye players ke liye: <a href=\"gta-6-naye-players-tips\">6 zaroori tips</a>. Yeh bhi dekhein: <a href=\"gta-6-business-urdu\">kya business khareed sakte hain?</a>."
+    "Cash ATM ya BuckMe app mein jama karein, warna wasted/busted hone par kho sakta hai. Poori table aur image: <a href=\"guides#money\">money guide</a>. Naye players ke liye: <a href=\"gta-6-naye-players-tips\">6 zaroori tips</a>. Yeh bhi dekhein: <a href=\"gta-6-business-urdu\">kya business khareed sakte hain?</a>.<p><a href=\"gta-6-atm-robbery-urdu\">ATM kaise ukharein: poora tareeqa</a></p>"
    ]
   ],
   "sources": [
@@ -13263,46 +13338,73 @@
   "slug": "gta-6-atm-steal-best-car",
   "date": "2026-11-26",
   "emoji": "🏧",
-  "title": "GTA 6 Best Car to Steal ATMs: The Contender and How ATM Jobs Work",
-  "seo": "GTA 6 ATM Robbery: Best Car & How It Works",
-  "desc": "In GTA 6 you can rip ATMs out of walls with a winch. The Contender truck is the best pick: where to find it, how ATM jobs work and how to cash out.",
-  "lead": "One of GTA 6's best money tricks: hook a winch to an ATM and drive off with it. Here's the best truck for the job and how the whole thing works.",
+  "title": "GTA 6 ATM Robbery: Where to Get a Winch, How to Pull Out an ATM and What It Pays",
+  "seo": "GTA 6 ATM Robbery: Winch, Locations, Money",
+  "desc": "How to rob an ATM in GTA 6: which truck and winch you need, how to find the right machines on the map, what each one pays and who buys marked bills.",
+  "lead": "In GTA 6 you can hook an ATM to a truck and drag it out of the wall. It is loud, the police come quickly, and one machine pays about $7,000. Here is how it works, step by step.",
   "sections": [
    [
-    "The best truck: Contender",
-    "Forbes calls the <b>Contender</b> the best all-round vehicle so far. It spawns at the bases of the <b>Kingfishers</b> (the first enemy gang you meet). To keep it, you need to have finished <b><a href=\"gta-6-randys-wish-list-cars\">Randy's car list</a></b> quest."
+    "What you need",
+    "A truck with a <b>winch</b>, or a tow truck. A normal tow hitch is not enough.<table><tr><th>Truck</th><th>Where to get it</th></tr><tr><td>Your own pickup</td><td>At a mod shop, choose Bodywork, then Towing, then Winch. It costs about $1,800</td></tr><tr><td>Karin Contender</td><td>The best one according to Forbes and VICE. It stands at the bases of the Kingfishers gang</td></tr><tr><td>Declasse Rancher</td><td>Free, with a winch, behind Yasmani's shop in Little Cuba once his ATM jobs are open</td></tr><tr><td>Tow truck</td><td>At the police impounds in Key Lento and Port Gellhorn</td></tr></table><p>Forbes says you can only keep the Contender after you finish <a href=\"gta-6-randys-wish-list-cars\">Randy's car list</a>.</p>"
    ],
    [
-    "You need a winch",
-    "Buy a <b>winch</b> at a mod shop for the Contender or most other trucks. Then back up to an ATM, hook it on and pull it out of the wall."
+    "When can you start?",
+    "You can buy a winch from Chapter 2. Yasmani's ATM jobs open in Chapter 3. GTA Scoop advises waiting until you have finished the Chapter 3 mission Credit Check, because it gives you the <b>Dye Pack Jammer</b>. That tool stops the paint bombs that ruin stolen money."
    ],
    [
-    "Finding ATMs",
-    "ATM jobs show on the map under <b>Robberies &gt; Yasmani's ATM Jobs</b>, and green ATM icons appear while you drive a winch-equipped vehicle. One guide counts 25 towable ATMs."
+    "How to find the right ATMs",
+    "Open the map and look under <b>Robberies</b>, then <b>Targets</b>, then <b>Towable ATMs</b>. They also show up as green icons while you sit in a truck with a winch. GTA Scoop counts 98 of them and Duuro 99. Both say that only machines outside a building can be pulled out."
    ],
    [
-    "Cashing out",
-    "ATMs give <b>Marked Bills</b>. You can only fence them after you've met <b>Yasmani</b>, so do his early jobs first. More cash ideas: <a href=\"guides#money\">money guide</a> and <a href=\"gta-6-me-paise-kaise-kamaye\">Urdu money guide</a>."
+    "Step by step",
+    "<ol><li>Put your cash in the bank and save the game</li><li>Reverse slowly up to the ATM with L2 or LT. In VICE's guide the winch hooks on by itself. If it does not, lower the hook with the left stick</li><li>When the word <b>Unhook</b> appears at the bottom right, hold R2 or RT and drive off. Try again until the machine comes out</li><li>The police come almost at once. Drive on and lose them first</li><li>Pull the ATM through a quiet place until cash boxes fall out</li><li>Break the boxes open with your fists or feet: Square on PS5, X on Xbox. Shooting works too, but it draws more attention</li></ol>"
    ],
    [
-    "Lose the heat",
-    "Expect police attention. Have a getaway route, change your look and bank your money afterwards. Tips: <a href=\"gta-6-hidden-controls\">hidden controls</a> (duck in the car with Circle / B)."
+    "How much does one ATM pay?",
+    "Duuro usually got about <b>$7,200</b> per machine. PC Gamer reports about $11,000 for the ones Yasmani tells you about. Your stash bag holds about $20,000, so sell after two machines. If you die on the way, you lose what is in the bag.<p>You get <b>marked bills</b>, which you cannot spend. You have to sell them first. Yasmani buys them, and GTA Scoop says he pays the most. Early in the game, Brian and Donnie in Key Lento take them too.</p>"
+   ],
+   [
+    "Is it worth it?",
+    "It is fun and it pays well for a few minutes of work, but PC Gamer does not think it is the best way to get rich. For steady money look at <a href=\"gta-6-buy-businesses\">businesses you can buy</a> and the <a href=\"guides#money\">money guide</a>.<p>Roman Urdu: <a href=\"gta-6-atm-robbery-urdu\">GTA 6 mein ATM kaise ukharein</a></p>"
    ]
   ],
   "sources": [
    [
-    "Forbes (Paul Tassi)",
-    "https://www.forbes.com/sites/paultassi/2026/11/24/where-to-find-the-new-best-car-in-gta-6-which-can-steal-atms/"
+    "VICE: how to tow an ATM (16 Dec)",
+    "https://www.vice.com/en/article/gta-6-how-to-tow-atm-get-winch/"
    ],
    [
-    "PC Gamer",
+    "GTA Scoop: ATM robbery guide",
+    "https://gtascoop.com/guides/gta-6-atm-robbery/"
+   ],
+   [
+    "Duuro: steal an ATM with a tow truck",
+    "https://duuro.net/blog/gta-6-steal-atm-tow-truck"
+   ],
+   [
+    "PC Gamer: winched vehicles",
     "https://www.pcgamer.com/games/grand-theft-auto/gta-6-atm-winched-vehicle/"
    ],
    [
-    "PlayStation Trophies",
-    "https://www.playstationtrophies.org/game/grand-theft-auto-6/guide/gta-6-how-to-steal-towable-atms-and-get-the-marked-bills-inside"
+    "Forbes: the Contender",
+    "https://www.forbes.com/sites/paultassi/2026/11/24/where-to-find-the-new-best-car-in-gta-6-which-can-steal-atms/"
    ]
-  ]
+  ],
+  "faq": [
+   [
+    "Can you rob an ATM inside a shop?",
+    "Not with a truck. GTA Scoop and Duuro both say that only outdoor machines can be pulled out."
+   ],
+   [
+    "Do you need the Dye Pack Jammer?",
+    "Not for pulling the machine out. It protects the money from dye. GTA Scoop says you also need it to sell the bills."
+   ],
+   [
+    "Do ATMs come back?",
+    "The ones Yasmani texts you about stay full for one day in the game. None of the guides we read says when a normal machine returns."
+   ]
+  ],
+  "updated": "2026-12-25"
  },
  {
   "slug": "gta-6-atm-chori-urdu",
