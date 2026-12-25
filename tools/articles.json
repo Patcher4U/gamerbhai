@@ -9356,7 +9356,7 @@
    ],
    [
     "How to block GTA 6 on PS5",
-    "<ol><li>Your child needs their own account, added to your family</li><li>Go to <b>Settings &gt; Family and Parental Controls &gt; Family Management</b></li><li>Choose your child</li><li>Open <b>Age Level for Games and Apps</b> and choose a level below 17 or 18</li></ol><p>If your child tries to start a blocked game, they can send you a request, and you decide.</p><p>On the same screen, <b>Monthly Spending Limit</b> controls how much they can spend. Sony says it starts at zero.</p>"
+    "<ol><li>Your child needs their own account, added to your family</li><li>Go to <b>Settings &gt; Family and Parental Controls &gt; Family Management</b></li><li>Choose your child</li><li>Open <b>Age Level for Games and Apps</b> and choose a level below 17 or 18</li></ol><p>If your child tries to start a blocked game, they can send you a request, and you decide.</p><p><b>From your phone:</b> open the PlayStation Family app, choose your child, tap the Settings icon, then <b>Parental Controls &gt; Games and Apps</b>.</p><p>On the same screen, <b>Monthly Spending Limit</b> controls how much they can spend. Sony says it starts at zero.</p>"
    ],
    [
     "How to block GTA 6 on Xbox",
@@ -9364,11 +9364,11 @@
    ],
    [
     "The mistake most families make",
-    "Age limits work per account. If your child plays on <b>your</b> profile, none of this helps. Give them their own account, and set a passcode on yours.<p>If you decide that an older teenager can play, sit with them for the first hours. You will quickly know whether you are comfortable with it.</p>"
+    "Age limits work per account. If your child plays on <b>your</b> profile, none of this helps. Give them their own account, and set a passcode on yours. Sony also suggests turning off guest login and new user creation on the console, so a child cannot simply make a second account without limits.<p>If you decide that an older teenager can play, sit with them for the first hours. You will quickly know whether you are comfortable with it.</p>"
    ],
    [
     "What to play instead",
-    "For a big open world without the adult content, look at racing, superhero or adventure games with a T or PEGI 12 rating. The rating is printed on the box and shown in the store.<p>More: <a href=\"new-ps5-first-things-to-do\">setting up a new PS5</a> · <a href=\"january-2027-game-releases\">games coming in January</a> · <a href=\"psn-account-security-warning\">protecting a PlayStation account</a> · Roman Urdu: <a href=\"gta-6-parents-guide-urdu\">walidain ke liye guide</a></p>"
+    "Forza Horizon 5 and EA Sports FC 26 are rated E, for everyone. For teenagers from 13, Marvel's Spider-Man 2 has a big open city, and It Takes Two is made for two people on one sofa. GTA 5 is no alternative: it has the same ratings as GTA 6.<p>More: <a href=\"new-ps5-first-things-to-do\">setting up a new PS5</a> · <a href=\"january-2027-game-releases\">games coming in January</a> · <a href=\"psn-account-security-warning\">protecting a PlayStation account</a> · Roman Urdu: <a href=\"gta-6-parents-guide-urdu\">walidain ke liye guide</a></p>"
    ]
   ],
   "faq": [
@@ -9395,6 +9395,10 @@
     "https://www.playstation.com/en-us/support/account/ps5-parental-controls-spending-limits/"
    ],
    [
+    "PlayStation: safety guide for parents",
+    "https://www.playstation.com/en-us/support/account/safety-parents-guide/"
+   ],
+   [
     "ESRB: Xbox parental controls",
     "https://www.esrb.org/tools-for-parents/parental-controls/xbox/"
    ],
@@ -9402,7 +9406,8 @@
     "Twisted Voxel: GTA VI PEGI 18 rating",
     "https://twistedvoxel.com/gta-vi-pegi-18-rating/"
    ]
-  ]
+  ],
+  "updated": "2026-12-25"
  },
  {
   "slug": "gta-6-parents-guide-urdu",
@@ -9411,42 +9416,54 @@
   "lang": "ur",
   "title": "Kya GTA 6 Bachon Ke Liye Theek Hai? Walidain Ke Liye Guide Aur Block Karne Ka Tareeqa (Roman Urdu)",
   "seo": "GTA 6 Bachon Ke Liye? Walidain Guide (Urdu)",
-  "desc": "GTA 6 ki age rating kya hai, is mein kya dikhaya jata hai, aur PS5 aur Xbox par ise bachon ke liye block kaise karein. Walidain ke liye asaan guide.",
-  "lead": "Aaj kal har bacha GTA 6 maang raha hai. Yeh game baron ke liye bani hai. Yahan seedhi baat hai ke is mein kya hai, aur console par rok kaise lagayein.",
+  "desc": "GTA 6 ki age rating kya hai, is mein kya dikhaya jata hai, aur ise PS5, Xbox ya apne phone se block kaise karein. Walidain ke liye asaan guide.",
+  "lead": "Aaj kal har bacha GTA 6 maang raha hai, lekin yeh game baron ke liye bani hai. Yahan seedhi baat hai ke is mein kya hai, aur paanch minute mein rok kaise lagayein.",
   "sections": [
    [
     "Mukhtasar jawab",
-    "<ul><li><b>America:</b> M, yani 17 saal se upar</li><li><b>Europe aur UK:</b> PEGI 18</li><li><b>Common Sense Media ki raaye:</b> 18+</li><li><b>Game ke andar saaf mode:</b> hamein aisi koi setting nahi mili</li></ul>"
+    "<table><tr><th>Kis ki rating</th><th>Umar</th></tr><tr><td>America (ESRB)</td><td>17 saal ya zyada</td></tr><tr><td>Europe aur UK (PEGI)</td><td>18 saal ya zyada</td></tr><tr><td>Common Sense Media, walidain ki website</td><td>18 saal ya zyada</td></tr></table><p>GTA 5 ki rating bhi yahi hai, is liye woh bhi bachon ke liye nahi hai.</p>"
    ],
    [
     "Game mein kya hai?",
-    "Bohat zyada maar dhaar aur khoon, gaali galoch, baron wale manazir, sharab aur nasha. Yeh cheezein kahani ka hissa hain, is liye inhein chhor kar khelna mumkin nahi."
+    "<ul><li><b>Maar dhaar:</b> bohat zyada aur khoon ke saath, police aur aam logon ke khilaf bhi</li><li><b>Zuban:</b> taqreeban har waqt gaaliyan</li><li><b>Baron wale manazir:</b> kahani ka hissa hain</li><li><b>Jurm aur nasha:</b> dono hero mujrim hain</li></ul><p>In cheezon ko band karne ki koi setting hamein nahi mili. Kahani mein hone ki wajah se inhein chhor kar khelna bhi mumkin nahi.</p>"
+   ],
+   [
+    "Pehla qadam: bache ka apna account",
+    "<p>Rok hamesha account par lagti hai, console par nahi. Agar bacha aap ke account se khelta hai to koi setting kaam nahi aayegi. Is liye pehle bache ka alag account banayein aur use family mein shamil karein.</p>"
    ],
    [
     "PS5 par block kaise karein?",
-    "<ol><li>Bache ka apna alag account banayein aur family mein shamil karein</li><li><b>Settings &gt; Family and Parental Controls &gt; Family Management</b></li><li>Bache ka naam chunein</li><li><b>Age Level for Games and Apps</b> mein 17 ya 18 se kam level rakhein</li></ol><p>Isi jagah <b>Monthly Spending Limit</b> se kharcha bhi control hota hai.</p>"
+    "<ol><li><b>Settings &gt; Family and Parental Controls &gt; Family Management</b> kholein</li><li>Bache ka naam chunein</li><li><b>Age Level for Games and Apps</b> mein 17 se kam level rakhein</li></ol><p><b>Phone se:</b> PlayStation Family app kholein, bache ka naam chunein, Settings ka nishan dabayein, phir <b>Parental Controls &gt; Games and Apps</b>.</p>"
    ],
    [
     "Xbox par block kaise karein?",
-    "<ol><li>Phone par <b>Xbox Family Settings</b> app install karein</li><li>Bacha chunein, phir <b>Content Restrictions</b></li><li><b>Filter Inappropriate Content</b> on karein</li><li>Bache ki umar set karein</li></ol>"
+    "<ol><li>Phone par <b>Xbox Family Settings</b> app kholein aur bacha chunein</li><li><b>Content Restrictions</b> mein jayein</li><li><b>Filter Inappropriate Content</b> on karein</li><li><b>Allow Content Suitable for Age</b> mein bache ki umar rakhein</li></ol>"
    ],
    [
-    "Sab se aam ghalti",
-    "Yeh rok sirf bache ke account par lagti hai. Agar bacha aap ke account se khelta hai to koi faida nahi. Apne account par passcode lagayein."
+    "Bacha rok hata na sake, is ke liye kya karein?",
+    "<p>Aksar bache naya account bana kar rok se bach jate hain. Sony ka mashwara hai:</p><ul><li>Console par naya user banana aur guest login band karein</li><li>Apne account par passcode lagayein</li><li>System ka passcode bhi lagayein</li></ul><p>Kharche ke liye <b>Monthly Spending Limit</b> dekhein. Yeh shuru mein zero hoti hai, yani bacha aap ki ijazat ke baghair kuch nahi khareed sakta.</p>"
    ],
    [
-    "Agar bara bacha zid kare?",
-    "Faisla aap ka hai. Agar ijazat dein to pehle kuch ghante saath baith kar dekhein. Aap ko khud andaza ho jayega.<p>English: <a href=\"gta-6-parents-guide\">GTA 6 parents guide</a> · <a href=\"new-ps5-setup-urdu\">Naya PS5 setup</a> · <a href=\"psn-account-security-urdu\">PSN account ki hifazat</a></p>"
+    "GTA 6 ki jagah kya khelein?",
+    "<table><tr><th>Game</th><th>Kis umar ke liye (ESRB)</th></tr><tr><td>EA Sports FC 26</td><td>Sab ke liye</td></tr><tr><td>Forza Horizon 5</td><td>Sab ke liye</td></tr><tr><td>It Takes Two, do logon ke liye</td><td>13 saal ya zyada</td></tr><tr><td>Marvel's Spider-Man 2</td><td>13 saal ya zyada</td></tr></table><p>Bara bacha phir bhi zid kare to faisla aap ka hai. Ijazat dein to pehle kuch ghante saath baith kar dekhein.</p><p>Aur parhein: <a href=\"new-ps5-setup-urdu\">naya PS5 setup</a> · <a href=\"psn-account-security-urdu\">PSN account ki hifazat</a> · English: <a href=\"gta-6-parents-guide\">GTA 6 parents guide</a></p>"
    ]
   ],
   "faq": [
    [
     "GTA 6 kis umar ke liye hai?",
-    "America mein 17+ aur Europe mein 18+."
+    "America mein 17+ aur Europe mein 18+. Common Sense Media bhi 18+ kehti hai."
    ],
    [
     "Kya GTA 6 mein ghalat cheezein band ho sakti hain?",
     "Hamein aisi koi setting nahi mili. Console se poori game block ho sakti hai."
+   ],
+   [
+    "Kya GTA 6 mein ajnabi log bache se baat kar sakte hain?",
+    "Abhi nahi, kyun ke GTA 6 mein online mode nahi hai. Online aane par settings dobara dekhein."
+   ],
+   [
+    "Kya phone se PS5 ki rok lag sakti hai?",
+    "Haan, Sony ki PlayStation Family app se."
    ]
   ],
   "sources": [
@@ -9459,6 +9476,14 @@
     "https://www.playstation.com/en-us/support/account/ps5-parental-controls-spending-limits/"
    ],
    [
+    "PlayStation: safety guide for parents",
+    "https://www.playstation.com/en-us/support/account/safety-parents-guide/"
+   ],
+   [
+    "PlayStation Family app",
+    "https://www.playstation.com/en-us/support/account/ps-family-app/"
+   ],
+   [
     "ESRB: Xbox parental controls",
     "https://www.esrb.org/tools-for-parents/parental-controls/xbox/"
    ],
@@ -9466,7 +9491,8 @@
     "Twisted Voxel: GTA VI PEGI 18 rating",
     "https://twistedvoxel.com/gta-vi-pegi-18-rating/"
    ]
-  ]
+  ],
+  "updated": "2026-12-25"
  },
  {
   "slug": "gta-6-doctors-letter-hospital-violence",
