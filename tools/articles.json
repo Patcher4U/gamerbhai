@@ -1,5 +1,140 @@
 [
  {
+  "slug": "gta-6-best-settings-ps5-xbox",
+  "emoji": "⚙️",
+  "title": "GTA 6 Best Settings for PS5 and Xbox: Aim, Sensitivity, Camera and Picture",
+  "seo": "GTA 6 Best Settings for PS5 and Xbox",
+  "desc": "The best GTA 6 settings on PS5 and Xbox: aim sensitivity, targeting, deadzone, camera shake, motion blur and HDR, with the default value next to each one.",
+  "lead": "GTA 6 can feel slow at first. You walk slowly, the camera shakes and the picture blurs when you turn. You can fix all of that in two minutes. Change these settings first.",
+  "sections": [
+   [
+    "Which GTA 6 settings should you change first?",
+    "<table><tr><th>Setting</th><th>Tab</th><th>Change</th></tr><tr><td>Movement Speed</td><td>Gameplay</td><td>Walk to <b>Run</b></td></tr><tr><td>Motion Blur Strength</td><td>Display</td><td>3 to <b>0</b></td></tr><tr><td>Camera Shake</td><td>Camera</td><td>On to <b>Off</b></td></tr><tr><td>Camera Bob</td><td>Camera</td><td>10 to <b>3–5</b></td></tr><tr><td>Look Sensitivity</td><td>Controller</td><td>7 to <b>8 or 9</b></td></tr><tr><td>Aim Sensitivity</td><td>Controller</td><td>7 to <b>6</b></td></tr><tr><td>Deadzone, both sticks</td><td>Controller</td><td>4 on PS5, 5 on Xbox to <b>2</b></td></tr></table><p>Press <b>Options</b> on PS5 or <b>Menu</b> on Xbox and choose Settings. You move between the tabs with L1 and R1, or with LB and RB.</p><p>The numbers are a good start, not a rule. Guides do not agree on every value, so change one thing at a time and keep what feels right.</p>"
+   ],
+   [
+    "What are the best aim settings?",
+    "<p>The setting that matters most is <b>Targeting</b> in the Gameplay tab:</p><table><tr><th>Targeting</th><th>What it does</th><th>Best for</th></tr><tr><td>Partial (default)</td><td>Pulls your aim a little towards enemies</td><td>Most players</td></tr><tr><td>Lock-On</td><td>Jumps to the nearest enemy</td><td>Beginners</td></tr><tr><td>Free Aim</td><td>Does not find enemies for you</td><td>Experienced players</td></tr></table><p>Leave <b>Aim Assist Strength</b> at 4. The highest value is 5. If you want no help at all, choose Free Aim and also switch off Shooting Assist and Drive-By Assist.</p><p><b>Aim Response Curve</b> can stay on Standard. Try Linear if you play many shooters, because your aim then follows the stick exactly.</p>"
+   ],
+   [
+    "What does the deadzone do?",
+    "<p>The deadzone is how far you can push the stick before the game reacts. With a low number the game reacts sooner. If the camera moves on its own, your controller has stick drift. Then go up one number at a time until it stops.</p>"
+   ],
+   [
+    "Which settings help when you drive?",
+    "<ul><li><b>Height (All Vehicles)</b> in the Camera tab: choose High, so you see more of the road</li><li><b>Vehicle Crash Frequency</b> in the Camera tab: from 3 to 1. You see fewer crashes in slow motion, but you cannot switch them off completely</li></ul>"
+   ],
+   [
+    "How do you get the best picture?",
+    "<ul><li>Switch your TV to <b>Game Mode</b></li><li><b>PS5:</b> Settings → Screen and Video → Video Output → Adjust HDR</li><li><b>Xbox:</b> Settings → General → TV &amp; display options → Calibrate HDR for games</li></ul><p>GTA 6 aims for 30 frames per second on every console, and <a href=\"gta-6-ps5-vs-ps5-pro-vs-xbox-performance\">the PS5 Pro holds it best</a>. It has no performance mode and no slider for the field of view.</p>"
+   ],
+   [
+    "Can you get the old GTA 5 buttons back?",
+    "<p>Nearly. Choose <b>Classic</b> in the Control Scheme tab. You then run with Cross on PS5 or A on Xbox instead of pressing the left stick.</p><p>More: <a href=\"gta-6-hidden-controls\">hidden controls in GTA 6</a> · <a href=\"gta-6-vignette-effect-fix\">dark edges on the screen</a> · <a href=\"gta-6-first-person-mode\">first-person mode</a> · <a href=\"gta-6-graphics-downgrade\">GTA 6 graphics</a> · Roman Urdu: <a href=\"gta-6-best-settings-urdu\">GTA 6 ki best settings</a></p>"
+   ]
+  ],
+  "faq": [
+   [
+    "What is the best sensitivity for GTA 6?",
+    "Start with 8 or 9 for looking around and 6 for aiming. Both are 7 by default and go up to 14."
+   ],
+   [
+    "Should you turn off motion blur in GTA 6?",
+    "Yes, if the picture blurs when you turn. Set Motion Blur Strength to 0. If slow turns then look jerky on an OLED TV, try 1."
+   ],
+   [
+    "Does GTA 6 have a 60 fps mode?",
+    "No. The game aims for 30 frames per second on every console, and there is no performance mode."
+   ],
+   [
+    "How do you reset the settings in GTA 6?",
+    "On PS5, press Square to reset one setting or Triangle to reset the whole tab."
+   ]
+  ],
+  "sources": [
+   [
+    "GTA Playbook: best settings with the default values",
+    "https://gtaplaybook.com/gta6/answers/best-settings/"
+   ],
+   [
+    "games.gg: best controller settings",
+    "https://games.gg/grand-theft-auto-vi/guides/gta-6-best-controller-settings/"
+   ],
+   [
+    "GTA BOOM: guide to aiming",
+    "https://www.gtaboom.com/gta-6-aiming-the-complete-guide-to-better-aim-on-ps5-and-xbox-19ba"
+   ],
+   [
+    "GTA6.house: controls, camera and picture",
+    "https://gta6.house/guides/gta-6-best-settings-controls-camera-hdr"
+   ]
+  ],
+  "date": "2026-12-25"
+ },
+ {
+  "slug": "gta-6-best-settings-urdu",
+  "emoji": "⚙️",
+  "lang": "ur",
+  "title": "GTA 6 Ki Best Settings: PS5 Aur Xbox Par Yeh Cheezein Pehle Badlein (Roman Urdu)",
+  "seo": "GTA 6 Best Settings PS5 aur Xbox (Roman Urdu)",
+  "desc": "GTA 6 mein character aahista chalta hai ya screen dhundli ho jati hai? Sensitivity, aim, camera aur motion blur ki best settings asaan Roman Urdu mein.",
+  "lead": "GTA 6 shuru mein slow lagti hai: character aahista chalta hai, camera hilta hai aur murne par screen dhundli ho jati hai. Yeh sab settings se theek ho jata hai.",
+  "sections": [
+   [
+    "Sab se pehle kya badlein?",
+    "<table><tr><th>Setting</th><th>Kahan hai?</th><th>Kya karein?</th></tr><tr><td>Movement Speed</td><td>Gameplay</td><td>Walk se <b>Run</b></td></tr><tr><td>Motion Blur Strength</td><td>Display</td><td>3 se <b>0</b></td></tr><tr><td>Camera Shake</td><td>Camera</td><td><b>Off</b></td></tr><tr><td>Camera Bob</td><td>Camera</td><td>10 se <b>3 ya 5</b></td></tr><tr><td>Look Sensitivity</td><td>Controller</td><td>7 se <b>8 ya 9</b></td></tr><tr><td>Aim Sensitivity</td><td>Controller</td><td>7 se <b>6</b></td></tr><tr><td>Deadzone</td><td>Controller</td><td><b>2</b>, agar stick theek hai</td></tr></table><p>PS5 par Options aur Xbox par Menu dabayein, phir Settings kholein. L1 aur R1 (Xbox par LB aur RB) se tab badalte hain. Yeh numbers sirf shuruaat ke liye hain, baad mein apni pasand se badal lein.</p>"
+   ],
+   [
+    "Aim ke liye kaunsi setting achi hai?",
+    "<p>Gameplay mein <b>Targeting</b> ke teen option hain:</p><ul><li><b>Partial:</b> thori madad karta hai. Yeh pehle se laga hota hai aur zyada tar players ke liye theek hai</li><li><b>Lock-On:</b> khud qareebi dushman par lag jata hai. Yeh sab se asaan hai</li><li><b>Free Aim:</b> dushman dhoondne mein koi madad nahi. Yeh tajurbakar players ke liye hai</li></ul><p>Aim Assist Strength ko 4 par hi rehne dein.</p>"
+   ],
+   [
+    "Camera khud hil raha hai?",
+    "<p>Yeh controller ki stick ka masla hai, jise stick drift kehte hain. Deadzone ko aik aik number barhayein, jab tak camera ruk na jaye.</p>"
+   ],
+   [
+    "Gari chalane ke liye kya badlein?",
+    "<ul><li>Camera mein gariyon ki <b>Height</b> ko High karein, sarak zyada nazar aayegi</li><li><b>Vehicle Crash Frequency</b> ko 3 se 1 karein, slow motion wale crash kam dikhenge</li></ul>"
+   ],
+   [
+    "Picture achi kaise karein?",
+    "<ul><li>TV ko <b>Game Mode</b> par lagayein</li><li>PS5: Settings → Screen and Video → Video Output → <b>Adjust HDR</b></li><li>Xbox: Settings → General → TV &amp; display options → <b>Calibrate HDR for games</b></li></ul><p>Aur parhein: <a href=\"gta-6-chupe-hue-controls\">GTA 6 ke chupe hue controls</a> · <a href=\"gta-6-dark-screen-edges-urdu\">Screen ke kinare kaale kyun hain?</a> · <a href=\"gta-6-first-person-urdu\">First person mode</a> · English: <a href=\"gta-6-best-settings-ps5-xbox\">best settings</a></p>"
+   ]
+  ],
+  "faq": [
+   [
+    "GTA 6 ki best sensitivity kya hai?",
+    "Look ke liye 8 ya 9 aur Aim ke liye 6 se shuru karein. Dono pehle se 7 par hoti hain."
+   ],
+   [
+    "Kya GTA 6 mein 60 fps ka option hai?",
+    "Nahi. Game har console par 30 fps par chalti hai."
+   ],
+   [
+    "Purani setting wapas kaise layein?",
+    "PS5 par Square aik setting ko aur Triangle poore tab ko reset karta hai."
+   ]
+  ],
+  "sources": [
+   [
+    "GTA Playbook: best settings with the default values",
+    "https://gtaplaybook.com/gta6/answers/best-settings/"
+   ],
+   [
+    "games.gg: best controller settings",
+    "https://games.gg/grand-theft-auto-vi/guides/gta-6-best-controller-settings/"
+   ],
+   [
+    "GTA BOOM: guide to aiming",
+    "https://www.gtaboom.com/gta-6-aiming-the-complete-guide-to-better-aim-on-ps5-and-xbox-19ba"
+   ],
+   [
+    "GTA6.house: controls, camera and picture",
+    "https://gta6.house/guides/gta-6-best-settings-controls-camera-hdr"
+   ]
+  ],
+  "date": "2026-12-25"
+ },
+ {
   "slug": "athimanoharam-box-office-story-ott",
   "emoji": "👮",
   "cat": "Movies",
@@ -634,7 +769,7 @@
    ],
    [
     "Kya is ka matlab hai ke Jason ya Lucia thake hue hain?",
-    "<p>Dhoop wala saya thakan ki nishani nahi. Lekin kam health par screen ke kinaron par aik alag effect aata hai. Agar saya andheri jagah mein bhi rahe to health check karein aur kuch kha lein.</p><p>Aur parhein: <a href=\"gta-6-chupe-hue-controls\">GTA 6 ke chupe hue controls</a> · <a href=\"gta-6-graphics-downgrade-urdu\">kya update ke baad graphics kharab hue?</a> · <a href=\"gta-6-naye-players-tips\">naye players ke tips</a> · English: <a href=\"gta-6-vignette-effect-fix\">vignette guide</a></p>"
+    "<p>Dhoop wala saya thakan ki nishani nahi. Lekin kam health par screen ke kinaron par aik alag effect aata hai. Agar saya andheri jagah mein bhi rahe to health check karein aur kuch kha lein.</p><p>Aur parhein: <a href=\"gta-6-chupe-hue-controls\">GTA 6 ke chupe hue controls</a> · <a href=\"gta-6-graphics-downgrade-urdu\">kya update ke baad graphics kharab hue?</a> · <a href=\"gta-6-naye-players-tips\">naye players ke tips</a> · English: <a href=\"gta-6-vignette-effect-fix\">vignette guide</a> · <a href=\"gta-6-best-settings-urdu\">GTA 6 ki best settings</a></p>"
    ]
   ],
   "faq": [
@@ -17010,7 +17145,7 @@
    ],
    [
     "What you can do",
-    "You can't roll back a console update, and staying offline to avoid patches means missing story fixes. Simple checks that do help: make sure your console is set to the right resolution and HDR for your TV, check the in-game brightness and HDR calibration, and lower Motion Blur Strength in the display settings if you find the image too soft (there is no Quality/Performance mode choice on consoles). If you have a clear before/after comparison, posting it on Rockstar's support site is the best way to get it noticed. See also <a href=\"gta-6-ps5-vs-ps5-pro-vs-xbox-performance\">PS5 vs PS5 Pro vs Xbox performance</a>."
+    "You can't roll back a console update, and staying offline to avoid patches means missing story fixes. Simple checks that do help: make sure your console is set to the right resolution and HDR for your TV, check the in-game brightness and HDR calibration, and lower Motion Blur Strength in the display settings if you find the image too soft (there is no Quality/Performance mode choice on consoles). If you have a clear before/after comparison, posting it on Rockstar's support site is the best way to get it noticed. See also <a href=\"gta-6-best-settings-ps5-xbox\">the best GTA 6 settings</a> and <a href=\"gta-6-ps5-vs-ps5-pro-vs-xbox-performance\">PS5 vs PS5 Pro vs Xbox performance</a>."
    ]
   ],
   "faq": [
@@ -17063,7 +17198,7 @@
    ],
    [
     "Aap kya kar sakte hain",
-    "Console par update wapas nahi ho sakta, aur update se bachne ke liye offline rehna theek nahi kyun ke story ke fixes reh jate hain. TV ke hisaab se resolution aur HDR sahi rakhein, game ki brightness aur HDR calibration check karein, aur agar tasveer dhundli lage to display settings mein Motion Blur Strength kam karke dekhein (console par Quality/Performance mode ka option nahi hai). Mazeed: <a href=\"gta-6-update-1-003-001-urdu\">1.003.001 update Urdu mein</a>."
+    "Console par update wapas nahi ho sakta, aur update se bachne ke liye offline rehna theek nahi kyun ke story ke fixes reh jate hain. TV ke hisaab se resolution aur HDR sahi rakhein, game ki brightness aur HDR calibration check karein, aur agar tasveer dhundli lage to display settings mein Motion Blur Strength kam karke dekhein (console par Quality/Performance mode ka option nahi hai). Mazeed: <a href=\"gta-6-best-settings-urdu\">GTA 6 ki best settings</a> · <a href=\"gta-6-update-1-003-001-urdu\">1.003.001 update Urdu mein</a>."
    ]
   ],
   "faq": [
@@ -17094,7 +17229,7 @@
   "emoji": "👁️",
   "title": "Does GTA 6 Have First-Person Mode? Why the First-Person Glitch Is Gone",
   "seo": "GTA 6 First Person Mode",
-  "desc": "GTA 6 has no official first-person mode. The fan-favourite first-person glitch was patched on 30 November and its garage-and-phone follow-up on 8 December (1.003.001). What still works and what may come.",
+  "desc": "GTA 6 has no first-person mode on PS5 or Xbox. The glitch players used was fixed on 30 November and 8 December. What still works and what may come.",
   "lead": "Searching for a first-person toggle in GTA 6's settings? You won't find one – and the unofficial trick players used has now been patched twice.",
   "sections": [
    [
@@ -17115,7 +17250,7 @@
    ],
    [
     "Will a real first-person mode come?",
-    "Nothing is announced. GTA V only added first person in its 2014 PS4/Xbox One re-release, so many fans expect GTA 6 to get one in a later update or a future PC version – but that is a guess, not news. Some players are avoiding updates to keep the glitch; we don't recommend it, because you miss story fixes and can't play online features when they arrive. Related: <a href=\"gta-6-hidden-controls\">hidden controls</a> and <a href=\"gta-6-next-update\">what the next update may bring</a>."
+    "Nothing is announced. GTA V only added first person in its 2014 PS4/Xbox One re-release, so many fans expect GTA 6 to get one in a later update or a future PC version – but that is a guess, not news. Some players are avoiding updates to keep the glitch; we don't recommend it, because you miss story fixes and can't play online features when they arrive. Related: <a href=\"gta-6-best-settings-ps5-xbox\">best settings</a>, <a href=\"gta-6-hidden-controls\">hidden controls</a> and <a href=\"gta-6-next-update\">what the next update may bring</a>."
    ]
   ],
   "faq": [
@@ -17141,7 +17276,8 @@
     "Power Up Gaming",
     "https://powerupgaming.co.uk/2026/12/09/rockstar-quietly-patched-multiple-gta-6-glitches/"
    ]
-  ]
+  ],
+  "updated": "2026-12-25"
  },
  {
   "slug": "gta-6-first-person-urdu",
@@ -17167,7 +17303,7 @@
    ],
    [
     "Kya asli first person aayega?",
-    "Abhi koi elaan nahi. GTA V mein first person baad mein PS4 version ke saath aaya tha, is liye log umeed kar rahe hain ke GTA 6 mein bhi kisi update ya PC version mein aa jaye – lekin yeh sirf andaza hai. Update rok kar glitch bachane ka mashwara hum nahi dete, warna story fixes aur online features se reh jayenge. English mein: <a href=\"gta-6-first-person-mode\">GTA 6 first person mode</a>."
+    "Abhi koi elaan nahi. GTA V mein first person baad mein PS4 version ke saath aaya tha, is liye log umeed kar rahe hain ke GTA 6 mein bhi kisi update ya PC version mein aa jaye – lekin yeh sirf andaza hai. Update rok kar glitch bachane ka mashwara hum nahi dete, warna story fixes aur online features se reh jayenge. Aur parhein: <a href=\"gta-6-best-settings-urdu\">GTA 6 ki best settings</a>. English mein: <a href=\"gta-6-first-person-mode\">GTA 6 first person mode</a>."
    ]
   ],
   "faq": [
@@ -17189,7 +17325,8 @@
     "Power Up Gaming",
     "https://powerupgaming.co.uk/2026/12/09/rockstar-quietly-patched-multiple-gta-6-glitches/"
    ]
-  ]
+  ],
+  "updated": "2026-12-25"
  },
  {
   "slug": "gta-6-vice-city-dreamin-album",
@@ -17388,7 +17525,7 @@
    ],
    [
     "Does it mean Jason or Lucia is tired?",
-    "<p>The shadow you see in bright sunshine is not a sign of tiredness. But low health adds its own dark edges, and that is a separate effect. If the edges stay dark indoors, check your health and eat something.</p><p>More: <a href=\"gta-6-hidden-controls\">hidden controls</a> · <a href=\"gta-6-ps5-vs-ps5-pro-vs-xbox-performance\">PS5, PS5 Pro and Xbox compared</a> · <a href=\"gta-6-graphics-downgrade\">did an update downgrade the graphics?</a> · Roman Urdu: <a href=\"gta-6-dark-screen-edges-urdu\">screen ke kinare kaale kyun hain?</a></p>"
+    "<p>The shadow you see in bright sunshine is not a sign of tiredness. But low health adds its own dark edges, and that is a separate effect. If the edges stay dark indoors, check your health and eat something.</p><p>More: <a href=\"gta-6-hidden-controls\">hidden controls</a> · <a href=\"gta-6-ps5-vs-ps5-pro-vs-xbox-performance\">PS5, PS5 Pro and Xbox compared</a> · <a href=\"gta-6-graphics-downgrade\">did an update downgrade the graphics?</a> · Roman Urdu: <a href=\"gta-6-dark-screen-edges-urdu\">screen ke kinare kaale kyun hain?</a> · <a href=\"gta-6-best-settings-ps5-xbox\">Best GTA 6 settings</a></p>"
    ]
   ],
   "faq": [
@@ -20117,7 +20254,7 @@
    ],
    [
     "What if a move does not work?",
-    "<p>First check that you use the Default scheme, because Classic changes some buttons. Many of these moves are missing from the control menu in the game. Players found them, and guides then wrote them down.</p><p>More help: <a href=\"gta-6-first-person-mode\">first-person mode</a> · <a href=\"gta-6-beginner-tips\">beginner tips</a> · <a href=\"how-to-unlock-gta-6-cheats\">all 61 cheats</a> · Roman Urdu: <a href=\"gta-6-chupe-hue-controls\">chupe hue controls</a></p>"
+    "<p>First check that you use the Default scheme, because Classic changes some buttons. Many of these moves are missing from the control menu in the game. Players found them, and guides then wrote them down.</p><p>More help: <a href=\"gta-6-first-person-mode\">first-person mode</a> · <a href=\"gta-6-beginner-tips\">beginner tips</a> · <a href=\"how-to-unlock-gta-6-cheats\">all 61 cheats</a> · Roman Urdu: <a href=\"gta-6-chupe-hue-controls\">chupe hue controls</a> · <a href=\"gta-6-best-settings-ps5-xbox\">Best GTA 6 settings</a></p>"
    ]
   ],
   "sources": [
@@ -20926,7 +21063,7 @@
    ],
    [
     "Purane GTA wale buttons kaise layein?",
-    "<p>Settings mein Control Scheme kholein aur <b>Classic</b> chunein. Phir X / A se bhaagte hain aur Square / X se jump karte hain, jaise GTA 5 mein.</p><p>Aur parhein: <a href=\"gta-6-first-person-urdu\">first person mode</a> · <a href=\"gta-6-naye-players-tips\">naye players ke liye tips</a> · <a href=\"gta-6-dark-screen-edges-urdu\">screen ke kinare kaale kyun hain?</a> · English: <a href=\"gta-6-hidden-controls\">hidden controls</a></p>"
+    "<p>Settings mein Control Scheme kholein aur <b>Classic</b> chunein. Phir X / A se bhaagte hain aur Square / X se jump karte hain, jaise GTA 5 mein.</p><p>Aur parhein: <a href=\"gta-6-first-person-urdu\">first person mode</a> · <a href=\"gta-6-naye-players-tips\">naye players ke liye tips</a> · <a href=\"gta-6-dark-screen-edges-urdu\">screen ke kinare kaale kyun hain?</a> · English: <a href=\"gta-6-hidden-controls\">hidden controls</a> · <a href=\"gta-6-best-settings-urdu\">GTA 6 ki best settings</a></p>"
    ]
   ],
   "sources": [
