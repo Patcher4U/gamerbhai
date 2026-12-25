@@ -1060,3 +1060,4 @@ summary small{color:var(--muted);font-size:14px;font-weight:400;margin-inline-st
 .rows a{grid-template-columns:30px minmax(0,1fr)}
 .rows time{grid-column:2;font-size:13px}}
 @media (prefers-reduced-motion:reduce){.reveal{transform:none;transition:none}}
+.p[data-usd]:not([data-cur="USD"])::before,.lp[data-usd]:not([data-cur="USD"])::before{content:"≈ "}

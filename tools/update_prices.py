@@ -1,7 +1,8 @@
 """Refresh GTA 6 local prices on every page with today's USD exchange rates (free open.er-api.com, no key).
   python -I tools/update_prices.py gta6-site
 Updates: data-usd/data-cur price chips, the page currency's amounts in titles/meta/FAQ text, "1 USD = x CUR",
-the rate date, and sitemap lastmod of the country price pages. Prints "changed N" when files were rewritten.
+the rate date, and sitemap lastmod of the country price pages.
+Real store prices (India, Netherlands, South Korea and others) are plain text without data-usd, so this script and app.js leave them alone. Prints "changed N" when files were rewritten.
 """
 import json, os, re, sys, urllib.request
 from datetime import datetime, timezone
