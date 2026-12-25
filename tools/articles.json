@@ -19890,75 +19890,85 @@
   "slug": "gta-6-hidden-controls",
   "date": "2026-11-24",
   "emoji": "🎮",
-  "title": "GTA 6 Hidden Controls: Tricks the Game Never Explains",
-  "desc": "GTA 6 hidden controls for PS5 and Xbox: flip a car back over, sit anywhere, the vehicle menu, WAiNK car scanning, push boats into the water, slide over.",
-  "lead": "GTA 6 has a huge control scheme and the tutorial skips a lot of it. These are the most useful hidden controls, with PS5 and Xbox buttons (default layout).",
+  "title": "GTA 6 Hidden Controls: Auto Drive, Flipping Cars and 17 More Moves (PS5 and Xbox)",
+  "desc": "GTA 6 hidden controls for PS5 and Xbox: let the car drive itself, flip it back over, leave the engine running, sit down, whistle, scan cars and more.",
+  "lead": "GTA 6 does not explain many of its best moves. Here are the most useful ones with the buttons for PS5 and Xbox. They are for the Default control scheme, which is on when you start the game.",
   "sections": [
    [
-    "Aim with one hand",
-    "Press the fire trigger only part of the way and your character raises the gun with one hand. On PS5, hold <b>R2</b> down to the point where you first feel it push back. On Xbox, hold <b>RT</b> about halfway. Press it fully and you shoot.<p>It works only with small guns: pistols, and SMGs of about that size. If you fire by accident, practise with an empty street in front of you first.</p>"
+    "Which hidden controls work in a car?",
+    "<table><tr><th>What it does</th><th>PS5</th><th>Xbox</th></tr><tr><td>Get out and leave the engine running</td><td>Double-tap Triangle</td><td>Double-tap Y</td></tr><tr><td>Duck down so the police see you less</td><td>Hold Circle</td><td>Hold B</td></tr><tr><td>Menu for lights, windows and trunk</td><td>Hold D-pad Left</td><td>Hold D-pad Left</td></tr><tr><td>Turn signals</td><td>Tap D-pad Left or Right</td><td>Tap D-pad Left or Right</td></tr><tr><td>Radio on or off</td><td>Double-tap D-pad Left</td><td>Double-tap D-pad Left</td></tr><tr><td>Swing your door open</td><td>Square</td><td>X</td></tr><tr><td>Scan a car for its value and tracker</td><td>Hold D-pad Up, then hold R1</td><td>Hold D-pad Up, then hold RB</td></tr></table>"
    ],
    [
-    "Flip a car back on its wheels",
-    "Car upside down? Walk up to its side and <b>hold Square / X</b> to push it over. It can fail if the car is too heavy, you run out of stamina or you're on a steep slope. The same move shoves a boat or jet ski off the sand into the water."
+    "How do you let the car drive itself?",
+    "<ol><li>Set a waypoint on the map</li><li>Hold <b>D-pad Down</b> and press <b>Options</b> (PS5) or <b>Menu</b> (Xbox). The camera changes to a film view</li><li>Now hold <b>Circle / B</b>. The car drives to the waypoint on its own</li></ol><p>If nothing happens, look for Auto Drive in the settings. On Restricted it works only when it is safe. On Unrestricted it works everywhere.</p>"
    ],
    [
-    "Sit or rest anywhere",
-    "<b>Hold Circle / B</b> on foot to sit on grass or sand, lean against a wall or rest. A quick tap of the same button crouches instead."
+    "How do you flip a car back over?",
+    "<ol><li>Stand next to the side of the car</li><li>Click the left stick (<b>L3 / LS</b>) to get ready</li><li>Hold <b>Square / X</b> to push</li></ol><p>It fails when the car is too heavy, the ground is steep or you have no stamina left. The same push moves a car with an empty tank, and it gets a boat off the beach.</p>"
    ],
    [
-    "The vehicle controls menu",
-    "<b>Hold D-pad Left</b> in a car to open the vehicle menu: engine off/on, hazard lights, trunk and windows. It's new to the series."
+    "Which hidden controls work on foot?",
+    "<table><tr><th>What it does</th><th>PS5</th><th>Xbox</th></tr><tr><td>Sit down or lean on a wall</td><td>Hold Circle</td><td>Hold B</td></tr><tr><td>Look through your own eyes</td><td>Hold L2, click R3</td><td>Hold LT, click RS</td></tr><tr><td>Focus, also outside a fight</td><td>Click L3 and R3</td><td>Click LS and RS</td></tr><tr><td>Listen to the radio</td><td>Hold D-pad Left</td><td>Hold D-pad Left</td></tr><tr><td>Show shops near you</td><td>Hold D-pad Down</td><td>Hold D-pad Down</td></tr><tr><td>Whistle, with no weapon in your hand</td><td>Hold L2</td><td>Hold LT</td></tr><tr><td>Make a rude gesture</td><td>Hold L2, press R1</td><td>Hold LT, press RB</td></tr><tr><td>Change to your partner</td><td>Hold D-pad Right, press R1</td><td>Hold D-pad Right, press RB</td></tr></table><p>You can change to your partner freely from Chapter 2 on.</p>"
    ],
    [
-    "Scan cars with WAiNK",
-    "<b>Hold D-pad Up</b> to open the WAiNK app, then <b>hold R1 / RB</b> to scan a vehicle and see its class, whether it's locked and whether it's tracked. Handy before you steal something hot."
+    "How do you aim with one hand?",
+    "<p>Press the fire trigger only part of the way. On PS5, stop where <b>R2</b> starts to push back. On Xbox, stop about halfway on <b>RT</b>. If you press it all the way, you shoot. This works only with pistols and small SMGs.</p>"
    ],
    [
-    "Duck from the cops",
-    "In a car, <b>hold Circle / B</b> to duck down and stay out of sight."
+    "How do you lose one star without running?",
+    "<p>Put your weapon away, hold <b>L2 / LT</b> on a police officer and choose to calm things down. This can clear a wanted level of one star. With more stars, use our <a href=\"gta-6-wanted-level\">wanted level guide</a>.</p>"
    ],
    [
-    "Slide over the hood",
-    "Run at a car and press <b>X / A</b> to slide over the hood. Press X / A right after climbing to chain jumps."
+    "Can you get the old GTA buttons back?",
+    "<p>Yes. Go to Settings, then Control Scheme, and choose <b>Classic</b>. You then run with X / A and jump with Square / X, like in GTA 5. There is also a scheme for left-handed players.</p>"
    ],
    [
-    "Throw things",
-    "<b>R2 / RT</b> throws the object you're holding, yes, including at people."
-   ],
-   [
-    "Talk back to Leonida",
-    "<b>R1 / RB</b> flips someone off, <b>clicking the right stick</b> yells at pedestrians and drivers, and <b>holding L2 / LT</b> whistles to get attention. Bike riders can bunnyhop with Circle / B."
-   ],
-   [
-    "Classic layout",
-    "Miss the old GTA controls? There are three control schemes in the settings. Classic swaps Run and Crouch back to how older games played."
-   ],
-   [
-    "Keep going",
-    "Grab the full list of <a href=\"how-to-unlock-gta-6-cheats\">61 cheat codes</a>, learn how to <a href=\"how-to-unlock-gta-6-cheats\">unlock them fast</a> and plan your 100% run on the <a href=\"map\">map tracker</a>."
+    "What if a move does not work?",
+    "<p>First check that you use the Default scheme, because Classic changes some buttons. Many of these moves are missing from the control menu in the game. Players found them, and guides then wrote them down.</p><p>More help: <a href=\"gta-6-first-person-mode\">first-person mode</a> · <a href=\"gta-6-beginner-tips\">beginner tips</a> · <a href=\"how-to-unlock-gta-6-cheats\">all 61 cheats</a> · Roman Urdu: <a href=\"gta-6-chupe-hue-controls\">chupe hue controls</a></p>"
    ]
   ],
   "sources": [
    [
-    "Kotaku",
+    "Outsider Gaming: every GTA 6 button",
+    "https://outsidergaming.com/gta-6-controls/"
+   ],
+   [
+    "Open Leonida: 30 hidden features and controls",
+    "https://openleonida.com/guides/gta-vi-tips-tricks-hidden-features/"
+   ],
+   [
+    "GTA Vice: controls and control schemes",
+    "https://gtavi-vice.com/guides/gta-6-controls"
+   ],
+   [
+    "Kotaku: flipping cars and sitting down",
     "https://kotaku.com/two-cool-hidden-features-gta-6-doesnt-explain-flipping-and-sitting-2000757835"
    ],
    [
-    "GTABase controls guide",
-    "https://www.gtabase.com/articles/gta-6/gta-6-controls-guide-ps5-xbox-button-layout"
-   ],
-   [
-    "NoobFeed",
-    "https://www.noobfeed.com/articles/10-hidden-gta-6-features-first-hours"
-   ],
-   [
-    "Game Rant: one-handed aiming (22 Dec)",
+    "Game Rant: aiming with one hand",
     "https://gamerant.com/gta-6-one-handed-aiming-shooting-how/"
    ]
   ],
-  "seo": "GTA 6 Hidden Controls & Tricks (PS5 & Xbox)",
-  "updated": "2026-12-24"
+  "seo": "GTA 6 Hidden Controls for PS5 and Xbox",
+  "updated": "2026-12-25",
+  "faq": [
+   [
+    "Does GTA 6 have auto drive?",
+    "Yes. Set a waypoint, hold D-pad Down and press Options or Menu, then hold Circle or B."
+   ],
+   [
+    "How do you flip a car in GTA 6?",
+    "Stand beside it, click the left stick, then hold Square on PS5 or X on Xbox."
+   ],
+   [
+    "How do you leave the engine running in GTA 6?",
+    "Double-tap Triangle on PS5 or Y on Xbox when you get out."
+   ],
+   [
+    "How do you duck in a car in GTA 6?",
+    "Hold Circle on PS5 or B on Xbox. It makes it harder for the police to see you."
+   ]
+  ]
  },
  {
   "slug": "gta-6-online-finish-story-rumor",
@@ -20696,51 +20706,73 @@
   "lang": "ur",
   "date": "2026-11-26",
   "emoji": "🕹️",
-  "title": "GTA 6 Ke Chupe Hue Controls aur Tricks (PS5 aur Xbox) - Urdu/Hindi",
-  "seo": "GTA 6 Chupe Hue Controls (Urdu Guide)",
-  "desc": "GTA 6 ke chupe controls: ulti gaari seedhi karna, kahin bhi baithna, vehicle menu, WAiNK scan, police se chhupna. PS5 aur Xbox buttons ke saath.",
-  "lead": "GTA 6 ka control scheme bohat bara hai aur tutorial bohat kuch nahi batata. Ye sab se kaam ke chupe hue controls hain (default layout).",
+  "title": "GTA 6 Ke Chupe Hue Controls: Auto Drive, Ulti Gaari Aur Bohat Kuch (PS5, Xbox)",
+  "seo": "GTA 6 Ke Chupe Hue Controls (Roman Urdu)",
+  "desc": "GTA 6 ke chupe hue controls: gaari khud chalayein, ulti gaari seedhi karein, engine chalta chhorein, police se chupein. PS5 aur Xbox ke buttons ke saath.",
+  "lead": "GTA 6 apne kai behtareen controls nahi batata. Yahan sab se kaam ke controls hain, PS5 aur Xbox dono ke buttons ke saath. Yeh Default control scheme ke liye hain.",
   "sections": [
    [
-    "Ek haath se nishana lagayein",
-    "Fire wala trigger poora na dabayein, character ek haath se gun uthata hai. PS5 par <b>R2</b> ko wahan tak dabayein jahan pehli rukawat mehsoos ho. Xbox par <b>RT</b> ko taqreeban aadha dabayein. Poora dabayenge to goli chal jayegi. Yeh sirf pistol aur choti SMG ke saath hota hai."
+    "Gaari mein kaun se controls hain?",
+    "<table><tr><th>Kaam</th><th>PS5</th><th>Xbox</th></tr><tr><td>Utar jayein, engine chalta rahe</td><td>Triangle do dafa</td><td>Y do dafa</td></tr><tr><td>Neeche jhuk kar police se chupein</td><td>Circle daba kar rakhein</td><td>B daba kar rakhein</td></tr><tr><td>Lights, windows aur trunk ka menu</td><td>D-pad Left daba kar rakhein</td><td>D-pad Left daba kar rakhein</td></tr><tr><td>Radio on ya off</td><td>D-pad Left do dafa</td><td>D-pad Left do dafa</td></tr><tr><td>Gaari scan karein</td><td>D-pad Up, phir R1 daba kar rakhein</td><td>D-pad Up, phir RB daba kar rakhein</td></tr></table>"
    ],
    [
-    "Ulti gaari seedhi karein",
-    "Gaari ke side par jaa kar <b>Square / X daba kar rakhein</b>. Gaari bohat bhaari ho, stamina khatam ho ya dhalaan ho to fail ho sakta hai. Isi se kinare par khari boat ya jet ski paani mein dhakel sakte hain."
+    "Gaari khud kaise chalti hai?",
+    "<ol><li>Map par waypoint lagayein</li><li><b>D-pad Down</b> daba kar rakhein aur <b>Options</b> (PS5) ya <b>Menu</b> (Xbox) dabayein</li><li>Ab <b>Circle / B</b> daba kar rakhein. Gaari khud wahan jayegi</li></ol><p>Kaam na kare to settings mein Auto Drive dekhein. Restricted par yeh sirf mehfooz jagah chalta hai, Unrestricted par har jagah.</p>"
    ],
    [
-    "Kahin bhi baithein",
-    "Paidal <b>Circle / B daba kar rakhein</b>: ghaas ya ret par baith jayein ya deewar se tek lagayein. Halka sa dabaana crouch karta hai."
+    "Ulti gaari kaise seedhi karein?",
+    "<ol><li>Gaari ke side par khare hon</li><li>Left stick (<b>L3 / LS</b>) dabayein</li><li><b>Square / X</b> daba kar rakhein</li></ol><p>Bohat bhaari gaari, dhalaan ya khatam stamina par yeh fail hota hai. Isi tarah boat ko ret se paani mein dhakel sakte hain.</p>"
    ],
    [
-    "Vehicle menu aur WAiNK",
-    "Gaari mein <b>D-pad Left daba kar rakhein</b>: engine, hazard lights, trunk, windows. <b>D-pad Up daba kar rakhein</b> WAiNK app ke liye, phir <b>R1 / RB</b> se gaari scan karein: class, lock aur tracker pata chalta hai."
+    "Paidal kaun se controls hain?",
+    "<table><tr><th>Kaam</th><th>PS5</th><th>Xbox</th></tr><tr><td>Baithna ya deewar se tek lagana</td><td>Circle daba kar rakhein</td><td>B daba kar rakhein</td></tr><tr><td>Apni aankhon se dekhna</td><td>L2 daba kar R3</td><td>LT daba kar RS</td></tr><tr><td>Focus</td><td>L3 aur R3 saath</td><td>LS aur RS saath</td></tr><tr><td>Seeti, jab haath mein gun na ho</td><td>L2 daba kar rakhein</td><td>LT daba kar rakhein</td></tr><tr><td>Partner par switch karna</td><td>D-pad Right daba kar R1</td><td>D-pad Right daba kar RB</td></tr></table>"
    ],
    [
-    "Police se chhupein",
-    "Gaari mein <b>Circle / B daba kar rakhein</b> to character neeche jhuk jata hai."
+    "Ek haath se nishana kaise lagayein?",
+    "<p>Fire wala trigger poora na dabayein. PS5 par <b>R2</b> wahan tak jahan pehli rukawat mehsoos ho, Xbox par <b>RT</b> taqreeban aadha. Poora dabayenge to goli chal jayegi. Yeh sirf pistol aur choti SMG ke saath hota hai.</p>"
    ],
    [
-    "Mazay ke controls",
-    "Bhaagte hue <b>X / A</b> se gaari ke hood par slide. <b>R1 / RB</b> se ishaara, <b>right stick dabaa kar</b> logon par chillana, <b>L2 / LT</b> se seeti. Settings mein <b>Classic</b> layout purane GTA wale controls deta hai. English guide: <a href=\"gta-6-hidden-controls\">hidden controls</a>. Yeh bhi parhein: <a href=\"gta-6-dark-screen-edges-urdu\">screen ke kinare kaale kyun hain?</a>"
+    "Purane GTA wale buttons kaise layein?",
+    "<p>Settings mein Control Scheme kholein aur <b>Classic</b> chunein. Phir X / A se bhaagte hain aur Square / X se jump karte hain, jaise GTA 5 mein.</p><p>Aur parhein: <a href=\"gta-6-first-person-urdu\">first person mode</a> · <a href=\"gta-6-naye-players-tips\">naye players ke liye tips</a> · <a href=\"gta-6-dark-screen-edges-urdu\">screen ke kinare kaale kyun hain?</a> · English: <a href=\"gta-6-hidden-controls\">hidden controls</a></p>"
    ]
   ],
   "sources": [
    [
-    "Kotaku",
+    "Outsider Gaming: every GTA 6 button",
+    "https://outsidergaming.com/gta-6-controls/"
+   ],
+   [
+    "Open Leonida: 30 hidden features and controls",
+    "https://openleonida.com/guides/gta-vi-tips-tricks-hidden-features/"
+   ],
+   [
+    "GTA Vice: controls and control schemes",
+    "https://gtavi-vice.com/guides/gta-6-controls"
+   ],
+   [
+    "Kotaku: flipping cars and sitting down",
     "https://kotaku.com/two-cool-hidden-features-gta-6-doesnt-explain-flipping-and-sitting-2000757835"
    ],
    [
-    "GTABase controls",
-    "https://www.gtabase.com/articles/gta-6/gta-6-controls-guide-ps5-xbox-button-layout"
-   ],
-   [
-    "Game Rant",
+    "Game Rant: aiming with one hand",
     "https://gamerant.com/gta-6-one-handed-aiming-shooting-how/"
    ]
   ],
-  "updated": "2026-12-25"
+  "updated": "2026-12-25",
+  "faq": [
+   [
+    "Kya GTA 6 mein gaari khud chal sakti hai?",
+    "Haan. Waypoint lagayein, D-pad Down ke saath Options ya Menu dabayein, phir Circle ya B daba kar rakhein."
+   ],
+   [
+    "Ulti gaari kaise seedhi hoti hai?",
+    "Side par khare ho kar left stick dabayein, phir PS5 par Square ya Xbox par X daba kar rakhein."
+   ],
+   [
+    "Engine chalta kaise chhorein?",
+    "Utarte waqt PS5 par Triangle ya Xbox par Y do dafa dabayein."
+   ]
+  ]
  },
  {
   "slug": "gta-6-map-kitna-bara-hai",
