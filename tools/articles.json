@@ -369,25 +369,41 @@
    ],
    [
     "Sab 8 vaults kahan hain?",
-    "<table><tr><th>Bank</th><th>Ilaqa</th><th>Raqam</th></tr><tr><td>Lombank</td><td>Downtown</td><td>$135,000–205,000</td></tr><tr><td>Lombank (bara)</td><td>Ocean Beach, south</td><td>$135,000–205,000</td></tr><tr><td>Fleeca</td><td>Airport</td><td>$100,000–150,000</td></tr><tr><td>Fleeca</td><td>Downtown</td><td>$100,000–150,000</td></tr><tr><td>Shorefront</td><td>Ocean Beach, north</td><td>$95,000–140,000</td></tr><tr><td>Fleeca</td><td>Ocean Beach, south</td><td>$75,000–135,000</td></tr><tr><td>Lombank (chota)</td><td>Ocean Beach, Harborside Avenue</td><td>$75,000–135,000</td></tr><tr><td>Fleeca</td><td>Tequesta</td><td>$65,000–110,000</td></tr></table>"
+    "<table><tr><th>Bank</th><th>Ilaqa</th><th>Raqam</th></tr><tr><td>Lombank</td><td>Downtown</td><td>$135,000–205,000</td></tr><tr><td>Lombank (bara)</td><td>Ocean Beach, south</td><td>$135,000–205,000</td></tr><tr><td>Fleeca</td><td>Airport</td><td>$100,000–150,000</td></tr><tr><td>Fleeca</td><td>Downtown</td><td>$100,000–150,000</td></tr><tr><td>Shorefront</td><td>Ocean Beach, north</td><td>$95,000–140,000</td></tr><tr><td>Fleeca</td><td>Ocean Beach, south</td><td>$75,000–135,000</td></tr><tr><td>Lombank (chota)</td><td>Ocean Beach, Harborside Avenue</td><td>$75,000–135,000</td></tr><tr><td>Fleeca</td><td>Tequesta</td><td>$65,000–110,000</td></tr></table><p>Yeh raqam poore bank ki hai: cash drawers, chhota safe aur vault mila kar. Aap ko <b>marked notes</b> milte hain, jo sirf <a href=\"gta-6-chori-ka-maal-kahan-bechein-urdu\">fence</a> khareedta hai. Sab se zyada paisa Downtown wale Lombank aur Ocean Beach ke baray Lombank mein hai, har aik mein $205,000 tak.</p>"
    ],
    [
     "Tareeqa",
-    "<ol><li>Baray bank ke paas security van ka intezar karein. Ya Yasmani ko $10,000 dein, woh van map par dikha deta hai.</li><li>Van ka door se peecha karein. Zyada qareeb gaye to woh rukegi nahi.</li><li>Mask pehnein. Guard case le kar andar jaye to us ke peeche jayein.</li><li>Jab woh vault khol de, paisa uthayein.</li><li>4 stars foran lagte hain. Pehle police se bachein, phir paisa fence ko bechein.</li></ol>"
+    "<ol><li>Kisi baray bank ke paas security van ka intezar karein. Ya Yasmani ko $10,000 dein, woh van map par dikha deta hai.</li><li>Van ka door se peecha karein. Agar driver ne aap ko dekh liya to woh bank par nahi rukegi.</li><li>Mask pehnein. Jab guard apna case le kar bank ke andar jaye, us ke peeche andar chale jayein.</li><li>Intezar karein jab tak guard vault khol na de. Phir use rokein aur paisa uthayein.</li><li>Foran 4 stars lag jate hain. Pehle police se jaan chhuraein, phir paisa fence ko bechein.</li></ol><p>Behtar hai ke chhapay se pehle game save kar lein. Agar kuch ghalat ho jaye to dobara koshish asaan hoti hai.</p>"
    ],
    [
     "Kya saath le jayein?",
-    "<ul><li><b>Apna saathi:</b> dono mil kar chaar bag utha sakte hain</li><li><b>Mask</b> aur doosre kapre</li><li><b>Gaari</b> darwaze ke paas</li></ul><p>Aur dekhein: <a href=\"gta-6-armored-truck-urdu\">Armored truck kaise lootein</a> · <a href=\"gta-6-me-paise-kaise-kamaye\">Paise kaise kamayein</a> · English: <a href=\"gta-6-bank-vaults-locations-how-to-rob\">All 8 bank vaults</a></p>"
+    "<ul><li><b>Apna saathi:</b> har aik do bag utha sakta hai, is liye dono mil kar chaar bag le jate hain</li><li><b>Mask</b> aur baad ke liye <a href=\"gta-6-kapre-kahan-milte-hain-urdu\">doosre kapre</a>, taake police aap ko pehchan na sake</li><li><b>Snap Gun:</b> is se peeche ka darwaza alarm ke baghair khul jata hai</li><li><b>Gaari</b> bahar nikalne wale darwaze ke qareeb</li></ul><p><b>Dye Pack Jammer</b> bhi zaroori hai, warna notes par rang lag kar paisa bekaar ho jata hai. Yeh Chapter 3 ke mission <b>Credit Check</b> mein milta hai.</p>"
+   ],
+   [
+    "Van bank par kyun nahi rukti?",
+    "<p>Aksar wajah yeh hoti hai ke aap van ke bohat qareeb thay. Agar raste mein van par hamla karein to bhi woh nahi rukti.</p><p>Yasmani ke mission mein aik <b>bug</b> bhi hai: restart ke baad van kabhi bank ke saamne se guzar jati hai. Aisa ho to game band karein, purana save load karein aur mission dobara shuru karein.</p>"
+   ],
+   [
+    "Kya vault dobara loot sakte hain?",
+    "<p>Haan, aur kahani khatam hone ke baad bhi. Paanch vaults loot kar bach nikalne par trophy <b>Maximum Withdrawal</b> milti hai. 100% ke liye sab 8 vaults aur 14 chhote bank lootne hote hain.</p><p>Aur dekhein: <a href=\"gta-6-atm-chori-urdu\">ATM chori</a> · <a href=\"gta-6-safe-codes\">Safe codes</a> · <a href=\"gta-6-armored-truck-urdu\">Armored truck kaise lootein</a> · <a href=\"gta-6-me-paise-kaise-kamaye\">Paise kaise kamayein</a> · English: <a href=\"gta-6-bank-vaults-locations-how-to-rob\">All 8 bank vaults</a></p>"
    ]
   ],
   "faq": [
    [
-    "Kya vault bomb se khul sakta hai?",
-    "Nahi. Bomb aur drill kaam nahi karte."
+    "Kya vault bomb ya drill se khul sakta hai?",
+    "Nahi. Vault ke baray darwaze par bomb aur drill kaam nahi karte. Sirf guard kholta hai."
+   ],
+   [
+    "Bank vaults kab khulte hain?",
+    "Chapter 4 ke aakhir mein, Yasmani ke mission That’s Where The Money Is… ke baad."
+   ],
+   [
+    "Sab se zyada paisa kis vault mein hai?",
+    "Downtown ka Lombank aur Ocean Beach ka bara Lombank, har aik mein $205,000 tak."
    ],
    [
     "Kya aik vault dobara loot sakte hain?",
-    "Haan, kahani khatam hone ke baad bhi."
+    "Haan, kahani khatam hone ke baad bhi. Paanch vaults par trophy Maximum Withdrawal milti hai."
    ]
   ],
   "sources": [
