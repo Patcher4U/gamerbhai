@@ -15155,10 +15155,10 @@
   "slug": "gta-6-sea-monsters-diving-secrets",
   "date": "2026-12-21",
   "emoji": "🦑",
-  "title": "GTA 6 Diving Guide: The Kraken Shipwreck, the Leviathan Skeleton, the Shark Cage Knife, Safe 0521 and the Giant Crab",
-  "seo": "GTA 6 Kraken, Leviathan & Underwater Secrets",
-  "desc": "Where to dive in GTA 6: the kraken wrapped around a shipwreck off Gloriana Key, the leviathan skeleton west of Bobcat Key, the Shark Knife cage, Kenton's sunken freighter safe (0521) and the giant crab outpost in Gullet Marsh.",
-  "lead": "Most GTA 6 players never look below the waves, but Leonida's sea floor hides some of the game's strangest sights. Here is how to get scuba gear and where to find five underwater and coastal secrets, with what is confirmed and what is still only reported by a single guide.",
+  "title": "GTA 6 Underwater Secrets: Treasure, the Kraken, the Leviathan and Safe Code 0521",
+  "seo": "GTA 6 Underwater Secrets, Treasure and Kraken",
+  "desc": "What lies under water in GTA 6: how to find treasure for Kenton, where the kraken and the leviathan are, the Shark Knife and the code for the sunken safe.",
+  "lead": "The sea in GTA 6 is not empty. There is real treasure, a kraken around a shipwreck and the skeleton of a huge sea animal. Here is what you need and where to dive.",
   "sections": [
    [
     "Quick facts",
@@ -15169,8 +15169,12 @@
     "Scuba gear shows an air meter – keep an eye on it, because these spots are deeper than one breath. Dive in daylight if you can: the sea floor is bright enough to see without a torch, while at night you only see what your torch hits. Sharks appear in open water, so swim straight back to the boat when your air is low instead of exploring further. None of these places has a map marker, so set a waypoint near the area first."
    ],
    [
+    "How do you find treasure under water?",
+    "<p>Kenton has <b>7 dive sites with 41 treasures</b>. You start with his mission Island Dreams in Chapter 1.</p><ol><li>Look for the purple chest icons on your map</li><li>Take a boat with scuba gear there and dive down</li><li>Pick the metal detector from the weapon wheel and sweep around you. A green flash means there is treasure in that direction</li><li>Collect everything and sell it to Kenton at his shop in Key Lento. Loose gold doubloons are worth $400 each</li></ol><p>Kenton marks the first two sites after Island Dreams and three more when you have sold him those two sets. The last two come in Chapter 3. You need five of the seven for 100%.</p><p>There are also <b>33 Underwater Discoveries</b>. These are mostly wrecks. You only have to swim to them, and 29 of them are in Mariana County.</p>"
+   ],
+   [
     "The kraken wrapped around a shipwreck",
-    "<ol><li>Take a boat south-east from Gloriana Key into open ocean.</li><li>Put on scuba gear and head down towards the seabed.</li><li>Look for the outline of a large sunken ship. Swim closer and you will see huge tentacles wrapped around the hull.</li></ol>Dexerto lists it as an official Easter egg. At least one guide places it off Vice City instead, so if you find nothing, search a little further along the same stretch of coast. There is no reward – the view is the prize, and it makes a great Photo Mode shot."
+    "<ol><li>Take a boat south-east from Gloriana Key into open ocean.</li><li>Put on scuba gear and head down towards the seabed.</li><li>Look for the outline of a large sunken ship. Swim closer and you will see huge tentacles wrapped around the hull.</li></ol>Dexerto lists it as an official Easter egg. At least one guide places it off Vice City instead, so if you find nothing, search a little further along the same stretch of coast. There is no money in it, but the kraken is one of the 33 Underwater Discoveries you need for 100%. GTA Playbook lists it as Kraken Sculpture in Vice-Dale County."
    ],
    [
     "The leviathan skeleton",
@@ -15195,6 +15199,10 @@
   ],
   "faq": [
    [
+    "How do you find treasure in GTA 6?",
+    "Finish Island Dreams, sail to a purple chest icon on the map, dive down and use the metal detector. Sell the finds to Kenton."
+   ],
+   [
     "Is there a kraken in GTA 6?",
     "Yes. A giant kraken is wrapped around a sunken shipwreck in deep water south-east of Gloriana Key. You need a boat and scuba gear to see it."
    ],
@@ -15212,6 +15220,10 @@
    ]
   ],
   "sources": [
+   [
+    "GTA Playbook: all dive sites and treasures",
+    "https://gtaplaybook.com/gta6/answers/shipwrecks/"
+   ],
    [
     "Dexerto: GTA 6 kraken Easter egg",
     "https://www.dexerto.com/wikis/gta-6/easter-eggs/kraken-easter-egg/"
@@ -15240,36 +15252,45 @@
     "GTA Field Guide: discoveries",
     "https://gtafieldguide.com/discoveries/"
    ]
-  ]
+  ],
+  "updated": "2026-12-26"
  },
  {
   "slug": "gta-6-samandar-ke-raaz-urdu",
   "date": "2026-12-21",
   "emoji": "🦑",
   "lang": "ur",
-  "title": "GTA 6 Samandar Ke Raaz: Kraken, Leviathan Dhancha aur Safe 0521 (Urdu)",
-  "seo": "GTA 6 Kraken aur Samandar Ke Raaz Urdu",
-  "desc": "GTA 6 ke samandar mein kraken wala jahaz, leviathan ka dhancha, Shark Knife aur doobe jahaz ka safe kahan hai? Gotakhori ki guide, Roman Urdu mein.",
-  "lead": "Zyada tar players paani ke neeche dekhte hi nahi, lekin Leonida ke samandar mein game ke sab se ajeeb nazare chhupe hain. Yahan aasaan zubaan mein – scuba gear kahan se milega aur kahan gota lagana hai.",
+  "title": "GTA 6 Samandar Ke Raaz: Khazana, Kraken, Leviathan Aur Safe Ka Code (Roman Urdu)",
+  "seo": "GTA 6 Samandar Ke Raaz Aur Khazana (Urdu)",
+  "desc": "GTA 6 ke samandar mein khazana kaise dhoondein, kraken aur leviathan kahan hain aur doobe jahaz ke safe ka code kya hai? Aasan guide Roman Urdu mein.",
+  "lead": "GTA 6 ka samandar khali nahi hai. Neeche doobe jahaz, asli khazana, aik kraken aur bohat bare jaanwar ka dhancha hai. Yahan parhein ke kya saath le jana hai aur kahan gota lagana hai.",
   "sections": [
    [
-    "Pehle scuba gear",
-    "Kenton ka pehla diving kaam <a href=\"gta-6-island-dreams-mission\">Island Dreams</a> aap ko scuba gear deta hai. Us se pehle Jason ke ghat wali kashti mein aksar ek set hota hai. Hawa ka meter dekhte rahein, din mein gota lagayein aur hawa kam ho to seedha kashti par wapas aayein – khule samandar mein shark hote hain."
+    "Gota lagane ke liye kya chahiye?",
+    "<p>Chapter 1 mein Kenton ka mission <a href=\"gta-6-island-dreams-mission\">Island Dreams</a> karein. Us ke baad aap ki kashti par yeh teen cheezein milti hain:</p><ul><li><b>Scuba gear:</b> taake neeche zyada der reh sakein</li><li><b>Metal detector:</b> khazana dhoondne ke liye</li><li><b>Arras Bullhead:</b> paani ke andar chalne wali speargun, shark se bachne ke liye</li></ul><p>Hawa ka meter dekhte rahein. Din mein jayein, kyunke raat ko neeche bohat andhera hota hai.</p>"
    ],
    [
-    "Kraken aur leviathan",
-    "<ul><li><b>Kraken:</b> Gloriana Key se junoob-mashriq gehre paani mein ek doobe jahaz ke gird bari bari tentacles lipti hain. Inaam koi nahi, bas zabardast nazara.</li><li><b>Leviathan:</b> Bobcat Key ki lambi ret wali patti (chhote airstrip wali) ke maghrib mein neeche jayein. Ek bohat bare samandari jaanwar ka dhancha hai jis ki pasliyon mein se tair sakte hain. Abhi tak kisi ne nahi bataya ke is se kuch hota hai.</li></ul>"
+    "Khazana kaise dhoondein?",
+    "<ol><li>Naqshe par <b>purple chest</b> wala nishan dhoondein. Yeh Island Dreams ke baad aata hai</li><li>Kashti wahan le jayein aur neeche jayein</li><li>Metal detector nikalein aur chaaron taraf ghumayein. Hari light ka matlab hai ke khazana usi taraf hai</li><li>Sab kuch utha kar Kenton ko bech dein. Aik sone ka sikka $400 ka hai</li></ol><p>Kul 7 jagahein aur 41 khazane hain. Kenton pehle 2 jagahein batata hai, phir 3 aur, aur aakhri 2 Chapter 3 mein. 100% ke liye 5 jagahein kaafi hain.</p>"
    ],
    [
-    "Shark Knife aur safe 0521",
-    "Saint Attaway Islands ke shimal mein ek zeer-e-aab khaai mein shark cage hai; us ke saath ret mein <b>Shark Knife</b> gada hai (sirf IGN ki report). Kenton ka aakhri mission <a href=\"gta-6-maritime-disputes-mission\">Maritime Disputes</a> khatam karein, phir doobe jahaz ke section <b>D-05</b> mein jayein – bridge ke pichhle kamre ke safe ka code <b>0521</b> hai. Andar cash hai."
+    "Kraken aur leviathan kahan hain?",
+    "<ul><li><b>Kraken:</b> Gloriana Key ke junoob mashriq mein, gehre paani mein. Aik doobe jahaz ke gird bari bari tentacles lipti hain</li><li><b>Leviathan:</b> Bobcat Key ki ret wali patti ke maghrib mein. Aik bohat bare jaanwar ka dhancha hai jis ke andar se aap tair sakte hain</li></ul><p>In se paisa nahi milta. Lekin kraken un 33 Underwater Discoveries mein shamil hai jo 100% ke liye chahiye.</p>"
    ],
    [
-    "Gullet Marsh ka kekra",
-    "Purane research outpost mein breaker on karein, farsh par likha password (<b>CLEAVES</b>) computer mein daalein, journal parh kar hatein – chhat se ek bara kekra girta hai. Button daba kar usay hata dein. Guides ke mutabiq safe <b>0072</b> aur boathouse <b>0212</b>. English mein poori guide: <a href=\"gta-6-sea-monsters-diving-secrets\">GTA 6 diving guide</a>. Aur raaz: <a href=\"gta-6-secrets\">saare secrets</a>, <a href=\"gta-6-movie-references-urdu\">filmon ke raaz</a>."
+    "Doobe jahaz ke safe ka code kya hai?",
+    "<p>Code <b>0521</b> hai. Pehle Chapter 3 ka mission <a href=\"gta-6-maritime-disputes-mission\">Maritime Disputes</a> khatam karein, jis mein jahaz doobta hai. Phir gota laga kar section <b>D-05</b> mein jayein. Safe bridge ke pichhle kamre mein hai aur andar paisa hai.</p>"
+   ],
+   [
+    "Bara kekra kahan hai?",
+    "<p>Yeh khushki par hai, lekin wahan kashti se jate hain. Gullet Marsh ke khali research outpost mein bijli chalu karein aur computer mein <b>CLEAVES</b> likhein. Journal parhne ke baad chhat se aik bara kekra girta hai. Button daba kar usay hata dein.</p><p>Aur parhein: <a href=\"gta-6-fountain-of-youth-urdu\">jawani ka chashma</a> · <a href=\"gta-6-jurassic-park-urdu\">Jurassic Park wali gari</a> · <a href=\"gta-6-movie-references-urdu\">filmon ke raaz</a> · English: <a href=\"gta-6-sea-monsters-diving-secrets\">diving guide</a></p>"
    ]
   ],
   "sources": [
+   [
+    "GTA Playbook: all dive sites and treasures",
+    "https://gtaplaybook.com/gta6/answers/shipwrecks/"
+   ],
    [
     "Dexerto: GTA 6 kraken Easter egg",
     "https://www.dexerto.com/wikis/gta-6/easter-eggs/kraken-easter-egg/"
@@ -15291,7 +15312,25 @@
     "https://gtafieldguide.com/discoveries/"
    ]
   ],
-  "updated": "2026-12-25"
+  "updated": "2026-12-26",
+  "faq": [
+   [
+    "GTA 6 mein khazana kahan hai?",
+    "Samandar mein 7 jagahon par. Island Dreams mission ke baad naqshe par purple chest ke nishan aate hain."
+   ],
+   [
+    "Khazana kis ko bechein?",
+    "Kenton ko, jis ki diving shop Key Lento mein hai."
+   ],
+   [
+    "GTA 6 mein kraken kahan hai?",
+    "Gloriana Key ke junoob mashriq mein, gehre paani mein aik doobe jahaz par."
+   ],
+   [
+    "Doobe jahaz ke safe ka code kya hai?",
+    "0521. Yeh Maritime Disputes mission ke baad khulta hai."
+   ]
+  ]
  },
  {
   "slug": "gta-6-quiet-secrets-memorial-piano-cat",
