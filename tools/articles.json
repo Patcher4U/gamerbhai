@@ -1,5 +1,152 @@
 [
  {
+  "slug": "gta-6-how-to-refuel-cars-boats-planes",
+  "emoji": "⛽",
+  "title": "GTA 6 Fuel Guide: How to Refuel a Car, Charge an Electric One, and What to Do With Boats and Planes",
+  "seo": "GTA 6: How to Refuel Cars, Boats and Planes",
+  "desc": "How to refuel a car in GTA 6, where you see the fuel gauge, how to charge an electric car, and what to do when a boat or plane runs out of fuel.",
+  "lead": "Cars in GTA 6 need fuel, and a stolen one is often almost empty. Here is how you fill it up, how you charge an electric car, and what to do with boats and planes.",
+  "sections": [
+   [
+    "How do you refuel a car?",
+    "<ol><li>Stop right next to a pump.</li><li>Press <b>Cross</b> (A on Xbox) and choose <b>Refuel</b>. You see the price before you pay.</li><li>Hold <b>R2</b> (RT) until the tank is full. This takes about 10 seconds.</li></ol><p>It works the same way with motorbikes. The menu also has <b>Repair</b>, but that only fixes scratches. A badly damaged car needs a <a href=\"gta-6-pay-n-spray-locations\">Pay ’n’ Spray</a> or a <a href=\"gta-6-mod-shops-locations\">mod shop</a>.</p>"
+   ],
+   [
+    "How much fuel is left?",
+    "<p>Press down on the D-pad while you drive. A small fuel pump appears near the little map:</p><table><tr><th>Colour</th><th>What it means</th></tr><tr><td>Green</td><td>You have enough fuel</td></tr><tr><td>Yellow</td><td>It is getting low</td></tr><tr><td>Red</td><td>The tank is almost empty</td></tr></table><p>No pump to see? Then switch the fuel gauge on in the settings. In a test by KeenGamer, a full tank lasted 18 to 29 minutes on the highway.</p>"
+   ],
+   [
+    "Where is the nearest gas station?",
+    "<p>Open the map and choose <b>Index</b>, <b>Vehicles</b> and <b>Gas Stations</b>. Press right on the D-pad to open the list. The nearest one is at the top. You only see stations that you have already found.</p><p>Early in the game, these help: 247 Gas in Key Lento, LTD in Hamlet and Xero Gas in Tequesta.</p>"
+   ],
+   [
+    "What does fuel cost?",
+    "<p>The more fuel is missing, the more you pay. Guides saw prices from $18 to $48. Once you have the BuckMe app, you can also pay with the money in your bank account.</p>"
+   ],
+   [
+    "How do you charge an electric car?",
+    "<p>A normal pump doesn’t work here. On the map, choose <b>Vehicles</b> and then <b>Electric Chargers</b>. Park next to the charger, press Cross (A) and choose <b>Charge Vehicle</b>. One player paid about $13.</p>"
+   ],
+   [
+    "What can you do when the car is empty?",
+    "<ul><li><b>Push it:</b> stand behind the car and walk forward.</li><li><b>Take another car.</b> Look at its fuel gauge first.</li><li><b>Order your own car</b> with the Scooter Bros app.</li></ul><p>A jerry can doesn’t help. In GTA 6, it only starts fires.</p>"
+   ],
+   [
+    "How do boats, planes and helicopters get fuel?",
+    "<p>They don’t. The pumps at harbours and airfields don’t work.</p><ul><li><b>Boats:</b> load your last save. The boat is then back in its old place with a full tank. Some players say that docking also fills it up. XboxPlay tried that with several boats, and it didn’t work.</li><li><b>Planes and helicopters:</b> land before the tank is empty, and take another one.</li></ul><p>More: <a href=\"gta-6-boats-jet-skis-locations\">Where to find boats</a> · <a href=\"gta-6-helicopter-locations-how-to-fly\">Where to find a helicopter</a></p>"
+   ],
+   [
+    "Why can’t I refuel my car?",
+    "<ul><li>You are too far away from the pump. Move a little closer.</li><li>Your car is electric and needs a charger.</li><li>You are driving a police car or a tow truck. Players say that these can’t be refuelled.</li></ul><p>Roman Urdu: <a href=\"gta-6-petrol-kaise-dalte-hain-urdu\">Petrol kaise dalte hain</a></p>"
+   ]
+  ],
+  "faq": [
+   [
+    "How do you refuel in GTA 6?",
+    "Stop next to a pump, press Cross (A on Xbox), choose Refuel and hold R2 (RT) until the tank is full."
+   ],
+   [
+    "Where is the fuel gauge in GTA 6?",
+    "Press down on the D-pad while you drive. A small pump appears near the little map."
+   ],
+   [
+    "Can you refuel a boat in GTA 6?",
+    "No. Load your last save, and the boat is back with a full tank."
+   ],
+   [
+    "Can you refuel a car with a jerry can in GTA 6?",
+    "No. The jerry can is only there to start fires."
+   ]
+  ],
+  "sources": [
+   [
+    "games.gg: pumps, prices and electric cars",
+    "https://games.gg/grand-theft-auto-vi/guides/how-to-refuel-cars-in-gta-6/"
+   ],
+   [
+    "Vicecitypedia: fuel guide, and where sources disagree",
+    "https://vicecitypedia.com/en/guides/refuel/"
+   ],
+   [
+    "XboxPlay: tests with boats and jet skis",
+    "https://xboxplay.games/gta-6/gta-6-how-to-refuel-boats-jet-skis-docks-guide-77495"
+   ],
+   [
+    "GameBrief: planes, trucks and the jerry can",
+    "https://www.gamebrief.net/gta-6/gta-6-fuel-refuel-jerry-can"
+   ],
+   [
+    "The Click: stations near the start, and the fuel gauge",
+    "https://www.theclick.gg/gta-6-how-to-refuel-cars/"
+   ]
+  ],
+  "date": "2026-12-26"
+ },
+ {
+  "slug": "gta-6-petrol-kaise-dalte-hain-urdu",
+  "emoji": "⛽",
+  "lang": "ur",
+  "title": "GTA 6 Mein Petrol Kaise Dalte Hain? Gaari, Electric Car, Boat Aur Helicopter (Roman Urdu)",
+  "seo": "GTA 6 Petrol Kaise Dalein (Roman Urdu)",
+  "desc": "GTA 6 mein gaari mein petrol kaise dalte hain, petrol ka nishan kahan hai, electric car kaise charge hoti hai, aur boat ka petrol khatam ho to kya karein.",
+  "lead": "GTA 6 mein gaari ko petrol chahiye, aur chori ki gaari aksar khaali hoti hai! Yahan hai ke petrol kaise dalte hain, electric car kaise charge hoti hai, aur boat ka petrol khatam ho to kya karein.",
+  "sections": [
+   [
+    "Petrol kaise dalte hain?",
+    "<ol><li>Pump ke bilkul saath rukein.</li><li><b>Cross</b> (Xbox: A) dabayein, phir <b>Refuel</b> chunein. Qeemat pehle nazar aa jati hai.</li><li><b>R2</b> (RT) dabaye rakhein jab tak tank bhar na jaye. Is mein taqreeban 10 second lagte hain.</li></ol>"
+   ],
+   [
+    "Kitna petrol bacha hai?",
+    "<p>Gaari chalate hue D-pad neeche dabayein. Chhote map ke paas pump ka nishan aata hai:</p><table><tr><th>Rang</th><th>Matlab</th></tr><tr><td>Hara</td><td>Petrol kaafi hai</td></tr><tr><td>Peela</td><td>Petrol kam ho raha hai</td></tr><tr><td>Laal</td><td>Tank taqreeban khaali hai</td></tr></table>"
+   ],
+   [
+    "Petrol station kahan hai?",
+    "<p>Map kholein, phir <b>Index</b>, <b>Vehicles</b> aur <b>Gas Stations</b>. D-pad daayein dabayein to list khulti hai. Sab se oopar wala station sab se qareeb hai. Sirf woh station nazar aate hain jo aap pehle dekh chuke hain.</p><p>Jitna petrol kam ho, utne paise lagte hain. Guides mein qeemat $18 se $48 tak thi.</p>"
+   ],
+   [
+    "Electric car kaise charge hoti hai?",
+    "<p>Map mein <b>Vehicles</b>, phir <b>Electric Chargers</b> kholein. Charger ke saath rukein, Cross (A) dabayein aur <b>Charge Vehicle</b> chunein.</p>"
+   ],
+   [
+    "Petrol khatam ho jaye to kya karein?",
+    "<ul><li><b>Gaari:</b> peeche khare ho kar dhakka dein, ya doosri gaari le lein.</li><li><b>Boat:</b> apna aakhri save load karein. Boat purani jagah par bhare hue tank ke saath wapas aa jati hai.</li><li><b>Helicopter aur plane:</b> petrol khatam hone se pehle utrein aur doosra lein.</li></ul><p>Jerry can se petrol nahi bharta. Us se sirf aag lagti hai.</p><p>Aur dekhein: <a href=\"gta-6-boat-kahan-milti-hai-urdu\">Boat kahan milti hai</a> · <a href=\"gta-6-helicopter-kahan-milta-hai-urdu\">Helicopter kahan milta hai</a> · English: <a href=\"gta-6-how-to-refuel-cars-boats-planes\">Fuel guide</a></p>"
+   ]
+  ],
+  "faq": [
+   [
+    "Petrol ka nishan kahan hai?",
+    "Gaari chalate hue D-pad neeche dabayein. Pump ka nishan chhote map ke paas aata hai."
+   ],
+   [
+    "Kya boat mein petrol dal sakte hain?",
+    "Nahi. Pani ke paas wale pump kaam nahi karte."
+   ]
+  ],
+  "sources": [
+   [
+    "games.gg: pumps, prices and electric cars",
+    "https://games.gg/grand-theft-auto-vi/guides/how-to-refuel-cars-in-gta-6/"
+   ],
+   [
+    "Vicecitypedia: fuel guide, and where sources disagree",
+    "https://vicecitypedia.com/en/guides/refuel/"
+   ],
+   [
+    "XboxPlay: tests with boats and jet skis",
+    "https://xboxplay.games/gta-6/gta-6-how-to-refuel-boats-jet-skis-docks-guide-77495"
+   ],
+   [
+    "GameBrief: planes, trucks and the jerry can",
+    "https://www.gamebrief.net/gta-6/gta-6-fuel-refuel-jerry-can"
+   ],
+   [
+    "The Click: stations near the start, and the fuel gauge",
+    "https://www.theclick.gg/gta-6-how-to-refuel-cars/"
+   ]
+  ],
+  "date": "2026-12-26"
+ },
+ {
   "slug": "jumanji-open-world-ending-explained",
   "emoji": "🎲",
   "cat": "Movies",
@@ -434,7 +581,7 @@
    ],
    [
     "Three mistakes to avoid",
-    "<ul><li><b>Don’t repair a car only to sell it.</b> XboxPlay paid $40 for a repair and got exactly $40 more.</li><li><b>Don’t paint a rare car without a photo.</b> New paint covers its special look, and after you register it, its name and number plate are gone too.</li><li><b>Don’t bring several stolen cars at once.</b> One player sold the first one, came out, and the others had disappeared.</li></ul><p>More: <a href=\"gta-6-where-to-sell-cars\">Who pays the most for cars</a> · <a href=\"gta-6-mod-shops-locations\">All 14 mod shops</a> · Roman Urdu: <a href=\"gta-6-pay-n-spray-kahan-hai-urdu\">Pay ’n’ Spray kahan hai</a></p>"
+    "<ul><li><b>Don’t repair a car only to sell it.</b> XboxPlay paid $40 for a repair and got exactly $40 more.</li><li><b>Don’t paint a rare car without a photo.</b> New paint covers its special look, and after you register it, its name and number plate are gone too.</li><li><b>Don’t bring several stolen cars at once.</b> One player sold the first one, came out, and the others had disappeared.</li></ul><p>More: <a href=\"gta-6-where-to-sell-cars\">Who pays the most for cars</a> · <a href=\"gta-6-mod-shops-locations\">All 14 mod shops</a> · Roman Urdu: <a href=\"gta-6-pay-n-spray-kahan-hai-urdu\">Pay ’n’ Spray kahan hai</a> · <a href=\"gta-6-how-to-refuel-cars-boats-planes\">How to refuel cars, boats and planes</a></p>"
    ]
   ],
   "faq": [
@@ -502,7 +649,7 @@
    ],
    [
     "Kya naya rang police se bachata hai?",
-    "<p>Poori tarah nahi. Police sirf gaari ko bhool jati hai. Aap ka chehra aur kapre usay yaad rehte hain, aur stars bhi rehte hain. Pehle door jayein, phir rang aur kapre dono badlein.</p><p>Aur dekhein: <a href=\"gta-6-mod-shops-kahan-hain-urdu\">Mod shops kahan hain</a> · <a href=\"gta-6-gaari-kahan-bechein-urdu\">Gaari kahan bechein</a> · English: <a href=\"gta-6-pay-n-spray-locations\">All 19 Pay ’n’ Spray shops</a></p>"
+    "<p>Poori tarah nahi. Police sirf gaari ko bhool jati hai. Aap ka chehra aur kapre usay yaad rehte hain, aur stars bhi rehte hain. Pehle door jayein, phir rang aur kapre dono badlein.</p><p>Aur dekhein: <a href=\"gta-6-mod-shops-kahan-hain-urdu\">Mod shops kahan hain</a> · <a href=\"gta-6-gaari-kahan-bechein-urdu\">Gaari kahan bechein</a> · English: <a href=\"gta-6-pay-n-spray-locations\">All 19 Pay ’n’ Spray shops</a> · <a href=\"gta-6-petrol-kaise-dalte-hain-urdu\">Petrol kaise dalte hain</a></p>"
    ]
   ],
   "faq": [
@@ -1186,7 +1333,7 @@
    ],
    [
     "Which boats come with the Ultimate Edition?",
-    "<p>Two. The <b>Crest Kayak</b> waits at Jason’s house in Chapter 1. The speedboat <b>Squalo</b> waits at a dock in Washington Beach from Chapter 4.</p><p>More: <a href=\"gta-6-scuba-gear-locations\">Where to get scuba gear</a> · <a href=\"gta-6-treasure-locations-dive-sites\">All treasure locations</a> · <a href=\"gta-6-fishing-guide-rod-lures\">Fishing guide</a> · Roman Urdu: <a href=\"gta-6-boat-kahan-milti-hai-urdu\">Boat kahan milti hai</a></p>"
+    "<p>Two. The <b>Crest Kayak</b> waits at Jason’s house in Chapter 1. The speedboat <b>Squalo</b> waits at a dock in Washington Beach from Chapter 4.</p><p>More: <a href=\"gta-6-scuba-gear-locations\">Where to get scuba gear</a> · <a href=\"gta-6-treasure-locations-dive-sites\">All treasure locations</a> · <a href=\"gta-6-fishing-guide-rod-lures\">Fishing guide</a> · Roman Urdu: <a href=\"gta-6-boat-kahan-milti-hai-urdu\">Boat kahan milti hai</a> · <a href=\"gta-6-how-to-refuel-cars-boats-planes\">How to refuel cars, boats and planes</a></p>"
    ]
   ],
   "faq": [
@@ -1204,7 +1351,7 @@
    ],
    [
     "How do you refuel a boat in GTA 6?",
-    "Nobody has found a fuel pump for boats yet. The easiest way is to take another boat."
+    "You can’t. The pumps at the water don’t work. Take another boat, or load your last save: then your boat is back with a full tank."
    ]
   ],
   "sources": [
@@ -1217,7 +1364,8 @@
     "https://vicecitypedia.com/en/guides/boats/"
    ]
   ],
-  "date": "2026-12-26"
+  "date": "2026-12-26",
+  "updated": "2026-12-26"
  },
  {
   "slug": "gta-6-boat-kahan-milti-hai-urdu",
@@ -1246,7 +1394,7 @@
    ],
    [
     "Boat doob jaye to kya karein?",
-    "<p>Sirf Jason ki boat wapas aati hai, aur woh bhi sirf Chapter 1 mein. Baqi har boat hamesha ke liye chali jati hai. Samandar mein akele reh jayein to tairte rahein. Jet ski par aik kutta aap ko bachane aa sakta hai!</p><p>English: <a href=\"gta-6-boats-jet-skis-locations\">All boats and jet skis</a> · Aur dekhein: <a href=\"gta-6-scuba-gear-kahan-milta-hai-urdu\">Scuba gear kahan milta hai</a> · <a href=\"gta-6-machli-kaise-pakrein-urdu\">Machli kaise pakrein</a></p>"
+    "<p>Sirf Jason ki boat wapas aati hai, aur woh bhi sirf Chapter 1 mein. Baqi har boat hamesha ke liye chali jati hai. Samandar mein akele reh jayein to tairte rahein. Jet ski par aik kutta aap ko bachane aa sakta hai!</p><p>English: <a href=\"gta-6-boats-jet-skis-locations\">All boats and jet skis</a> · Aur dekhein: <a href=\"gta-6-scuba-gear-kahan-milta-hai-urdu\">Scuba gear kahan milta hai</a> · <a href=\"gta-6-machli-kaise-pakrein-urdu\">Machli kaise pakrein</a> · <a href=\"gta-6-petrol-kaise-dalte-hain-urdu\">Petrol kaise dalte hain</a></p>"
    ]
   ],
   "faq": [
@@ -2703,7 +2851,7 @@
    ],
    [
     "Can you keep a helicopter or plane?",
-    "<p>No. You can’t register it, park it in a garage or sell it. Fly it, land it, and take a new one next time.</p><p>One guide names an exception. Do all the jobs for the pilot <a href=\"gta-6-check-out-mckittrick-farm-mission\">Kyle McKittrick</a>, and you can use his plane. It stays marked on your map.</p><p>More: <a href=\"gta-6-rare-free-cars-secrets\">Rare free cars</a> · <a href=\"gta-6-fastest-cars\">Fastest cars</a> · Roman Urdu: <a href=\"gta-6-helicopter-kahan-milta-hai-urdu\">Helicopter kahan milta hai</a> · <a href=\"gta-6-military-base-fighter-jet-tank\">The military base: jets and tanks</a> · <a href=\"gta-6-boats-jet-skis-locations\">All boats and jet skis</a> · <a href=\"gta-6-parachute-how-to-get-open\">How the parachute works</a></p>"
+    "<p>No. You can’t register it, park it in a garage or sell it. Fly it, land it, and take a new one next time.</p><p>One guide names an exception. Do all the jobs for the pilot <a href=\"gta-6-check-out-mckittrick-farm-mission\">Kyle McKittrick</a>, and you can use his plane. It stays marked on your map.</p><p>More: <a href=\"gta-6-rare-free-cars-secrets\">Rare free cars</a> · <a href=\"gta-6-fastest-cars\">Fastest cars</a> · Roman Urdu: <a href=\"gta-6-helicopter-kahan-milta-hai-urdu\">Helicopter kahan milta hai</a> · <a href=\"gta-6-military-base-fighter-jet-tank\">The military base: jets and tanks</a> · <a href=\"gta-6-boats-jet-skis-locations\">All boats and jet skis</a> · <a href=\"gta-6-parachute-how-to-get-open\">How the parachute works</a> · <a href=\"gta-6-how-to-refuel-cars-boats-planes\">How to refuel cars, boats and planes</a></p>"
    ]
   ],
   "faq": [
@@ -2771,7 +2919,7 @@
    ],
    [
     "Kya helicopter apne paas rakh sakte hain?",
-    "<p>Nahi. Use na garage mein rakh sakte hain, na bech sakte hain. Agli baar naya lena parta hai.</p><p>Aur dekhein: <a href=\"gta-6-naye-players-tips\">Naye players ke liye tips</a> · <a href=\"gta-6-muft-rare-gariyan-urdu\">Muft rare gariyan</a> · English: <a href=\"gta-6-helicopter-locations-how-to-fly\">Helicopter locations</a> · <a href=\"gta-6-military-base-kahan-hai-urdu\">Military base: jet aur tank</a> · <a href=\"gta-6-boat-kahan-milti-hai-urdu\">Boat kahan milti hai</a> · <a href=\"gta-6-parachute-kaise-khole-urdu\">Parachute kaise khulta hai</a></p>"
+    "<p>Nahi. Use na garage mein rakh sakte hain, na bech sakte hain. Agli baar naya lena parta hai.</p><p>Aur dekhein: <a href=\"gta-6-naye-players-tips\">Naye players ke liye tips</a> · <a href=\"gta-6-muft-rare-gariyan-urdu\">Muft rare gariyan</a> · English: <a href=\"gta-6-helicopter-locations-how-to-fly\">Helicopter locations</a> · <a href=\"gta-6-military-base-kahan-hai-urdu\">Military base: jet aur tank</a> · <a href=\"gta-6-boat-kahan-milti-hai-urdu\">Boat kahan milti hai</a> · <a href=\"gta-6-parachute-kaise-khole-urdu\">Parachute kaise khulta hai</a> · <a href=\"gta-6-petrol-kaise-dalte-hain-urdu\">Petrol kaise dalte hain</a></p>"
    ]
   ],
   "faq": [
@@ -25609,7 +25757,7 @@
    ],
    [
     "Keep or sell?",
-    "Keep the movie cars (Charger and Eclipse) and the Turbo Ruiner – they are one-offs and look great in a garage. Sell or deliver the second gold Pegassi if you are short of money, and register the Mamba GT for $100 if you have finished Wyman's chain. Need more cash? See <a href=\"gta-6-how-to-get-2-million\">how to get $2 million fast</a>. For more hidden spots, browse the <a href=\"gta-6-secrets\">GTA 6 secrets list</a>, the <a href=\"gta-6-easter-eggs\">Easter eggs guide</a> and the <a href=\"gta-6-fastest-cars\">fastest cars</a>. Looking for the Thrax? Here is <a href=\"gta-6-truffade-thrax-location\">where to find both of them</a>. You can even bring <a href=\"gta-6-vice-city-portal-easter-egg\">Tommy Vercetti's motorcycle</a> back from the old Vice City. All details come from published player guides, not Rockstar, and could change in a patch.<p>See also: <a href=\"gta-6-bulletproof-cars-locations\">bulletproof cars</a> · <a href=\"gta-6-where-to-sell-cars\">where to sell cars</a> · <a href=\"gta-6-key-cloner-how-to-get-use\">how to get the Key Cloner</a> · <a href=\"gta-6-mod-shops-locations\">All 14 mod shops</a> · <a href=\"gta-6-helicopter-locations-how-to-fly\">Free helicopters and planes</a> · <a href=\"gta-6-military-base-fighter-jet-tank\">The military base: jets and tanks</a> · <a href=\"gta-6-pay-n-spray-locations\">All 19 Pay ’n’ Spray shops</a></p>"
+    "Keep the movie cars (Charger and Eclipse) and the Turbo Ruiner – they are one-offs and look great in a garage. Sell or deliver the second gold Pegassi if you are short of money, and register the Mamba GT for $100 if you have finished Wyman's chain. Need more cash? See <a href=\"gta-6-how-to-get-2-million\">how to get $2 million fast</a>. For more hidden spots, browse the <a href=\"gta-6-secrets\">GTA 6 secrets list</a>, the <a href=\"gta-6-easter-eggs\">Easter eggs guide</a> and the <a href=\"gta-6-fastest-cars\">fastest cars</a>. Looking for the Thrax? Here is <a href=\"gta-6-truffade-thrax-location\">where to find both of them</a>. You can even bring <a href=\"gta-6-vice-city-portal-easter-egg\">Tommy Vercetti's motorcycle</a> back from the old Vice City. All details come from published player guides, not Rockstar, and could change in a patch.<p>See also: <a href=\"gta-6-bulletproof-cars-locations\">bulletproof cars</a> · <a href=\"gta-6-where-to-sell-cars\">where to sell cars</a> · <a href=\"gta-6-key-cloner-how-to-get-use\">how to get the Key Cloner</a> · <a href=\"gta-6-mod-shops-locations\">All 14 mod shops</a> · <a href=\"gta-6-helicopter-locations-how-to-fly\">Free helicopters and planes</a> · <a href=\"gta-6-military-base-fighter-jet-tank\">The military base: jets and tanks</a> · <a href=\"gta-6-pay-n-spray-locations\">All 19 Pay ’n’ Spray shops</a> · <a href=\"gta-6-how-to-refuel-cars-boats-planes\">How to refuel cars, boats and planes</a></p>"
    ]
   ],
   "faq": [
@@ -25690,7 +25838,7 @@
    ],
    [
     "Mashwara",
-    "Film wali gariyan aur Turbo Ruiner rakh lein, doosri gold Pegassi paison ke liye bech dein. Mazeed: <a href=\"gta-6-me-paise-kaise-kamaye\">GTA 6 mein paise kaise kamayein</a>, <a href=\"gta-6-thrax-location-urdu\">Thrax kahan hai</a>, <a href=\"gta-6-secrets\">GTA 6 secrets</a> aur <a href=\"gta-6-rare-free-cars-secrets\">English guide</a>. Yeh maloomat players ki guides se hai, Rockstar se nahi – patch ke baad badal sakti hai.<p>Aur parhein: <a href=\"gta-6-gaari-kahan-bechein-urdu\">gaari kahan bechein</a> · <a href=\"gta-6-key-cloner-kaise-mile-urdu\">Key Cloner kaise milta hai</a> · <a href=\"gta-6-mod-shops-kahan-hain-urdu\">Saare 14 mod shops</a> · <a href=\"gta-6-helicopter-kahan-milta-hai-urdu\">Muft helicopter kahan hai</a> · <a href=\"gta-6-military-base-kahan-hai-urdu\">Military base: jet aur tank</a> · <a href=\"gta-6-street-races-urdu\">Street races kaise jeetein</a> · <a href=\"gta-6-pay-n-spray-kahan-hai-urdu\">Pay ’n’ Spray kahan hai</a></p>"
+    "Film wali gariyan aur Turbo Ruiner rakh lein, doosri gold Pegassi paison ke liye bech dein. Mazeed: <a href=\"gta-6-me-paise-kaise-kamaye\">GTA 6 mein paise kaise kamayein</a>, <a href=\"gta-6-thrax-location-urdu\">Thrax kahan hai</a>, <a href=\"gta-6-secrets\">GTA 6 secrets</a> aur <a href=\"gta-6-rare-free-cars-secrets\">English guide</a>. Yeh maloomat players ki guides se hai, Rockstar se nahi – patch ke baad badal sakti hai.<p>Aur parhein: <a href=\"gta-6-gaari-kahan-bechein-urdu\">gaari kahan bechein</a> · <a href=\"gta-6-key-cloner-kaise-mile-urdu\">Key Cloner kaise milta hai</a> · <a href=\"gta-6-mod-shops-kahan-hain-urdu\">Saare 14 mod shops</a> · <a href=\"gta-6-helicopter-kahan-milta-hai-urdu\">Muft helicopter kahan hai</a> · <a href=\"gta-6-military-base-kahan-hai-urdu\">Military base: jet aur tank</a> · <a href=\"gta-6-street-races-urdu\">Street races kaise jeetein</a> · <a href=\"gta-6-pay-n-spray-kahan-hai-urdu\">Pay ’n’ Spray kahan hai</a> · <a href=\"gta-6-petrol-kaise-dalte-hain-urdu\">Petrol kaise dalte hain</a></p>"
    ]
   ],
   "faq": [
@@ -31053,7 +31201,7 @@
    ],
    [
     "More",
-    "<a href=\"gta-6-rare-free-cars-secrets\">Rare free cars and secret spots</a> · <a href=\"gta-6-scoop-containers-free-vehicles\">Free vehicles in SCOOP containers</a> · <a href=\"gta-6-atm-steal-best-car\">Best car for ATMs</a> · Roman Urdu: <a href=\"gta-6-muft-rare-gariyan-urdu\">muft rare gariyan</a><p>See also: <a href=\"gta-6-bulletproof-cars-locations\">bulletproof cars</a> · <a href=\"gta-6-where-to-sell-cars\">where to sell cars</a> · <a href=\"gta-6-key-cloner-how-to-get-use\">how to get the Key Cloner</a> · <a href=\"gta-6-mod-shops-locations\">All 14 mod shops</a> · <a href=\"gta-6-helicopter-locations-how-to-fly\">Free helicopters and planes</a> · <a href=\"gta-6-street-races-locations-how-to-win\">All 9 street races and how to win</a></p>"
+    "<a href=\"gta-6-rare-free-cars-secrets\">Rare free cars and secret spots</a> · <a href=\"gta-6-scoop-containers-free-vehicles\">Free vehicles in SCOOP containers</a> · <a href=\"gta-6-atm-steal-best-car\">Best car for ATMs</a> · Roman Urdu: <a href=\"gta-6-muft-rare-gariyan-urdu\">muft rare gariyan</a><p>See also: <a href=\"gta-6-bulletproof-cars-locations\">bulletproof cars</a> · <a href=\"gta-6-where-to-sell-cars\">where to sell cars</a> · <a href=\"gta-6-key-cloner-how-to-get-use\">how to get the Key Cloner</a> · <a href=\"gta-6-mod-shops-locations\">All 14 mod shops</a> · <a href=\"gta-6-helicopter-locations-how-to-fly\">Free helicopters and planes</a> · <a href=\"gta-6-street-races-locations-how-to-win\">All 9 street races and how to win</a> · <a href=\"gta-6-how-to-refuel-cars-boats-planes\">How to refuel cars, boats and planes</a></p>"
    ]
   ],
   "sources": [
@@ -32323,7 +32471,7 @@
    ],
    [
     "7. Petrol dekhte rahein",
-    "Is GTA mein har gaari petrol khati hai, jahaz bhi. Kam ho to map par Index kholein, phir Vehicles, phir Gas Stations."
+    "Is GTA mein har gaari petrol khati hai, jahaz bhi. Kam ho to map par Index kholein, phir Vehicles, phir Gas Stations. <a href=\"gta-6-petrol-kaise-dalte-hain-urdu\">Petrol kaise dalte hain</a>"
    ],
    [
     "8. Focus istemal karein",
@@ -32374,7 +32522,7 @@
     "Haan. D-pad Down dabane se petrol nazar aata hai."
    ]
   ],
-  "updated": "2026-12-25"
+  "updated": "2026-12-26"
  },
  {
   "slug": "gta-6-saare-missions-urdu",

@@ -271,7 +271,7 @@ body = '  <div class="warnbox">🌴 New to GTA 6? Do these in your first hours a
 body += sec("01", "Your first hour", UL([
   "<b>Pick a control layout first.</b> Settings → Control Scheme has Default, Classic and Left-Handed. Test running, crouching and climbing before you choose.",
   "<b>Set one destination.</b> Open the map, press D-pad Right for the Index, pick your next Story objective and press Cross / A. Activities and Exploration list places you've found. Icons explained: <a href=\"gta-6-map-icons\">map icons</a>.",
-  "<b>Check fuel before long drives.</b> Tap D-pad Down – a yellow pump means low. Index → Vehicles → Gas Stations lists the nearest.",
+  "<b><a href=\"gta-6-how-to-refuel-cars-boats-planes\">Check fuel</a> before long drives.</b> Tap D-pad Down – a yellow pump means low. Index → Vehicles → Gas Stations lists the nearest.",
   "<b>Make your own save.</b> Pause outside a mission → Game → Save Game in a spare slot before big activities or choices. If saving is blocked right after a call, step outside and try again.",
   "<b>Grab missables early.</b> Some books and magazines (like the Liberty City memoir at Jason's house) vanish after Chapter 1 – see <a href=\"gta-6-missables\">missables</a>."]))
 body += sec("02", "Money: keep your first paycheck", UL([
