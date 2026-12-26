@@ -1,5 +1,164 @@
 [
  {
+  "slug": "gta-6-car-stuck-20-mph-flip-push-fix",
+  "emoji": "🚧",
+  "title": "GTA 6 Car Stuck at 20 mph, Upside Down, or Out of Fuel? How to Fix Every Car Problem",
+  "seo": "GTA 6 Car Stuck at 20 mph or Upside Down? Fix",
+  "desc": "Is your GTA 6 car stuck at 20 mph, on its roof, or out of fuel? The PS5 setting that slows you down, and how to flip, push and repair a car.",
+  "lead": "Your foot is down, and the car only crawls. Or it lies on its roof in the middle of a chase. Here is what goes wrong with cars in GTA 6, and how to fix it in a few seconds.",
+  "sections": [
+   [
+    "Quick help",
+    "<table><tr><th>Problem</th><th>What to do</th></tr><tr><td>On PS5, the car stays at about 20 mph</td><td>Press R2 all the way, or turn off Adaptive Speed Limiter</td></tr><tr><td>The car lies on its roof</td><td>Push against its side and hold Square (X on Xbox)</td></tr><tr><td>No fuel</td><td>Push the car to a gas station</td></tr><tr><td>Smoke, or the car gets slower</td><td>Repair it at a Pay ’n’ Spray</td></tr><tr><td>The car is stuck and nothing helps</td><td>When “Reset” appears, hold the touchpad (View on Xbox)</td></tr></table>"
+   ],
+   [
+    "Why is my car stuck at 20 mph?",
+    "<p>On the PS5, this is usually not a bug. The game has an <b>Adaptive Speed Limiter</b>. It makes R2 harder to press, so that you keep a calm speed. Press R2 all the way down, past the point where it gets hard.</p><p>Is the car still slow? Then turn the limiter off:</p><ol><li>Pause the game and open <b>Settings</b>.</li><li>Choose <b>Controller</b>.</li><li>Scroll down to <b>DualSense Wireless Controller Features</b>.</li><li>Set <b>Adaptive Speed Limiter</b> to Off.</li></ol><p>You can’t find it? Turn on <b>Adaptive Triggers Resistance</b> first. The option often appears only then.</p><p>Some players had this problem in the car chase of the mission <a href=\"gta-6-hey-arnold-mission\">Hey Arnold!</a>. Turning the limiter off helped at least three of them. Xbox controllers don’t have this setting. On Xbox, load the last checkpoint and take another car.</p>"
+   ],
+   [
+    "Three other reasons for a slow car",
+    "<ul><li><b>The engine is damaged.</b> First the car gets slow, then it is hard to steer, and in the end it burns. A <a href=\"gta-6-pay-n-spray-locations\">Pay ’n’ Spray</a> or a mod shop repairs everything. A gas station only fixes a part of it, and that costs more.</li><li><b>You are driving on dirt.</b> The wheels spin and the car doesn’t shift up. Let go of R2 for a moment and press it again.</li><li><b>You are holding a gun on a motorbike.</b> Then the rider doesn’t change gears. Put the gun away.</li></ul><p>The last two are tips from players. We found no guide that has tested them.</p>"
+   ],
+   [
+    "How to flip a car back over",
+    "<ol><li>Get out and walk into the side of the car, until your character leans against it.</li><li>Nothing happens? Click the left stick (L3 on PS5, LS on Xbox).</li><li>Hold <b>Square</b> (<b>X</b> on Xbox) until the car is back on its wheels.</li></ol><p>This costs stamina, and heavy cars are harder. If it doesn’t work, try the other side. In GTA 5 you could do it from the driver’s seat. In GTA 6 you have to get out.</p><p>Is the car stuck between rocks? Then the word <b>Reset</b> can appear above your head. Hold the touchpad on PS5 or View on Xbox. It is free.</p>"
+   ],
+   [
+    "How to push a car without fuel",
+    "<p>Stand behind the car and push the left stick forward. For a stronger push, hold Square (X on Xbox), but that takes more stamina. It also works with a locked car, and with a small boat or a jet ski that lies on the sand.</p><p>At the pump: <a href=\"gta-6-how-to-refuel-cars-boats-planes\">how to refuel in GTA 6</a>.</p>"
+   ],
+   [
+    "How to call for help",
+    "<ul><li><b>Joey</b> brings your own car back repaired. Call him on your phone after the mission Just a Scratch. One tester paid nothing, another guide speaks of a small fee.</li><li><b>Scooter Bros</b> is an app that does the same for registered cars. You see the price before you pay.</li></ul><p>Do you crash a lot? Under Settings and Gameplay you find <b>Reduced Vehicle Damage</b>. You can still earn trophies with it.</p><p>More car guides: <a href=\"gta-6-hidden-controls\">Hidden controls</a> · <a href=\"gta-6-best-settings-ps5-xbox\">The best settings</a> · <a href=\"gta-6-nitrous-how-to-get-use\">Nitrous</a> · Roman Urdu: <a href=\"gta-6-gaari-slow-ya-ulti-ho-jaye-urdu\">Gaari slow ya ulti ho jaye to kya karein</a></p>"
+   ]
+  ],
+  "faq": [
+   [
+    "Why is my car so slow in GTA 6?",
+    "On PS5 it is usually the Adaptive Speed Limiter. Press R2 all the way, or turn it off under Settings and Controller. A damaged engine slows a car down too."
+   ],
+   [
+    "How do you flip a car in GTA 6?",
+    "Get out, walk into the side of the car and hold Square on PS5 or X on Xbox."
+   ],
+   [
+    "Does flipping a car repair it?",
+    "No. All the damage stays. Drive to a Pay ’n’ Spray or a mod shop."
+   ],
+   [
+    "Is there an Adaptive Speed Limiter on Xbox?",
+    "No. It belongs to the PS5 controller, which can make its buttons harder to press."
+   ]
+  ],
+  "sources": [
+   [
+    "DTGRE: the Adaptive Speed Limiter on PS5",
+    "https://www.dtgre.com/2026/11/gta-6-car-stuck-20-mph-ps5-adaptive-speed-limiter.html"
+   ],
+   [
+    "GTA6BUGS: stuck at 20 mph in Hey Arnold!",
+    "https://gta6bugs.com/bugs/gta-6-hey-arnold-mission-car-stuck-20-mph"
+   ],
+   [
+    "Beebom: how to flip a car",
+    "https://beebom.com/gta-6-flip-car/"
+   ],
+   [
+    "Beebom: how to push a car",
+    "https://beebom.com/how-to-push-car-gta-6/"
+   ],
+   [
+    "The Click: why a car doesn’t flip",
+    "https://www.theclick.gg/gta-6-how-to-flip-a-car/"
+   ],
+   [
+    "All GTA World: damage and repairs",
+    "https://allgtaworld.com/guides/gta-6-fuel-repairs"
+   ],
+   [
+    "Vicecitypedia: car controls",
+    "https://vicecitypedia.com/en/guides/car-controls/"
+   ]
+  ],
+  "date": "2026-12-26"
+ },
+ {
+  "slug": "gta-6-gaari-slow-ya-ulti-ho-jaye-urdu",
+  "emoji": "🚧",
+  "lang": "ur",
+  "title": "GTA 6 Mein Gaari 20 mph Par Ruk Jaye, Ulti Ho Jaye, Ya Petrol Khatam Ho? Har Masle Ka Hal (Roman Urdu)",
+  "seo": "GTA 6 Gaari Slow Ya Ulti? Asaan Hal (Urdu)",
+  "desc": "GTA 6 mein gaari tez nahi chalti, ulti ho gayi, ya petrol khatam? PS5 ki kaunsi setting gaari ko slow karti hai, aur gaari kaise seedhi karein.",
+  "lead": "Police peeche hai, aur gaari chalti hi nahi! Ya chhat par ulti pari hai. GTA 6 mein gaari ke har masle ka asaan hal yahan hai.",
+  "sections": [
+   [
+    "Foran madad",
+    "<table><tr><th>Masla</th><th>Hal</th></tr><tr><td>PS5 par gaari 20 mph se upar nahi jati</td><td>R2 poora dabayein, ya Adaptive Speed Limiter band karein</td></tr><tr><td>Gaari ulti ho gayi</td><td>Side se dhakka dein aur Square (Xbox par X) daba kar rakhein</td></tr><tr><td>Petrol khatam</td><td>Gaari ko peeche se dhakka de kar petrol pump tak le jayein</td></tr><tr><td>Dhuan nikal raha hai, ya gaari slow ho rahi hai</td><td>Pay ’n’ Spray par repair karein</td></tr><tr><td>Gaari kahin phans gayi</td><td>“Reset” nazar aaye to touchpad (Xbox par View) daba kar rakhein</td></tr></table>"
+   ],
+   [
+    "Gaari 20 mph par kyun ruk jati hai?",
+    "<p>PS5 par yeh aksar bug nahi hai. Game mein <b>Adaptive Speed Limiter</b> naam ki cheez hai. Is mein R2 ka button sakht ho jata hai, taake aap aaram se chalayein. R2 ko poora andar tak dabayein. Phir bhi slow hai? To isay band kar dein:</p><ol><li>Game rok kar <b>Settings</b> kholein.</li><li><b>Controller</b> chunein.</li><li>Neeche <b>DualSense Wireless Controller Features</b> par jayein.</li><li><b>Adaptive Speed Limiter</b> ko Off karein.</li></ol><p>Yeh option nazar nahi aata? Pehle <b>Adaptive Triggers Resistance</b> ko On karein. Xbox ke controller mein yeh setting nahi hoti.</p>"
+   ],
+   [
+    "Ulti gaari kaise seedhi karein?",
+    "<ol><li>Gaari se bahar niklein aur us ki side mein chalte hue lagein, jab tak aap ka character dhakka dena shuru na kare.</li><li>Kuch nahi hota? Left stick (L3 / LS) dabayein.</li><li><b>Square</b> (Xbox par <b>X</b>) daba kar rakhein, jab tak gaari pahiyon par na aa jaye.</li></ol><p>Is mein stamina lagta hai, aur bhari gaari mushkil hoti hai. Kaam na bane to doosri side se koshish karein. Gaari repair nahi hoti, sirf seedhi hoti hai.</p>"
+   ],
+   [
+    "Petrol khatam ho jaye to?",
+    "<p>Gaari ke peeche khare ho kar left stick aage karein. Character gaari ko dhakka dega. Zor se dhakka dene ke liye Square (X) dabayein. Ret par phansi hui choti boat bhi aise hi pani mein ja sakti hai. Phir dekhein: <a href=\"gta-6-petrol-kaise-dalte-hain-urdu\">GTA 6 mein petrol kaise dalte hain</a>.</p>"
+   ],
+   [
+    "Engine kharab ho to?",
+    "<p>Kharab engine pehle gaari ko slow karta hai, phir sambhalna mushkil hota hai, aur aakhir mein aag lag jati hai. <a href=\"gta-6-pay-n-spray-kahan-hai-urdu\">Pay ’n’ Spray</a> ya mod shop sab kuch theek karti hai. Petrol pump par sirf thora sa repair hota hai, aur woh mehnga bhi hai.</p><p>Aap Joey ko phone bhi kar sakte hain. Woh aap ki apni gaari repair kar ke le aata hai.</p><p>Aur dekhein: <a href=\"gta-6-chupe-hue-controls\">GTA 6 ke chupe hue controls</a> · <a href=\"gta-6-nitrous-kaise-lagayein-urdu\">Nitrous kaise lagayein</a> · English: <a href=\"gta-6-car-stuck-20-mph-flip-push-fix\">Fix every car problem</a></p>"
+   ]
+  ],
+  "faq": [
+   [
+    "GTA 6 mein gaari itni slow kyun hai?",
+    "PS5 par aksar Adaptive Speed Limiter ki wajah se. R2 poora dabayein, ya Settings, phir Controller mein isay band karein. Kharab engine se bhi gaari slow hoti hai."
+   ],
+   [
+    "Kya gaari ke andar baith kar usay seedha kar sakte hain?",
+    "Nahi. GTA 5 mein aisa hota tha, lekin GTA 6 mein bahar nikal kar dhakka dena parta hai."
+   ],
+   [
+    "Kya Reset ke paise lagte hain?",
+    "Nahi, Reset muft hai."
+   ]
+  ],
+  "sources": [
+   [
+    "DTGRE: the Adaptive Speed Limiter on PS5",
+    "https://www.dtgre.com/2026/11/gta-6-car-stuck-20-mph-ps5-adaptive-speed-limiter.html"
+   ],
+   [
+    "GTA6BUGS: stuck at 20 mph in Hey Arnold!",
+    "https://gta6bugs.com/bugs/gta-6-hey-arnold-mission-car-stuck-20-mph"
+   ],
+   [
+    "Beebom: how to flip a car",
+    "https://beebom.com/gta-6-flip-car/"
+   ],
+   [
+    "Beebom: how to push a car",
+    "https://beebom.com/how-to-push-car-gta-6/"
+   ],
+   [
+    "The Click: why a car doesn’t flip",
+    "https://www.theclick.gg/gta-6-how-to-flip-a-car/"
+   ],
+   [
+    "All GTA World: damage and repairs",
+    "https://allgtaworld.com/guides/gta-6-fuel-repairs"
+   ],
+   [
+    "Vicecitypedia: car controls",
+    "https://vicecitypedia.com/en/guides/car-controls/"
+   ]
+  ],
+  "date": "2026-12-26"
+ },
+ {
   "slug": "netflix-cancelled-shows-2026-full-list",
   "emoji": "📺",
   "cat": "Movies",
@@ -174,7 +333,7 @@
    ],
    [
     "How to get nitrous for free",
-    "<ul><li>In the mission <a href=\"gta-6-bumper-to-bumper-mission\">Bumper to Bumper</a>, Yago pays for it.</li><li>The <a href=\"gta-6-rare-free-cars-secrets\">Imponte Turbo Ruiner</a> in Key Lento already has it. The car stands in a driveway.</li><li>The cheat <a href=\"how-to-unlock-gta-6-cheats\">Unlimited Nitrous</a> never runs out. You unlock it with 50 stunt jumps.</li></ul><p>More car guides: <a href=\"gta-6-street-races-locations-how-to-win\">How to win street races</a> · <a href=\"gta-6-fastest-cars\">The fastest cars</a> · <a href=\"gta-6-how-to-steal-cars\">How to steal any car</a> · Roman Urdu: <a href=\"gta-6-nitrous-kaise-lagayein-urdu\">Nitrous kaise lagayein</a></p>"
+    "<ul><li>In the mission <a href=\"gta-6-bumper-to-bumper-mission\">Bumper to Bumper</a>, Yago pays for it.</li><li>The <a href=\"gta-6-rare-free-cars-secrets\">Imponte Turbo Ruiner</a> in Key Lento already has it. The car stands in a driveway.</li><li>The cheat <a href=\"how-to-unlock-gta-6-cheats\">Unlimited Nitrous</a> never runs out. You unlock it with 50 stunt jumps.</li></ul><p>More car guides: <a href=\"gta-6-street-races-locations-how-to-win\">How to win street races</a> · <a href=\"gta-6-fastest-cars\">The fastest cars</a> · <a href=\"gta-6-how-to-steal-cars\">How to steal any car</a> · Roman Urdu: <a href=\"gta-6-nitrous-kaise-lagayein-urdu\">Nitrous kaise lagayein</a> · <a href=\"gta-6-car-stuck-20-mph-flip-push-fix\">Car stuck at 20 mph or upside down</a></p>"
    ]
   ],
   "faq": [
@@ -238,7 +397,7 @@
    ],
    [
     "Muft mein nitrous",
-    "<ul><li>Mission <a href=\"gta-6-bumper-to-bumper-mission\">Bumper to Bumper</a> mein Yago is ke paise deta hai.</li><li>Key Lento ki <a href=\"gta-6-muft-rare-gariyan-urdu\">Imponte Turbo Ruiner</a> mein nitrous pehle se laga hai.</li><li>Cheat <a href=\"gta-6-cheats-kaise-lagaye\">Unlimited Nitrous</a> 50 stunt jumps ke baad khulta hai.</li></ul><p>Aur dekhein: <a href=\"gta-6-street-races-urdu\">Street races kaise jeetein</a> · <a href=\"gta-6-petrol-kaise-dalte-hain-urdu\">Petrol kaise dalte hain</a> · English: <a href=\"gta-6-nitrous-how-to-get-use\">Nitrous in GTA 6</a></p>"
+    "<ul><li>Mission <a href=\"gta-6-bumper-to-bumper-mission\">Bumper to Bumper</a> mein Yago is ke paise deta hai.</li><li>Key Lento ki <a href=\"gta-6-muft-rare-gariyan-urdu\">Imponte Turbo Ruiner</a> mein nitrous pehle se laga hai.</li><li>Cheat <a href=\"gta-6-cheats-kaise-lagaye\">Unlimited Nitrous</a> 50 stunt jumps ke baad khulta hai.</li></ul><p>Aur dekhein: <a href=\"gta-6-street-races-urdu\">Street races kaise jeetein</a> · <a href=\"gta-6-petrol-kaise-dalte-hain-urdu\">Petrol kaise dalte hain</a> · English: <a href=\"gta-6-nitrous-how-to-get-use\">Nitrous in GTA 6</a> · <a href=\"gta-6-gaari-slow-ya-ulti-ho-jaye-urdu\">Gaari slow ya ulti ho jaye to kya karein</a></p>"
    ]
   ],
   "faq": [
@@ -462,7 +621,7 @@
    ],
    [
     "Can you keep or sell a stolen car?",
-    "<p>Both. From Chapter 2, Moses buys and registers cars without a tracker. From Chapter 3, any Pay ’n’ Spray does. Here is <a href=\"gta-6-where-to-sell-cars\">who buys which car</a>. Register the cars you love: if the police take an unregistered one, it is gone.</p><p>More: <a href=\"gta-6-randys-wish-list-cars\">The cars that Randy wants</a> · <a href=\"gta-6-rare-free-cars-secrets\">Rare cars for free</a> · Roman Urdu: <a href=\"gta-6-locked-gaari-kaise-kholein-urdu\">Locked gaari kaise kholein</a></p>"
+    "<p>Both. From Chapter 2, Moses buys and registers cars without a tracker. From Chapter 3, any Pay ’n’ Spray does. Here is <a href=\"gta-6-where-to-sell-cars\">who buys which car</a>. Register the cars you love: if the police take an unregistered one, it is gone.</p><p>More: <a href=\"gta-6-randys-wish-list-cars\">The cars that Randy wants</a> · <a href=\"gta-6-rare-free-cars-secrets\">Rare cars for free</a> · Roman Urdu: <a href=\"gta-6-locked-gaari-kaise-kholein-urdu\">Locked gaari kaise kholein</a> · <a href=\"gta-6-car-stuck-20-mph-flip-push-fix\">Car stuck at 20 mph or upside down</a></p>"
    ]
   ],
   "faq": [
@@ -534,7 +693,7 @@
    ],
    [
     "Gaari rakhein ya bechein?",
-    "<p>Dono ho sakta hai. Chapter 2 se Moses baghair tracker wali gariyan leta hai, aur Chapter 3 se har Pay ’n’ Spray.</p><p>Aur dekhein: <a href=\"gta-6-gaari-kahan-bechein-urdu\">Gaari kahan bechein</a> · <a href=\"gta-6-muft-rare-gariyan-urdu\">Muft rare gariyan</a> · English: <a href=\"gta-6-how-to-steal-cars\">How to steal any car in GTA 6</a> · <a href=\"gta-6-nitrous-kaise-lagayein-urdu\">GTA 6 mein nitrous kaise lagayein</a></p>"
+    "<p>Dono ho sakta hai. Chapter 2 se Moses baghair tracker wali gariyan leta hai, aur Chapter 3 se har Pay ’n’ Spray.</p><p>Aur dekhein: <a href=\"gta-6-gaari-kahan-bechein-urdu\">Gaari kahan bechein</a> · <a href=\"gta-6-muft-rare-gariyan-urdu\">Muft rare gariyan</a> · English: <a href=\"gta-6-how-to-steal-cars\">How to steal any car in GTA 6</a> · <a href=\"gta-6-nitrous-kaise-lagayein-urdu\">GTA 6 mein nitrous kaise lagayein</a> · <a href=\"gta-6-gaari-slow-ya-ulti-ho-jaye-urdu\">Gaari slow ya ulti ho jaye to kya karein</a></p>"
    ]
   ],
   "faq": [
@@ -750,7 +909,7 @@
    ],
    [
     "Why can’t I refuel my car?",
-    "<ul><li>You are too far away from the pump. Move a little closer.</li><li>Your car is electric and needs a charger.</li><li>You are driving a police car or a tow truck. Players say that these can’t be refuelled.</li></ul><p>Roman Urdu: <a href=\"gta-6-petrol-kaise-dalte-hain-urdu\">Petrol kaise dalte hain</a> · <a href=\"gta-6-nitrous-how-to-get-use\">Nitrous in GTA 6</a></p>"
+    "<ul><li>You are too far away from the pump. Move a little closer.</li><li>Your car is electric and needs a charger.</li><li>You are driving a police car or a tow truck. Players say that these can’t be refuelled.</li></ul><p>Roman Urdu: <a href=\"gta-6-petrol-kaise-dalte-hain-urdu\">Petrol kaise dalte hain</a> · <a href=\"gta-6-nitrous-how-to-get-use\">Nitrous in GTA 6</a> · <a href=\"gta-6-car-stuck-20-mph-flip-push-fix\">Car stuck at 20 mph or upside down</a></p>"
    ]
   ],
   "faq": [
@@ -822,7 +981,7 @@
    ],
    [
     "Petrol khatam ho jaye to kya karein?",
-    "<ul><li><b>Gaari:</b> peeche khare ho kar dhakka dein, ya doosri gaari le lein.</li><li><b>Boat:</b> apna aakhri save load karein. Boat purani jagah par bhare hue tank ke saath wapas aa jati hai.</li><li><b>Helicopter aur plane:</b> petrol khatam hone se pehle utrein aur doosra lein.</li></ul><p>Jerry can se petrol nahi bharta. Us se sirf aag lagti hai.</p><p>Aur dekhein: <a href=\"gta-6-boat-kahan-milti-hai-urdu\">Boat kahan milti hai</a> · <a href=\"gta-6-helicopter-kahan-milta-hai-urdu\">Helicopter kahan milta hai</a> · English: <a href=\"gta-6-how-to-refuel-cars-boats-planes\">Fuel guide</a> · <a href=\"gta-6-nitrous-kaise-lagayein-urdu\">GTA 6 mein nitrous kaise lagayein</a></p>"
+    "<ul><li><b>Gaari:</b> peeche khare ho kar dhakka dein, ya doosri gaari le lein.</li><li><b>Boat:</b> apna aakhri save load karein. Boat purani jagah par bhare hue tank ke saath wapas aa jati hai.</li><li><b>Helicopter aur plane:</b> petrol khatam hone se pehle utrein aur doosra lein.</li></ul><p>Jerry can se petrol nahi bharta. Us se sirf aag lagti hai.</p><p>Aur dekhein: <a href=\"gta-6-boat-kahan-milti-hai-urdu\">Boat kahan milti hai</a> · <a href=\"gta-6-helicopter-kahan-milta-hai-urdu\">Helicopter kahan milta hai</a> · English: <a href=\"gta-6-how-to-refuel-cars-boats-planes\">Fuel guide</a> · <a href=\"gta-6-nitrous-kaise-lagayein-urdu\">GTA 6 mein nitrous kaise lagayein</a> · <a href=\"gta-6-gaari-slow-ya-ulti-ho-jaye-urdu\">Gaari slow ya ulti ho jaye to kya karein</a></p>"
    ]
   ],
   "faq": [
@@ -1294,7 +1453,7 @@
    ],
    [
     "Three mistakes to avoid",
-    "<ul><li><b>Don’t repair a car only to sell it.</b> XboxPlay paid $40 for a repair and got exactly $40 more.</li><li><b>Don’t paint a rare car without a photo.</b> New paint covers its special look, and after you register it, its name and number plate are gone too.</li><li><b>Don’t bring several stolen cars at once.</b> One player sold the first one, came out, and the others had disappeared.</li></ul><p>More: <a href=\"gta-6-where-to-sell-cars\">Who pays the most for cars</a> · <a href=\"gta-6-mod-shops-locations\">All 14 mod shops</a> · Roman Urdu: <a href=\"gta-6-pay-n-spray-kahan-hai-urdu\">Pay ’n’ Spray kahan hai</a> · <a href=\"gta-6-how-to-refuel-cars-boats-planes\">How to refuel cars, boats and planes</a> · <a href=\"gta-6-how-to-steal-cars\">How to steal any car</a></p>"
+    "<ul><li><b>Don’t repair a car only to sell it.</b> XboxPlay paid $40 for a repair and got exactly $40 more.</li><li><b>Don’t paint a rare car without a photo.</b> New paint covers its special look, and after you register it, its name and number plate are gone too.</li><li><b>Don’t bring several stolen cars at once.</b> One player sold the first one, came out, and the others had disappeared.</li></ul><p>More: <a href=\"gta-6-where-to-sell-cars\">Who pays the most for cars</a> · <a href=\"gta-6-mod-shops-locations\">All 14 mod shops</a> · Roman Urdu: <a href=\"gta-6-pay-n-spray-kahan-hai-urdu\">Pay ’n’ Spray kahan hai</a> · <a href=\"gta-6-how-to-refuel-cars-boats-planes\">How to refuel cars, boats and planes</a> · <a href=\"gta-6-how-to-steal-cars\">How to steal any car</a> · <a href=\"gta-6-car-stuck-20-mph-flip-push-fix\">Car stuck at 20 mph or upside down</a></p>"
    ]
   ],
   "faq": [
@@ -1362,7 +1521,7 @@
    ],
    [
     "Kya naya rang police se bachata hai?",
-    "<p>Poori tarah nahi. Police sirf gaari ko bhool jati hai. Aap ka chehra aur kapre usay yaad rehte hain, aur stars bhi rehte hain. Pehle door jayein, phir rang aur kapre dono badlein.</p><p>Aur dekhein: <a href=\"gta-6-mod-shops-kahan-hain-urdu\">Mod shops kahan hain</a> · <a href=\"gta-6-gaari-kahan-bechein-urdu\">Gaari kahan bechein</a> · English: <a href=\"gta-6-pay-n-spray-locations\">All 19 Pay ’n’ Spray shops</a> · <a href=\"gta-6-petrol-kaise-dalte-hain-urdu\">Petrol kaise dalte hain</a></p>"
+    "<p>Poori tarah nahi. Police sirf gaari ko bhool jati hai. Aap ka chehra aur kapre usay yaad rehte hain, aur stars bhi rehte hain. Pehle door jayein, phir rang aur kapre dono badlein.</p><p>Aur dekhein: <a href=\"gta-6-mod-shops-kahan-hain-urdu\">Mod shops kahan hain</a> · <a href=\"gta-6-gaari-kahan-bechein-urdu\">Gaari kahan bechein</a> · English: <a href=\"gta-6-pay-n-spray-locations\">All 19 Pay ’n’ Spray shops</a> · <a href=\"gta-6-petrol-kaise-dalte-hain-urdu\">Petrol kaise dalte hain</a> · <a href=\"gta-6-gaari-slow-ya-ulti-ho-jaye-urdu\">Gaari slow ya ulti ho jaye to kya karein</a></p>"
    ]
   ],
   "faq": [
@@ -12081,7 +12240,7 @@
    ],
    [
     "Can you get the old GTA 5 buttons back?",
-    "<p>Nearly. Choose <b>Classic</b> in the Control Scheme tab. You then run with Cross on PS5 or A on Xbox instead of pressing the left stick.</p><p>More: <a href=\"gta-6-hidden-controls\">hidden controls in GTA 6</a> · <a href=\"gta-6-vignette-effect-fix\">dark edges on the screen</a> · <a href=\"gta-6-first-person-mode\">first-person mode</a> · <a href=\"gta-6-graphics-downgrade\">GTA 6 graphics</a> · Roman Urdu: <a href=\"gta-6-best-settings-urdu\">GTA 6 ki best settings</a></p>"
+    "<p>Nearly. Choose <b>Classic</b> in the Control Scheme tab. You then run with Cross on PS5 or A on Xbox instead of pressing the left stick.</p><p>More: <a href=\"gta-6-hidden-controls\">hidden controls in GTA 6</a> · <a href=\"gta-6-vignette-effect-fix\">dark edges on the screen</a> · <a href=\"gta-6-first-person-mode\">first-person mode</a> · <a href=\"gta-6-graphics-downgrade\">GTA 6 graphics</a> · Roman Urdu: <a href=\"gta-6-best-settings-urdu\">GTA 6 ki best settings</a> · <a href=\"gta-6-car-stuck-20-mph-flip-push-fix\">Car stuck at 20 mph or upside down</a></p>"
    ]
   ],
   "faq": [
@@ -12149,7 +12308,7 @@
    ],
    [
     "Picture achi kaise karein?",
-    "<ul><li>TV ko <b>Game Mode</b> par lagayein</li><li>PS5: Settings → Screen and Video → Video Output → <b>Adjust HDR</b></li><li>Xbox: Settings → General → TV &amp; display options → <b>Calibrate HDR for games</b></li></ul><p>Aur parhein: <a href=\"gta-6-chupe-hue-controls\">GTA 6 ke chupe hue controls</a> · <a href=\"gta-6-dark-screen-edges-urdu\">Screen ke kinare kaale kyun hain?</a> · <a href=\"gta-6-first-person-urdu\">First person mode</a> · English: <a href=\"gta-6-best-settings-ps5-xbox\">best settings</a></p>"
+    "<ul><li>TV ko <b>Game Mode</b> par lagayein</li><li>PS5: Settings → Screen and Video → Video Output → <b>Adjust HDR</b></li><li>Xbox: Settings → General → TV &amp; display options → <b>Calibrate HDR for games</b></li></ul><p>Aur parhein: <a href=\"gta-6-chupe-hue-controls\">GTA 6 ke chupe hue controls</a> · <a href=\"gta-6-dark-screen-edges-urdu\">Screen ke kinare kaale kyun hain?</a> · <a href=\"gta-6-first-person-urdu\">First person mode</a> · English: <a href=\"gta-6-best-settings-ps5-xbox\">best settings</a> · <a href=\"gta-6-gaari-slow-ya-ulti-ho-jaye-urdu\">Gaari slow ya ulti ho jaye to kya karein</a></p>"
    ]
   ],
   "faq": [
@@ -31930,7 +32089,7 @@
    ],
    [
     "More",
-    "<a href=\"gta-6-rare-free-cars-secrets\">Rare free cars and secret spots</a> · <a href=\"gta-6-scoop-containers-free-vehicles\">Free vehicles in SCOOP containers</a> · <a href=\"gta-6-atm-steal-best-car\">Best car for ATMs</a> · Roman Urdu: <a href=\"gta-6-muft-rare-gariyan-urdu\">muft rare gariyan</a><p>See also: <a href=\"gta-6-bulletproof-cars-locations\">bulletproof cars</a> · <a href=\"gta-6-where-to-sell-cars\">where to sell cars</a> · <a href=\"gta-6-key-cloner-how-to-get-use\">how to get the Key Cloner</a> · <a href=\"gta-6-mod-shops-locations\">All 14 mod shops</a> · <a href=\"gta-6-helicopter-locations-how-to-fly\">Free helicopters and planes</a> · <a href=\"gta-6-street-races-locations-how-to-win\">All 9 street races and how to win</a> · <a href=\"gta-6-how-to-refuel-cars-boats-planes\">How to refuel cars, boats and planes</a> · <a href=\"gta-6-nitrous-how-to-get-use\">Nitrous in GTA 6</a></p>"
+    "<a href=\"gta-6-rare-free-cars-secrets\">Rare free cars and secret spots</a> · <a href=\"gta-6-scoop-containers-free-vehicles\">Free vehicles in SCOOP containers</a> · <a href=\"gta-6-atm-steal-best-car\">Best car for ATMs</a> · Roman Urdu: <a href=\"gta-6-muft-rare-gariyan-urdu\">muft rare gariyan</a><p>See also: <a href=\"gta-6-bulletproof-cars-locations\">bulletproof cars</a> · <a href=\"gta-6-where-to-sell-cars\">where to sell cars</a> · <a href=\"gta-6-key-cloner-how-to-get-use\">how to get the Key Cloner</a> · <a href=\"gta-6-mod-shops-locations\">All 14 mod shops</a> · <a href=\"gta-6-helicopter-locations-how-to-fly\">Free helicopters and planes</a> · <a href=\"gta-6-street-races-locations-how-to-win\">All 9 street races and how to win</a> · <a href=\"gta-6-how-to-refuel-cars-boats-planes\">How to refuel cars, boats and planes</a> · <a href=\"gta-6-nitrous-how-to-get-use\">Nitrous in GTA 6</a> · <a href=\"gta-6-car-stuck-20-mph-flip-push-fix\">Car stuck at 20 mph or upside down</a></p>"
    ]
   ],
   "sources": [
@@ -32618,7 +32777,7 @@
    ],
    [
     "What if a move does not work?",
-    "<p>First check that you use the Default scheme, because Classic changes some buttons. Many of these moves are missing from the control menu in the game. Players found them, and guides then wrote them down.</p><p>More help: <a href=\"gta-6-first-person-mode\">first-person mode</a> · <a href=\"gta-6-beginner-tips\">beginner tips</a> · <a href=\"how-to-unlock-gta-6-cheats\">all 61 cheats</a> · Roman Urdu: <a href=\"gta-6-chupe-hue-controls\">chupe hue controls</a> · <a href=\"gta-6-best-settings-ps5-xbox\">Best GTA 6 settings</a></p>"
+    "<p>First check that you use the Default scheme, because Classic changes some buttons. Many of these moves are missing from the control menu in the game. Players found them, and guides then wrote them down.</p><p>More help: <a href=\"gta-6-first-person-mode\">first-person mode</a> · <a href=\"gta-6-beginner-tips\">beginner tips</a> · <a href=\"how-to-unlock-gta-6-cheats\">all 61 cheats</a> · Roman Urdu: <a href=\"gta-6-chupe-hue-controls\">chupe hue controls</a> · <a href=\"gta-6-best-settings-ps5-xbox\">Best GTA 6 settings</a> · <a href=\"gta-6-car-stuck-20-mph-flip-push-fix\">Car stuck at 20 mph or upside down</a></p>"
    ]
   ],
   "sources": [
@@ -33427,7 +33586,7 @@
    ],
    [
     "Purane GTA wale buttons kaise layein?",
-    "<p>Settings mein Control Scheme kholein aur <b>Classic</b> chunein. Phir X / A se bhaagte hain aur Square / X se jump karte hain, jaise GTA 5 mein.</p><p>Aur parhein: <a href=\"gta-6-first-person-urdu\">first person mode</a> · <a href=\"gta-6-naye-players-tips\">naye players ke liye tips</a> · <a href=\"gta-6-dark-screen-edges-urdu\">screen ke kinare kaale kyun hain?</a> · English: <a href=\"gta-6-hidden-controls\">hidden controls</a> · <a href=\"gta-6-best-settings-urdu\">GTA 6 ki best settings</a></p>"
+    "<p>Settings mein Control Scheme kholein aur <b>Classic</b> chunein. Phir X / A se bhaagte hain aur Square / X se jump karte hain, jaise GTA 5 mein.</p><p>Aur parhein: <a href=\"gta-6-first-person-urdu\">first person mode</a> · <a href=\"gta-6-naye-players-tips\">naye players ke liye tips</a> · <a href=\"gta-6-dark-screen-edges-urdu\">screen ke kinare kaale kyun hain?</a> · English: <a href=\"gta-6-hidden-controls\">hidden controls</a> · <a href=\"gta-6-best-settings-urdu\">GTA 6 ki best settings</a> · <a href=\"gta-6-gaari-slow-ya-ulti-ho-jaye-urdu\">Gaari slow ya ulti ho jaye to kya karein</a></p>"
    ]
   ],
   "sources": [
