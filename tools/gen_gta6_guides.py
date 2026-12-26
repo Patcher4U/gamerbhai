@@ -282,7 +282,7 @@ body += sec("02", "Money: keep your first paycheck", UL([
 body += sec("03", "Driving and getting around", UL([
   "<b>Indicators and lights:</b> tap D-pad Left/Right to signal. Hold D-pad Left for the radio wheel, then push the right stick up for vehicle options (headlights, hazards).",
   "<b>Handbrake turn:</b> hold Cross / A while steering at speed.",
-  "<b>Engine warning:</b> tap D-pad Down; an orange engine icon means get to a gas station (small repairs) or Pay 'n' Spray / mod shop.",
+  "<b>Engine warning:</b> tap D-pad Down; an orange engine icon means get to a gas station (small repairs) or <a href=\"gta-6-pay-n-spray-locations\">Pay 'n' Spray</a> / <a href=\"gta-6-mod-shops-locations\">mod shop</a>.",
   "<b>Electric cars</b> show a charge gauge and use the Electric Chargers in the same Index list.",
   "<b>Lost your car?</b> Index → Personal shows it or the impound. Scooter Bros (later) delivers registered vehicles for a fee. A destroyed unregistered car is gone.",
   "<b>Let someone else drive:</b> buses and trains (hold Triangle / Y to skip the ride), Paradise Taxi from Contacts (cash), or RydeMe (bank). Skipping a taxi ride costs about $100 extra. All apps: <a href=\"gta-6-phone-apps\">phone apps</a>."]))
