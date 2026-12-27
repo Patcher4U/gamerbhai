@@ -27,7 +27,7 @@ vis = [x for x in T if not x[3]]; hid = [x for x in T if x[3]]
 cnt = {k: sum(1 for x in T if x[2] == k) for k in ICON}
 body = f'  <div class="warnbox">✅ Tick each trophy you unlock – ticks are saved in this browser only. <b id="chkc"></b> Secret trophies are folded away below because they spoil the story.</div>\n'
 body += sec("★", "Quick facts", f"<p>GTA 6 has <b>{len(T)} trophies</b> on PS5 (achievements on Xbox Series X|S): {len(vis)} visible and {len(hid)} secret. "
-            f"That's {cnt['Platinum']} Platinum, {cnt['Gold']} Gold, {cnt['Silver']} Silver and {cnt['Bronze']} Bronze. The Platinum, <b>Vice Got a Price!</b>, needs every other trophy, and <b>A Long Road</b> needs 100% completion.</p>"
+            f"That's {cnt['Platinum']} Platinum, {cnt['Gold']} Gold, {cnt['Silver']} Silver and {cnt['Bronze']} Bronze. The Platinum, <b>Vice Got a Price!</b>, needs every other trophy, and <b>A Long Road</b> needs <a href=\"gta-6-100-percent-completion-checklist\">100% completion</a>.</p>"
             '<p>Plan ahead: check the <a href="gta-6-missables">GTA 6 missables guide</a> before the point of no return, and note that cheats are unlocked by playing – see <a href="how-to-unlock-gta-6-cheats">how to unlock GTA 6 cheats</a>.</p>')
 body += sec("01", f"Visible trophies ({len(vis)})", rows(vis))
 body += ('  <section class="reveal"><h2><span class="n">02</span>Secret trophies (' + str(len(hid)) + ')</h2><div class="glass"><details><summary><b>⚠️ Show secret trophies (story spoilers)</b></summary>'
