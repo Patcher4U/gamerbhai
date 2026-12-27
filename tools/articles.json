@@ -1,5 +1,176 @@
 [
  {
+  "slug": "gta-6-how-to-save-replay-missions-lost-save",
+  "emoji": "💾",
+  "title": "How to Save in GTA 6: Greyed Out Button, Lost Saves and How to Play a Mission Again",
+  "seo": "How to Save in GTA 6, Replay Missions, Lost Save",
+  "desc": "How to save in GTA 6, why Save Game is greyed out, how many slots you have, what to do about a lost save, and the only way to play a mission again.",
+  "lead": "Save Game is grey? Your progress is gone? Or you made the wrong choice and want a mission back? Here is how saving works in GTA 6, and what helps in each case.",
+  "sections": [
+   [
+    "Quick answer",
+    "<ul><li><b>Save:</b> Options or Menu button → Game → Save Game.</li><li><b>Greyed out?</b> You are in a mission, in a fight or wanted by the police. Or a cheat is on.</li><li><b>Slots:</b> 15 for your own saves, plus one autosave.</li><li><b>Replay a mission:</b> there is no menu for it. You need an older save.</li></ul>"
+   ],
+   [
+    "How do you save?",
+    "<ol><li>Finish your mission and lose the police.</li><li>Press Options on PS5, or Menu on Xbox.</li><li>Open Game, then Save Game.</li><li>Pick an empty slot. A full slot gets overwritten.</li></ol><p>This works anywhere on the map. You don’t need a bed or a house.</p>"
+   ],
+   [
+    "Why is Save Game greyed out?",
+    "<table><tr><th>Reason</th><th>What to do</th></tr><tr><td>A mission is running</td><td>Finish it. If you quit it, you lose the progress inside that mission</td></tr><tr><td>A fight, or the police</td><td>Get away first. <a href=\"gta-6-wanted-level\">How to lose the police</a></td></tr><tr><td>A cheat is on</td><td>Close the game completely and start it again. <a href=\"how-to-unlock-gta-6-cheats\">More about cheats</a></td></tr><tr><td>You are still in the prologue</td><td>Play on until it is over</td></tr></table>"
+   ],
+   [
+    "Does GTA 6 save on its own?",
+    "<p>Yes, after story missions and after some side missions. Look for a tick in the bottom right corner.</p><p>But there is only one autosave, and each new one replaces the last. Be careful when you load an old game, too: your newest autosave can be overwritten. So make a save of your own first.</p>"
+   ],
+   [
+    "Which saves should you keep?",
+    "<table><tr><th>Save before</th><th>Why</th></tr><tr><td>The start of every chapter</td><td>Some optional missions close later</td></tr><tr><td>Tourist Trap, end of Chapter 1</td><td><a href=\"gta-6-point-of-no-return-tourist-trap\">You lose your cash, your house and more</a></td></tr><tr><td>The Cartel Heist</td><td><a href=\"gta-6-who-can-you-save\">You can save Nicole, or lose her</a></td></tr><tr><td>Protective Custody</td><td><a href=\"gta-6-best-ending-guide\">It decides if you can get the best ending</a></td></tr></table><p>PowerPyx suggests one save at the start and one at the end of every chapter. That takes ten slots, so you have five left.</p>"
+   ],
+   [
+    "Can you replay missions?",
+    "<p>No. There is no mission replay, no chapter select and no New Game+. Rockstar did look at mission replay early on. But the team felt that it takes the weight out of your choices.</p><p>This is the only way back:</p><ol><li>Save your game in a new slot, so that nothing gets lost.</li><li>Open Load Game and pick a save from before the mission.</li><li>Play on until the mission starts.</li><li>Save the new result in a different slot.</li></ol><p><b>One exception:</b> the final mission. After the credits, its marker stays on the map. You can play it again and choose differently.</p>"
+   ],
+   [
+    "Is your save gone? Do this first",
+    "<ol><li>Don’t save, and don’t start a new game. Both can make it worse. Deleting files can, too.</li><li>Open Load Game. The autosave only shows up there.</li><li><b>PS5 with PS Plus:</b> go to Settings → Saved Data and Game/App Settings → Saved Data (PS5), and look at the date of the copy in the cloud. Only download it if it is newer, because it replaces the save on your console.</li><li><b>Xbox:</b> your saves sync on their own when you are online. If the console asks which copy you want, compare both dates first. Never pick “Delete everywhere”.</li></ol><p>Is there no copy in the cloud? Then only an older save of your own helps. Rockstar has worked on the autosave in every update so far, so install the <a href=\"gta-6-next-update\">latest update</a>.</p><p>More help: <a href=\"gta-6-all-choices-consequences\">all choices and what they change</a> · <a href=\"gta-6-missables\">what you can miss</a> · <a href=\"gta-6-free-roam-after-ending\">what you can do after the story</a></p>"
+   ]
+  ],
+  "faq": [
+   [
+    "Why can’t I save in GTA 6?",
+    "Save Game is greyed out during missions, in fights, while you are wanted and while a cheat is on."
+   ],
+   [
+    "How many save slots does GTA 6 have?",
+    "15 for your own saves, plus one autosave. One website, VGC, counts 15 in total."
+   ],
+   [
+    "Does GTA 6 have New Game+?",
+    "No. A new game starts from zero. Rockstar has not announced it."
+   ],
+   [
+    "Does deleting GTA 6 delete my save?",
+    "Not on PS5, where saves are kept apart from the game. Copy them to the cloud first anyway."
+   ],
+   [
+    "How do you quit GTA 6?",
+    "There is no quit button. Save your game, then close it from the menu of your console."
+   ],
+   [
+    "Can I move my save from PS5 to Xbox?",
+    "No. There is no official way to do that."
+   ]
+  ],
+  "sources": [
+   [
+    "Vicecitypedia: saving",
+    "https://vicecitypedia.com/en/help/save-game/"
+   ],
+   [
+    "Vicecitypedia: replaying missions",
+    "https://vicecitypedia.com/en/help/replay-missions/"
+   ],
+   [
+    "Beebom: how to save",
+    "https://beebom.com/how-to-save-game-gta-6/"
+   ],
+   [
+    "Beebom: mission replay",
+    "https://beebom.com/gta-6-replay-missions/"
+   ],
+   [
+    "PowerPyx: mission replay",
+    "https://www.powerpyx.com/gta-6-is-there-mission-replay/"
+   ],
+   [
+    "games.gg: replaying a mission",
+    "https://games.gg/grand-theft-auto-vi/guides/can-you-replay-missions-in-gta-6/"
+   ], ["The Click: how to save", "https://www.theclick.gg/how-to-save-in-gta-6/"], ["The Click: lost saves", "https://www.theclick.gg/gta-6-lost-save-after-crash/"]
+  ],
+  "date": "2026-12-27"
+ },
+ {
+  "slug": "gta-6-save-kaise-karein-urdu",
+  "emoji": "💾",
+  "lang": "ur",
+  "title": "GTA 6 Save Kaise Karein? Grey Button, Ghayab Save Aur Mission Dobara Khelna (Roman Urdu)",
+  "seo": "GTA 6 Save Kaise Karein? Mission Dobara (Urdu)",
+  "desc": "GTA 6 save kaise karein, save ka button grey kyun hota hai, ghayab save kaise wapas layein, aur mission dobara khelne ka aik hi tareeqa.",
+  "lead": "Save Game par click nahi ho raha? Ya ghalat faisla kar liya aur mission dobara khelna hai? Yahan sab kuch asaan lafzon mein.",
+  "sections": [
+   [
+    "Mukhtasar jawab",
+    "<ul><li><b>Save:</b> Options (PS5) ya Menu (Xbox) button → Game → Save Game.</li><li><b>Button grey hai?</b> Aap mission mein hain, larai mein hain, ya police peeche hai.</li><li><b>Slots:</b> 15 aap ke liye, aur aik autosave.</li><li><b>Mission dobara:</b> aisa koi menu nahi. Sirf purana save kaam aata hai.</li></ul>"
+   ],
+   [
+    "Save kaise karein?",
+    "<ol><li>Mission khatam karein aur police se peecha churayein.</li><li>PS5 par Options dabayein, Xbox par Menu.</li><li>Game kholein, phir Save Game.</li><li>Khali slot chunein. Bhare hue slot ka purana save mit jata hai.</li></ol><p>Bistar ya ghar ki zaroorat nahi. Aap map par kahin bhi save kar sakte hain.</p>"
+   ],
+   [
+    "Button grey kyun hai?",
+    "<table><tr><th>Wajah</th><th>Hal</th></tr><tr><td>Mission chal raha hai</td><td>Use poora karein</td></tr><tr><td>Larai ya police</td><td>Pehle door chale jayein</td></tr><tr><td>Cheat on hai</td><td>Game band kar ke dobara chalayein</td></tr></table>"
+   ],
+   [
+    "Kya game khud save karta hai?",
+    "<p>Haan, story missions ke baad aur kuch side missions ke baad. Neeche right corner mein tick ka nishan aata hai. Magar autosave sirf aik hai, aur har naya autosave purane ko mita deta hai. Is liye sirf us par bharosa na karein.</p>"
+   ],
+   [
+    "Kaunse save zaroor rakhein?",
+    "<ul><li><b>Tourist Trap se pehle:</b> <a href=\"gta-6-point-of-no-return-urdu\">Chapter 1 ke baad bohat kuch chala jata hai</a>.</li><li><b>The Cartel Heist se pehle:</b> yahan <a href=\"gta-6-kis-ko-bacha-sakte-hain-urdu\">Nicole ki jaan bach sakti hai</a>.</li><li><b>Protective Custody se pehle:</b> sab se achi ending isi se pehle tay hoti hai.</li><li><b>Har chapter ke shuru mein</b> aik naya save.</li></ul>"
+   ],
+   [
+    "Mission dobara kaise khelein?",
+    "<ol><li>Pehle abhi wala game naye slot mein save karein.</li><li>Load Game kholein aur mission se pehle ka save chunein.</li><li>Wahan se khelte hue us mission tak jayein.</li><li>Naya nateeja alag slot mein save karein.</li></ol><p>Sirf aakhri mission alag hai. Kahani khatam hone ke baad us ka nishan map par rehta hai, aur aap use dobara khel sakte hain.</p>"
+   ],
+   [
+    "Save ghayab ho gaya?",
+    "<ol><li>Abhi kuch save na karein, aur naya game shuru na karein.</li><li>Load Game mein dekhein. Autosave sirf wahin nazar aata hai.</li><li>PS5 par PS Plus hai? Settings → Saved Data and Game/App Settings → Saved Data (PS5) → cloud wali copy ki tareekh dekhein. Sirf tab download karein jab woh nayi ho, kyunke woh console wale save ki jagah le leti hai.</li><li>Xbox par save internet ke saath khud sync hota hai. Agar console pooche ke kaunsi copy chahiye, to pehle dono ki tareekh dekhein. “Delete everywhere” kabhi na chunein.</li></ol><p>Aur parhein: <a href=\"gta-6-ke-saare-faisle-urdu\">saare faisle</a> · <a href=\"gta-6-cheats-kaise-lagaye\">cheats</a> · <a href=\"gta-6-naye-players-tips\">naye players ke liye tips</a></p>"
+   ]
+  ],
+  "faq": [
+   [
+    "GTA 6 mein kitne save slots hain?",
+    "Aap ke liye 15, aur autosave alag hai."
+   ],
+   [
+    "Kya GTA 6 mein mission dobara khel sakte hain?",
+    "Seedha nahi. Mission se pehle ka save load karna parta hai."
+   ],
+   [
+    "Kya game delete karne se save chala jata hai?",
+    "PS5 par nahi, save alag rehta hai. Phir bhi pehle cloud par copy bana lein."
+   ]
+  ],
+  "sources": [
+   [
+    "Vicecitypedia: saving",
+    "https://vicecitypedia.com/en/help/save-game/"
+   ],
+   [
+    "Vicecitypedia: replaying missions",
+    "https://vicecitypedia.com/en/help/replay-missions/"
+   ],
+   [
+    "Beebom: how to save",
+    "https://beebom.com/how-to-save-game-gta-6/"
+   ],
+   [
+    "Beebom: mission replay",
+    "https://beebom.com/gta-6-replay-missions/"
+   ],
+   [
+    "PowerPyx: mission replay",
+    "https://www.powerpyx.com/gta-6-is-there-mission-replay/"
+   ],
+   [
+    "games.gg: replaying a mission",
+    "https://games.gg/grand-theft-auto-vi/guides/can-you-replay-missions-in-gta-6/"
+   ], ["The Click: how to save", "https://www.theclick.gg/how-to-save-in-gta-6/"], ["The Click: lost saves", "https://www.theclick.gg/gta-6-lost-save-after-crash/"]
+  ],
+  "date": "2026-12-27"
+ },
+ {
   "slug": "the-odyssey-ending-explained-where-to-watch",
   "emoji": "⛵",
   "cat": "Movies",
@@ -79,7 +250,11 @@
    [
     "The Tab: what happens to Athena",
     "https://thetab.com/filmshrine/2026/07/20/athenas-fate-in-the-odyssey-explained-heres-what-really-happens-to-her-in-the-ending/"
-   ], ["CinemaBlend: two ways to read it", "https://www.cinemablend.com/movies/features/whats-going-on-zendaya-goddess-athena-the-odyssey-conflicted"],
+   ],
+   [
+    "CinemaBlend: two ways to read it",
+    "https://www.cinemablend.com/movies/features/whats-going-on-zendaya-goddess-athena-the-odyssey-conflicted"
+   ],
    [
     "SlashFilm: what Nolan changed",
     "https://slashfilm.com/2217417/the-odyssey-2026-movie-ending-explained/"
@@ -164,7 +339,11 @@
    [
     "The Tab: what happens to Athena",
     "https://thetab.com/filmshrine/2026/07/20/athenas-fate-in-the-odyssey-explained-heres-what-really-happens-to-her-in-the-ending/"
-   ], ["CinemaBlend: two ways to read it", "https://www.cinemablend.com/movies/features/whats-going-on-zendaya-goddess-athena-the-odyssey-conflicted"],
+   ],
+   [
+    "CinemaBlend: two ways to read it",
+    "https://www.cinemablend.com/movies/features/whats-going-on-zendaya-goddess-athena-the-odyssey-conflicted"
+   ],
    [
     "SlashFilm: what Nolan changed",
     "https://slashfilm.com/2217417/the-odyssey-2026-movie-ending-explained/"
@@ -534,7 +713,7 @@
    ],
    [
     "What do you get for saving somebody?",
-    "<ul><li><b>Nicole:</b> $150,000 instead of $100,000.</li><li><b>Arnold:</b> a better Criminal Profile. Some guides also report $10,000 later.</li><li><b>Felipe:</b> his ’80 Impaler and a better profile.</li><li><b>Omar:</b> a better profile.</li><li><b>Kyle:</b> no money, but you can meet him again.</li></ul><p>None of this changes the ending directly. It helps your <a href=\"gta-6-criminal-profile-explained\">Criminal Profile</a>, and that one counts at the end. See also <a href=\"gta-6-all-choices-consequences\">all choices that matter</a>.</p>"
+    "<ul><li><b>Nicole:</b> $150,000 instead of $100,000.</li><li><b>Arnold:</b> a better Criminal Profile. Some guides also report $10,000 later.</li><li><b>Felipe:</b> his ’80 Impaler and a better profile.</li><li><b>Omar:</b> a better profile.</li><li><b>Kyle:</b> no money, but you can meet him again.</li></ul><p>None of this changes the ending directly. It helps your <a href=\"gta-6-criminal-profile-explained\">Criminal Profile</a>, and that one counts at the end. See also <a href=\"gta-6-all-choices-consequences\">all choices that matter</a> · <a href=\"gta-6-how-to-save-replay-missions-lost-save\">How to save, lost saves and playing a mission again</a>.</p>"
    ]
   ],
   "faq": [
@@ -606,7 +785,7 @@
    ],
    [
     "Nicole ko kaise bachayein?",
-    "<p>Screen par is ka koi sawal nahi aata. Sab kuch heist par hai:</p><ol><li>Company Property mein saara maal bachayein.</li><li>Safe Word mein practice karein, jab tak Nicole khush na ho.</li><li>The Missing Link mein Monty se saare jawab lein.</li><li>Hidden Charges mein Lucia se madad lein aur teeno towers karein.</li><li>Vault mein pehle das bare bundles, baqi cash baad mein.</li></ol><p>Poora tareeqa: <a href=\"gta-6-saare-heists-kaise-shuru-karein-urdu\">saare heists</a> · <a href=\"gta-6-ke-saare-faisle-urdu\">saare ahem faisle</a> · <a href=\"gta-6-criminal-profile-urdu\">Criminal Profile</a></p>"
+    "<p>Screen par is ka koi sawal nahi aata. Sab kuch heist par hai:</p><ol><li>Company Property mein saara maal bachayein.</li><li>Safe Word mein practice karein, jab tak Nicole khush na ho.</li><li>The Missing Link mein Monty se saare jawab lein.</li><li>Hidden Charges mein Lucia se madad lein aur teeno towers karein.</li><li>Vault mein pehle das bare bundles, baqi cash baad mein.</li></ol><p>Poora tareeqa: <a href=\"gta-6-saare-heists-kaise-shuru-karein-urdu\">saare heists</a> · <a href=\"gta-6-ke-saare-faisle-urdu\">saare ahem faisle</a> · <a href=\"gta-6-criminal-profile-urdu\">Criminal Profile</a> · <a href=\"gta-6-save-kaise-karein-urdu\">Save karna, ghayab save aur mission dobara khelna</a></p>"
    ]
   ],
   "faq": [
@@ -856,7 +1035,7 @@
    ],
    [
     "Which jobs can you repeat for money?",
-    "<p>The eight big bank vaults, even after the story. Follow a security van to the bank and wait until the guard has opened the vault. You get four stars at once, so keep a fast bike ready.</p><p>More help: <a href=\"gta-6-bank-vaults-locations-how-to-rob\">all eight vaults, step by step</a> · <a href=\"gta-6-robberies\">every kind of robbery</a> · <a href=\"gta-6-armored-truck-locations-how-to-rob\">armored trucks</a> · <a href=\"gta-6-how-to-get-2-million\">how to get $2 million</a> · <a href=\"gta-6-all-choices-consequences\">all choices that matter</a> · <a href=\"gta-6-who-can-you-save\">Who can you save in GTA 6?</a> · <a href=\"gta-6-buckme-limit-pending-frozen-account\">BuckMe: limits, pending and frozen money</a></p>"
+    "<p>The eight big bank vaults, even after the story. Follow a security van to the bank and wait until the guard has opened the vault. You get four stars at once, so keep a fast bike ready.</p><p>More help: <a href=\"gta-6-bank-vaults-locations-how-to-rob\">all eight vaults, step by step</a> · <a href=\"gta-6-robberies\">every kind of robbery</a> · <a href=\"gta-6-armored-truck-locations-how-to-rob\">armored trucks</a> · <a href=\"gta-6-how-to-get-2-million\">how to get $2 million</a> · <a href=\"gta-6-all-choices-consequences\">all choices that matter</a> · <a href=\"gta-6-who-can-you-save\">Who can you save in GTA 6?</a> · <a href=\"gta-6-buckme-limit-pending-frozen-account\">BuckMe: limits, pending and frozen money</a> · <a href=\"gta-6-how-to-save-replay-missions-lost-save\">How to save, lost saves and playing a mission again</a></p>"
    ]
   ],
   "faq": [
@@ -940,7 +1119,7 @@
    ],
    [
     "Airport wali heist ke tips",
-    "<ul><li>Jason ke paas chhat ke terminal tak 5 minute hain. Jhuk kar chalein, guard ne dekh liya to mission fail.</li><li>Wine wale sawal ka jawab kuch bhi ho, farq nahi parta.</li><li>Omar ko zinda chorein. Paise utne hi milte hain aur profile behtar rehti hai.</li><li>Francisco ki LMG-6 utha lein, baad mein nahi milti.</li></ul><p>Aur parhein: <a href=\"gta-6-bank-vault-kaise-khulta-hai-urdu\">bank vault kaise khulta hai</a> · <a href=\"gta-6-ke-saare-faisle-urdu\">saare ahem faisle</a> · <a href=\"gta-6-me-paise-kaise-kamaye\">paise kaise kamayein</a> · <a href=\"gta-6-kis-ko-bacha-sakte-hain-urdu\">Kis kis ko bacha sakte hain?</a> · <a href=\"gta-6-buckme-account-limit-urdu\">BuckMe: limit, pending aur frozen paisa</a></p>"
+    "<ul><li>Jason ke paas chhat ke terminal tak 5 minute hain. Jhuk kar chalein, guard ne dekh liya to mission fail.</li><li>Wine wale sawal ka jawab kuch bhi ho, farq nahi parta.</li><li>Omar ko zinda chorein. Paise utne hi milte hain aur profile behtar rehti hai.</li><li>Francisco ki LMG-6 utha lein, baad mein nahi milti.</li></ul><p>Aur parhein: <a href=\"gta-6-bank-vault-kaise-khulta-hai-urdu\">bank vault kaise khulta hai</a> · <a href=\"gta-6-ke-saare-faisle-urdu\">saare ahem faisle</a> · <a href=\"gta-6-me-paise-kaise-kamaye\">paise kaise kamayein</a> · <a href=\"gta-6-kis-ko-bacha-sakte-hain-urdu\">Kis kis ko bacha sakte hain?</a> · <a href=\"gta-6-buckme-account-limit-urdu\">BuckMe: limit, pending aur frozen paisa</a> · <a href=\"gta-6-save-kaise-karein-urdu\">Save karna, ghayab save aur mission dobara khelna</a></p>"
    ]
   ],
   "faq": [
@@ -1208,7 +1387,7 @@
    ],
    [
     "Where do the guides disagree?",
-    "<ul><li><b>Saved Cash in Buck Me:</b> some say it helps the relationship, others see no effect. Nobody says it hurts.</li><li><b>Trusting Halifax:</b> games.gg says the job ends early if you don’t trust him. Two other guides say you get everything either way. Trusting him is the safe pick, it only takes longer.</li><li><a href=\"gta-6-all-heists-how-to-start-payouts\">All GTA 6 heists and what they pay</a></li><li><a href=\"gta-6-who-can-you-save\">Who can you save in GTA 6?</a></li><li><a href=\"gta-6-buckme-limit-pending-frozen-account\">BuckMe: limits, pending and frozen money</a></li></ul>"
+    "<ul><li><b>Saved Cash in Buck Me:</b> some say it helps the relationship, others see no effect. Nobody says it hurts.</li><li><b>Trusting Halifax:</b> games.gg says the job ends early if you don’t trust him. Two other guides say you get everything either way. Trusting him is the safe pick, it only takes longer.</li><li><a href=\"gta-6-all-heists-how-to-start-payouts\">All GTA 6 heists and what they pay</a></li><li><a href=\"gta-6-who-can-you-save\">Who can you save in GTA 6?</a></li><li><a href=\"gta-6-buckme-limit-pending-frozen-account\">BuckMe: limits, pending and frozen money</a></li><li><a href=\"gta-6-how-to-save-replay-missions-lost-save\">How to save, lost saves and playing a mission again</a></li></ul>"
    ]
   ],
   "faq": [
@@ -1276,7 +1455,7 @@
    ],
    [
     "Kaunse faisle kuch nahi badalte?",
-    "<ul><li>Day Release mein Lucia ka dress aur Mattia se haath milana.</li><li>Jason ke ghar ki deewaron ka rang.</li><li>Coffee Break mein pehla kaam kaunsa karein.</li><li>Dealer’s Choice mein gaane ke bol.</li></ul><p>Aur parhein: <a href=\"gta-6-criminal-profile-urdu\">Criminal Profile kya hai</a> · <a href=\"gta-6-point-of-no-return-urdu\">point of no return</a> · <a href=\"gta-6-saare-heists-kaise-shuru-karein-urdu\">GTA 6 ke saare heists aur un ke paise</a> · <a href=\"gta-6-kis-ko-bacha-sakte-hain-urdu\">Kis kis ko bacha sakte hain?</a> · <a href=\"gta-6-buckme-account-limit-urdu\">BuckMe: limit, pending aur frozen paisa</a></p>"
+    "<ul><li>Day Release mein Lucia ka dress aur Mattia se haath milana.</li><li>Jason ke ghar ki deewaron ka rang.</li><li>Coffee Break mein pehla kaam kaunsa karein.</li><li>Dealer’s Choice mein gaane ke bol.</li></ul><p>Aur parhein: <a href=\"gta-6-criminal-profile-urdu\">Criminal Profile kya hai</a> · <a href=\"gta-6-point-of-no-return-urdu\">point of no return</a> · <a href=\"gta-6-saare-heists-kaise-shuru-karein-urdu\">GTA 6 ke saare heists aur un ke paise</a> · <a href=\"gta-6-kis-ko-bacha-sakte-hain-urdu\">Kis kis ko bacha sakte hain?</a> · <a href=\"gta-6-buckme-account-limit-urdu\">BuckMe: limit, pending aur frozen paisa</a> · <a href=\"gta-6-save-kaise-karein-urdu\">Save karna, ghayab save aur mission dobara khelna</a></p>"
    ]
   ],
   "faq": [
@@ -1878,7 +2057,7 @@
    ],
    [
     "Which stories don’t count?",
-    "<p>Andy, Billy, Bret, Kenton, Randy and Tyrone each have a trophy of their own, so they don’t count here. The Capri police job, By Invitation Only, is unclear: PowerPyx counts it, other guides don’t. Don’t plan with it.</p><p>All of them still help with the 100 optional tasks for <a href=\"gta-6-100-percent-completion-checklist\">100% completion</a>. More: <a href=\"gta-6-side-missions\">all side missions and rewards</a> · <a href=\"gta-6-trophies\">all trophies</a> · <a href=\"gta-6-bigfoot-skunk-ape-location\">the Skunk Ape</a> · <a href=\"gta-6-all-choices-consequences\">All choices that matter and what they change</a> · <a href=\"gta-6-who-can-you-save\">Who can you save in GTA 6?</a></p>"
+    "<p>Andy, Billy, Bret, Kenton, Randy and Tyrone each have a trophy of their own, so they don’t count here. The Capri police job, By Invitation Only, is unclear: PowerPyx counts it, other guides don’t. Don’t plan with it.</p><p>All of them still help with the 100 optional tasks for <a href=\"gta-6-100-percent-completion-checklist\">100% completion</a>. More: <a href=\"gta-6-side-missions\">all side missions and rewards</a> · <a href=\"gta-6-trophies\">all trophies</a> · <a href=\"gta-6-bigfoot-skunk-ape-location\">the Skunk Ape</a> · <a href=\"gta-6-all-choices-consequences\">All choices that matter and what they change</a> · <a href=\"gta-6-who-can-you-save\">Who can you save in GTA 6?</a> · <a href=\"gta-6-how-to-save-replay-missions-lost-save\">How to save, lost saves and playing a mission again</a></p>"
    ]
   ],
   "faq": [
@@ -1954,7 +2133,7 @@
    ],
    [
     "Kaise pata chale ke kahani gini gayi?",
-    "<p>Aakhri mission se pehle aur baad mein trophy ka number dekhein. Number barhne mein aadha ghanta tak lag sakta hai.</p><p>Aur parhein: <a href=\"gta-6-100-percent-kaise-karein-urdu\">GTA 6 ko 100% kaise karein</a> · <a href=\"gta-6-saare-80-challenges-urdu\">saare 80 challenges</a> · <a href=\"gta-6-bigfoot-kahan-hai-urdu\">Skunk Ape kahan hai</a> · <a href=\"gta-6-ke-saare-faisle-urdu\">Saare ahem faisle: kya chunein aur kya badalta hai</a> · <a href=\"gta-6-kis-ko-bacha-sakte-hain-urdu\">Kis kis ko bacha sakte hain?</a></p>"
+    "<p>Aakhri mission se pehle aur baad mein trophy ka number dekhein. Number barhne mein aadha ghanta tak lag sakta hai.</p><p>Aur parhein: <a href=\"gta-6-100-percent-kaise-karein-urdu\">GTA 6 ko 100% kaise karein</a> · <a href=\"gta-6-saare-80-challenges-urdu\">saare 80 challenges</a> · <a href=\"gta-6-bigfoot-kahan-hai-urdu\">Skunk Ape kahan hai</a> · <a href=\"gta-6-ke-saare-faisle-urdu\">Saare ahem faisle: kya chunein aur kya badalta hai</a> · <a href=\"gta-6-kis-ko-bacha-sakte-hain-urdu\">Kis kis ko bacha sakte hain?</a> · <a href=\"gta-6-save-kaise-karein-urdu\">Save karna, ghayab save aur mission dobara khelna</a></p>"
    ]
   ],
   "faq": [
@@ -2235,7 +2414,7 @@
    ],
    [
     "Tips for the tricky ones",
-    "<ul><li><b>Stick Up Spree:</b> take the money from the register and go. A fast motorbike helps</li><li><b>Rail Tour:</b> get on an Amloco train in Port Gellhorn or Waning Sands. It goes around the whole map in 30 to 40 minutes</li><li><b>Carjacking Pro:</b> the cars on <a href=\"gta-6-randys-wish-list-cars\">Randy’s wish list</a> pay best, so deliver several on the same day</li><li><b>Balanced Workout:</b> only Lucia can do it, from Chapter 5 on. Start at midnight in the penthouse gym and finish at Ajax Gym</li><li><b>Road Trip:</b> start in Southwind and finish in Millport. Take a strong car. You may refuel</li><li><b>Hunting Spree:</b> try the forest in the north of Kelly County</li><li><b>8-Ball Break:</b> mostly luck. Hit hard and try again</li></ul><p>More: <a href=\"gta-6-fishing-guide-rod-lures\">fishing</a> · <a href=\"gta-6-hunting-guide-rifles-prices\">hunting</a> · <a href=\"gta-6-gym-locations-strength-cardio\">gyms</a> · <a href=\"gta-6-street-races-locations-how-to-win\">street races</a> · <a href=\"gta-6-max-focus-shooting-range\">shooting ranges</a> · Roman Urdu: <a href=\"gta-6-saare-80-challenges-urdu\">saare 80 challenges</a> · <a href=\"gta-6-strangers-and-freaks-all-8-locations-trophy\">Strangers and Freaks: the 8 stories that count</a></p>"
+    "<ul><li><b>Stick Up Spree:</b> take the money from the register and go. A fast motorbike helps</li><li><b>Rail Tour:</b> get on an Amloco train in Port Gellhorn or Waning Sands. It goes around the whole map in 30 to 40 minutes</li><li><b>Carjacking Pro:</b> the cars on <a href=\"gta-6-randys-wish-list-cars\">Randy’s wish list</a> pay best, so deliver several on the same day</li><li><b>Balanced Workout:</b> only Lucia can do it, from Chapter 5 on. Start at midnight in the penthouse gym and finish at Ajax Gym</li><li><b>Road Trip:</b> start in Southwind and finish in Millport. Take a strong car. You may refuel</li><li><b>Hunting Spree:</b> try the forest in the north of Kelly County</li><li><b>8-Ball Break:</b> mostly luck. Hit hard and try again</li></ul><p>More: <a href=\"gta-6-fishing-guide-rod-lures\">fishing</a> · <a href=\"gta-6-hunting-guide-rifles-prices\">hunting</a> · <a href=\"gta-6-gym-locations-strength-cardio\">gyms</a> · <a href=\"gta-6-street-races-locations-how-to-win\">street races</a> · <a href=\"gta-6-max-focus-shooting-range\">shooting ranges</a> · Roman Urdu: <a href=\"gta-6-saare-80-challenges-urdu\">saare 80 challenges</a> · <a href=\"gta-6-strangers-and-freaks-all-8-locations-trophy\">Strangers and Freaks: the 8 stories that count</a> · <a href=\"gta-6-how-to-save-replay-missions-lost-save\">How to save, lost saves and playing a mission again</a></p>"
    ]
   ],
   "faq": [
@@ -2319,7 +2498,7 @@
    ],
    [
     "Kaunse 10 aakhir ke liye chhorein?",
-    "<p>Vicecitypedia yeh naam deti hai: Helipad Flyovers, Train Landing, Train Jump, Oceanarium Jump, Double Hole In One, Nest Egg, Road Trip, Basketball Pro, Pro Angler aur Legendary Hunter. 100% ke liye in ki zaroorat nahi.</p><p>Aur parhein: <a href=\"gta-6-machli-kaise-pakrein-urdu\">machli kaise pakrein</a> · <a href=\"gta-6-shikar-kaise-karein-urdu\">shikar</a> · <a href=\"gta-6-gym-kahan-hai-strength-urdu\">gym aur strength</a> · <a href=\"gta-6-street-races-urdu\">street races</a> · English: <a href=\"gta-6-all-80-challenges-list-rewards\">all 80 challenges</a> · <a href=\"gta-6-strangers-and-freaks-urdu\">Strangers and Freaks: trophy wali 8 kahaniyan</a></p>"
+    "<p>Vicecitypedia yeh naam deti hai: Helipad Flyovers, Train Landing, Train Jump, Oceanarium Jump, Double Hole In One, Nest Egg, Road Trip, Basketball Pro, Pro Angler aur Legendary Hunter. 100% ke liye in ki zaroorat nahi.</p><p>Aur parhein: <a href=\"gta-6-machli-kaise-pakrein-urdu\">machli kaise pakrein</a> · <a href=\"gta-6-shikar-kaise-karein-urdu\">shikar</a> · <a href=\"gta-6-gym-kahan-hai-strength-urdu\">gym aur strength</a> · <a href=\"gta-6-street-races-urdu\">street races</a> · English: <a href=\"gta-6-all-80-challenges-list-rewards\">all 80 challenges</a> · <a href=\"gta-6-strangers-and-freaks-urdu\">Strangers and Freaks: trophy wali 8 kahaniyan</a> · <a href=\"gta-6-save-kaise-karein-urdu\">Save karna, ghayab save aur mission dobara khelna</a></p>"
    ]
   ],
   "faq": [
@@ -2555,7 +2734,7 @@
    ],
    [
     "Where do the guides disagree?",
-    "<p>They agree on all the numbers above. They don’t agree on how much each goal is worth, because the game doesn’t show it. So be careful with lists that promise exact percentages.</p><p>More: <a href=\"map\">free 100% tracker</a> · <a href=\"gta-6-missables\">missables</a> · <a href=\"how-long-to-beat-gta-6\">how long GTA 6 takes</a> · <a href=\"gta-6-free-roam-after-ending\">playing on after the ending</a> · Roman Urdu: <a href=\"gta-6-100-percent-kaise-karein-urdu\">100% kaise karein</a> · <a href=\"gta-6-strangers-and-freaks-all-8-locations-trophy\">Strangers and Freaks: the 8 stories that count</a> · <a href=\"gta-6-all-choices-consequences\">All choices that matter and what they change</a> · <a href=\"gta-6-all-heists-how-to-start-payouts\">All GTA 6 heists and what they pay</a> · <a href=\"gta-6-who-can-you-save\">Who can you save in GTA 6?</a> · <a href=\"gta-6-buckme-limit-pending-frozen-account\">BuckMe: limits, pending and frozen money</a></p>"
+    "<p>They agree on all the numbers above. They don’t agree on how much each goal is worth, because the game doesn’t show it. So be careful with lists that promise exact percentages.</p><p>More: <a href=\"map\">free 100% tracker</a> · <a href=\"gta-6-missables\">missables</a> · <a href=\"how-long-to-beat-gta-6\">how long GTA 6 takes</a> · <a href=\"gta-6-free-roam-after-ending\">playing on after the ending</a> · Roman Urdu: <a href=\"gta-6-100-percent-kaise-karein-urdu\">100% kaise karein</a> · <a href=\"gta-6-strangers-and-freaks-all-8-locations-trophy\">Strangers and Freaks: the 8 stories that count</a> · <a href=\"gta-6-all-choices-consequences\">All choices that matter and what they change</a> · <a href=\"gta-6-all-heists-how-to-start-payouts\">All GTA 6 heists and what they pay</a> · <a href=\"gta-6-who-can-you-save\">Who can you save in GTA 6?</a> · <a href=\"gta-6-buckme-limit-pending-frozen-account\">BuckMe: limits, pending and frozen money</a> · <a href=\"gta-6-how-to-save-replay-missions-lost-save\">How to save, lost saves and playing a mission again</a></p>"
    ]
   ],
   "faq": [
@@ -2628,7 +2807,7 @@
    ],
    [
     "Kya chhor sakte hain?",
-    "<p>Zyada tar side missions, 97 stunts, 10 challenges aur cards ke 3 set. Lekin Platinum trophy ko is se zyada chahiye, jaise sab 18 meditation spots aur sab 8 garages.</p><p>Aur parhein: <a href=\"gta-6-kitne-ghante-ka-hai\">GTA 6 kitne ghante ka hai</a> · <a href=\"gta-6-saare-missions-urdu\">saare missions</a> · <a href=\"map\">free 100% tracker</a> · English: <a href=\"gta-6-100-percent-completion-checklist\">100% checklist</a> · <a href=\"gta-6-strangers-and-freaks-urdu\">Strangers and Freaks: trophy wali 8 kahaniyan</a> · <a href=\"gta-6-ke-saare-faisle-urdu\">Saare ahem faisle: kya chunein aur kya badalta hai</a> · <a href=\"gta-6-saare-heists-kaise-shuru-karein-urdu\">GTA 6 ke saare heists aur un ke paise</a> · <a href=\"gta-6-kis-ko-bacha-sakte-hain-urdu\">Kis kis ko bacha sakte hain?</a> · <a href=\"gta-6-buckme-account-limit-urdu\">BuckMe: limit, pending aur frozen paisa</a></p>"
+    "<p>Zyada tar side missions, 97 stunts, 10 challenges aur cards ke 3 set. Lekin Platinum trophy ko is se zyada chahiye, jaise sab 18 meditation spots aur sab 8 garages.</p><p>Aur parhein: <a href=\"gta-6-kitne-ghante-ka-hai\">GTA 6 kitne ghante ka hai</a> · <a href=\"gta-6-saare-missions-urdu\">saare missions</a> · <a href=\"map\">free 100% tracker</a> · English: <a href=\"gta-6-100-percent-completion-checklist\">100% checklist</a> · <a href=\"gta-6-strangers-and-freaks-urdu\">Strangers and Freaks: trophy wali 8 kahaniyan</a> · <a href=\"gta-6-ke-saare-faisle-urdu\">Saare ahem faisle: kya chunein aur kya badalta hai</a> · <a href=\"gta-6-saare-heists-kaise-shuru-karein-urdu\">GTA 6 ke saare heists aur un ke paise</a> · <a href=\"gta-6-kis-ko-bacha-sakte-hain-urdu\">Kis kis ko bacha sakte hain?</a> · <a href=\"gta-6-buckme-account-limit-urdu\">BuckMe: limit, pending aur frozen paisa</a> · <a href=\"gta-6-save-kaise-karein-urdu\">Save karna, ghayab save aur mission dobara khelna</a></p>"
    ]
   ],
   "faq": [
@@ -18970,7 +19149,7 @@
    ],
    [
     "Can you get the old GTA 5 buttons back?",
-    "<p>Nearly. Choose <b>Classic</b> in the Control Scheme tab. You then run with Cross on PS5 or A on Xbox instead of pressing the left stick.</p><p>More: <a href=\"gta-6-hidden-controls\">hidden controls in GTA 6</a> · <a href=\"gta-6-vignette-effect-fix\">dark edges on the screen</a> · <a href=\"gta-6-first-person-mode\">first-person mode</a> · <a href=\"gta-6-graphics-downgrade\">GTA 6 graphics</a> · Roman Urdu: <a href=\"gta-6-best-settings-urdu\">GTA 6 ki best settings</a> · <a href=\"gta-6-car-stuck-20-mph-flip-push-fix\">Car stuck at 20 mph or upside down</a> · <a href=\"gta-6-bike-controls-helmet-wheelie-bunny-hop\">Bikes: helmet, wheelie and jumping</a></p>"
+    "<p>Nearly. Choose <b>Classic</b> in the Control Scheme tab. You then run with Cross on PS5 or A on Xbox instead of pressing the left stick.</p><p>More: <a href=\"gta-6-hidden-controls\">hidden controls in GTA 6</a> · <a href=\"gta-6-vignette-effect-fix\">dark edges on the screen</a> · <a href=\"gta-6-first-person-mode\">first-person mode</a> · <a href=\"gta-6-graphics-downgrade\">GTA 6 graphics</a> · Roman Urdu: <a href=\"gta-6-best-settings-urdu\">GTA 6 ki best settings</a> · <a href=\"gta-6-car-stuck-20-mph-flip-push-fix\">Car stuck at 20 mph or upside down</a> · <a href=\"gta-6-bike-controls-helmet-wheelie-bunny-hop\">Bikes: helmet, wheelie and jumping</a> · <a href=\"gta-6-how-to-save-replay-missions-lost-save\">How to save, lost saves and playing a mission again</a></p>"
    ]
   ],
   "faq": [
@@ -19038,7 +19217,7 @@
    ],
    [
     "Picture achi kaise karein?",
-    "<ul><li>TV ko <b>Game Mode</b> par lagayein</li><li>PS5: Settings → Screen and Video → Video Output → <b>Adjust HDR</b></li><li>Xbox: Settings → General → TV &amp; display options → <b>Calibrate HDR for games</b></li></ul><p>Aur parhein: <a href=\"gta-6-chupe-hue-controls\">GTA 6 ke chupe hue controls</a> · <a href=\"gta-6-dark-screen-edges-urdu\">Screen ke kinare kaale kyun hain?</a> · <a href=\"gta-6-first-person-urdu\">First person mode</a> · English: <a href=\"gta-6-best-settings-ps5-xbox\">best settings</a> · <a href=\"gta-6-gaari-slow-ya-ulti-ho-jaye-urdu\">Gaari slow ya ulti ho jaye to kya karein</a> · <a href=\"gta-6-helmet-kaise-pehnein-wheelie-urdu\">Helmet, wheelie aur cycle jump</a></p>"
+    "<ul><li>TV ko <b>Game Mode</b> par lagayein</li><li>PS5: Settings → Screen and Video → Video Output → <b>Adjust HDR</b></li><li>Xbox: Settings → General → TV &amp; display options → <b>Calibrate HDR for games</b></li></ul><p>Aur parhein: <a href=\"gta-6-chupe-hue-controls\">GTA 6 ke chupe hue controls</a> · <a href=\"gta-6-dark-screen-edges-urdu\">Screen ke kinare kaale kyun hain?</a> · <a href=\"gta-6-first-person-urdu\">First person mode</a> · English: <a href=\"gta-6-best-settings-ps5-xbox\">best settings</a> · <a href=\"gta-6-gaari-slow-ya-ulti-ho-jaye-urdu\">Gaari slow ya ulti ho jaye to kya karein</a> · <a href=\"gta-6-helmet-kaise-pehnein-wheelie-urdu\">Helmet, wheelie aur cycle jump</a> · <a href=\"gta-6-save-kaise-karein-urdu\">Save karna, ghayab save aur mission dobara khelna</a></p>"
    ]
   ],
   "faq": [
@@ -26049,7 +26228,7 @@
    ],
    [
     "Is there a trophy for the best ending?",
-    "No. Finishing the story with any ending gives you the Gold trophy You Gotta Know When to Get Off. So choose the ending you want, not the one you think you need.<p>More: <a href=\"gta-6-criminal-profile-explained\">how the Criminal Profile works</a> · <a href=\"gta-6-buy-businesses\">businesses that earn money</a> · <a href=\"gta-6-free-roam-after-ending\">free roam after the ending</a> · <a href=\"gta-6-missables\">what you can miss</a> · <a href=\"gta-6-all-choices-consequences\">All choices that matter and what they change</a> · <a href=\"gta-6-all-heists-how-to-start-payouts\">All GTA 6 heists and what they pay</a> · <a href=\"gta-6-who-can-you-save\">Who can you save in GTA 6?</a> · <a href=\"gta-6-buckme-limit-pending-frozen-account\">BuckMe: limits, pending and frozen money</a></p>"
+    "No. Finishing the story with any ending gives you the Gold trophy You Gotta Know When to Get Off. So choose the ending you want, not the one you think you need.<p>More: <a href=\"gta-6-criminal-profile-explained\">how the Criminal Profile works</a> · <a href=\"gta-6-buy-businesses\">businesses that earn money</a> · <a href=\"gta-6-free-roam-after-ending\">free roam after the ending</a> · <a href=\"gta-6-missables\">what you can miss</a> · <a href=\"gta-6-all-choices-consequences\">All choices that matter and what they change</a> · <a href=\"gta-6-all-heists-how-to-start-payouts\">All GTA 6 heists and what they pay</a> · <a href=\"gta-6-who-can-you-save\">Who can you save in GTA 6?</a> · <a href=\"gta-6-buckme-limit-pending-frozen-account\">BuckMe: limits, pending and frozen money</a> · <a href=\"gta-6-how-to-save-replay-missions-lost-save\">How to save, lost saves and playing a mission again</a></p>"
    ]
   ],
   "faq": [
@@ -26883,7 +27062,7 @@
    ],
    [
     "More GTA 6 secrets",
-    "<a href=\"gta-6-easter-eggs\">Easter eggs and where to find them</a> · <a href=\"gta-6-nancy-manifest-canyon-phone-call\">Nancy's phone call</a> · <a href=\"gta-6-gliding-man-mystery\">the Gliding Man</a> · <a href=\"gta-6-ghost-lady-location-haunted-car\">the ghost lady</a> · Roman Urdu: <a href=\"gta-6-fortune-teller-rita-urdu\">Rita kahan milegi?</a><p>See also: <a href=\"gta-6-fast-travel-taxi-rydeme-skip-time\">Fast travel and skipping time</a></p>"
+    "<a href=\"gta-6-easter-eggs\">Easter eggs and where to find them</a> · <a href=\"gta-6-nancy-manifest-canyon-phone-call\">Nancy's phone call</a> · <a href=\"gta-6-gliding-man-mystery\">the Gliding Man</a> · <a href=\"gta-6-ghost-lady-location-haunted-car\">the ghost lady</a> · Roman Urdu: <a href=\"gta-6-fortune-teller-rita-urdu\">Rita kahan milegi?</a><p>See also: <a href=\"gta-6-fast-travel-taxi-rydeme-skip-time\">Fast travel and skipping time</a> · <a href=\"gta-6-how-to-save-replay-missions-lost-save\">How to save, lost saves and playing a mission again</a></p>"
    ]
   ],
   "faq": [
@@ -26956,7 +27135,7 @@
    ],
    [
     "Mazeed parhein",
-    "<a href=\"gta-6-four-horsemen-urdu\">Four Horsemen ka raaz</a> · <a href=\"gta-6-nancy-phone-call-urdu\">Nancy ki phone call</a> · <a href=\"gta-6-bhoot-wali-aurat-urdu\">bhoot wali aurat</a> · English: <a href=\"gta-6-fortune-teller-rita\">Rita ki poori guide</a><p>Aur parhein: <a href=\"gta-6-fast-travel-kaise-karein-urdu\">Fast travel kaise karein</a></p>"
+    "<a href=\"gta-6-four-horsemen-urdu\">Four Horsemen ka raaz</a> · <a href=\"gta-6-nancy-phone-call-urdu\">Nancy ki phone call</a> · <a href=\"gta-6-bhoot-wali-aurat-urdu\">bhoot wali aurat</a> · English: <a href=\"gta-6-fortune-teller-rita\">Rita ki poori guide</a><p>Aur parhein: <a href=\"gta-6-fast-travel-kaise-karein-urdu\">Fast travel kaise karein</a> · <a href=\"gta-6-save-kaise-karein-urdu\">Save karna, ghayab save aur mission dobara khelna</a></p>"
    ]
   ],
   "faq": [
@@ -29879,7 +30058,7 @@
    ],
    [
     "Is there New Game Plus?",
-    "None of the reports we read mention one. To replay the whole story, start a new game in another save slot.<p>More: <a href=\"walkthrough\">full mission walkthrough</a> · <a href=\"how-long-to-beat-gta-6\">how long to beat GTA 6</a> · <a href=\"gta-6-four-horsemen-mystery\">Four Horsemen mystery</a> · <a href=\"gta-6-best-ending-guide\">How to get the best ending (spoilers)</a> · <a href=\"gta-6-100-percent-completion-checklist\">Full 100% checklist: all 35 goals</a> · <a href=\"gta-6-all-80-challenges-list-rewards\">All 80 challenges and what they unlock</a> · <a href=\"gta-6-strangers-and-freaks-all-8-locations-trophy\">Strangers and Freaks: the 8 stories that count</a> · <a href=\"gta-6-all-choices-consequences\">All choices that matter and what they change</a> · <a href=\"gta-6-who-can-you-save\">Who can you save in GTA 6?</a> · <a href=\"gta-6-buckme-limit-pending-frozen-account\">BuckMe: limits, pending and frozen money</a></p>"
+    "None of the reports we read mention one. To replay the whole story, start a new game in another save slot.<p>More: <a href=\"walkthrough\">full mission walkthrough</a> · <a href=\"how-long-to-beat-gta-6\">how long to beat GTA 6</a> · <a href=\"gta-6-four-horsemen-mystery\">Four Horsemen mystery</a> · <a href=\"gta-6-best-ending-guide\">How to get the best ending (spoilers)</a> · <a href=\"gta-6-100-percent-completion-checklist\">Full 100% checklist: all 35 goals</a> · <a href=\"gta-6-all-80-challenges-list-rewards\">All 80 challenges and what they unlock</a> · <a href=\"gta-6-strangers-and-freaks-all-8-locations-trophy\">Strangers and Freaks: the 8 stories that count</a> · <a href=\"gta-6-all-choices-consequences\">All choices that matter and what they change</a> · <a href=\"gta-6-who-can-you-save\">Who can you save in GTA 6?</a> · <a href=\"gta-6-buckme-limit-pending-frozen-account\">BuckMe: limits, pending and frozen money</a> · <a href=\"gta-6-how-to-save-replay-missions-lost-save\">How to save, lost saves and playing a mission again</a></p>"
    ]
   ],
   "faq": [
@@ -37360,7 +37539,7 @@
    ],
    [
     "How it compares with GTA 5",
-    "GTA 5's story usually took around 30–35 hours, so GTA 6 is close to twice as long for the main campaign. It sits closer to Red Dead Redemption 2 territory, Rockstar's previous long single-player game.<p>See also: <a href=\"gta-6-fast-travel-taxi-rydeme-skip-time\">Fast travel and skipping time</a> · <a href=\"gta-6-100-percent-completion-checklist\">Full 100% checklist: all 35 goals</a> · <a href=\"gta-6-all-80-challenges-list-rewards\">All 80 challenges and what they unlock</a> · <a href=\"gta-6-strangers-and-freaks-all-8-locations-trophy\">Strangers and Freaks: the 8 stories that count</a> · <a href=\"gta-6-all-choices-consequences\">All choices that matter and what they change</a> · <a href=\"gta-6-all-heists-how-to-start-payouts\">All GTA 6 heists and what they pay</a> · <a href=\"gta-6-who-can-you-save\">Who can you save in GTA 6?</a></p>"
+    "GTA 5's story usually took around 30–35 hours, so GTA 6 is close to twice as long for the main campaign. It sits closer to Red Dead Redemption 2 territory, Rockstar's previous long single-player game.<p>See also: <a href=\"gta-6-fast-travel-taxi-rydeme-skip-time\">Fast travel and skipping time</a> · <a href=\"gta-6-100-percent-completion-checklist\">Full 100% checklist: all 35 goals</a> · <a href=\"gta-6-all-80-challenges-list-rewards\">All 80 challenges and what they unlock</a> · <a href=\"gta-6-strangers-and-freaks-all-8-locations-trophy\">Strangers and Freaks: the 8 stories that count</a> · <a href=\"gta-6-all-choices-consequences\">All choices that matter and what they change</a> · <a href=\"gta-6-all-heists-how-to-start-payouts\">All GTA 6 heists and what they pay</a> · <a href=\"gta-6-who-can-you-save\">Who can you save in GTA 6?</a> · <a href=\"gta-6-how-to-save-replay-missions-lost-save\">How to save, lost saves and playing a mission again</a></p>"
    ]
   ],
   "faq": [
@@ -37449,7 +37628,7 @@
    ],
    [
     "GTA 5 se muqabla",
-    "GTA 5 ki story aam taur par 30–35 ghante ki thi, yani GTA 6 ki main story takreeban do guna lambi hai.<p>Aur parhein: <a href=\"gta-6-fast-travel-kaise-karein-urdu\">Fast travel kaise karein</a> · <a href=\"gta-6-100-percent-kaise-karein-urdu\">100% ke liye saari 35 cheezein</a> · <a href=\"gta-6-saare-80-challenges-urdu\">GTA 6 ke saare 80 challenges</a> · <a href=\"gta-6-strangers-and-freaks-urdu\">Strangers and Freaks: trophy wali 8 kahaniyan</a> · <a href=\"gta-6-ke-saare-faisle-urdu\">Saare ahem faisle: kya chunein aur kya badalta hai</a> · <a href=\"gta-6-saare-heists-kaise-shuru-karein-urdu\">GTA 6 ke saare heists aur un ke paise</a> · <a href=\"gta-6-kis-ko-bacha-sakte-hain-urdu\">Kis kis ko bacha sakte hain?</a></p>"
+    "GTA 5 ki story aam taur par 30–35 ghante ki thi, yani GTA 6 ki main story takreeban do guna lambi hai.<p>Aur parhein: <a href=\"gta-6-fast-travel-kaise-karein-urdu\">Fast travel kaise karein</a> · <a href=\"gta-6-100-percent-kaise-karein-urdu\">100% ke liye saari 35 cheezein</a> · <a href=\"gta-6-saare-80-challenges-urdu\">GTA 6 ke saare 80 challenges</a> · <a href=\"gta-6-strangers-and-freaks-urdu\">Strangers and Freaks: trophy wali 8 kahaniyan</a> · <a href=\"gta-6-ke-saare-faisle-urdu\">Saare ahem faisle: kya chunein aur kya badalta hai</a> · <a href=\"gta-6-saare-heists-kaise-shuru-karein-urdu\">GTA 6 ke saare heists aur un ke paise</a> · <a href=\"gta-6-kis-ko-bacha-sakte-hain-urdu\">Kis kis ko bacha sakte hain?</a> · <a href=\"gta-6-save-kaise-karein-urdu\">Save karna, ghayab save aur mission dobara khelna</a></p>"
    ]
   ],
   "faq": [
@@ -38003,7 +38182,7 @@
    ],
    [
     "Beware fake 'Christmas gifts'",
-    "Videos and messages offering a 'free GTA 6 Christmas gift', free money or free codes are scams. Rockstar never asks for your password. More: <a href=\"faq\">FAQ and scam alerts</a>."
+    "Videos and messages offering a 'free GTA 6 Christmas gift', free money or free codes are scams. Rockstar never asks for your password. More: <a href=\"faq\">FAQ and scam alerts</a>.<p>See also: <a href=\"gta-6-how-to-save-replay-missions-lost-save\">How to save, lost saves and playing a mission again</a></p>"
    ]
   ],
   "faq": [
@@ -38091,7 +38270,7 @@
    ],
    [
     "How to get updates fast",
-    "PS5: turn on <i>Auto-Update</i> in Settings → Saved Data and Game/App Settings. Xbox: Settings → System → Updates → <i>Keep my games and apps up to date</i>. Then fully restart GTA 6 after a patch.<p>See also: <a href=\"gta-6-vignette-effect-fix\">Hidden setting for the dark screen edges</a></p>"
+    "PS5: turn on <i>Auto-Update</i> in Settings → Saved Data and Game/App Settings. Xbox: Settings → System → Updates → <i>Keep my games and apps up to date</i>. Then fully restart GTA 6 after a patch.<p>See also: <a href=\"gta-6-vignette-effect-fix\">Hidden setting for the dark screen edges</a> · <a href=\"gta-6-how-to-save-replay-missions-lost-save\">How to save, lost saves and playing a mission again</a></p>"
    ]
   ],
   "faq": [
@@ -38260,7 +38439,7 @@
    ],
    [
     "Agla update kab aayega?",
-    "<p><b>1.004 abhi nahi aaya.</b> Hum ne 25 December ko check kiya, aur Rockstar ne koi tareekh bhi nahi di. Pehle taqreeban har hafte update aata tha, is liye yeh launch ke baad sab se lamba intezar hai. Internet par ghoomne wale \"1.004 patch notes\" asli nahi hain.</p><p>Aur parhein: <a href=\"gta-6-update-1-003-urdu\">update 1.003.000 ki 117 fixes</a> · <a href=\"gta-6-naye-players-tips\">naye players ke tips</a> · English: <a href=\"gta-6-update-1-003-001-patch-notes\">patch notes</a> · <a href=\"gta-6-kapre-kahan-milte-hain-urdu\">Kapre kahan milte hain</a></p>"
+    "<p><b>1.004 abhi nahi aaya.</b> Hum ne 25 December ko check kiya, aur Rockstar ne koi tareekh bhi nahi di. Pehle taqreeban har hafte update aata tha, is liye yeh launch ke baad sab se lamba intezar hai. Internet par ghoomne wale \"1.004 patch notes\" asli nahi hain.</p><p>Aur parhein: <a href=\"gta-6-update-1-003-urdu\">update 1.003.000 ki 117 fixes</a> · <a href=\"gta-6-naye-players-tips\">naye players ke tips</a> · English: <a href=\"gta-6-update-1-003-001-patch-notes\">patch notes</a> · <a href=\"gta-6-kapre-kahan-milte-hain-urdu\">Kapre kahan milte hain</a> · <a href=\"gta-6-save-kaise-karein-urdu\">Save karna, ghayab save aur mission dobara khelna</a></p>"
    ]
   ],
   "faq": [
@@ -38445,7 +38624,7 @@
    ],
    [
     "Is there a newer update?",
-    "<p><b>No.</b> When we checked on 25 December, 1.003.001 was still the latest, and Rockstar had not given a date for the next one. Until now a patch came about once a week, so this is the longest wait since launch. More: <a href=\"gta-6-next-update\">is update 1.004 out?</a></p><p>None of the patches brings a PC version. A \"GTA 6 PC\" download is fake and can carry malware. See the <a href=\"gta-6-pc-release-date-news\">PC release news</a>.</p><p>Older patches: <a href=\"gta-6-update-1-003-000-patch-notes\">1.003.000 with 117 fixes</a> · <a href=\"gta-6-first-patch-1-002-002\">1.002.002</a> · Roman Urdu: <a href=\"gta-6-update-1-003-001-urdu\">update 1.003.001</a></p>"
+    "<p><b>No.</b> When we checked on 25 December, 1.003.001 was still the latest, and Rockstar had not given a date for the next one. Until now a patch came about once a week, so this is the longest wait since launch. More: <a href=\"gta-6-next-update\">is update 1.004 out?</a></p><p>None of the patches brings a PC version. A \"GTA 6 PC\" download is fake and can carry malware. See the <a href=\"gta-6-pc-release-date-news\">PC release news</a>.</p><p>Older patches: <a href=\"gta-6-update-1-003-000-patch-notes\">1.003.000 with 117 fixes</a> · <a href=\"gta-6-first-patch-1-002-002\">1.002.002</a> · Roman Urdu: <a href=\"gta-6-update-1-003-001-urdu\">update 1.003.001</a> · <a href=\"gta-6-how-to-save-replay-missions-lost-save\">How to save, lost saves and playing a mission again</a></p>"
    ]
   ],
   "faq": [
@@ -39120,7 +39299,7 @@
    ],
    [
     "Still crashing on PS5?",
-    "The error <b>CE-108255-1</b> was still being reported after the second update, says Mobsters Daily, and no patch notes mention it. Try these steps in order:<ol><li>Install the newest version of the game and of the PS5 software</li><li>Restart the console completely, not from rest mode</li><li>Rebuild the database in Safe Mode</li><li>Make a manual save before every long mission</li></ol>"
+    "The error <b>CE-108255-1</b> was still being reported after the second update, says Mobsters Daily, and no patch notes mention it. Try these steps in order:<ol><li>Install the newest version of the game and of the PS5 software</li><li>Restart the console completely, not from rest mode</li><li>Rebuild the database in Safe Mode</li><li>Make a manual save before every long mission</li></ol><p>See also: <a href=\"gta-6-how-to-save-replay-missions-lost-save\">How to save, lost saves and playing a mission again</a></p>"
    ]
   ],
   "sources": [
@@ -39344,7 +39523,7 @@
    ],
    [
     "Which cheats should you unlock first?",
-    "<ul><li><b>Finish the story.</b> That usually gives you four: $250,000, Unlimited Focus, Attack Force and Cycle Weather. Rare Thief says each of them has its own goal too, but you can complete those during the story.</li><li><b>Then go to a shooting range.</b> All three ammo cheats come from medals, and a gold medal also counts towards bronze and silver. See the <a href=\"gta-6-max-focus-shooting-range\">shooting range trick</a>.</li><li><b>Vehicle Force and Exploding Balls</b> come almost by themselves if you play a few chaotic hours.</li><li><b>Leave Body Armor for later.</b> 100 workouts is slow, so do one whenever you pass a gym.</li><li><b>The jet is the hardest.</b> You need every challenge in the game for it.</li></ul><p>More: <a href=\"map\">100% tracker</a> · <a href=\"gta-6-cheats-kaise-lagaye\">Roman Urdu cheats guide</a> · <a href=\"gta-cheats\">cheats for older GTA games</a> · <a href=\"gta-6-helicopter-locations-how-to-fly\">Free helicopters and planes</a> · <a href=\"gta-6-parachute-how-to-get-open\">How the parachute works</a> · <a href=\"gta-6-nitrous-how-to-get-use\">Nitrous in GTA 6</a> · <a href=\"gta-6-body-armor-where-to-buy-equip-owned-bug\">Body armor: where to get it and how to put it on</a> · <a href=\"gta-6-luxury-watches-all-34-locations\">All 34 luxury watches and where to find them</a> · <a href=\"gta-6-100-percent-completion-checklist\">Full 100% checklist: all 35 goals</a> · <a href=\"gta-6-all-80-challenges-list-rewards\">All 80 challenges and what they unlock</a></p>"
+    "<ul><li><b>Finish the story.</b> That usually gives you four: $250,000, Unlimited Focus, Attack Force and Cycle Weather. Rare Thief says each of them has its own goal too, but you can complete those during the story.</li><li><b>Then go to a shooting range.</b> All three ammo cheats come from medals, and a gold medal also counts towards bronze and silver. See the <a href=\"gta-6-max-focus-shooting-range\">shooting range trick</a>.</li><li><b>Vehicle Force and Exploding Balls</b> come almost by themselves if you play a few chaotic hours.</li><li><b>Leave Body Armor for later.</b> 100 workouts is slow, so do one whenever you pass a gym.</li><li><b>The jet is the hardest.</b> You need every challenge in the game for it.</li></ul><p>More: <a href=\"map\">100% tracker</a> · <a href=\"gta-6-cheats-kaise-lagaye\">Roman Urdu cheats guide</a> · <a href=\"gta-cheats\">cheats for older GTA games</a> · <a href=\"gta-6-helicopter-locations-how-to-fly\">Free helicopters and planes</a> · <a href=\"gta-6-parachute-how-to-get-open\">How the parachute works</a> · <a href=\"gta-6-nitrous-how-to-get-use\">Nitrous in GTA 6</a> · <a href=\"gta-6-body-armor-where-to-buy-equip-owned-bug\">Body armor: where to get it and how to put it on</a> · <a href=\"gta-6-luxury-watches-all-34-locations\">All 34 luxury watches and where to find them</a> · <a href=\"gta-6-100-percent-completion-checklist\">Full 100% checklist: all 35 goals</a> · <a href=\"gta-6-all-80-challenges-list-rewards\">All 80 challenges and what they unlock</a> · <a href=\"gta-6-how-to-save-replay-missions-lost-save\">How to save, lost saves and playing a mission again</a></p>"
    ]
   ],
   "sources": [
@@ -39428,7 +39607,7 @@
    ],
    [
     "More help",
-    "Need cheats to clean up the mess? See our <a href=\"guides#cheats\">cheats guide</a> (cheats turn off saving, so save first) and track everything in the <a href=\"map\">100% tracker</a>. <a href=\"gta-6-fortune-teller-rita\">Rita the fortune teller</a> in Grayson even comments on your profile.<p>See also: <a href=\"gta-6-clothing-stores-outfits\">Clothes in GTA 6</a> · <a href=\"gta-6-fighting-moves-suplex-chokehold-dropkick\">All fighting moves</a> · <a href=\"gta-6-how-to-switch-characters-jason-lucia\">How to switch characters</a> · <a href=\"gta-6-silencer-suppressor-where-to-buy-price\">Silencer: where to buy one and three free silent guns</a> · <a href=\"gta-6-rare-hats-glasses-npc-how-to-keep\">Rare hats and glasses that no shop sells</a> · <a href=\"gta-6-100-percent-completion-checklist\">Full 100% checklist: all 35 goals</a> · <a href=\"gta-6-strangers-and-freaks-all-8-locations-trophy\">Strangers and Freaks: the 8 stories that count</a> · <a href=\"gta-6-all-choices-consequences\">All choices that matter and what they change</a> · <a href=\"gta-6-all-heists-how-to-start-payouts\">All GTA 6 heists and what they pay</a> · <a href=\"gta-6-who-can-you-save\">Who can you save in GTA 6?</a></p>"
+    "Need cheats to clean up the mess? See our <a href=\"guides#cheats\">cheats guide</a> (cheats turn off saving, so save first) and track everything in the <a href=\"map\">100% tracker</a>. <a href=\"gta-6-fortune-teller-rita\">Rita the fortune teller</a> in Grayson even comments on your profile.<p>See also: <a href=\"gta-6-clothing-stores-outfits\">Clothes in GTA 6</a> · <a href=\"gta-6-fighting-moves-suplex-chokehold-dropkick\">All fighting moves</a> · <a href=\"gta-6-how-to-switch-characters-jason-lucia\">How to switch characters</a> · <a href=\"gta-6-silencer-suppressor-where-to-buy-price\">Silencer: where to buy one and three free silent guns</a> · <a href=\"gta-6-rare-hats-glasses-npc-how-to-keep\">Rare hats and glasses that no shop sells</a> · <a href=\"gta-6-100-percent-completion-checklist\">Full 100% checklist: all 35 goals</a> · <a href=\"gta-6-strangers-and-freaks-all-8-locations-trophy\">Strangers and Freaks: the 8 stories that count</a> · <a href=\"gta-6-all-choices-consequences\">All choices that matter and what they change</a> · <a href=\"gta-6-all-heists-how-to-start-payouts\">All GTA 6 heists and what they pay</a> · <a href=\"gta-6-who-can-you-save\">Who can you save in GTA 6?</a> · <a href=\"gta-6-how-to-save-replay-missions-lost-save\">How to save, lost saves and playing a mission again</a></p>"
    ]
   ],
   "sources": [
@@ -39516,7 +39695,7 @@
    ],
    [
     "What if a move does not work?",
-    "<p>First check that you use the Default scheme, because Classic changes some buttons. Many of these moves are missing from the control menu in the game. Players found them, and guides then wrote them down.</p><p>More help: <a href=\"gta-6-first-person-mode\">first-person mode</a> · <a href=\"gta-6-beginner-tips\">beginner tips</a> · <a href=\"how-to-unlock-gta-6-cheats\">all 61 cheats</a> · Roman Urdu: <a href=\"gta-6-chupe-hue-controls\">chupe hue controls</a> · <a href=\"gta-6-best-settings-ps5-xbox\">Best GTA 6 settings</a> · <a href=\"gta-6-car-stuck-20-mph-flip-push-fix\">Car stuck at 20 mph or upside down</a> · <a href=\"gta-6-fast-travel-taxi-rydeme-skip-time\">Fast travel and skipping time</a> · <a href=\"gta-6-fighting-moves-suplex-chokehold-dropkick\">All fighting moves</a> · <a href=\"gta-6-how-to-switch-characters-jason-lucia\">How to switch characters</a> · <a href=\"gta-6-all-12-tools-hidden-camera\">All 12 tools and the hidden camera</a> · <a href=\"gta-6-bike-controls-helmet-wheelie-bunny-hop\">Bikes: helmet, wheelie and jumping</a> · <a href=\"gta-6-rare-hats-glasses-npc-how-to-keep\">Rare hats and glasses that no shop sells</a> · <a href=\"gta-6-buckme-limit-pending-frozen-account\">BuckMe: limits, pending and frozen money</a></p>"
+    "<p>First check that you use the Default scheme, because Classic changes some buttons. Many of these moves are missing from the control menu in the game. Players found them, and guides then wrote them down.</p><p>More help: <a href=\"gta-6-first-person-mode\">first-person mode</a> · <a href=\"gta-6-beginner-tips\">beginner tips</a> · <a href=\"how-to-unlock-gta-6-cheats\">all 61 cheats</a> · Roman Urdu: <a href=\"gta-6-chupe-hue-controls\">chupe hue controls</a> · <a href=\"gta-6-best-settings-ps5-xbox\">Best GTA 6 settings</a> · <a href=\"gta-6-car-stuck-20-mph-flip-push-fix\">Car stuck at 20 mph or upside down</a> · <a href=\"gta-6-fast-travel-taxi-rydeme-skip-time\">Fast travel and skipping time</a> · <a href=\"gta-6-fighting-moves-suplex-chokehold-dropkick\">All fighting moves</a> · <a href=\"gta-6-how-to-switch-characters-jason-lucia\">How to switch characters</a> · <a href=\"gta-6-all-12-tools-hidden-camera\">All 12 tools and the hidden camera</a> · <a href=\"gta-6-bike-controls-helmet-wheelie-bunny-hop\">Bikes: helmet, wheelie and jumping</a> · <a href=\"gta-6-rare-hats-glasses-npc-how-to-keep\">Rare hats and glasses that no shop sells</a> · <a href=\"gta-6-buckme-limit-pending-frozen-account\">BuckMe: limits, pending and frozen money</a> · <a href=\"gta-6-how-to-save-replay-missions-lost-save\">How to save, lost saves and playing a mission again</a></p>"
    ]
   ],
   "sources": [
@@ -39745,7 +39924,7 @@
    ],
    [
     "Pehle kaun sa cheat kholein?",
-    "<p>Story khatam hote hi chaar cheats aam tor par khul jate hain: $250,000, Unlimited Focus, Attack Force aur Cycle Weather. Rare Thief ke mutabiq in ki bhi apni shartein hain, jo story ke dauran poori ho sakti hain. Us ke baad Body Armor aur Parachute sab se kaam ke hain. Jet sab se mushkil hai, kyun ke us ke liye game ke saare challenges chahiye.</p><p>Aur parhein: <a href=\"how-to-unlock-gta-6-cheats\">cheats jaldi kholne ka tareeqa (English)</a> · <a href=\"gta-cheats\">GTA ki har game ke cheats</a> · <a href=\"gta-6-me-paise-kaise-kamaye\">baghair cheat paise kaise kamayein?</a> · <a href=\"map\">100% tracker</a> · <a href=\"gta-6-parachute-kaise-khole-urdu\">Parachute kaise khulta hai</a> · <a href=\"gta-6-nitrous-kaise-lagayein-urdu\">GTA 6 mein nitrous kaise lagayein</a> · <a href=\"gta-6-body-armor-kahan-milta-hai-urdu\">Body armor kahan milta hai aur kaise pehente hain</a> · <a href=\"gta-6-luxury-ghariyan-kahan-hain-urdu\">Saari 34 luxury ghariyan kahan hain</a> · <a href=\"gta-6-100-percent-kaise-karein-urdu\">100% ke liye saari 35 cheezein</a> · <a href=\"gta-6-saare-80-challenges-urdu\">GTA 6 ke saare 80 challenges</a></p>"
+    "<p>Story khatam hote hi chaar cheats aam tor par khul jate hain: $250,000, Unlimited Focus, Attack Force aur Cycle Weather. Rare Thief ke mutabiq in ki bhi apni shartein hain, jo story ke dauran poori ho sakti hain. Us ke baad Body Armor aur Parachute sab se kaam ke hain. Jet sab se mushkil hai, kyun ke us ke liye game ke saare challenges chahiye.</p><p>Aur parhein: <a href=\"how-to-unlock-gta-6-cheats\">cheats jaldi kholne ka tareeqa (English)</a> · <a href=\"gta-cheats\">GTA ki har game ke cheats</a> · <a href=\"gta-6-me-paise-kaise-kamaye\">baghair cheat paise kaise kamayein?</a> · <a href=\"map\">100% tracker</a> · <a href=\"gta-6-parachute-kaise-khole-urdu\">Parachute kaise khulta hai</a> · <a href=\"gta-6-nitrous-kaise-lagayein-urdu\">GTA 6 mein nitrous kaise lagayein</a> · <a href=\"gta-6-body-armor-kahan-milta-hai-urdu\">Body armor kahan milta hai aur kaise pehente hain</a> · <a href=\"gta-6-luxury-ghariyan-kahan-hain-urdu\">Saari 34 luxury ghariyan kahan hain</a> · <a href=\"gta-6-100-percent-kaise-karein-urdu\">100% ke liye saari 35 cheezein</a> · <a href=\"gta-6-saare-80-challenges-urdu\">GTA 6 ke saare 80 challenges</a> · <a href=\"gta-6-save-kaise-karein-urdu\">Save karna, ghayab save aur mission dobara khelna</a></p>"
    ]
   ],
   "sources": [
@@ -40114,7 +40293,7 @@
    ],
    [
     "Is ke baad kya parhein?",
-    "<ul><li><a href=\"gta-6-me-paise-kaise-kamaye\">Har chapter mein paise kaise kamayein</a></li><li><a href=\"gta-6-atm-chori-urdu\">ATM kaise churayein</a></li><li><a href=\"gta-6-kitne-ghante-ka-hai\">Game kitne ghante ka hai?</a></li><li><a href=\"gta-6-update-1-003-urdu\">Naye updates mein kya theek hua</a></li><li><a href=\"gta-6-dark-screen-edges-urdu\">Screen ke kinare kaale kyun hain?</a></li><li>English: <a href=\"gta-6-beginner-tips\">beginner tips</a> aur <a href=\"walkthrough\">har mission ki guide</a></li><li><a href=\"gta-6-mask-kahan-milta-hai-urdu\">mask kahan milta hai</a></li><li><a href=\"gta-6-gaari-kahan-bechein-urdu\">gaari kahan bechein</a></li><li><a href=\"gta-6-key-cloner-kaise-mile-urdu\">Key Cloner kaise milta hai</a></li><li><a href=\"gta-6-health-kaise-wapas-layein-urdu\">Health kaise wapas layein</a></li><li><a href=\"gta-6-mod-shops-kahan-hain-urdu\">Saare 14 mod shops</a></li><li><a href=\"gta-6-scuba-gear-kahan-milta-hai-urdu\">Scuba gear kahan milta hai</a></li><li><a href=\"gta-6-machli-kaise-pakrein-urdu\">Machli kaise pakrein</a></li><li><a href=\"gta-6-kapre-kahan-milte-hain-urdu\">Kapre kahan milte hain</a></li><li><a href=\"gta-6-helicopter-kahan-milta-hai-urdu\">Muft helicopter kahan hai</a></li><li><a href=\"gta-6-hair-salon-kahan-hain-urdu\">Hair salon kahan hain</a></li><li><a href=\"gta-6-tattoo-kahan-banta-hai-urdu\">Tattoo kahan banwayein</a></li><li><a href=\"gta-6-buckskin-swamp-sign-urdu\">Buckskin Swamp ka raaz</a></li><li><a href=\"gta-6-military-base-kahan-hai-urdu\">Military base: jet aur tank</a></li><li><a href=\"gta-6-boat-kahan-milti-hai-urdu\">Boat kahan milti hai</a></li><li><a href=\"gta-6-shikar-kaise-karein-urdu\">Shikar kaise karein</a></li><li><a href=\"gta-6-pay-n-spray-kahan-hai-urdu\">Pay ’n’ Spray kahan hai</a></li><li><a href=\"gta-6-parachute-kaise-khole-urdu\">Parachute kaise khulta hai</a></li><li><a href=\"gta-6-locked-gaari-kaise-kholein-urdu\">Locked gaari kaise kholein</a></li><li><a href=\"gta-6-kahan-se-kya-khareedein-urdu\">Kya cheez kahan milti hai: saari dukanein aur qeematein</a></li><li><a href=\"gta-6-ke-saare-faisle-urdu\">Saare ahem faisle: kya chunein aur kya badalta hai</a></li><li><a href=\"gta-6-kis-ko-bacha-sakte-hain-urdu\">Kis kis ko bacha sakte hain?</a></li><li><a href=\"gta-6-buckme-account-limit-urdu\">BuckMe: limit, pending aur frozen paisa</a></li></ul>"
+    "<ul><li><a href=\"gta-6-me-paise-kaise-kamaye\">Har chapter mein paise kaise kamayein</a></li><li><a href=\"gta-6-atm-chori-urdu\">ATM kaise churayein</a></li><li><a href=\"gta-6-kitne-ghante-ka-hai\">Game kitne ghante ka hai?</a></li><li><a href=\"gta-6-update-1-003-urdu\">Naye updates mein kya theek hua</a></li><li><a href=\"gta-6-dark-screen-edges-urdu\">Screen ke kinare kaale kyun hain?</a></li><li>English: <a href=\"gta-6-beginner-tips\">beginner tips</a> aur <a href=\"walkthrough\">har mission ki guide</a></li><li><a href=\"gta-6-mask-kahan-milta-hai-urdu\">mask kahan milta hai</a></li><li><a href=\"gta-6-gaari-kahan-bechein-urdu\">gaari kahan bechein</a></li><li><a href=\"gta-6-key-cloner-kaise-mile-urdu\">Key Cloner kaise milta hai</a></li><li><a href=\"gta-6-health-kaise-wapas-layein-urdu\">Health kaise wapas layein</a></li><li><a href=\"gta-6-mod-shops-kahan-hain-urdu\">Saare 14 mod shops</a></li><li><a href=\"gta-6-scuba-gear-kahan-milta-hai-urdu\">Scuba gear kahan milta hai</a></li><li><a href=\"gta-6-machli-kaise-pakrein-urdu\">Machli kaise pakrein</a></li><li><a href=\"gta-6-kapre-kahan-milte-hain-urdu\">Kapre kahan milte hain</a></li><li><a href=\"gta-6-helicopter-kahan-milta-hai-urdu\">Muft helicopter kahan hai</a></li><li><a href=\"gta-6-hair-salon-kahan-hain-urdu\">Hair salon kahan hain</a></li><li><a href=\"gta-6-tattoo-kahan-banta-hai-urdu\">Tattoo kahan banwayein</a></li><li><a href=\"gta-6-buckskin-swamp-sign-urdu\">Buckskin Swamp ka raaz</a></li><li><a href=\"gta-6-military-base-kahan-hai-urdu\">Military base: jet aur tank</a></li><li><a href=\"gta-6-boat-kahan-milti-hai-urdu\">Boat kahan milti hai</a></li><li><a href=\"gta-6-shikar-kaise-karein-urdu\">Shikar kaise karein</a></li><li><a href=\"gta-6-pay-n-spray-kahan-hai-urdu\">Pay ’n’ Spray kahan hai</a></li><li><a href=\"gta-6-parachute-kaise-khole-urdu\">Parachute kaise khulta hai</a></li><li><a href=\"gta-6-locked-gaari-kaise-kholein-urdu\">Locked gaari kaise kholein</a></li><li><a href=\"gta-6-kahan-se-kya-khareedein-urdu\">Kya cheez kahan milti hai: saari dukanein aur qeematein</a></li><li><a href=\"gta-6-ke-saare-faisle-urdu\">Saare ahem faisle: kya chunein aur kya badalta hai</a></li><li><a href=\"gta-6-kis-ko-bacha-sakte-hain-urdu\">Kis kis ko bacha sakte hain?</a></li><li><a href=\"gta-6-buckme-account-limit-urdu\">BuckMe: limit, pending aur frozen paisa</a></li><li><a href=\"gta-6-save-kaise-karein-urdu\">Save karna, ghayab save aur mission dobara khelna</a></li></ul>"
    ]
   ],
   "sources": [
@@ -40187,7 +40366,7 @@
    ],
    [
     "Chapter 5: Aakhri missions",
-    "<ol><li><a href=\"gta-6-bird-in-the-hand-mission\">Bird in the Hand</a></li><li><a href=\"gta-6-taking-liberties-mission\">Taking Liberties</a></li><li><a href=\"gta-6-vc-baby-mission\">VC Baby</a></li><li><a href=\"gta-6-doggie-bag-mission\">Doggie Bag</a></li><li><a href=\"gta-6-operation-savage-glory-mission\">Operation Savage Glory</a></li><li><a href=\"gta-6-protective-custody-mission\">Protective Custody</a></li><li><a href=\"gta-6-the-end-of-the-road-mission\">The End of the Road</a></li></ol><p>Khatam karne mein kitna waqt lagta hai? <a href=\"gta-6-kitne-ghante-ka-hai\">GTA 6 kitne ghante ka hai</a> · Side missions alag hain: <a href=\"gta-6-side-missions\">poori list (English)</a> · <a href=\"walkthrough\">walkthrough aur videos</a> · <a href=\"gta-6-jason-lucia-kaise-badlein-urdu\">Jason se Lucia kaise banein</a> · <a href=\"gta-6-100-percent-kaise-karein-urdu\">100% ke liye saari 35 cheezein</a> · <a href=\"gta-6-strangers-and-freaks-urdu\">Strangers and Freaks: trophy wali 8 kahaniyan</a> · <a href=\"gta-6-ke-saare-faisle-urdu\">Saare ahem faisle: kya chunein aur kya badalta hai</a> · <a href=\"gta-6-saare-heists-kaise-shuru-karein-urdu\">GTA 6 ke saare heists aur un ke paise</a> · <a href=\"gta-6-kis-ko-bacha-sakte-hain-urdu\">Kis kis ko bacha sakte hain?</a></p>"
+    "<ol><li><a href=\"gta-6-bird-in-the-hand-mission\">Bird in the Hand</a></li><li><a href=\"gta-6-taking-liberties-mission\">Taking Liberties</a></li><li><a href=\"gta-6-vc-baby-mission\">VC Baby</a></li><li><a href=\"gta-6-doggie-bag-mission\">Doggie Bag</a></li><li><a href=\"gta-6-operation-savage-glory-mission\">Operation Savage Glory</a></li><li><a href=\"gta-6-protective-custody-mission\">Protective Custody</a></li><li><a href=\"gta-6-the-end-of-the-road-mission\">The End of the Road</a></li></ol><p>Khatam karne mein kitna waqt lagta hai? <a href=\"gta-6-kitne-ghante-ka-hai\">GTA 6 kitne ghante ka hai</a> · Side missions alag hain: <a href=\"gta-6-side-missions\">poori list (English)</a> · <a href=\"walkthrough\">walkthrough aur videos</a> · <a href=\"gta-6-jason-lucia-kaise-badlein-urdu\">Jason se Lucia kaise banein</a> · <a href=\"gta-6-100-percent-kaise-karein-urdu\">100% ke liye saari 35 cheezein</a> · <a href=\"gta-6-strangers-and-freaks-urdu\">Strangers and Freaks: trophy wali 8 kahaniyan</a> · <a href=\"gta-6-ke-saare-faisle-urdu\">Saare ahem faisle: kya chunein aur kya badalta hai</a> · <a href=\"gta-6-saare-heists-kaise-shuru-karein-urdu\">GTA 6 ke saare heists aur un ke paise</a> · <a href=\"gta-6-kis-ko-bacha-sakte-hain-urdu\">Kis kis ko bacha sakte hain?</a> · <a href=\"gta-6-save-kaise-karein-urdu\">Save karna, ghayab save aur mission dobara khelna</a></p>"
    ]
   ],
   "sources": [
@@ -40252,7 +40431,7 @@
    ],
    [
     "Ending par kya asar hai?",
-    "<p>Sab se achhi ending ke liye Jason aur Lucia dono ko Professional rakhein. Kuch guides Hardened ko bhi kaafi kehti hain, kuch nahi. Baqi shartein English mein hain: <a href=\"gta-6-best-ending-guide\">best ending guide</a>.</p><p>Yeh bhi parhein: <a href=\"gta-6-focus-kaise-barhaye-urdu\">Focus kaise barhayein</a> · <a href=\"gta-6-fortune-teller-rita-urdu\">Rita, jo aap ka level dekh kar baat karti hai</a> · English: <a href=\"gta-6-criminal-profile-explained\">Criminal Profile explained</a> · <a href=\"gta-6-kapre-kahan-milte-hain-urdu\">Kapre kahan milte hain</a> · <a href=\"gta-6-larai-ke-moves-suplex-urdu\">Larai ke moves</a> · <a href=\"gta-6-jason-lucia-kaise-badlein-urdu\">Jason se Lucia kaise banein</a> · <a href=\"gta-6-silencer-kahan-milta-hai-urdu\">Silencer kahan milta hai, aur 3 muft silent guns</a> · <a href=\"gta-6-nayab-topi-chashma-kaise-lein-urdu\">Nayab topi aur chashma kaise lein</a> · <a href=\"gta-6-strangers-and-freaks-urdu\">Strangers and Freaks: trophy wali 8 kahaniyan</a> · <a href=\"gta-6-ke-saare-faisle-urdu\">Saare ahem faisle: kya chunein aur kya badalta hai</a> · <a href=\"gta-6-saare-heists-kaise-shuru-karein-urdu\">GTA 6 ke saare heists aur un ke paise</a> · <a href=\"gta-6-kis-ko-bacha-sakte-hain-urdu\">Kis kis ko bacha sakte hain?</a></p>"
+    "<p>Sab se achhi ending ke liye Jason aur Lucia dono ko Professional rakhein. Kuch guides Hardened ko bhi kaafi kehti hain, kuch nahi. Baqi shartein English mein hain: <a href=\"gta-6-best-ending-guide\">best ending guide</a>.</p><p>Yeh bhi parhein: <a href=\"gta-6-focus-kaise-barhaye-urdu\">Focus kaise barhayein</a> · <a href=\"gta-6-fortune-teller-rita-urdu\">Rita, jo aap ka level dekh kar baat karti hai</a> · English: <a href=\"gta-6-criminal-profile-explained\">Criminal Profile explained</a> · <a href=\"gta-6-kapre-kahan-milte-hain-urdu\">Kapre kahan milte hain</a> · <a href=\"gta-6-larai-ke-moves-suplex-urdu\">Larai ke moves</a> · <a href=\"gta-6-jason-lucia-kaise-badlein-urdu\">Jason se Lucia kaise banein</a> · <a href=\"gta-6-silencer-kahan-milta-hai-urdu\">Silencer kahan milta hai, aur 3 muft silent guns</a> · <a href=\"gta-6-nayab-topi-chashma-kaise-lein-urdu\">Nayab topi aur chashma kaise lein</a> · <a href=\"gta-6-strangers-and-freaks-urdu\">Strangers and Freaks: trophy wali 8 kahaniyan</a> · <a href=\"gta-6-ke-saare-faisle-urdu\">Saare ahem faisle: kya chunein aur kya badalta hai</a> · <a href=\"gta-6-saare-heists-kaise-shuru-karein-urdu\">GTA 6 ke saare heists aur un ke paise</a> · <a href=\"gta-6-kis-ko-bacha-sakte-hain-urdu\">Kis kis ko bacha sakte hain?</a> · <a href=\"gta-6-save-kaise-karein-urdu\">Save karna, ghayab save aur mission dobara khelna</a></p>"
    ]
   ],
   "sources": [
@@ -40325,7 +40504,7 @@
    ],
    [
     "Purane GTA wale buttons kaise layein?",
-    "<p>Settings mein Control Scheme kholein aur <b>Classic</b> chunein. Phir X / A se bhaagte hain aur Square / X se jump karte hain, jaise GTA 5 mein.</p><p>Aur parhein: <a href=\"gta-6-first-person-urdu\">first person mode</a> · <a href=\"gta-6-naye-players-tips\">naye players ke liye tips</a> · <a href=\"gta-6-dark-screen-edges-urdu\">screen ke kinare kaale kyun hain?</a> · English: <a href=\"gta-6-hidden-controls\">hidden controls</a> · <a href=\"gta-6-best-settings-urdu\">GTA 6 ki best settings</a> · <a href=\"gta-6-gaari-slow-ya-ulti-ho-jaye-urdu\">Gaari slow ya ulti ho jaye to kya karein</a> · <a href=\"gta-6-fast-travel-kaise-karein-urdu\">Fast travel kaise karein</a> · <a href=\"gta-6-larai-ke-moves-suplex-urdu\">Larai ke moves</a> · <a href=\"gta-6-jason-lucia-kaise-badlein-urdu\">Jason se Lucia kaise banein</a> · <a href=\"gta-6-saare-tools-kaise-milte-hain-urdu\">Saare 12 tools kaise milte hain</a> · <a href=\"gta-6-helmet-kaise-pehnein-wheelie-urdu\">Helmet, wheelie aur cycle jump</a> · <a href=\"gta-6-nayab-topi-chashma-kaise-lein-urdu\">Nayab topi aur chashma kaise lein</a> · <a href=\"gta-6-buckme-account-limit-urdu\">BuckMe: limit, pending aur frozen paisa</a></p>"
+    "<p>Settings mein Control Scheme kholein aur <b>Classic</b> chunein. Phir X / A se bhaagte hain aur Square / X se jump karte hain, jaise GTA 5 mein.</p><p>Aur parhein: <a href=\"gta-6-first-person-urdu\">first person mode</a> · <a href=\"gta-6-naye-players-tips\">naye players ke liye tips</a> · <a href=\"gta-6-dark-screen-edges-urdu\">screen ke kinare kaale kyun hain?</a> · English: <a href=\"gta-6-hidden-controls\">hidden controls</a> · <a href=\"gta-6-best-settings-urdu\">GTA 6 ki best settings</a> · <a href=\"gta-6-gaari-slow-ya-ulti-ho-jaye-urdu\">Gaari slow ya ulti ho jaye to kya karein</a> · <a href=\"gta-6-fast-travel-kaise-karein-urdu\">Fast travel kaise karein</a> · <a href=\"gta-6-larai-ke-moves-suplex-urdu\">Larai ke moves</a> · <a href=\"gta-6-jason-lucia-kaise-badlein-urdu\">Jason se Lucia kaise banein</a> · <a href=\"gta-6-saare-tools-kaise-milte-hain-urdu\">Saare 12 tools kaise milte hain</a> · <a href=\"gta-6-helmet-kaise-pehnein-wheelie-urdu\">Helmet, wheelie aur cycle jump</a> · <a href=\"gta-6-nayab-topi-chashma-kaise-lein-urdu\">Nayab topi aur chashma kaise lein</a> · <a href=\"gta-6-buckme-account-limit-urdu\">BuckMe: limit, pending aur frozen paisa</a> · <a href=\"gta-6-save-kaise-karein-urdu\">Save karna, ghayab save aur mission dobara khelna</a></p>"
    ]
   ],
   "sources": [
@@ -40458,7 +40637,7 @@
    ],
    [
     "What are the later points of no return?",
-    "<table><tr><th>Chapter</th><th>Last mission</th></tr><tr><td>2</td><td>Checking Out</td></tr><tr><td>3</td><td>The Cartel Heist (guides do not agree)</td></tr><tr><td>4</td><td>Sunset</td></tr><tr><td>5</td><td>Protective Custody</td></tr></table><p>What to do before each of them: <a href=\"gta-6-missables\">all missables by chapter</a> · <a href=\"walkthrough\">full walkthrough</a> · <a href=\"guides#money\">money guide</a> · <a href=\"gta-6-permanent-stat-upgrades\">permanent upgrades</a> · Roman Urdu: <a href=\"gta-6-point-of-no-return-urdu\">har chapter ka point of no return</a> · <a href=\"gta-6-how-to-switch-characters-jason-lucia\">How to switch characters</a> · <a href=\"gta-6-100-percent-completion-checklist\">Full 100% checklist: all 35 goals</a> · <a href=\"gta-6-strangers-and-freaks-all-8-locations-trophy\">Strangers and Freaks: the 8 stories that count</a> · <a href=\"gta-6-all-choices-consequences\">All choices that matter and what they change</a> · <a href=\"gta-6-all-heists-how-to-start-payouts\">All GTA 6 heists and what they pay</a> · <a href=\"gta-6-who-can-you-save\">Who can you save in GTA 6?</a> · <a href=\"gta-6-buckme-limit-pending-frozen-account\">BuckMe: limits, pending and frozen money</a></p>"
+    "<table><tr><th>Chapter</th><th>Last mission</th></tr><tr><td>2</td><td>Checking Out</td></tr><tr><td>3</td><td>The Cartel Heist (guides do not agree)</td></tr><tr><td>4</td><td>Sunset</td></tr><tr><td>5</td><td>Protective Custody</td></tr></table><p>What to do before each of them: <a href=\"gta-6-missables\">all missables by chapter</a> · <a href=\"walkthrough\">full walkthrough</a> · <a href=\"guides#money\">money guide</a> · <a href=\"gta-6-permanent-stat-upgrades\">permanent upgrades</a> · Roman Urdu: <a href=\"gta-6-point-of-no-return-urdu\">har chapter ka point of no return</a> · <a href=\"gta-6-how-to-switch-characters-jason-lucia\">How to switch characters</a> · <a href=\"gta-6-100-percent-completion-checklist\">Full 100% checklist: all 35 goals</a> · <a href=\"gta-6-strangers-and-freaks-all-8-locations-trophy\">Strangers and Freaks: the 8 stories that count</a> · <a href=\"gta-6-all-choices-consequences\">All choices that matter and what they change</a> · <a href=\"gta-6-all-heists-how-to-start-payouts\">All GTA 6 heists and what they pay</a> · <a href=\"gta-6-who-can-you-save\">Who can you save in GTA 6?</a> · <a href=\"gta-6-buckme-limit-pending-frozen-account\">BuckMe: limits, pending and frozen money</a> · <a href=\"gta-6-how-to-save-replay-missions-lost-save\">How to save, lost saves and playing a mission again</a></p>"
    ]
   ],
   "sources": [
@@ -40543,7 +40722,7 @@
    ],
    [
     "Save kaise karein?",
-    "<p>Har chapter ke shuru mein <b>alag slot</b> mein manual save banayein, aur Tourist Trap se pehle aik zaroor. Wapas jane ka yahi aik rasta hai.</p><p>Aur parhein: <a href=\"gta-6-saare-missions-urdu\">saare missions ki list</a> · <a href=\"gta-6-guns-ghayab-kaise-store-karein-urdu\">guns kaise store karein</a> · <a href=\"gta-6-kitne-ghante-ka-hai\">GTA 6 kitne ghante ka hai?</a> · English: <a href=\"gta-6-missables\">all missables by chapter</a> · <a href=\"gta-6-hair-salon-kahan-hain-urdu\">Hair salon kahan hain</a> · <a href=\"gta-6-jason-lucia-kaise-badlein-urdu\">Jason se Lucia kaise banein</a> · <a href=\"gta-6-strangers-and-freaks-urdu\">Strangers and Freaks: trophy wali 8 kahaniyan</a> · <a href=\"gta-6-ke-saare-faisle-urdu\">Saare ahem faisle: kya chunein aur kya badalta hai</a> · <a href=\"gta-6-saare-heists-kaise-shuru-karein-urdu\">GTA 6 ke saare heists aur un ke paise</a> · <a href=\"gta-6-kis-ko-bacha-sakte-hain-urdu\">Kis kis ko bacha sakte hain?</a> · <a href=\"gta-6-buckme-account-limit-urdu\">BuckMe: limit, pending aur frozen paisa</a></p>"
+    "<p>Har chapter ke shuru mein <b>alag slot</b> mein manual save banayein, aur Tourist Trap se pehle aik zaroor. Wapas jane ka yahi aik rasta hai.</p><p>Aur parhein: <a href=\"gta-6-saare-missions-urdu\">saare missions ki list</a> · <a href=\"gta-6-guns-ghayab-kaise-store-karein-urdu\">guns kaise store karein</a> · <a href=\"gta-6-kitne-ghante-ka-hai\">GTA 6 kitne ghante ka hai?</a> · English: <a href=\"gta-6-missables\">all missables by chapter</a> · <a href=\"gta-6-hair-salon-kahan-hain-urdu\">Hair salon kahan hain</a> · <a href=\"gta-6-jason-lucia-kaise-badlein-urdu\">Jason se Lucia kaise banein</a> · <a href=\"gta-6-strangers-and-freaks-urdu\">Strangers and Freaks: trophy wali 8 kahaniyan</a> · <a href=\"gta-6-ke-saare-faisle-urdu\">Saare ahem faisle: kya chunein aur kya badalta hai</a> · <a href=\"gta-6-saare-heists-kaise-shuru-karein-urdu\">GTA 6 ke saare heists aur un ke paise</a> · <a href=\"gta-6-kis-ko-bacha-sakte-hain-urdu\">Kis kis ko bacha sakte hain?</a> · <a href=\"gta-6-buckme-account-limit-urdu\">BuckMe: limit, pending aur frozen paisa</a> · <a href=\"gta-6-save-kaise-karein-urdu\">Save karna, ghayab save aur mission dobara khelna</a></p>"
    ]
   ],
   "sources": [
@@ -40752,7 +40931,7 @@
    ],
    [
     "How to stay safe",
-    "<ul><li>Make a new manual save at the start of every chapter. GameRiv counts 15 slots, so you have enough</li><li>Do anything with an <b>hourglass</b> first</li><li>Pick up special guns during the mission. You cannot replay it later</li><li>Tick things off in our free <a href=\"map\">100% tracker</a></li></ul><p>Roman Urdu: <a href=\"gta-6-point-of-no-return-urdu\">Tourist Trap se pehle kya karein</a> · <a href=\"gta-6-saare-missions-urdu\">saare missions</a> · <a href=\"gta-6-clothing-stores-outfits\">Clothes in GTA 6</a> · <a href=\"gta-6-helicopter-locations-how-to-fly\">Free helicopters and planes</a> · <a href=\"gta-6-luxury-watches-all-34-locations\">All 34 luxury watches and where to find them</a> · <a href=\"gta-6-rare-hats-glasses-npc-how-to-keep\">Rare hats and glasses that no shop sells</a> · <a href=\"gta-6-100-percent-completion-checklist\">Full 100% checklist: all 35 goals</a> · <a href=\"gta-6-all-80-challenges-list-rewards\">All 80 challenges and what they unlock</a> · <a href=\"gta-6-strangers-and-freaks-all-8-locations-trophy\">Strangers and Freaks: the 8 stories that count</a> · <a href=\"gta-6-all-choices-consequences\">All choices that matter and what they change</a> · <a href=\"gta-6-all-heists-how-to-start-payouts\">All GTA 6 heists and what they pay</a> · <a href=\"gta-6-who-can-you-save\">Who can you save in GTA 6?</a> · <a href=\"gta-6-buckme-limit-pending-frozen-account\">BuckMe: limits, pending and frozen money</a></p>"
+    "<ul><li>Make a new manual save at the start of every chapter. GameRiv counts 15 slots, so you have enough</li><li>Do anything with an <b>hourglass</b> first</li><li>Pick up special guns during the mission. You cannot replay it later</li><li>Tick things off in our free <a href=\"map\">100% tracker</a></li></ul><p>Roman Urdu: <a href=\"gta-6-point-of-no-return-urdu\">Tourist Trap se pehle kya karein</a> · <a href=\"gta-6-saare-missions-urdu\">saare missions</a> · <a href=\"gta-6-clothing-stores-outfits\">Clothes in GTA 6</a> · <a href=\"gta-6-helicopter-locations-how-to-fly\">Free helicopters and planes</a> · <a href=\"gta-6-luxury-watches-all-34-locations\">All 34 luxury watches and where to find them</a> · <a href=\"gta-6-rare-hats-glasses-npc-how-to-keep\">Rare hats and glasses that no shop sells</a> · <a href=\"gta-6-100-percent-completion-checklist\">Full 100% checklist: all 35 goals</a> · <a href=\"gta-6-all-80-challenges-list-rewards\">All 80 challenges and what they unlock</a> · <a href=\"gta-6-strangers-and-freaks-all-8-locations-trophy\">Strangers and Freaks: the 8 stories that count</a> · <a href=\"gta-6-all-choices-consequences\">All choices that matter and what they change</a> · <a href=\"gta-6-all-heists-how-to-start-payouts\">All GTA 6 heists and what they pay</a> · <a href=\"gta-6-who-can-you-save\">Who can you save in GTA 6?</a> · <a href=\"gta-6-buckme-limit-pending-frozen-account\">BuckMe: limits, pending and frozen money</a> · <a href=\"gta-6-how-to-save-replay-missions-lost-save\">How to save, lost saves and playing a mission again</a></p>"
    ]
   ],
   "sources": [
@@ -40816,7 +40995,7 @@
    ],
    [
     "Which ending is the good one?",
-    "One of them is clearly happier than the rest, and it needs preparation. If you do not mind spoilers, we explain it step by step: <a href=\"gta-6-best-ending-guide\">how to get the best ending in GTA 6</a>.<p>Without spoilers: <a href=\"gta-6-missables\">what you can miss in each chapter</a> · <a href=\"how-long-to-beat-gta-6\">how long is GTA 6?</a> · <a href=\"gta-6-all-choices-consequences\">All choices that matter and what they change</a> · <a href=\"gta-6-who-can-you-save\">Who can you save in GTA 6?</a></p>"
+    "One of them is clearly happier than the rest, and it needs preparation. If you do not mind spoilers, we explain it step by step: <a href=\"gta-6-best-ending-guide\">how to get the best ending in GTA 6</a>.<p>Without spoilers: <a href=\"gta-6-missables\">what you can miss in each chapter</a> · <a href=\"how-long-to-beat-gta-6\">how long is GTA 6?</a> · <a href=\"gta-6-all-choices-consequences\">All choices that matter and what they change</a> · <a href=\"gta-6-who-can-you-save\">Who can you save in GTA 6?</a> · <a href=\"gta-6-how-to-save-replay-missions-lost-save\">How to save, lost saves and playing a mission again</a></p>"
    ]
   ],
   "sources": [
@@ -41900,7 +42079,7 @@
    ],
    [
     "Should you update?",
-    "Yes – especially if a mission never appeared or your character switch was stuck. Updates download automatically when your console is online. The first patch is covered here: <a href=\"gta-6-first-patch-1-002-002\">patch 1.002.002</a>. Roman Urdu: <a href=\"gta-6-update-1-003-urdu\">update 1.003 Urdu mein</a>.<p>See also: <a href=\"gta-6-how-to-switch-characters-jason-lucia\">How to switch characters</a></p>"
+    "Yes – especially if a mission never appeared or your character switch was stuck. Updates download automatically when your console is online. The first patch is covered here: <a href=\"gta-6-first-patch-1-002-002\">patch 1.002.002</a>. Roman Urdu: <a href=\"gta-6-update-1-003-urdu\">update 1.003 Urdu mein</a>.<p>See also: <a href=\"gta-6-how-to-switch-characters-jason-lucia\">How to switch characters</a> · <a href=\"gta-6-how-to-save-replay-missions-lost-save\">How to save, lost saves and playing a mission again</a></p>"
    ]
   ],
   "faq": [
@@ -41968,7 +42147,7 @@
    ],
    [
     "Is ke baad kaunsa update aaya?",
-    "<table><tr><th>Tareekh</th><th>Version</th><th>Kya hua</th></tr><tr><td>23 November</td><td>1.002.002</td><td>Pehla update: crash, mausam, phone calls</td></tr><tr><td>30 November</td><td>1.003.000</td><td>117 fixes, yehi wala</td></tr><tr><td>8 December</td><td><a href=\"gta-6-update-1-003-001-urdu\">1.003.001</a></td><td>Teen missions, autosave aur wanted level</td></tr></table><p><b>1.004 abhi nahi aaya.</b> Hum ne 25 December ko check kiya, aur Rockstar ne koi tareekh bhi nahi di. Internet par jo \"1.004 patch notes\" ghoom rahe hain woh asli nahi: <a href=\"gta-6-next-update\">poori tafseel (English)</a>.</p><p>Mission phir bhi atka hai? <a href=\"walkthrough\">Mission guides</a> aur <a href=\"gta-6-naye-players-tips\">naye players ke tips</a> dekhein. English mein: <a href=\"gta-6-update-1-003-000-patch-notes\">update 1.003.000 patch notes</a> · <a href=\"gta-6-jason-lucia-kaise-badlein-urdu\">Jason se Lucia kaise banein</a>.</p>"
+    "<table><tr><th>Tareekh</th><th>Version</th><th>Kya hua</th></tr><tr><td>23 November</td><td>1.002.002</td><td>Pehla update: crash, mausam, phone calls</td></tr><tr><td>30 November</td><td>1.003.000</td><td>117 fixes, yehi wala</td></tr><tr><td>8 December</td><td><a href=\"gta-6-update-1-003-001-urdu\">1.003.001</a></td><td>Teen missions, autosave aur wanted level</td></tr></table><p><b>1.004 abhi nahi aaya.</b> Hum ne 25 December ko check kiya, aur Rockstar ne koi tareekh bhi nahi di. Internet par jo \"1.004 patch notes\" ghoom rahe hain woh asli nahi: <a href=\"gta-6-next-update\">poori tafseel (English)</a>.</p><p>Mission phir bhi atka hai? <a href=\"walkthrough\">Mission guides</a> aur <a href=\"gta-6-naye-players-tips\">naye players ke tips</a> dekhein. English mein: <a href=\"gta-6-update-1-003-000-patch-notes\">update 1.003.000 patch notes</a> · <a href=\"gta-6-jason-lucia-kaise-badlein-urdu\">Jason se Lucia kaise banein</a> · <a href=\"gta-6-save-kaise-karein-urdu\">Save karna, ghayab save aur mission dobara khelna</a>.</p>"
    ]
   ],
   "sources": [
