@@ -291,7 +291,7 @@ body += sec("04", "Staying out of trouble", UL([
   "<b>To lose the cops:</b> break line of sight, leave the red circle, then change your look, outfit and car – full guide: <a href=\"gta-6-wanted-level\">wanted level &amp; heat</a>.",
   "<b>Your Criminal Profile</b> and the Jason–Lucia <a href=\"gta-6-relationship\">relationship</a> both affect the ending – see <a href=\"gta-6-criminal-profile-explained\">Criminal Profile explained</a>."]))
 body += sec("05", "Worth doing early", UL([
-  "Train at gyms (more health and stamina) and play golf, pool, fishing or the shooting range – they all build Focus.",
+  "Train at <a href=\"gta-6-gym-locations-strength-cardio\">gyms</a> (more health and stamina) and play golf, pool, fishing or the shooting range – they all build Focus.",
   "Scan oddities with WAiNK – 100 scans count toward 100%: <a href=\"gta-6-waink-curiosities\">curiosities</a> · <a href=\"gta-6-collectibles\">collectibles</a>.",
   "Free unique guns are hidden around the map: <a href=\"gta-6-unique-weapons\">unique weapons</a> · <a href=\"gta-6-safe-codes\">safe codes</a>."]))
 body += MORE3 + CRED("https://gtafieldguide.com/handbook/first-hour/")
