@@ -230,7 +230,7 @@ APPS = [["Reminders", "Missed calls and notifications in one list", "Check it af
         ["Fitness", "Workout log and recovery", "Shows when your current workout has maxed out and you need to rest"],
         ["News", "Local Leonida news stories", "Browse what's happening around the map"],
         ["Snapmatic", "Social feed of posts from Leonida", "Scroll between trips"],
-        ["Camera", "Phone camera for photo objectives", "Frame the subject and follow the capture prompt"],
+        ["Camera", "Phone camera for photo objectives and <a href="gta-6-photo-mode-selfies-where-saved">selfies</a>", "Frame the subject and follow the capture prompt"],
         ["Gallery", "Photos you take or receive", "Story texts can drop pictures here too"],
         ["Scooter Bros", "Delivers your registered cars and bikes (later unlock)", "Pick a vehicle and pay the fee; your previous one goes back to storage"],
         ["Vice City Real Estate", "Garage listings for more vehicle storage", "Check prices before buying a garage"],
