@@ -71,6 +71,13 @@
   "gta5-change-weather",
   "gta5-slippery-cars",
   "gta5-spawn-kraken",
-  "gta5-spawn-dodo"
+  "gta5-spawn-dodo",
+  "gta5-max-health-armor",
+  "gta5-weapons-ammo",
+  "gta5-raise-wanted-level",
+  "gta5-recharge-special-ability",
+  "gta5-spawn-bmx",
+  "gta5-spawn-duke-o-death",
+  "gta5-spawn-sanchez"
  ]
 }
