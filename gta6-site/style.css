@@ -630,7 +630,7 @@ a.mvid{text-decoration:none;display:inline-block}
 .lmbar{flex:1;height:12px;border-radius:99px;background:rgba(255,255,255,.08);overflow:hidden}
 .lmbar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--cyan),var(--violet),var(--pink));transition:width .5s;box-shadow:0 0 14px var(--pink)}
 .lmgrid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:20px}
-@media(max-width:860px){.lmgrid{grid-template-columns:1fr}}
+@media(max-width:860px){.lmgrid{grid-template-columns:minmax(0,1fr)}}
 .lmmap svg{width:100%;height:auto;display:block;border-radius:16px;background:radial-gradient(ellipse at 60% 40%,#0d2a4a,#07111f)}
 .lmgrid-lines path{stroke:rgba(41,240,255,.07);stroke-width:1;fill:none}
 .lmland{fill:url(#lmLand);stroke:rgba(41,240,255,.35);stroke-width:2}

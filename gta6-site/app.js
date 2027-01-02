@@ -408,7 +408,7 @@ R.pc = () => {
 };
 
 R.trailers = () => {
-  $("#tvs").innerHTML = S.trailers.map((id, i) => `<div class="glass tilt"><button class="tv" data-id="${esc(id)}" aria-label="${esc(tr("play"))} ${i+1}"><img src="https://i.ytimg.com/vi/${esc(id)}/hqdefault.jpg" alt="" loading="lazy"><span class="play"><span></span></span></button><div class="tvlabel">Trailer ${i+1}</div></div>`).join("");
+  $("#tvs").innerHTML = S.trailers.map((id, i) => `<div class="glass tilt"><button class="tv" data-id="${esc(id)}" aria-label="${esc(tr("play"))} ${esc((S.trailerNames||[])[i]||i+1)}"><img src="https://i.ytimg.com/vi/${esc(id)}/hqdefault.jpg" alt="" loading="lazy"><span class="play"><span></span></span></button><div class="tvlabel">${esc((S.trailerNames||[])[i]||"Trailer "+(i+1))}</div></div>`).join("");
   $$(".tv").forEach(b => b.addEventListener("click", () => {
     if (b.querySelector("iframe")) return;
     b.insertAdjacentHTML("beforeend", `<iframe src="https://www.youtube-nocookie.com/embed/${b.dataset.id}?autoplay=1&rel=0" title="GTA 6 trailer" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>`);
