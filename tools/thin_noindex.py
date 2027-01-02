@@ -29,7 +29,7 @@ DROP = re.compile(r"<(li|tr)\b[^>]*>(?:(?!<\1\b)(?!</\1>).)*?(?:" + ADULT_ROW + 
 SOFT = [(r"motherfuck(\w*)", lambda m: "m*therf*ck" + m.group(1)), (r"porn studio", lambda m: "film studio"), (r"fuck(\w*)", lambda m: "f*ck" + m.group(1)), (r"shit(s|ty|ter|ster)?", lambda m: "sh*t" + (m.group(1) or "")),
         (r"bitch(es|in|z)?", lambda m: "b*tch" + (m.group(1) or "")), (r"whore(s)?", lambda m: "wh*re" + (m.group(1) or "")),
         (r"(cocaine|heroin)", lambda m: "contraband"), (r"prostitution", lambda m: "street crime"),
-        (r"(prostitute|hooker)(s)?", lambda m: "street worker" + (m.group(2) or "")), (r"stripper(s)?", lambda m: "dancer" + (m.group(1) or "")),
+        (r"(?<!Phil )(prostitute|hooker)(s)?", lambda m: "street worker" + (m.group(2) or "")), (r"stripper(s)?", lambda m: "dancer" + (m.group(1) or "")),
         (r"XXX ?Mags", lambda m: "the magazine store"), (r"(?:a )?pornographic (?:film|movie)", lambda m: "a film"),
         (r"strip club(s)?", lambda m: "club" + (m.group(1) or ""))]
 SOFT = [(re.compile(r"\b" + p + r"\b", re.I), fn) for p, fn in SOFT]
