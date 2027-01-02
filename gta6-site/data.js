@@ -85,7 +85,7 @@ en:{
  exploreTitle:"Explore the city",dPrice:"Price in your money, any currency.",dPc:"When is it coming to PC?",dTrailers:"Official trailers, in one place.",
  dFaq:"Answers + scam alerts so you don't get finessed.",dNews:"What's new, short and simple.",dAbout:"Who we are + privacy.",go:"GO →",
  latestTitle:"Latest news",seeAll:"All news →",
- priceH:"Price Center",priceLead:"GTA 6 price in any currency on Earth. Live rates, auto-detected for you.",
+ priceH:"GTA 6 Price",priceLead:"GTA 6 price in any currency on Earth. Live rates, auto-detected for you.",
  edition:"Edition",std:"Standard",ult:"Ultimate",custom:"Custom",amountUsd:"Amount in USD",yourCurrency:"Your currency",detected:"Detected",
  popular:"Popular currencies",ratesLive:"Live exchange rates – updated",ratesOffline:"Offline approximate rates (live rates didn't load).",
  priceNote:"Approximate. Real store prices change by country, tax and store. Prices are as reported.",
